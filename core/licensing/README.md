@@ -1,12 +1,12 @@
 # Licensing
 
-**Proposed rights policy, native distribution boundary and TDM deployment.**
+**Rights policy, native distribution boundary and TDM deployment.**
 
 [Repository home](../../README.md) · [Parent section](../README.md)
 
 ## Purpose
 
-Proposed rights policy, native distribution boundary and TDM deployment.
+Rights policy, native distribution boundary and TDM deployment.
 
 ## Contents
 

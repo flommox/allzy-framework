@@ -108,7 +108,15 @@ def main():
    require(row['proposed_terms']=='LicenseRef-YY-Source-Available-1.0_IF_RIGHTS_CLEARED' and row['grant_status']=='NOT_ACTIVATED','license scope grant drift: '+n)
  auth='NOT_REQUESTED';
  if args.authorization:auth=authorization_check(data(args.authorization),R,files,rel)
- if not args.authorization:
+ if rel['status']=='PUBLIC_OWNER_GRANT':
+  require(rel['rights']=='EXACT_MEMBER_CLEARANCE_APPROVED' and rel['license_activation']=='AUTHORIZED','owner grant status drift')
+  require((R/'release/public-grant.md').is_file(),'grant record missing')
+  with (R/'LICENSE_SCOPE.csv').open(newline='',encoding='utf-8') as f:scope=list(csv.DictReader(f))
+  keyed={x['path']:x for x in scope};require(len(keyed)==len(scope) and set(keyed)==set(files)-{'MANIFEST_SHA256.json','LICENSE_SCOPE.csv'},'license scope coverage mismatch')
+  for n,row in keyed.items():
+   require(row['sha256']==files[n]['sha256'],'license scope digest mismatch: '+n)
+   require(row['proposed_terms']=='LicenseRef-YY-Source-Available-1.0' and row['grant_status']=='APPROVED_PUBLIC_DISTRIBUTION','license scope grant drift: '+n)
+ elif not args.authorization:
   require(rel['status'] in ('STATIC_QUALIFICATION_CANDIDATE','LOCAL_FINAL_RELEASE') and rel['rights']=='PENDING_EXACT_MEMBER_CLEARANCE' and rel['license_activation']=='NOT_ACTIVATED' and rel['public_release']=='NOT_EXECUTED','candidate status drift')
  print(json.dumps({'status':'PASS','scope':'STATIC_DOCUMENTARY_ONLY','files':len(files),'manifest_sha256':sha(R/'MANIFEST_SHA256.json'),'parsed_local_links':len(local),'resolved_local_links':len(local)-len(errors),'immutable_legacy_fragment_exceptions':len(errors),'unexpected_link_defects':len(set(errors)-expected),'unique_external_markdown_links':len({u for _,u in external}),'portable_packages':3,'cff':cff_result,'rights':rel['rights'],'native_runtime':rel['native_runtime'],'native_public_release':rel['native_public_release'],'authorization_record':auth,'github_remote_ci':'NOT_RUN'},sort_keys=True))
 if __name__=='__main__':

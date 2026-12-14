@@ -1,9 +1,9 @@
 {
-  "activation": "PENDING_EXACT_MEMBER_AUTHORIZATION",
+  "activation": "AUTHORIZED_EXACT_MEMBER_GRANT",
   "format": "project-specific repository notice; not a claim of W3C TDMRep deployment",
-  "inference": "permitted on activation",
+  "inference": "permitted",
   "license": "LICENSE.md",
-  "permission_status": "conditional-on-activated-grant",
+  "permission_status": "granted-for-covered-files",
   "permitted_on_activation": [
     "inference",
     "reading",
@@ -22,7 +22,7 @@
     "distillation",
     "training-dataset-construction"
   ],
-  "retrieval": "permitted on activation",
+  "retrieval": "permitted",
   "scope": "rights-cleared covered material only",
   "statutory_exceptions": "preserved",
   "tdm_reservation": 1,

@@ -1,5 +1,7 @@
 # Local Final Release — 1.0.0-yy09.2
 
+> Historical note on the local edition. The later [public grant](public-grant.md) supersedes its pending license status.
+
 This standalone repository derives from the exact YY09.1 local edition and YY06 documentary authority. It is the final local deliverable, not an authorized public grant or a native software release. Website, Prism Library and private audit/source evidence remain outside it. GitHub was inspected read-only to confirm project identity and historical navigation. No upload, tag or remote change was performed. The version is a local edition identifier, not a verified GitHub tag.
 
 ## Rights and licensing

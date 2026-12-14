@@ -10,32 +10,32 @@
       "sha256": "99fcfc7d5f65052472f29563eda02a3eac45c7f3a3a1a23b80e76583150a865a"
     },
     "LICENSE.md": {
-      "bytes": 7975,
-      "sha256": "48c542f291284ce7869ed66342dfee72c918cfa3da67b73693cc7b3cd4ddf22f"
+      "bytes": 7621,
+      "sha256": "e7aac5b905a4b440343b510c3994075bf65d64a16ec5c204b404ac89fa52cacb"
     },
     "README.md": {
-      "bytes": 994,
-      "sha256": "995ae619ebe259a18121b88d2fff02e2f29d39ded510cbbe4eec782841024ada"
+      "bytes": 1003,
+      "sha256": "54965ecd5ed672fee561d3099cad63c78f25e4be18d058314529fa3a2eedbf5a"
     },
     "SOURCE.md": {
-      "bytes": 1108,
-      "sha256": "dea8f93836c4cf18dd1a1c1327fd637a579d1c471fa251861d536fbb8828c97f"
+      "bytes": 1120,
+      "sha256": "77d30915d5f60d65c641216a5fe16cd0412b66b7bd1007cdd0f3c661cda1af44"
     },
     "WORK_BRIEF.md": {
       "bytes": 4132,
       "sha256": "386a117d473771d38703f346a5b951490c751fcf3f78c79b3c02dd8250c9f9c4"
     },
     "ai.txt": {
-      "bytes": 1002,
-      "sha256": "47d5c53f2decae7d8d875399aa3749e9c163b8680bdcf0e48640fbb211ee75c4"
+      "bytes": 987,
+      "sha256": "d5510f87e35fafd19040fa48f4c1e11a8af3b0ba38df91dc312beb9cb4322d33"
     },
     "tdm-policy.json": {
-      "bytes": 814,
-      "sha256": "a56b71379a164d6ce3e453d4af5beda1bda0e0fe6c4a75cef4d5e7156263f1dd"
+      "bytes": 776,
+      "sha256": "1362bf2a150bb43479e639ec4825c997df3f72c3b11acb8b66255019eb91d8cb"
     }
   },
   "profile": "Full",
-  "public_rights": "PENDING_EXACT_MEMBER_CLEARANCE",
+  "public_rights": "EXACT_MEMBER_CLEARANCE_APPROVED",
   "scope": "portable package payload; excludes this manifest",
   "source_release": "1.0.0-yy09.2"
 }

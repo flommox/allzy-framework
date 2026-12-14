@@ -4,7 +4,7 @@
 
 | Scope | Authority and status |
 |---|---|
-| Independent documentary edition | Proposed source-available exact-member grant; rights and release activation pending. |
+| Independent documentary edition | Source-available [public grant](../../release/public-grant.md) declared by the owner; documentation only. |
 | Framework Memory v1.2.0 native release | FWM-033, MEM-T19/MEM-T35, LICENSE_REQUIRED and original release checklist remain binding. `PUBLIC_RELEASE_BLOCKED_LICENSE` is not cleared by the documentary edition. |
 | IFA v1.1.0 native release | IFA-BAS-002 and D001 retain their native open-source objective; all native gates and rights requirements remain unchanged. |
 | YYSCC v1.0.0 native release | YYSCC-FND-009 and native distribution constraints remain unchanged. |

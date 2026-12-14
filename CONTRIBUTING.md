@@ -15,7 +15,7 @@ Contributions should improve the independent method, its exact contracts, its su
 
 ## Compatibility and rights
 
-Preserve stable IDs, schema identities and accepted semantics unless a governed change explicitly revises them. Confirm your authority to contribute under the proposed [license](LICENSE.md); third-party terms remain separate and no compulsory copyright assignment is required. Public release and exact-member licensing require a separately authorized decision. See [release and integrity](release/README.md).
+Preserve stable IDs, schema identities and accepted semantics unless a governed change explicitly revises them. Confirm your authority to contribute under the [license](LICENSE.md); third-party terms remain separate and no compulsory copyright assignment is required. Public release and exact-member licensing require a separately authorized decision. See [release and integrity](release/README.md).
 
 ## Security reports
 

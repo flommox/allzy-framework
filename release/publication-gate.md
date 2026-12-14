@@ -1,6 +1,8 @@
 # Public release authorization and exact-member licensing
 
-This completed local edition is not an effective public grant. No remote action is required or permitted in YY09. A static integrity pass, public GitHub visibility or owner preference for a license does not establish legal title. The documentary architecture and native release status are independent.
+Status: the owner grant for `1.0.0-yy09.2` is recorded in [public-grant.md](public-grant.md). The procedure below describes release authorization; a later edition needs its own grant.
+
+Before that record, the local edition was not an effective public grant. No remote action is required or permitted in YY09. A static integrity pass, public GitHub visibility or owner preference for a license does not establish legal title. The documentary architecture and native release status are independent.
 
 ## Release procedure
 1. Review the exact local edition against the prepared file-level license scope and private provenance/rights ledger. One authenticated batch decision may cover all enumerated files with the same verified rights basis; there is no requirement for a separate user confirmation for each covered file. Different or conflicting rights require a specific exception or omission. Identify actual rights holder(s), authority, rights basis, prior grants, third-party terms and notices, attribution, privacy and allowed distribution scope for each member. Do not copy private evidence to GitHub. Retain original terms for third-party material. Resolve conflicts and exclude or replace uncleared material without changing the technical obligations; revalidate if files change.

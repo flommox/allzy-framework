@@ -23,8 +23,8 @@
 
 ## Authority and rights
 - [Release and integrity](release/README.md): precedence and traceability
-- [License](LICENSE.md): proposed exact-member grant
-- [AI policy](ai.txt): inference and retrieval intended allowed, training reserved
+- [License](LICENSE.md): source-available, [public grant](release/public-grant.md)
+- [AI policy](ai.txt): inference and retrieval allowed, training reserved
 - [Publication procedure](release/publication-gate.md): separate exact release authorization
 - [Native distribution boundary](core/licensing/native-distribution-boundary.md): separate native release conditions
 

@@ -100,7 +100,7 @@ The native documents are included as versioned architecture references. They are
 
 ## What This Repository Is — and Is Not
 
-- A complete local documentary edition of the selected independent architecture, including operational adoption material and precise contracts.
+- A complete documentary edition of the selected independent architecture, including operational adoption material and precise contracts.
 - Not a production application, hosted service, website build, AI training dataset or claim of native runtime conformance.
 - Navigation pages, examples and generated prompts help apply the specifications; they do not amend normative requirements.
 
@@ -116,8 +116,8 @@ NotebookLM is an optional AI-powered companion. The repository remains the autho
 
 ## Release, License and AI Use
 
-**Local documentary edition:** `1.0.0-yy09.2` · architecture `1.0.0` · 2026-12-14. See [release notes](release/local-release.md), [changelog](CHANGELOG.md) and [verification tools](tools/README.md). Native runtime and remote CI are **NOT_RUN**. This archive is not an activated public grant.
+**Documentary edition:** `1.0.0-yy09.2` · architecture `1.0.0` · 2026-12-14. See [release notes](release/local-release.md), [changelog](CHANGELOG.md) and [verification tools](tools/README.md). Native runtime is **NOT_RUN**.
 
-The prepared [source-available license](LICENSE.md) permits human and agentic application, including commercial use and retrieval, once authorized for the exact covered release; training rights are reserved. It is not an OSI open-source license. [AI policy](ai.txt) · [Native distribution boundary](core/licensing/native-distribution-boundary.md) · [Publication procedure](release/publication-gate.md).
+The [source-available license](LICENSE.md) permits human and agentic application, including commercial use and retrieval, for the files covered by the [public grant](release/public-grant.md); training rights are reserved. It is not an OSI open-source license. [AI policy](ai.txt) · [Native distribution boundary](core/licensing/native-distribution-boundary.md) · [Publication procedure](release/publication-gate.md).
 
 [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Citation](CITATION.cff) · [Machine-readable navigation](llms.txt).

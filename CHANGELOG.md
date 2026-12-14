@@ -11,6 +11,11 @@
 - `SECURITY.md` names `contact@allzy.de` as the maintainer-confirmed reporting mailbox.
 - `.gitignore` excludes `.DS_Store`. Version, rights status and license activation are unchanged.
 
+### License activation (2026-12-14)
+- Owner decision by Flommox: activate the source-available license for the files of `1.0.0-yy09.2`; see `release/public-grant.md`.
+- Training rights stay reserved. No native software release and no legal review.
+- `tools/verify_public_edition.py` accepts and checks the owner grant state.
+
 ## 1.0.0-yy09.1 — Local Final Release (2026-12-14)
 - Complete local packaging, final local version and citation metadata; no GitHub upload or remote mutation.
 - Proposed exact-member license scope and grouped activation process; no invented copyright title or external legal opinion.
