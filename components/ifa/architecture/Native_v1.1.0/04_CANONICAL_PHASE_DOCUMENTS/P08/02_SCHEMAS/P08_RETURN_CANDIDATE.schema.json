@@ -1,0 +1,139 @@
+{
+  "$id": "https://example.invalid/ifa/p08/P08_RETURN_CANDIDATE.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "attribution_status": {
+      "enum": [
+        "BOUND",
+        "UNKNOWN_ORIGIN",
+        "AMBIGUOUS",
+        "CONFLICT",
+        "STALE"
+      ]
+    },
+    "claimed_attempt_id": {
+      "maxLength": 512,
+      "minLength": 1,
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+      "type": "string"
+    },
+    "claimed_handoff_id": {
+      "maxLength": 512,
+      "minLength": 1,
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+      "type": "string"
+    },
+    "claimed_package_id": {
+      "maxLength": 512,
+      "minLength": 1,
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+      "type": "string"
+    },
+    "claimed_source_snapshot_id": {
+      "maxLength": 512,
+      "minLength": 1,
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+      "type": "string"
+    },
+    "claimed_work_unit_id": {
+      "maxLength": 512,
+      "minLength": 1,
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+      "type": "string"
+    },
+    "completeness": {
+      "enum": [
+        "PARTIAL",
+        "COMPLETE",
+        "UNDETERMINED"
+      ]
+    },
+    "ingest_id": {
+      "maxLength": 512,
+      "minLength": 1,
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+      "type": "string"
+    },
+    "quarantine_status": {
+      "enum": [
+        "PENDING_SCAN",
+        "SAFE_TO_PARSE",
+        "REJECTED"
+      ]
+    },
+    "raw_return_sha256": {
+      "maxLength": 71,
+      "minLength": 71,
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "raw_size_bytes": {
+      "minimum": 0,
+      "type": "integer"
+    },
+    "received_at": {
+      "format": "date-time",
+      "type": "string"
+    },
+    "return_items": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "logical_name": {
+            "maxLength": 512,
+            "minLength": 1,
+            "pattern": "^(?!/|[A-Za-z]:|.*(?:^|/)\\.\\.(?:/|$))[^\\\\\\x00]+$",
+            "type": "string"
+          },
+          "sha256": {
+            "maxLength": 71,
+            "minLength": 71,
+            "pattern": "^sha256:[0-9a-f]{64}$",
+            "type": "string"
+          },
+          "size_bytes": {
+            "minimum": 0,
+            "type": "integer"
+          }
+        },
+        "required": [
+          "logical_name",
+          "sha256",
+          "size_bytes"
+        ],
+        "type": "object"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "transport_kind": {
+      "enum": [
+        "ZIP",
+        "FILES",
+        "MARKDOWN_BUNDLE",
+        "ADAPTER"
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "ingest_id",
+    "raw_return_sha256",
+    "raw_size_bytes",
+    "transport_kind",
+    "claimed_handoff_id",
+    "claimed_attempt_id",
+    "claimed_source_snapshot_id",
+    "return_items",
+    "received_at",
+    "attribution_status",
+    "completeness",
+    "quarantine_status"
+  ],
+  "title": "P08_RETURN_CANDIDATE",
+  "type": "object"
+}

@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/ifa/p06/P06_APPROVAL_RECORD.schema.json",
+  "title": "P06_APPROVAL_RECORD",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "project_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "approval_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "actor_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "actor_role": {
+      "enum": [
+        "OWNER",
+        "AUTHORIZED_REVIEWER"
+      ]
+    },
+    "approval_scope": {
+      "enum": [
+        "SPECIFICATION_MODULE",
+        "SPECIFICATION_PACKAGE",
+        "SPECIFICATION_PROJECT"
+      ]
+    },
+    "source_snapshot_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "p05_package_plan_revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "gate_a_report_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "report_digest": {
+      "type": "string",
+      "pattern": "^sha256:[a-f0-9]{64}$"
+    },
+    "checked_spec_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "freshness": {
+      "const": "CURRENT"
+    },
+    "status": {
+      "enum": [
+        "APPROVED",
+        "REJECTED",
+        "REVOKED"
+      ]
+    },
+    "approved_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "semantic_evidence_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "schema_version",
+    "project_id",
+    "approval_id",
+    "actor_id",
+    "actor_role",
+    "approval_scope",
+    "source_snapshot_id",
+    "p05_package_plan_revision",
+    "gate_a_report_id",
+    "report_digest",
+    "checked_spec_ids",
+    "freshness",
+    "status",
+    "approved_at",
+    "semantic_evidence_refs"
+  ]
+}

@@ -1,0 +1,800 @@
+{
+  "schema_version": "1.0.0",
+  "phase_id": "P02",
+  "execution_status": "PLANNED_NOT_RUN",
+  "total": 88,
+  "tests": [
+    {
+      "test_id": "P02-T-001-S01",
+      "requirement_id": "YYSCC-SPC-001",
+      "classification": "positive",
+      "scenario": "Manifest includes pinned Yin/Yang/Policy/Scope digests; generated lock verifies SHA256(JCS(payload))",
+      "expected": "Lock is immutable and all normative components are fingerprinted",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-001-S02",
+      "requirement_id": "YYSCC-SPC-001",
+      "classification": "positive",
+      "scenario": "Recomputed lock over same byte-identical components",
+      "expected": "Identity is stable within same serialization profile",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-001-S03",
+      "requirement_id": "YYSCC-SPC-001",
+      "classification": "positive",
+      "scenario": "Manifest and policy revisions are changed together via authorized owner release",
+      "expected": "New lock ID and digest are emitted, old lock preserved",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-001-S04",
+      "requirement_id": "YYSCC-SPC-001",
+      "classification": "positive",
+      "scenario": "No Git metadata available; all source bytes local",
+      "expected": "The independently portable BaselineLock is still well-defined",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-001-S05",
+      "requirement_id": "YYSCC-SPC-001",
+      "classification": "negative",
+      "scenario": "Yin source modified after lock while stored digest unchanged",
+      "expected": "SOURCE_DRIFT blocks, no old PASS carryover",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-001-S06",
+      "requirement_id": "YYSCC-SPC-001",
+      "classification": "negative",
+      "scenario": "Policy updated without recomputing lock",
+      "expected": "LOCK_MISMATCH blocks",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-001-S07",
+      "requirement_id": "YYSCC-SPC-001",
+      "classification": "negative",
+      "scenario": "Manifest omits one normative Yang source",
+      "expected": "INVENTORY_GAP prevents preflight approval",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-001-S08",
+      "requirement_id": "YYSCC-SPC-001",
+      "classification": "negative",
+      "scenario": "lock_digest modified with no payload change",
+      "expected": "Digest verification fails",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-002-S01",
+      "requirement_id": "YYSCC-SPC-002",
+      "classification": "positive",
+      "scenario": "Stable contract ID used in consecutive approved revisions",
+      "expected": "Semantic revision separate from identity",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-002-S02",
+      "requirement_id": "YYSCC-SPC-002",
+      "classification": "positive",
+      "scenario": "Two distinct contracts with distinct IDs",
+      "expected": "Inventory accepts both",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-002-S03",
+      "requirement_id": "YYSCC-SPC-002",
+      "classification": "positive",
+      "scenario": "Legacy version-suffixed ID replaced by explicit supersedes mapping",
+      "expected": "Migration is traceable without implicit stripping",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-002-S04",
+      "requirement_id": "YYSCC-SPC-002",
+      "classification": "positive",
+      "scenario": "Same contract referenced by multiple Yin intents",
+      "expected": "No duplicate contract object created",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-002-S05",
+      "requirement_id": "YYSCC-SPC-002",
+      "classification": "negative",
+      "scenario": "Same ID appears twice with different normative text in active registry",
+      "expected": "SPEC_CONFLICT even if version string coincides",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-002-S06",
+      "requirement_id": "YYSCC-SPC-002",
+      "classification": "negative",
+      "scenario": "Same ID has two active revisions in one lock",
+      "expected": "Ambiguous active identity blocks",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-002-S07",
+      "requirement_id": "YYSCC-SPC-002",
+      "classification": "negative",
+      "scenario": "Case-normalized IDs collide after silent canonicalization",
+      "expected": "Parser must not merge without policy",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-002-S08",
+      "requirement_id": "YYSCC-SPC-002",
+      "classification": "negative",
+      "scenario": "Agent guesses ID equivalence from matching title",
+      "expected": "No authorized alias => missing mapping",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-003-S01",
+      "requirement_id": "YYSCC-SPC-003",
+      "classification": "positive",
+      "scenario": "Normative Yin intent references existing active Yang contract",
+      "expected": "Typed yin_to_yang edge accepted",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-003-S02",
+      "requirement_id": "YYSCC-SPC-003",
+      "classification": "positive",
+      "scenario": "One Yin requirement maps to two Yang obligations",
+      "expected": "Explicit many-to-many model preserved",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-003-S03",
+      "requirement_id": "YYSCC-SPC-003",
+      "classification": "positive",
+      "scenario": "Two Yin intents map to same authorized technical norm",
+      "expected": "Shared Yang reference does not double count",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-003-S04",
+      "requirement_id": "YYSCC-SPC-003",
+      "classification": "positive",
+      "scenario": "Independent authorized security Yang norm has no Yin intent",
+      "expected": "Norm remains valid with independent authority",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-003-S05",
+      "requirement_id": "YYSCC-SPC-003",
+      "classification": "negative",
+      "scenario": "Active mandatory Yin has empty Yang mapping",
+      "expected": "SPEC_GAP",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-003-S06",
+      "requirement_id": "YYSCC-SPC-003",
+      "classification": "negative",
+      "scenario": "Yin maps to deprecated or excluded Yang contract",
+      "expected": "Reference unresolved in active scope",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-003-S07",
+      "requirement_id": "YYSCC-SPC-003",
+      "classification": "negative",
+      "scenario": "Agent proposes relationship based on text similarity",
+      "expected": "Unapproved edge cannot satisfy mandatory trace",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-003-S08",
+      "requirement_id": "YYSCC-SPC-003",
+      "classification": "negative",
+      "scenario": "Yang obligation is removed while Yin mapping remains",
+      "expected": "Broken reference blocks",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-004-S01",
+      "requirement_id": "YYSCC-SPC-004",
+      "classification": "positive",
+      "scenario": "State-machine Yang record provides typed state, transition, error, tests",
+      "expected": "All applicable facets declarative and verifiable",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-004-S02",
+      "requirement_id": "YYSCC-SPC-004",
+      "classification": "positive",
+      "scenario": "Pure structural obligation marks irrelevant configuration facet not_applicable with reason",
+      "expected": "Semantically justifiable omission accepted",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-004-S03",
+      "requirement_id": "YYSCC-SPC-004",
+      "classification": "positive",
+      "scenario": "Required schema_ref exists and its bytehash is locked",
+      "expected": "Deterministic schema target",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-004-S04",
+      "requirement_id": "YYSCC-SPC-004",
+      "classification": "positive",
+      "scenario": "Valid P00 Contract Anchor nested unmodified in P02 obligation",
+      "expected": "Schema compatibility demonstrated",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-004-S05",
+      "requirement_id": "YYSCC-SPC-004",
+      "classification": "negative",
+      "scenario": "Mandatory transition facet has TODO as description",
+      "expected": "SPEC_GAP",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-004-S06",
+      "requirement_id": "YYSCC-SPC-004",
+      "classification": "negative",
+      "scenario": "API contract marks input and result not_applicable without justification",
+      "expected": "Semantic completeness failure",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-004-S07",
+      "requirement_id": "YYSCC-SPC-004",
+      "classification": "negative",
+      "scenario": "Critical facet absent from Yang list",
+      "expected": "Schema or semantic inventory validation fails",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-004-S08",
+      "requirement_id": "YYSCC-SPC-004",
+      "classification": "negative",
+      "scenario": "Yang contract kind silently extends closed P00 enum",
+      "expected": "Incompatible schema rejected",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-005-S01",
+      "requirement_id": "YYSCC-SPC-005",
+      "classification": "positive",
+      "scenario": "Literal true, authorized owner and declared scope",
+      "expected": "IN_SCOPE can be decided",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-005-S02",
+      "requirement_id": "YYSCC-SPC-005",
+      "classification": "positive",
+      "scenario": "Predicate on typed known variable resolves true",
+      "expected": "IN_SCOPE under authorized context",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-005-S03",
+      "requirement_id": "YYSCC-SPC-005",
+      "classification": "positive",
+      "scenario": "Predicate resolves false with trusted complete context",
+      "expected": "OUT_OF_SCOPE may be justified",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-005-S04",
+      "requirement_id": "YYSCC-SPC-005",
+      "classification": "positive",
+      "scenario": "Three-valued and/or/not expression preserves unknown where required",
+      "expected": "Unknown never silently becomes false",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-005-S05",
+      "requirement_id": "YYSCC-SPC-005",
+      "classification": "negative",
+      "scenario": "Context variable is missing",
+      "expected": "UNRESOLVED blocks",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-005-S06",
+      "requirement_id": "YYSCC-SPC-005",
+      "classification": "negative",
+      "scenario": "Predicate requests executable JavaScript, shell or network call",
+      "expected": "Unsupported operator rejected",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-005-S07",
+      "requirement_id": "YYSCC-SPC-005",
+      "classification": "negative",
+      "scenario": "Untrusted context claims false and is used to skip MUST",
+      "expected": "NOT_APPLICABLE refused",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-005-S08",
+      "requirement_id": "YYSCC-SPC-005",
+      "classification": "negative",
+      "scenario": "No scope or ownerRef for mandatory requirement",
+      "expected": "Preflight incomplete",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-006-S01",
+      "requirement_id": "YYSCC-SPC-006",
+      "classification": "positive",
+      "scenario": "Typed input and result payloads constrain required fields",
+      "expected": "Schema property/required enforcement available",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-006-S02",
+      "requirement_id": "YYSCC-SPC-006",
+      "classification": "positive",
+      "scenario": "State enum and error code boundaries are explicit",
+      "expected": "Validator can define accept/reject oracle",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-006-S03",
+      "requirement_id": "YYSCC-SPC-006",
+      "classification": "positive",
+      "scenario": "Applicable config section is versioned with schema_ref",
+      "expected": "No implicit type guessing",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-006-S04",
+      "requirement_id": "YYSCC-SPC-006",
+      "classification": "positive",
+      "scenario": "Non-JSON target format binds declared adapter capability and schema revision",
+      "expected": "Framework remains target-language neutral",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-006-S05",
+      "requirement_id": "YYSCC-SPC-006",
+      "classification": "negative",
+      "scenario": "Required input is modeled as free any without accepted schema",
+      "expected": "SPEC_GAP",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-006-S06",
+      "requirement_id": "YYSCC-SPC-006",
+      "classification": "negative",
+      "scenario": "Undeclared null accepted for mandatory field",
+      "expected": "Negative schema assertion rejects",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-006-S07",
+      "requirement_id": "YYSCC-SPC-006",
+      "classification": "negative",
+      "scenario": "Incompatible schema version silently accepted",
+      "expected": "SCHEMA_INCOMPATIBLE",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-006-S08",
+      "requirement_id": "YYSCC-SPC-006",
+      "classification": "negative",
+      "scenario": "Schema source is missing or digest drifted",
+      "expected": "No normative payload validation can pass",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-007-S01",
+      "requirement_id": "YYSCC-SPC-007",
+      "classification": "positive",
+      "scenario": "Schema patch changes nonnormative presentation only",
+      "expected": "Schema revision may change while contract semantics remain pinned",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-007-S02",
+      "requirement_id": "YYSCC-SPC-007",
+      "classification": "positive",
+      "scenario": "Contract semantic revision changes with stable contract_id",
+      "expected": "New verification target recorded",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-007-S03",
+      "requirement_id": "YYSCC-SPC-007",
+      "classification": "positive",
+      "scenario": "Manifest revision changes without rewriting all contract identities",
+      "expected": "Separate version spaces maintained",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-007-S04",
+      "requirement_id": "YYSCC-SPC-007",
+      "classification": "positive",
+      "scenario": "Policy revision hardens SHOULD explicitly with owner approval",
+      "expected": "New baseline reflects explicit policy change",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-007-S05",
+      "requirement_id": "YYSCC-SPC-007",
+      "classification": "negative",
+      "scenario": "Old evidence PASS reused after contract_revision changes",
+      "expected": "Evidence revision mismatch blocks",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-007-S06",
+      "requirement_id": "YYSCC-SPC-007",
+      "classification": "negative",
+      "scenario": "Breaking schema major release parsed as compatible silently",
+      "expected": "Migration required",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-007-S07",
+      "requirement_id": "YYSCC-SPC-007",
+      "classification": "negative",
+      "scenario": "New policy applied with old lock_digest",
+      "expected": "Baseline invalid",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-007-S08",
+      "requirement_id": "YYSCC-SPC-007",
+      "classification": "negative",
+      "scenario": "Contract revision derived from schema_version automatically",
+      "expected": "Version-class confusion rejected",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-008-S01",
+      "requirement_id": "YYSCC-SPC-008",
+      "classification": "positive",
+      "scenario": "Digest correct and provenance method local_owner explicitly selected",
+      "expected": "Byte integrity known; trust still policy-dependent",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-008-S02",
+      "requirement_id": "YYSCC-SPC-008",
+      "classification": "positive",
+      "scenario": "Signature attestation has verified issuer and pinned key under policy",
+      "expected": "Authority claim eligible for trust decision",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-008-S03",
+      "requirement_id": "YYSCC-SPC-008",
+      "classification": "positive",
+      "scenario": "Offline owner approved local release using previously configured trust profile",
+      "expected": "No mandated remote authority",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-008-S04",
+      "requirement_id": "YYSCC-SPC-008",
+      "classification": "positive",
+      "scenario": "Publisher claim, source hash and authority decision are separate fields",
+      "expected": "No conflation of integrity and authority",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-008-S05",
+      "requirement_id": "YYSCC-SPC-008",
+      "classification": "negative",
+      "scenario": "Unsigned hash presented as cryptographic proof of author identity",
+      "expected": "TRUST_UNVERIFIED",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-008-S06",
+      "requirement_id": "YYSCC-SPC-008",
+      "classification": "negative",
+      "scenario": "signature_present but verification not performed",
+      "expected": "TRUST_UNVERIFIED",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-008-S07",
+      "requirement_id": "YYSCC-SPC-008",
+      "classification": "negative",
+      "scenario": "Publisher identifier does not match authorized owner",
+      "expected": "Authority conflict blocks",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-008-S08",
+      "requirement_id": "YYSCC-SPC-008",
+      "classification": "negative",
+      "scenario": "Source blob matches declared hash but authorization policy missing",
+      "expected": "No strict PASS authorization",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-009-S01",
+      "requirement_id": "YYSCC-SPC-009",
+      "classification": "positive",
+      "scenario": "Spec bug identified; change request sent to Contract Owner",
+      "expected": "Read-only checker preserves old baseline",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-009-S02",
+      "requirement_id": "YYSCC-SPC-009",
+      "classification": "positive",
+      "scenario": "Approved contract revision produces new BaselineLock",
+      "expected": "Docs-first audit trail preserved",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-009-S03",
+      "requirement_id": "YYSCC-SPC-009",
+      "classification": "positive",
+      "scenario": "Rejected change leaves active baseline unchanged",
+      "expected": "No implicit change",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-009-S04",
+      "requirement_id": "YYSCC-SPC-009",
+      "classification": "positive",
+      "scenario": "Contract identity split uses explicit supersedes with impact and owner decision",
+      "expected": "Migration traceable",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-009-S05",
+      "requirement_id": "YYSCC-SPC-009",
+      "classification": "negative",
+      "scenario": "Coding agent edits Yang source to satisfy its implementation",
+      "expected": "Unauthorized Norm-Drift blocks",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-009-S06",
+      "requirement_id": "YYSCC-SPC-009",
+      "classification": "negative",
+      "scenario": "Change request marked published without owner decision",
+      "expected": "Schema/authority rejects",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-009-S07",
+      "requirement_id": "YYSCC-SPC-009",
+      "classification": "negative",
+      "scenario": "Submitted request treated as active normative update",
+      "expected": "Only PUBLISHED with verified decision counts",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-009-S08",
+      "requirement_id": "YYSCC-SPC-009",
+      "classification": "negative",
+      "scenario": "Checker silently rewrites missing acceptance criteria",
+      "expected": "Spec modification forbidden",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-010-S01",
+      "requirement_id": "YYSCC-SPC-010",
+      "classification": "positive",
+      "scenario": "Formal invariant with schema/predicate reference and expected/forbidden behavior",
+      "expected": "Machine-checkable test oracle declared",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-010-S02",
+      "requirement_id": "YYSCC-SPC-010",
+      "classification": "positive",
+      "scenario": "Stable error_code lists trigger, result and recovery path",
+      "expected": "Structured error model valid",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-010-S03",
+      "requirement_id": "YYSCC-SPC-010",
+      "classification": "positive",
+      "scenario": "Security negative assertions identify prohibited state transition",
+      "expected": "Explicit reject-side oracle",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-010-S04",
+      "requirement_id": "YYSCC-SPC-010",
+      "classification": "positive",
+      "scenario": "Verification profile identifies exact method, capability and Evidence type",
+      "expected": "Requirement can be scheduled for later verifier",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-010-S05",
+      "requirement_id": "YYSCC-SPC-010",
+      "classification": "negative",
+      "scenario": "Only prose says secure with no objective oracle",
+      "expected": "Cannot produce proven compliance",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-010-S06",
+      "requirement_id": "YYSCC-SPC-010",
+      "classification": "negative",
+      "scenario": "Error-code duplicated for divergent error conditions",
+      "expected": "Norm identity conflict",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-010-S07",
+      "requirement_id": "YYSCC-SPC-010",
+      "classification": "negative",
+      "scenario": "Verification profile specifies undefined method",
+      "expected": "Schema rejects unknown method",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-010-S08",
+      "requirement_id": "YYSCC-SPC-010",
+      "classification": "negative",
+      "scenario": "Requirement asserts passed based only on contract annotation",
+      "expected": "No verified runtime Evidence",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-011-S01",
+      "requirement_id": "YYSCC-SPC-011",
+      "classification": "positive",
+      "scenario": "Yang explicitly requires architecture invariant for chosen Pattern",
+      "expected": "Pattern constraints can be verified",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-011-S02",
+      "requirement_id": "YYSCC-SPC-011",
+      "classification": "positive",
+      "scenario": "Yang has no normative pattern: valid different architecture",
+      "expected": "No new hard gate",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-011-S03",
+      "requirement_id": "YYSCC-SPC-011",
+      "classification": "positive",
+      "scenario": "Authorized Yang revision changes required pattern and baseline digest",
+      "expected": "New contract checks only revised requirements",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-011-S04",
+      "requirement_id": "YYSCC-SPC-011",
+      "classification": "positive",
+      "scenario": "Structure smallest-safe choice is within declared semantic spec",
+      "expected": "No forced layering",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-011-S05",
+      "requirement_id": "YYSCC-SPC-011",
+      "classification": "negative",
+      "scenario": "LLM suggests generic preferred pattern at check time",
+      "expected": "Cannot create normative requirement",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-011-S06",
+      "requirement_id": "YYSCC-SPC-011",
+      "classification": "negative",
+      "scenario": "Legacy example treated as universal mandatory architecture",
+      "expected": "No global pattern law",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-011-S07",
+      "requirement_id": "YYSCC-SPC-011",
+      "classification": "negative",
+      "scenario": "Pattern substituted without owner change while verifying existing code",
+      "expected": "SPEC_CONFLICT/BASELINE_DRIFT",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    },
+    {
+      "test_id": "P02-T-011-S08",
+      "requirement_id": "YYSCC-SPC-011",
+      "classification": "negative",
+      "scenario": "Static analyzer flags a stylistic preference as strict hard FAIL",
+      "expected": "Unspecified style cannot be a code defect",
+      "test_fixture": "EXAMPLES/ contains synthetic valid/invalid fixture examples for corresponding contract categories",
+      "execution_status": "ARCHITECTURE_TEST_SPECIFIED_NOT_RUN"
+    }
+  ]
+}

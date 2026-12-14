@@ -1,0 +1,159 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:yy:scc:p03:schema:trace-diff:v1",
+  "title": "trace-diff",
+  "description": "",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "diff_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "previous_baseline": {
+      "type": "object",
+      "properties": {
+        "manifest_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "lock_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "inventory_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "scope_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "policy_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        }
+      },
+      "required": [
+        "manifest_id",
+        "lock_digest",
+        "inventory_digest",
+        "scope_id",
+        "policy_digest"
+      ],
+      "additionalProperties": false
+    },
+    "current_baseline": {
+      "type": "object",
+      "properties": {
+        "manifest_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "lock_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "inventory_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "scope_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "policy_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        }
+      },
+      "required": [
+        "manifest_id",
+        "lock_digest",
+        "inventory_digest",
+        "scope_id",
+        "policy_digest"
+      ],
+      "additionalProperties": false
+    },
+    "changes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "criterion_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "change_kind": {
+            "type": "string",
+            "enum": [
+              "ADDED",
+              "REMOVED",
+              "MODIFIED"
+            ]
+          },
+          "previous_revision": {
+            "type": "string",
+            "minLength": 1
+          },
+          "current_revision": {
+            "type": "string",
+            "minLength": 1
+          },
+          "affected_criterion_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1
+          },
+          "owner_change_ref": {
+            "type": "string",
+            "minLength": 1
+          },
+          "recheck_required": {
+            "const": true
+          }
+        },
+        "required": [
+          "criterion_id",
+          "change_kind",
+          "affected_criterion_ids",
+          "recheck_required"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0
+    },
+    "unchanged_criterion_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0
+    },
+    "impact_complete": {
+      "type": "boolean"
+    },
+    "requires_new_verification": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "schema_version",
+    "diff_id",
+    "previous_baseline",
+    "current_baseline",
+    "changes",
+    "unchanged_criterion_ids",
+    "impact_complete",
+    "requires_new_verification"
+  ]
+}

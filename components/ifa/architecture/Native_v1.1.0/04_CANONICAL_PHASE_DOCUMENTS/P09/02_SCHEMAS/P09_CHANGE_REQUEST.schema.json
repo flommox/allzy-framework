@@ -1,0 +1,107 @@
+{
+  "$id": "https://example.invalid/ifa/p09/P09_CHANGE_REQUEST.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Draft architecture contract; fixtures synthetic, not product runtime evidence",
+  "properties": {
+    "affected_scope_refs": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 1,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "change_request_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "decision_status": {
+      "enum": [
+        "PENDING",
+        "REJECTED",
+        "APPROVED_EXTERNALLY"
+      ],
+      "type": "string"
+    },
+    "origin_attempt_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "origin_report_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "package_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "project_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "reason": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "requested_by_actor_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "requested_contract_change_refs": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 1,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "required_authority_phase": {
+      "enum": [
+        "P00",
+        "P01",
+        "P03",
+        "P05",
+        "P06",
+        "P07"
+      ],
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "source_revision_digest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "source_snapshot_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "work_unit_id": {
+      "minLength": 1,
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "project_id",
+    "package_id",
+    "work_unit_id",
+    "source_snapshot_id",
+    "change_request_id",
+    "origin_attempt_id",
+    "origin_report_id",
+    "requested_contract_change_refs",
+    "affected_scope_refs",
+    "reason",
+    "required_authority_phase",
+    "decision_status",
+    "requested_by_actor_id",
+    "source_revision_digest"
+  ],
+  "title": "P09_CHANGE_REQUEST",
+  "type": "object"
+}

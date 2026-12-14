@@ -1,0 +1,110 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:yy:scc:p02:schema:yang-obligation:v1",
+  "title": "yang-obligation",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(?:[-+][A-Za-z0-9.-]+)?$"
+    },
+    "anchor": {
+      "$ref": "urn:yy:scc:schema:contract-anchor:v1"
+    },
+    "scope_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "applicability_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "facets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "enum": [
+              "config",
+              "state",
+              "input",
+              "result",
+              "schema",
+              "logic",
+              "error",
+              "transition",
+              "test",
+              "trace",
+              "security",
+              "pattern"
+            ]
+          },
+          "disposition": {
+            "type": "string",
+            "enum": [
+              "declaration",
+              "not_applicable"
+            ]
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "schema_ref": {
+            "type": "string",
+            "minLength": 1
+          },
+          "invariant_ref": {
+            "type": "string",
+            "minLength": 1
+          },
+          "verification_profile_ref": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "name",
+          "disposition",
+          "description"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 12
+    },
+    "verification_profile_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
+    },
+    "authority_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "extensions": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": true
+    }
+  },
+  "required": [
+    "schema_version",
+    "anchor",
+    "scope_id",
+    "applicability_id",
+    "facets",
+    "verification_profile_ids",
+    "authority_ref"
+  ]
+}

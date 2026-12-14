@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/ifa/p05/P05_TRACE_EDGE.schema.json",
+  "title": "P05_TRACE_EDGE",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "edge_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "relation": {
+      "type": "string",
+      "enum": [
+        "segmented_from",
+        "classified_under",
+        "parent_of",
+        "modularizes",
+        "owned_by",
+        "consumed_by",
+        "planned_into",
+        "depends_on",
+        "excludes_with_reason",
+        "unresolved_as"
+      ]
+    },
+    "from_ref": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "to_ref": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "source_snapshot_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "review_state": {
+      "type": "string",
+      "enum": [
+        "CANDIDATE",
+        "VERIFIED",
+        "NEEDS_REVIEW",
+        "STALE"
+      ]
+    },
+    "origin_ref": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1
+    }
+  },
+  "required": [
+    "schema_version",
+    "edge_id",
+    "relation",
+    "from_ref",
+    "to_ref",
+    "source_snapshot_id",
+    "review_state",
+    "origin_ref",
+    "revision"
+  ]
+}

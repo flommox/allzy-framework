@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "decision_id": "example.route.blocked",
+  "revision": "1.0.0",
+  "scope_id": "example.local.utility",
+  "authority_ref": "example.owner",
+  "facts": {
+    "authority_resolved": "YES",
+    "material_conflict": "YES",
+    "scope_known": "YES",
+    "existing_accepted_intent": "YES",
+    "normative_behavior_change": "YES",
+    "readily_reversible": "YES",
+    "targeted_evidence_known": "YES",
+    "bounded_recoverable": "YES",
+    "material_security_privacy_safety": "NO",
+    "shared_contract_or_cross_owner": "NO",
+    "material_data_state_or_external_effect": "NO",
+    "material_reliability_performance_concurrency": "NO",
+    "hard_recovery_or_broad_scope": "NO",
+    "material_uncertainty_or_major_architecture": "NO",
+    "dependencies_known": "YES"
+  },
+  "profile_floor": "DIRECT",
+  "profile_refs": [],
+  "route": "FULL",
+  "execution_disposition": "AFFECTED_SCOPE_STOP",
+  "reasons": [
+    "Illustrative classification only; execution not performed."
+  ],
+  "obligations": [
+    {
+      "stage": "GENESIS",
+      "state": "UNRESOLVED",
+      "witnesses": [],
+      "reason": "Actual execution/evidence pending or illustrative source supplied."
+    },
+    {
+      "stage": "SEGMENTATION",
+      "state": "UNRESOLVED",
+      "witnesses": [],
+      "reason": "Actual execution/evidence pending or illustrative source supplied."
+    },
+    {
+      "stage": "MODULARIZATION",
+      "state": "UNRESOLVED",
+      "witnesses": [],
+      "reason": "Actual execution/evidence pending or illustrative source supplied."
+    },
+    {
+      "stage": "SPECIFICATION",
+      "state": "UNRESOLVED",
+      "witnesses": [],
+      "reason": "Actual execution/evidence pending or illustrative source supplied."
+    },
+    {
+      "stage": "EXECUTION",
+      "state": "UNRESOLVED",
+      "witnesses": [],
+      "reason": "Actual execution/evidence pending or illustrative source supplied."
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "$id": "https://example.org/yyscc/p11/1.0.0/archive-preflight.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Synthetic architecture exchange schema. Not a production security qualification.",
+  "properties": {
+    "actual_bytes": {
+      "minimum": 0,
+      "type": "integer"
+    },
+    "archive_digest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "baseline_digest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "canonical_inside_root": {
+      "type": "boolean"
+    },
+    "duplicate_canonical_path": {
+      "type": "boolean"
+    },
+    "entry_count": {
+      "minimum": 0,
+      "type": "integer"
+    },
+    "entry_path": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "entry_type": {
+      "enum": [
+        "FILE",
+        "DIR",
+        "SYMLINK",
+        "HARDLINK",
+        "DEVICE"
+      ],
+      "type": "string"
+    },
+    "max_actual_bytes": {
+      "minimum": 1,
+      "type": "integer"
+    },
+    "max_depth": {
+      "minimum": 1,
+      "type": "integer"
+    },
+    "max_entries": {
+      "minimum": 1,
+      "type": "integer"
+    },
+    "observed_depth": {
+      "minimum": 0,
+      "type": "integer"
+    },
+    "policy_digest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "record_id": {
+      "maxLength": 128,
+      "minLength": 3,
+      "type": "string"
+    },
+    "result": {
+      "enum": [
+        "ACCEPT",
+        "REJECT"
+      ],
+      "type": "string"
+    },
+    "run_id": {
+      "maxLength": 128,
+      "minLength": 3,
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    }
+  },
+  "required": [
+    "schema_version",
+    "record_id",
+    "run_id",
+    "baseline_digest",
+    "policy_digest",
+    "archive_digest",
+    "entry_path",
+    "entry_type",
+    "max_actual_bytes",
+    "actual_bytes",
+    "max_entries",
+    "entry_count",
+    "max_depth",
+    "observed_depth",
+    "canonical_inside_root",
+    "duplicate_canonical_path",
+    "result"
+  ],
+  "title": "YYSCC P11 archive-preflight architecture exchange",
+  "type": "object"
+}

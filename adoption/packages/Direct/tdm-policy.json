@@ -1,0 +1,30 @@
+{
+  "activation": "PENDING_EXACT_MEMBER_AUTHORIZATION",
+  "format": "project-specific repository notice; not a claim of W3C TDMRep deployment",
+  "inference": "permitted on activation",
+  "license": "LICENSE.md",
+  "permission_status": "conditional-on-activated-grant",
+  "permitted_on_activation": [
+    "inference",
+    "reading",
+    "search",
+    "retrieval",
+    "RAG",
+    "retrieval-only-embeddings",
+    "agent-use"
+  ],
+  "policy_version": "1.0",
+  "prior_valid_grants": "preserved",
+  "reserved": [
+    "training",
+    "fine-tuning",
+    "alignment-training",
+    "distillation",
+    "training-dataset-construction"
+  ],
+  "retrieval": "permitted on activation",
+  "scope": "rights-cleared covered material only",
+  "statutory_exceptions": "preserved",
+  "tdm_reservation": 1,
+  "training": "reserved"
+}

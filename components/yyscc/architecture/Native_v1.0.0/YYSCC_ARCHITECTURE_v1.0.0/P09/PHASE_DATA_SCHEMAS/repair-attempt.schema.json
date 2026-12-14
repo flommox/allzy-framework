@@ -1,0 +1,104 @@
+{
+  "$id": "urn:yy:scc:p09:repair-attempt:v1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Immutable record of one external repair episode step",
+  "properties": {
+    "after_code_digest": {
+      "minLength": 1,
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "attempt_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "before_code_digest": {
+      "minLength": 1,
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "closed_at": {
+      "format": "date-time",
+      "minLength": 1,
+      "type": "string"
+    },
+    "episode_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "external_change_ref": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "handoff_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "limitations": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": false
+    },
+    "new_run_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "opened_at": {
+      "format": "date-time",
+      "minLength": 1,
+      "type": "string"
+    },
+    "parent_run_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "recheck_plan_ref": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "schema_version": {
+      "enum": [
+        "1.0.0"
+      ],
+      "minLength": 1,
+      "type": "string"
+    },
+    "spec_digest": {
+      "minLength": 1,
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "PROPOSED",
+        "EXTERNALLY_SUBMITTED",
+        "CHECKING",
+        "RECHECKED",
+        "NO_ACTION",
+        "ESCALATED",
+        "FAILED"
+      ],
+      "minLength": 1,
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "attempt_id",
+    "episode_id",
+    "handoff_id",
+    "parent_run_id",
+    "before_code_digest",
+    "spec_digest",
+    "status",
+    "opened_at",
+    "limitations"
+  ],
+  "title": "P09 repair-attempt",
+  "type": "object"
+}

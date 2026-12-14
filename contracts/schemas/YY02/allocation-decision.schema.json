@@ -1,0 +1,229 @@
+{
+  "$id": "urn:yy:execution:1.0.1:allocation-decision",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "attempts_used": {
+      "minimum": 0,
+      "type": "integer"
+    },
+    "budget_currency": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "candidates": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "capacity": {
+            "anyOf": [
+              {
+                "minimum": 0,
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "comparison_cohort": {
+            "anyOf": [
+              {
+                "minLength": 1,
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "cost_basis": {
+            "enum": [
+              "OBSERVED",
+              "ESTIMATED",
+              "UNKNOWN"
+            ]
+          },
+          "cost_per_accepted_unit": {
+            "anyOf": [
+              {
+                "minimum": 0,
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "currency": {
+            "anyOf": [
+              {
+                "minLength": 1,
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "id": {
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+            "type": "string"
+          },
+          "kind": {
+            "enum": [
+              "HUMAN",
+              "DETERMINISTIC_TOOL",
+              "MODEL",
+              "COMPOSED"
+            ]
+          },
+          "qualification_refs": {
+            "items": {
+              "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+            },
+            "minItems": 0,
+            "type": "array",
+            "uniqueItems": true
+          },
+          "qualified": {
+            "type": "boolean"
+          },
+          "reason": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "version": {
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "version",
+          "kind",
+          "qualification_refs",
+          "qualified",
+          "reason",
+          "capacity",
+          "cost_per_accepted_unit",
+          "cost_basis",
+          "currency",
+          "comparison_cohort"
+        ],
+        "type": "object"
+      },
+      "minItems": 1,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "context": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+    },
+    "id": {
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+      "type": "string"
+    },
+    "max_attempts": {
+      "minimum": 1,
+      "type": "integer"
+    },
+    "next_attempt_estimate": {
+      "anyOf": [
+        {
+          "minimum": 0,
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "objective": {
+      "enum": [
+        "MIN_EXPECTED_COST",
+        "MIN_EXPECTED_TIME",
+        "POLICY_DEFAULT"
+      ]
+    },
+    "policy": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+    },
+    "reason": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "revision": {
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(?:[-+][A-Za-z0-9.-]+)?$",
+      "type": "string"
+    },
+    "risk": {
+      "enum": [
+        "LOW",
+        "MODERATE",
+        "HIGH",
+        "UNKNOWN"
+      ]
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "selected": {
+      "anyOf": [
+        {
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "spent": {
+      "minimum": 0,
+      "type": "number"
+    },
+    "state": {
+      "enum": [
+        "SELECTED",
+        "REPLAN",
+        "NO_QUALIFIED_EXECUTOR",
+        "BUDGET_STOP"
+      ]
+    },
+    "total_budget": {
+      "minimum": 0,
+      "type": "number"
+    },
+    "unit": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+    },
+    "verification_reserve": {
+      "minimum": 0,
+      "type": "number"
+    }
+  },
+  "required": [
+    "schema_version",
+    "id",
+    "revision",
+    "unit",
+    "context",
+    "policy",
+    "risk",
+    "objective",
+    "candidates",
+    "selected",
+    "budget_currency",
+    "total_budget",
+    "spent",
+    "verification_reserve",
+    "next_attempt_estimate",
+    "max_attempts",
+    "attempts_used",
+    "reason",
+    "state"
+  ],
+  "title": "allocation-decision",
+  "type": "object"
+}

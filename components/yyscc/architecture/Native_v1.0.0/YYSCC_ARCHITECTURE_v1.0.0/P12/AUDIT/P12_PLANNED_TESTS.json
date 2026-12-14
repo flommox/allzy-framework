@@ -1,0 +1,440 @@
+{
+  "phase_id": "P12",
+  "schema_version": "1.0.0",
+  "count": 48,
+  "tests": [
+    {
+      "test_id": "P12-T-001-P01",
+      "requirement_id": "YYSCC-FIN-001",
+      "polarity": "POSITIVE",
+      "scenario": "unique_122_ids",
+      "expected_behavior": "all 122 IDs unique",
+      "status": "DOCUMENTARY_ARCHITECTURE_SCENARIO_SPECIFIED",
+      "product_runtime_executed": false
+    },
+    {
+      "test_id": "P12-T-001-P02",
+      "requirement_id": "YYSCC-FIN-001",
+      "polarity": "POSITIVE",
+      "scenario": "single_owner_per_id",
+      "expected_behavior": "exactly one owner",
+      "status": "DOCUMENTARY_ARCHITECTURE_SCENARIO_SPECIFIED",
+      "product_runtime_executed": false
+    },
+    {
+      "test_id": "P12-T-001-P03",
+      "requirement_id": "YYSCC-FIN-001",
+      "polarity": "POSITIVE",
+      "scenario": "all_12_owners_present",
+      "expected_behavior": "P01-P12 owner partition",
+      "status": "DOCUMENTARY_ARCHITECTURE_SCENARIO_SPECIFIED",
+      "product_runtime_executed": false
+    },
+    {
+      "test_id": "P12-T-001-P04",
+      "requirement_id": "YYSCC-FIN-001",
+      "polarity": "POSITIVE",
+      "scenario": "all_required_acceptance_anchors",
+      "expected_behavior": "each MUST has acceptance and negative",
+      "status": "DOCUMENTARY_ARCHITECTURE_SCENARIO_SPECIFIED",
+      "product_runtime_executed": false
+    },
+    {
+      "test_id": "P12-T-001-N01",
+      "requirement_id": "YYSCC-FIN-001",
+      "polarity": "NEGATIVE",
+      "scenario": "duplicate_id",
+      "expected_behavior": "reject duplicated MUST ID",
+      "status": "DOCUMENTARY_ARCHITECTURE_SCENARIO_SPECIFIED",
+      "product_runtime_executed": false
+    },
+    {
+      "test_id": "P12-T-001-N02",
+      "requirement_id": "YYSCC-FIN-001",
+      "polarity": "NEGATIVE",
+      "scenario": "no_owner",
+      "expected_behavior": "reject orphan requirement",
+      "status": "DOCUMENTARY_ARCHITECTURE_SCENARIO_SPECIFIED",
+      "product_runtime_executed": false
+    },
+    {
+      "test_id": "P12-T-001-N03",
+      "requirement_id": "YYSCC-FIN-001",
+      "polarity": "NEGATIVE",
+      "scenario": "second_owner",
+      "expected_behavior": "reject two owners",
+      "status": "DOCUMENTARY_ARCHITECTURE_SCENARIO_SPECIFIED",
+      "product_runtime_executed": false
+    },
+    {
+      "test_id": "P12-T-001-N04",
+      "requirement_id": "YYSCC-FIN-001",
+      "polarity": "NEGATIVE",
+      "scenario": "test_without_owner",
+      "expected_behavior": "reject test reference outside owner",
+      "status": "DOCUMENTARY_ARCHITECTURE_SCENARIO_SPECIFIED",
+      "product_runtime_executed": false
+    },
+    {
+      "test_id": "P12-T-002-P01",
+      "requirement_id": "YYSCC-FIN-002",
+      "polarity": "POSITIVE",
+      "scenario": "twelve_zip_sources",
+      "expected_behavior": "all P00-P11 present",
+      "status": "DOCUMENTARY_ARCHITECTURE_SCENARIO_SPECIFIED",
+      "product_runtime_executed": false
+    },
+    {
+      "test_id": "P12-T-002-P02",
+      "requirement_id": "YYSCC-FIN-002",
+      "polarity": "POSITIVE",
+      "scenario": "original_hash_matches",
+      "expected_behavior": "all frozen digests match",
+      "status": "DOCUMENTARY_ARCHITECTURE_SCENARIO_SPECIFIED",
+      "product_runtime_executed": false
+    },
+    {
+      "test_id": "P12-T-002-P03",
+      "requirement_id": "YYSCC-FIN-002",
+      "polarity": "POSITIVE",
+      "scenario": "topological_dependencies",
+      "expected_behavior": "dependency DAG closed",
+      "status": "DOCUMENTARY_ARCHITECTURE_SCENARIO_SPECIFIED",
+      "product_runtime_executed": false
+    },
+    {
+      "test_id": "P12-T-002-P04",
+      "requirement_id": "YYSCC-FIN-002",
+      "polarity": "POSITIVE",
+      "scenario": "p11_has_all_nested",
+      "expected_behavior": "P11 contains all P00-P10 originals",
+      "status": "DOCUMENTARY_ARCHITECTURE_SCENARIO_SPECIFIED",
+      "product_runtime_executed": false
+    },
+    {
+      "test_id": "P12-T-002-N01",
+      "requirement_id": "YYSCC-FIN-002",
+      "polarity": "NEGATIVE",
+      "scenario": "missing_p07",
+      "expected_behavior": "reject missing P07",
+      "status": "DOCUMENTARY_ARCHITECTURE_SCENARIO_SPECIFIED",
+      "product_runtime_executed": false
+    },
+    {
+      "test_id": "P12-T-002-N02",
+      "requirement_id": "YYSCC-FIN-002",
+      "polarity": "NEGATIVE",
+      "scenario": "tampered_p11",
+      "expected_behavior": "reject changed P11 bytes",
+      "status": "DOCUMENTARY_ARCHITECTURE_SCENARIO_SPECIFIED",
+      "product_runtime_executed": false
+    },
+    {
+      "test_id": "P12-T-002-N03",
+      "requirement_id": "YYSCC-FIN-002",
+      "polarity": "NEGATIVE",
+      "scenario": "dependency_cycle",
+      "expected_behavior": "reject phase cycle",
+      "status": "DOCUMENTARY_ARCHITECTURE_SCENARIO_SPECIFIED",
+      "product_runtime_executed": false
+    },
+    {
+      "test_id": "P12-T-002-N04",
+      "requirement_id": "YYSCC-FIN-002",
+      "polarity": "NEGATIVE",
+      "scenario": "false_embedded_hash",
+      "expected_behavior": "reject non-identical nested source",
+      "status": "DOCUMENTARY_ARCHITECTURE_SCENARIO_SPECIFIED",
+      "product_runtime_executed": false
+    },
+    {
+      "test_id": "P12-T-003-P01",
+      "requirement_id": "YYSCC-FIN-003",
+      "polarity": "POSITIVE",
+      "scenario": "all_schemas_meta_valid",
+      "expected_behavior": "schema metas match 2020-12",
+      "status": "DOCUMENTARY_ARCHITECTURE_SCENARIO_SPECIFIED",
+      "product_runtime_executed": false
+    },
+    {
+      "test_id": "P12-T-003-P02",
+      "requirement_id": "YYSCC-FIN-003",
+      "polarity": "POSITIVE",
+      "scenario": "positive_fixtures_validate",
+      "expected_behavior": "examples pass declared schemas",
+      "status": "DOCUMENTARY_ARCHITECTURE_SCENARIO_SPECIFIED",
+      "product_runtime_executed": false
+    },
+    {
+      "test_id": "P12-T-003-P03",
+      "requirement_id": "YYSCC-FIN-003",
+      "polarity": "POSITIVE",
+      "scenario": "refs_resolve",
+      "expected_behavior": "referenced URNs known",
+      "status": "DOCUMENTARY_ARCHITECTURE_SCENARIO_SPECIFIED",
+      "product_runtime_executed": false
+    },
+    {
+      "test_id": "P12-T-003-P04",
+      "requirement_id": "YYSCC-FIN-003",
+      "polarity": "POSITIVE",
+      "scenario": "cross_owner_invariants_documented",
+      "expected_behavior": "24 invariants and one resolution",
+      "status": "DOCUMENTARY_ARCHITECTURE_SCENARIO_SPECIFIED",
+      "product_runtime_executed": false
+    },
+    {
+      "test_id": "P12-T-003-N01",
+      "requirement_id": "YYSCC-FIN-003",
+      "polarity": "NEGATIVE",
+      "scenario": "unresolved_ref",
+      "expected_behavior": "reject unknown URN",
+      "status": "DOCUMENTARY_ARCHITECTURE_SCENARIO_SPECIFIED",
+      "product_runtime_executed": false
+    },
+    {
+      "test_id": "P12-T-003-N02",
+      "requirement_id": "YYSCC-FIN-003",
+      "polarity": "NEGATIVE",
+      "scenario": "utility_zero_release",
+      "expected_behavior": "block utility exit0 gate",
+      "status": "DOCUMENTARY_ARCHITECTURE_SCENARIO_SPECIFIED",
+      "product_runtime_executed": false
+    },
+    {
+      "test_id": "P12-T-003-N03",
+      "requirement_id": "YYSCC-FIN-003",
+      "polarity": "NEGATIVE",
+      "scenario": "schema_invalid_positive",
+      "expected_behavior": "reject invalid positive example",
+      "status": "DOCUMENTARY_ARCHITECTURE_SCENARIO_SPECIFIED",
+      "product_runtime_executed": false
+    },
+    {
+      "test_id": "P12-T-003-N04",
+      "requirement_id": "YYSCC-FIN-003",
+      "polarity": "NEGATIVE",
+      "scenario": "ai_conflict_as_pass",
+      "expected_behavior": "block AI semantically overriding formal failure",
+      "status": "DOCUMENTARY_ARCHITECTURE_SCENARIO_SPECIFIED",
+      "product_runtime_executed": false
+    },
+    {
+      "test_id": "P12-T-004-P01",
+      "requirement_id": "YYSCC-FIN-004",
+      "polarity": "POSITIVE",
+      "scenario": "second_pass_independent",
+      "expected_behavior": "second pass does not import previous validators",
+      "status": "DOCUMENTARY_ARCHITECTURE_SCENARIO_SPECIFIED",
+      "product_runtime_executed": false
+    },
+    {
+      "test_id": "P12-T-004-P02",
+      "requirement_id": "YYSCC-FIN-004",
+      "polarity": "POSITIVE",
+      "scenario": "review_all_owner_docs",
+      "expected_behavior": "review owner contracts directly",
+      "status": "DOCUMENTARY_ARCHITECTURE_SCENARIO_SPECIFIED",
+      "product_runtime_executed": false
+    },
+    {
+      "test_id": "P12-T-004-P03",
+      "requirement_id": "YYSCC-FIN-004",
+      "polarity": "POSITIVE",
+      "scenario": "replay_archives",
+      "expected_behavior": "fresh extracted archive tests",
+      "status": "DOCUMENTARY_ARCHITECTURE_SCENARIO_SPECIFIED",
+      "product_runtime_executed": false
+    },
+    {
+      "test_id": "P12-T-004-P04",
+      "requirement_id": "YYSCC-FIN-004",
+      "polarity": "POSITIVE",
+      "scenario": "independence_limit_disclosed",
+      "expected_behavior": "third party not falsely claimed",
+      "status": "DOCUMENTARY_ARCHITECTURE_SCENARIO_SPECIFIED",
+      "product_runtime_executed": false
+    },
+    {
+      "test_id": "P12-T-004-N01",
+      "requirement_id": "YYSCC-FIN-004",
+      "polarity": "NEGATIVE",
+      "scenario": "author_report_only",
+      "expected_behavior": "do not call phase selfreport independent",
+      "status": "DOCUMENTARY_ARCHITECTURE_SCENARIO_SPECIFIED",
+      "product_runtime_executed": false
+    },
+    {
+      "test_id": "P12-T-004-N02",
+      "requirement_id": "YYSCC-FIN-004",
+      "polarity": "NEGATIVE",
+      "scenario": "fake_external_audit",
+      "expected_behavior": "reject claim of external assessor",
+      "status": "DOCUMENTARY_ARCHITECTURE_SCENARIO_SPECIFIED",
+      "product_runtime_executed": false
+    },
+    {
+      "test_id": "P12-T-004-N03",
+      "requirement_id": "YYSCC-FIN-004",
+      "polarity": "NEGATIVE",
+      "scenario": "uncounted_source",
+      "expected_behavior": "do not hide manifest exceptions",
+      "status": "DOCUMENTARY_ARCHITECTURE_SCENARIO_SPECIFIED",
+      "product_runtime_executed": false
+    },
+    {
+      "test_id": "P12-T-004-N04",
+      "requirement_id": "YYSCC-FIN-004",
+      "polarity": "NEGATIVE",
+      "scenario": "unreplayed_sample",
+      "expected_behavior": "reject claiming runtime without execution",
+      "status": "DOCUMENTARY_ARCHITECTURE_SCENARIO_SPECIFIED",
+      "product_runtime_executed": false
+    },
+    {
+      "test_id": "P12-T-005-P01",
+      "requirement_id": "YYSCC-FIN-005",
+      "polarity": "POSITIVE",
+      "scenario": "scoped_freeze",
+      "expected_behavior": "documentation only",
+      "status": "DOCUMENTARY_ARCHITECTURE_SCENARIO_SPECIFIED",
+      "product_runtime_executed": false
+    },
+    {
+      "test_id": "P12-T-005-P02",
+      "requirement_id": "YYSCC-FIN-005",
+      "polarity": "POSITIVE",
+      "scenario": "all_hashes_included",
+      "expected_behavior": "freeze bound to archives",
+      "status": "DOCUMENTARY_ARCHITECTURE_SCENARIO_SPECIFIED",
+      "product_runtime_executed": false
+    },
+    {
+      "test_id": "P12-T-005-P03",
+      "requirement_id": "YYSCC-FIN-005",
+      "polarity": "POSITIVE",
+      "scenario": "p12_decision_logged",
+      "expected_behavior": "CLI interpretation versioned",
+      "status": "DOCUMENTARY_ARCHITECTURE_SCENARIO_SPECIFIED",
+      "product_runtime_executed": false
+    },
+    {
+      "test_id": "P12-T-005-P04",
+      "requirement_id": "YYSCC-FIN-005",
+      "polarity": "POSITIVE",
+      "scenario": "future_reopen_defined",
+      "expected_behavior": "changes invalidate freeze",
+      "status": "DOCUMENTARY_ARCHITECTURE_SCENARIO_SPECIFIED",
+      "product_runtime_executed": false
+    },
+    {
+      "test_id": "P12-T-005-N01",
+      "requirement_id": "YYSCC-FIN-005",
+      "polarity": "NEGATIVE",
+      "scenario": "no_manifest",
+      "expected_behavior": "block freeze missing manifest",
+      "status": "DOCUMENTARY_ARCHITECTURE_SCENARIO_SPECIFIED",
+      "product_runtime_executed": false
+    },
+    {
+      "test_id": "P12-T-005-N02",
+      "requirement_id": "YYSCC-FIN-005",
+      "polarity": "NEGATIVE",
+      "scenario": "utility_zero_as_gate",
+      "expected_behavior": "block utility exit0",
+      "status": "DOCUMENTARY_ARCHITECTURE_SCENARIO_SPECIFIED",
+      "product_runtime_executed": false
+    },
+    {
+      "test_id": "P12-T-005-N03",
+      "requirement_id": "YYSCC-FIN-005",
+      "polarity": "NEGATIVE",
+      "scenario": "frozen_with_p1",
+      "expected_behavior": "block unresolved P1",
+      "status": "DOCUMENTARY_ARCHITECTURE_SCENARIO_SPECIFIED",
+      "product_runtime_executed": false
+    },
+    {
+      "test_id": "P12-T-005-N04",
+      "requirement_id": "YYSCC-FIN-005",
+      "polarity": "NEGATIVE",
+      "scenario": "absolute_bugfree",
+      "expected_behavior": "reject all-bugs-proof claim",
+      "status": "DOCUMENTARY_ARCHITECTURE_SCENARIO_SPECIFIED",
+      "product_runtime_executed": false
+    },
+    {
+      "test_id": "P12-T-006-P01",
+      "requirement_id": "YYSCC-FIN-006",
+      "polarity": "POSITIVE",
+      "scenario": "no_required_vendors",
+      "expected_behavior": "core independent",
+      "status": "DOCUMENTARY_ARCHITECTURE_SCENARIO_SPECIFIED",
+      "product_runtime_executed": false
+    },
+    {
+      "test_id": "P12-T-006-P02",
+      "requirement_id": "YYSCC-FIN-006",
+      "polarity": "POSITIVE",
+      "scenario": "offline_contract_available",
+      "expected_behavior": "local JSON/CLI spec",
+      "status": "DOCUMENTARY_ARCHITECTURE_SCENARIO_SPECIFIED",
+      "product_runtime_executed": false
+    },
+    {
+      "test_id": "P12-T-006-P03",
+      "requirement_id": "YYSCC-FIN-006",
+      "polarity": "POSITIVE",
+      "scenario": "optional_provider_adapter",
+      "expected_behavior": "adapters optional",
+      "status": "DOCUMENTARY_ARCHITECTURE_SCENARIO_SPECIFIED",
+      "product_runtime_executed": false
+    },
+    {
+      "test_id": "P12-T-006-P04",
+      "requirement_id": "YYSCC-FIN-006",
+      "polarity": "POSITIVE",
+      "scenario": "no_product_specific_taxonomy",
+      "expected_behavior": "consumer boundary preserved",
+      "status": "DOCUMENTARY_ARCHITECTURE_SCENARIO_SPECIFIED",
+      "product_runtime_executed": false
+    },
+    {
+      "test_id": "P12-T-006-N01",
+      "requirement_id": "YYSCC-FIN-006",
+      "polarity": "NEGATIVE",
+      "scenario": "require_allzy_sdk",
+      "expected_behavior": "reject mandatory vendor SDK",
+      "status": "DOCUMENTARY_ARCHITECTURE_SCENARIO_SPECIFIED",
+      "product_runtime_executed": false
+    },
+    {
+      "test_id": "P12-T-006-N02",
+      "requirement_id": "YYSCC-FIN-006",
+      "polarity": "NEGATIVE",
+      "scenario": "cloud_only",
+      "expected_behavior": "reject server required",
+      "status": "DOCUMENTARY_ARCHITECTURE_SCENARIO_SPECIFIED",
+      "product_runtime_executed": false
+    },
+    {
+      "test_id": "P12-T-006-N03",
+      "requirement_id": "YYSCC-FIN-006",
+      "polarity": "NEGATIVE",
+      "scenario": "vendor_only_ci",
+      "expected_behavior": "reject CI monopoly",
+      "status": "DOCUMENTARY_ARCHITECTURE_SCENARIO_SPECIFIED",
+      "product_runtime_executed": false
+    },
+    {
+      "test_id": "P12-T-006-N04",
+      "requirement_id": "YYSCC-FIN-006",
+      "polarity": "NEGATIVE",
+      "scenario": "unsupported_as_pass",
+      "expected_behavior": "reject unsupported capability returning PASS",
+      "status": "DOCUMENTARY_ARCHITECTURE_SCENARIO_SPECIFIED",
+      "product_runtime_executed": false
+    }
+  ],
+  "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED"
+}

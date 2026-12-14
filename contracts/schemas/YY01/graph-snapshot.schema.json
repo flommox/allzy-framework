@@ -1,0 +1,297 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:yy:method:schema:graph-snapshot:v1",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "graph_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(?:[-+][A-Za-z0-9.-]+)?$"
+    },
+    "namespace": {
+      "type": "string",
+      "minLength": 1
+    },
+    "identifier_policy": {
+      "const": "CASE_SENSITIVE_EXACT"
+    },
+    "scope_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "authority_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "inventory_mode": {
+      "enum": [
+        "CLOSED",
+        "OPEN_SLICE"
+      ]
+    },
+    "inventory_ref": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+    },
+    "nodes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "pin": {
+            "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+          },
+          "kind": {
+            "enum": [
+              "SOURCE",
+              "RESPONSIBILITY",
+              "INTENT",
+              "OBLIGATION",
+              "POLICY",
+              "INTERFACE",
+              "VERIFICATION",
+              "IMPLEMENTATION",
+              "WORK_UNIT",
+              "PROJECTION",
+              "EVIDENCE",
+              "RESOURCE"
+            ]
+          },
+          "class": {
+            "enum": [
+              "NORMATIVE",
+              "INFORMATIVE",
+              "EXAMPLE",
+              "HISTORICAL",
+              "EXCLUDED"
+            ]
+          },
+          "active": {
+            "type": "boolean"
+          },
+          "authority_ref": {
+            "type": "string",
+            "minLength": 1
+          },
+          "scope_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "locator": {
+            "type": "string",
+            "minLength": 1
+          },
+          "anchor": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "dependency_group": {
+            "type": "string",
+            "minLength": 1
+          },
+          "extensions": {
+            "$ref": "urn:yy:method:schema:common:v1#/$defs/extensions"
+          },
+          "required_extensions": {
+            "$ref": "urn:yy:method:schema:common:v1#/$defs/required_extensions"
+          }
+        },
+        "required": [
+          "pin",
+          "kind",
+          "class",
+          "active",
+          "authority_ref",
+          "scope_id",
+          "locator",
+          "title"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "edges": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "from": {
+            "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+          },
+          "to": {
+            "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+          },
+          "relation": {
+            "enum": [
+              "contains",
+              "depends_on",
+              "governed_by",
+              "yin_to_yang",
+              "verified_by",
+              "implements",
+              "generated_from",
+              "documents",
+              "references",
+              "related",
+              "supersedes",
+              "conflicts_with",
+              "requires_completion"
+            ]
+          },
+          "authority_ref": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          },
+          "dependency_kind": {
+            "enum": [
+              "INTERFACE",
+              "DATA",
+              "BUILD",
+              "RESOURCE",
+              "POLICY",
+              "OTHER"
+            ]
+          }
+        },
+        "required": [
+          "from",
+          "to",
+          "relation",
+          "authority_ref",
+          "reason"
+        ],
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "relation": {
+                  "const": "depends_on"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "dependency_kind"
+              ]
+            },
+            "else": {
+              "not": {
+                "required": [
+                  "dependency_kind"
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "dependency_groups": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "members": {
+            "type": "array",
+            "items": {
+              "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+            },
+            "minItems": 2,
+            "uniqueItems": true
+          },
+          "consistency_rule": {
+            "type": "string",
+            "minLength": 1
+          },
+          "authority_ref": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "id",
+          "members",
+          "consistency_rule",
+          "authority_ref"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "old_identity": {
+            "type": "string",
+            "minLength": 1
+          },
+          "target": {
+            "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+          },
+          "decision_ref": {
+            "type": "string",
+            "minLength": 1
+          },
+          "scope_id": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "old_identity",
+          "target",
+          "decision_ref",
+          "scope_id"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "extensions": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/extensions"
+    },
+    "required_extensions": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/required_extensions"
+    }
+  },
+  "required": [
+    "schema_version",
+    "graph_id",
+    "revision",
+    "namespace",
+    "identifier_policy",
+    "scope_id",
+    "authority_ref",
+    "inventory_mode",
+    "inventory_ref",
+    "nodes",
+    "edges",
+    "dependency_groups",
+    "aliases"
+  ],
+  "additionalProperties": false
+}

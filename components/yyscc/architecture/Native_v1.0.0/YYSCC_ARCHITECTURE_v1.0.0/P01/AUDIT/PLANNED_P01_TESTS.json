@@ -1,0 +1,512 @@
+{
+  "schema_version": "1.0.0",
+  "phase": "P01",
+  "count": 72,
+  "execution_status": "PLANNED_NOT_EXECUTED",
+  "tests": [
+    {
+      "id": "P01-AT-001-A",
+      "requirement_id": "YYSCC-FND-001",
+      "kind": "positive",
+      "scenario": "Eine lokale Baseline mit vorhandenem Code, Policy und Evidence erzeugt ohne Serverkontakt einen interpretierbaren lokalen Prüfbericht.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-AT-001-B",
+      "requirement_id": "YYSCC-FND-001",
+      "kind": "positive",
+      "scenario": "Eine externe IDE bindet einen austauschbaren Adapter an; der Core prüft dessen Capability, nicht die Marke.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-AT-001-C",
+      "requirement_id": "YYSCC-FND-001",
+      "kind": "positive",
+      "scenario": "Der Core erzeugt bei fehlender erforderlicher Capability einen offenen Blocker statt eines PASS.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-NT-001-A",
+      "requirement_id": "YYSCC-FND-001",
+      "kind": "negative",
+      "scenario": "Import eines proprietären SDKs als Pflicht-Dependency für Core-Start.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-NT-001-B",
+      "requirement_id": "YYSCC-FND-001",
+      "kind": "negative",
+      "scenario": "Core kann nur nach Login beim Hersteller betrieben werden.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-NT-001-C",
+      "requirement_id": "YYSCC-FND-001",
+      "kind": "negative",
+      "scenario": "Provider-spezifische Statuscodes verdrängen die kanonische Gate-Semantik.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-AT-002-A",
+      "requirement_id": "YYSCC-FND-002",
+      "kind": "positive",
+      "scenario": "Run-Scope referenziert autorisierte Spec-Baseline und getrennte Source-Revision.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-AT-002-B",
+      "requirement_id": "YYSCC-FND-002",
+      "kind": "positive",
+      "scenario": "Prüfplan verlangt vor Gateauswertung beide Identitäten; ohne Code-Snapshot nur Blockade/Diagnose.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-AT-002-C",
+      "requirement_id": "YYSCC-FND-002",
+      "kind": "positive",
+      "scenario": "Neuer Code-Commit erfordert eine neue auf diese Code-Revision bezogene Aussage.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-NT-002-A",
+      "requirement_id": "YYSCC-FND-002",
+      "kind": "negative",
+      "scenario": "Yin/Yang-Text allein erzeugt einen Implementierungs-PASS.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-NT-002-B",
+      "requirement_id": "YYSCC-FND-002",
+      "kind": "negative",
+      "scenario": "Provisorischer nicht gemergter Agenten-Patch gilt ohne Code-Snapshot als verifizierte Implementierung.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-NT-002-C",
+      "requirement_id": "YYSCC-FND-002",
+      "kind": "negative",
+      "scenario": "Checker „fixiert“ die Spezifikation erst nach dem Testausgang.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-AT-003-A",
+      "requirement_id": "YYSCC-FND-003",
+      "kind": "positive",
+      "scenario": "Ein validierter Finding-Report beschreibt die gewünschte Korrektur ohne automatische Codeänderung.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-AT-003-B",
+      "requirement_id": "YYSCC-FND-003",
+      "kind": "positive",
+      "scenario": "Eine eingeschränkte Test-Arbeitskopie kann nach bewusstem Grant verändert werden, während Source-Revision erhalten bleibt.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-AT-003-C",
+      "requirement_id": "YYSCC-FND-003",
+      "kind": "positive",
+      "scenario": "Ein als Diagnose deklarierter Lauf erzeugt nur private Audit-/Reportdaten.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-NT-003-A",
+      "requirement_id": "YYSCC-FND-003",
+      "kind": "negative",
+      "scenario": "Core commitet einen Fix oder pusht ihn ins Remote.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-NT-003-B",
+      "requirement_id": "YYSCC-FND-003",
+      "kind": "negative",
+      "scenario": "Checker ändert normative Contract-Tests, um bestehende Implementierung „grün“ zu machen.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-NT-003-C",
+      "requirement_id": "YYSCC-FND-003",
+      "kind": "negative",
+      "scenario": "Test-Runner überschreibt den Source-Snapshot stillschweigend.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-AT-004-A",
+      "requirement_id": "YYSCC-FND-004",
+      "kind": "positive",
+      "scenario": "Menschlicher Entwickler und zwei voneinander unabhängige Agenten können denselben Report verarbeiten.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-AT-004-B",
+      "requirement_id": "YYSCC-FND-004",
+      "kind": "positive",
+      "scenario": "Ein CI-Consumer kann durch einen eigenen neutralen Exitstatus/Reportadapter denselben Gatezustand erhalten.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-AT-004-C",
+      "requirement_id": "YYSCC-FND-004",
+      "kind": "positive",
+      "scenario": "Ein öffentlicher neutraler JSON-Contract erlaubt strukturierte Reparatur unabhängig vom Implementierer.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-NT-004-A",
+      "requirement_id": "YYSCC-FND-004",
+      "kind": "negative",
+      "scenario": "Ein bestimmter Chat-Sitzungstoken ist Pflicht im Request.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-NT-004-B",
+      "requirement_id": "YYSCC-FND-004",
+      "kind": "negative",
+      "scenario": "Nur ein Hersteller-Agent kann Repair-Handoff dekodieren.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-NT-004-C",
+      "requirement_id": "YYSCC-FND-004",
+      "kind": "negative",
+      "scenario": "Menschliche Nutzung benötigt einen KI-Account.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-AT-005-A",
+      "requirement_id": "YYSCC-FND-005",
+      "kind": "positive",
+      "scenario": "Python- und Rust-Verifier liefern über gemeinsame abstrahierte Contract-/Evidence-Ziele auswertbare Resultate.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-AT-005-B",
+      "requirement_id": "YYSCC-FND-005",
+      "kind": "positive",
+      "scenario": "Eine nicht unterstützte proprietäre Sprache bleibt prüfbar im Sinne fehlender Coverage und erzeugt UNKNOWN.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-AT-005-C",
+      "requirement_id": "YYSCC-FND-005",
+      "kind": "positive",
+      "scenario": "Ein zusätzlicher Adapter kann bei identischem Contract-Scope die Lücke schließen, ohne die Core-Policy zu ersetzen.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-NT-005-A",
+      "requirement_id": "YYSCC-FND-005",
+      "kind": "negative",
+      "scenario": "Globale TypeScript-Pflicht im Kern.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-NT-005-B",
+      "requirement_id": "YYSCC-FND-005",
+      "kind": "negative",
+      "scenario": "Fehlender Analyzer führt zu „alle Checks PASS“.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-NT-005-C",
+      "requirement_id": "YYSCC-FND-005",
+      "kind": "negative",
+      "scenario": "Language-Adapter darf ungesichert beliebige neue Pflichtkriterien deklarieren.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-AT-006-A",
+      "requirement_id": "YYSCC-FND-006",
+      "kind": "positive",
+      "scenario": "Lokale Dateien können in eine private Outputdatei überprüfbar ausgewertet werden.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-AT-006-B",
+      "requirement_id": "YYSCC-FND-006",
+      "kind": "positive",
+      "scenario": "Ausfall des Internets stoppt nicht die lokalen Core-Preflight-/Coverage-/Report-Operationen.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-AT-006-C",
+      "requirement_id": "YYSCC-FND-006",
+      "kind": "positive",
+      "scenario": "Optionaler Cloudadapter ist deaktivierbar und wird nie stillschweigend aktiviert.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-NT-006-A",
+      "requirement_id": "YYSCC-FND-006",
+      "kind": "negative",
+      "scenario": "Im Core hinterlegter Cloud-Endpunkt ist stets erforderlich.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-NT-006-B",
+      "requirement_id": "YYSCC-FND-006",
+      "kind": "negative",
+      "scenario": "Ein License-/Telemetry-Call blockiert jeden lokalen Start.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-NT-006-C",
+      "requirement_id": "YYSCC-FND-006",
+      "kind": "negative",
+      "scenario": "Der Core lädt Quelltext ohne Nutzerentscheidung hoch.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-AT-007-A",
+      "requirement_id": "YYSCC-FND-007",
+      "kind": "positive",
+      "scenario": "Ein Yang-Contract verlangt einen konkreten überprüfbaren Layer-Boundary; Verifier bewertet genau diesen Scope.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-AT-007-B",
+      "requirement_id": "YYSCC-FND-007",
+      "kind": "positive",
+      "scenario": "Eine einfache UI ohne Patternpflicht erhält allein wegen fehlenden FC/IS keinen Fehler.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-AT-007-C",
+      "requirement_id": "YYSCC-FND-007",
+      "kind": "positive",
+      "scenario": "Unbestätigte Musterempfehlung wird klar als advisory berichtet.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-NT-007-A",
+      "requirement_id": "YYSCC-FND-007",
+      "kind": "negative",
+      "scenario": "Jede App muss Functional Core/Imperative Shell implementieren.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-NT-007-B",
+      "requirement_id": "YYSCC-FND-007",
+      "kind": "negative",
+      "scenario": "Globale Actor-Architektur wird für jede Codebasis erzwungen.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-NT-007-C",
+      "requirement_id": "YYSCC-FND-007",
+      "kind": "negative",
+      "scenario": "KI-Review macht allein aus Architekturgeschmack eine Pflicht.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-AT-008-A",
+      "requirement_id": "YYSCC-FND-008",
+      "kind": "positive",
+      "scenario": "Ein kleiner Source-Snapshot ohne überflüssige Adapterordner ist zulässig, wenn der Contract erfüllt ist.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-AT-008-B",
+      "requirement_id": "YYSCC-FND-008",
+      "kind": "positive",
+      "scenario": "Eine robuste Evidenzbindung benötigt keine vom Projekt künstlich erzeugten Pseudo-Snapshots.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-AT-008-C",
+      "requirement_id": "YYSCC-FND-008",
+      "kind": "positive",
+      "scenario": "Prüfadapter darf logische Grenzen intern modellieren, ohne das Quellprojekt umzustrukturieren.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-NT-008-A",
+      "requirement_id": "YYSCC-FND-008",
+      "kind": "negative",
+      "scenario": "Checker verlangt immer mindestens fünf Programmarchitekturschichten.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-NT-008-B",
+      "requirement_id": "YYSCC-FND-008",
+      "kind": "negative",
+      "scenario": "Source muss einen unabhängig vom fachlichen Bedarf eingeführten Dummy-Port anlegen.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-NT-008-C",
+      "requirement_id": "YYSCC-FND-008",
+      "kind": "negative",
+      "scenario": "Ein fremdes Repository muss für einen Test in eine festgelegte Monorepo-Struktur umgebaut werden.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-AT-009-A",
+      "requirement_id": "YYSCC-FND-009",
+      "kind": "positive",
+      "scenario": "Core-Funktionsablauf startet ohne Bezahldienst.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-AT-009-B",
+      "requirement_id": "YYSCC-FND-009",
+      "kind": "positive",
+      "scenario": "Dass ein optionaler externer AI-Dienst Kosten verlangt, wird nicht zur Pflicht für den Offline-Core.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-AT-009-C",
+      "requirement_id": "YYSCC-FND-009",
+      "kind": "positive",
+      "scenario": "Repository-Veröffentlichung bleibt solange blockiert, bis der Owner Lizenz/IP/Rechte explizit freigibt.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-NT-009-A",
+      "requirement_id": "YYSCC-FND-009",
+      "kind": "negative",
+      "scenario": "Core verlangt aktives Abo für lokalen Report.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-NT-009-B",
+      "requirement_id": "YYSCC-FND-009",
+      "kind": "negative",
+      "scenario": "Open Source wird nur behauptet, obwohl die konkrete Lizenz noch als final ausgegeben wird.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-NT-009-C",
+      "requirement_id": "YYSCC-FND-009",
+      "kind": "negative",
+      "scenario": "Ein Markenaccount ist Pflicht, um den Gate-Reducer aufzurufen.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-AT-010-A",
+      "requirement_id": "YYSCC-FND-010",
+      "kind": "positive",
+      "scenario": "Ein entpacktes ZIP ohne `.git` kann als identifizierter Code-Snapshot verwendet werden.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-AT-010-B",
+      "requirement_id": "YYSCC-FND-010",
+      "kind": "positive",
+      "scenario": "Zwei Source-Roots lassen sich ohne globales Monorepo-Layout logisch erklären.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-AT-010-C",
+      "requirement_id": "YYSCC-FND-010",
+      "kind": "positive",
+      "scenario": "Report verweist auf portable relative Pfade statt irrelevante private Hostabsolutpfade.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-NT-010-A",
+      "requirement_id": "YYSCC-FND-010",
+      "kind": "negative",
+      "scenario": "Core sucht ausschließlich in einem fixierten Firmen-Ordner.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-NT-010-B",
+      "requirement_id": "YYSCC-FND-010",
+      "kind": "negative",
+      "scenario": "Sämtliche Prüfungen benötigen Git HEAD.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-NT-010-C",
+      "requirement_id": "YYSCC-FND-010",
+      "kind": "negative",
+      "scenario": "Pfade außerhalb des freigegebenen Roots werden stillschweigend als gültige Source behandelt.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-AT-011-A",
+      "requirement_id": "YYSCC-FND-011",
+      "kind": "positive",
+      "scenario": "Ein Contract-Manifest kann `binding`, `advisory` und `example` unterscheiden.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-AT-011-B",
+      "requirement_id": "YYSCC-FND-011",
+      "kind": "positive",
+      "scenario": "Ein Codebeispiel erzeugt ohne expliziten Owner-Status kein verpflichtendes Prüfkriterium.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-AT-011-C",
+      "requirement_id": "YYSCC-FND-011",
+      "kind": "positive",
+      "scenario": "Widersprüchliche Klassifikation blockiert eine falsche Gate-Aussage.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-NT-011-A",
+      "requirement_id": "YYSCC-FND-011",
+      "kind": "negative",
+      "scenario": "Ein Markdown-Beispiel wird ungefragt als MUST in den Coverage-Denominator aufgenommen.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-NT-011-B",
+      "requirement_id": "YYSCC-FND-011",
+      "kind": "negative",
+      "scenario": "Ein KI-Vorschlag wird ohne Owner-Sign-off zur normativen Policy.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-NT-011-C",
+      "requirement_id": "YYSCC-FND-011",
+      "kind": "negative",
+      "scenario": "Fehlende Norm-Autorität wird stillschweigend aus Projekt-Dateinamen abgeleitet.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-AT-012-A",
+      "requirement_id": "YYSCC-FND-012",
+      "kind": "positive",
+      "scenario": "Akzeptierte Spec-Änderung referenziert vorherige und neue Revision und löst neuen Run aus.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-AT-012-B",
+      "requirement_id": "YYSCC-FND-012",
+      "kind": "positive",
+      "scenario": "Offene Owner-Freigabe belässt die alte Norm und blockiert vorzeitige Anwendung.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-AT-012-C",
+      "requirement_id": "YYSCC-FND-012",
+      "kind": "positive",
+      "scenario": "Ein altes PASS bleibt historisch, wird aber nicht als Beweis für den neuen Source-Scope angesehen.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-NT-012-A",
+      "requirement_id": "YYSCC-FND-012",
+      "kind": "negative",
+      "scenario": "Coding-Agent darf Spec während des Checks umschreiben, bis PASS entsteht.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-NT-012-B",
+      "requirement_id": "YYSCC-FND-012",
+      "kind": "negative",
+      "scenario": "Ein alter Report wird auf einen neuen Commit umetikettiert.",
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "P01-NT-012-C",
+      "requirement_id": "YYSCC-FND-012",
+      "kind": "negative",
+      "scenario": "Ein stilles Rebaseline aktualisiert die Gatebasis ohne Owner-Decision.",
+      "status": "PLANNED_NOT_EXECUTED"
+    }
+  ]
+}

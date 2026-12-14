@@ -1,0 +1,169 @@
+{
+  "$id": "https://example.invalid/ifa/p09/P09_PROJECT_INTEGRATION_REPORT.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Draft architecture contract; fixtures synthetic, not product runtime evidence",
+  "properties": {
+    "accepted_package_refs": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "cross_package_handoffs": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "expected_package_ids": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 1,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "integration_test_refs": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "missing_requirements": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "platform_evidence": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "build_evidence_refs": {
+            "items": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "minItems": 0,
+            "type": "array",
+            "uniqueItems": true
+          },
+          "platform_id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "test_evidence_refs": {
+            "items": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "minItems": 0,
+            "type": "array",
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "platform_id",
+          "test_evidence_refs",
+          "build_evidence_refs"
+        ],
+        "type": "object"
+      },
+      "minItems": 0,
+      "type": "array"
+    },
+    "privacy_evidence_refs": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "project_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "repository_revision": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "review_refs": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "security_evidence_refs": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "source_snapshot_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "PACKAGE_COMPLETE_PROJECT_OPEN",
+        "INTEGRATION_VERIFIED_RELEASE_REVIEW_REQUIRED",
+        "BLOCKED",
+        "NEEDS_REVIEW"
+      ],
+      "type": "string"
+    },
+    "target_platforms": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 1,
+      "type": "array",
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "schema_version",
+    "project_id",
+    "source_snapshot_id",
+    "repository_revision",
+    "expected_package_ids",
+    "accepted_package_refs",
+    "target_platforms",
+    "platform_evidence",
+    "integration_test_refs",
+    "security_evidence_refs",
+    "privacy_evidence_refs",
+    "cross_package_handoffs",
+    "missing_requirements",
+    "review_refs",
+    "status"
+  ],
+  "title": "P09_PROJECT_INTEGRATION_REPORT",
+  "type": "object"
+}

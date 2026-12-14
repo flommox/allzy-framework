@@ -1,0 +1,181 @@
+{
+  "$id": "urn:yy:execution:1.0.1:measurement-record",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "acceptance_ref": {
+      "anyOf": [
+        {
+          "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "active_seconds": {
+      "anyOf": [
+        {
+          "minimum": 0,
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "attempt": {
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+      "type": "string"
+    },
+    "attributable_cost": {
+      "anyOf": [
+        {
+          "minimum": 0,
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "basis": {
+      "enum": [
+        "OBSERVED",
+        "ESTIMATED",
+        "UNKNOWN"
+      ]
+    },
+    "cohort": {
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+      "type": "string"
+    },
+    "context_unit": {
+      "enum": [
+        "BYTES",
+        "TOKENS"
+      ]
+    },
+    "currency": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "elapsed_seconds": {
+      "anyOf": [
+        {
+          "minimum": 0,
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "evidence_refs": {
+      "items": {
+        "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "executor_version": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "id": {
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+      "type": "string"
+    },
+    "justified_context": {
+      "anyOf": [
+        {
+          "minimum": 0,
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "measurement_method": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "outcome": {
+      "enum": [
+        "ACCEPTED",
+        "RETURNED",
+        "FAILED",
+        "ABANDONED",
+        "INCOMPLETE"
+      ]
+    },
+    "rendered_context": {
+      "anyOf": [
+        {
+          "minimum": 0,
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "revision": {
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(?:[-+][A-Za-z0-9.-]+)?$",
+      "type": "string"
+    },
+    "risk": {
+      "enum": [
+        "LOW",
+        "MODERATE",
+        "HIGH",
+        "UNKNOWN"
+      ]
+    },
+    "route": {
+      "enum": [
+        "DIRECT",
+        "COMPACT",
+        "FULL"
+      ]
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "unit": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+    },
+    "window": {
+      "minLength": 1,
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "id",
+    "revision",
+    "unit",
+    "attempt",
+    "cohort",
+    "route",
+    "risk",
+    "executor_version",
+    "window",
+    "measurement_method",
+    "context_unit",
+    "rendered_context",
+    "justified_context",
+    "active_seconds",
+    "elapsed_seconds",
+    "currency",
+    "attributable_cost",
+    "basis",
+    "outcome",
+    "evidence_refs",
+    "acceptance_ref"
+  ],
+  "title": "measurement-record",
+  "type": "object"
+}

@@ -1,0 +1,216 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/ifa/p06/P06_GATE_A_REPORT.schema.json",
+  "title": "P06_GATE_A_REPORT",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "project_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "handoff_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "attempt_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "source_snapshot_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "p05_package_plan_revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "checked_spec_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "reviewed_yin_hashes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^sha256:[a-f0-9]{64}$"
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "reviewed_yang_hashes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^sha256:[a-f0-9]{64}$"
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "coverage_map_ref": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "check_results": {
+      "type": "array",
+      "items": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "$id": "https://example.invalid/ifa/p06/gate_a_check.schema.json",
+        "title": "gate_a_check",
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "check_id": {
+            "type": "string",
+            "pattern": "^A(0[1-9]|1[0-8])$"
+          },
+          "status": {
+            "enum": [
+              "PASS",
+              "FAIL",
+              "BLOCKED",
+              "NEEDS_REVIEW",
+              "NOT_RUN",
+              "NOT_APPLICABLE"
+            ]
+          },
+          "mandatory": {
+            "type": "boolean"
+          },
+          "method": {
+            "enum": [
+              "DETERMINISTIC",
+              "EXTERNAL_SEMANTIC_REVIEW",
+              "AUTHORITY_REVIEW"
+            ]
+          },
+          "algorithm_version": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_refs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "finding_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+            },
+            "minItems": 0,
+            "uniqueItems": true
+          },
+          "justification_ref": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "check_id",
+          "status",
+          "mandatory",
+          "method",
+          "algorithm_version",
+          "source_refs",
+          "finding_ids",
+          "justification_ref"
+        ]
+      },
+      "minItems": 18
+    },
+    "open_question_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "semantic_review_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "human_approval_ref": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "freshness": {
+      "enum": [
+        "CURRENT",
+        "STALE",
+        "SUPERSEDED"
+      ]
+    },
+    "status": {
+      "enum": [
+        "SPEC_STRUCTURAL_PASS",
+        "SPEC_NEEDS_REVIEW",
+        "SPEC_FAILED",
+        "SPEC_BLOCKED",
+        "SPEC_APPROVED"
+      ]
+    },
+    "algorithm_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "report_sha256": {
+      "type": "string",
+      "pattern": "^sha256:[a-f0-9]{64}$"
+    }
+  },
+  "required": [
+    "schema_version",
+    "project_id",
+    "handoff_id",
+    "attempt_id",
+    "source_snapshot_id",
+    "p05_package_plan_revision",
+    "checked_spec_ids",
+    "reviewed_yin_hashes",
+    "reviewed_yang_hashes",
+    "coverage_map_ref",
+    "check_results",
+    "open_question_ids",
+    "semantic_review_refs",
+    "human_approval_ref",
+    "freshness",
+    "status",
+    "algorithm_version",
+    "report_sha256"
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:yy:scc:p06:runtime-side-effect-ledger:v1",
+  "title": "runtime-side-effect-ledger",
+  "description": "P06 architecture-only contract; cross-object semantic validation is additionally required",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "ledger_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "task_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "attempt_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "isolation_scope_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "resources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "resource_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "access": {
+            "type": "string",
+            "enum": [
+              "READ_ONLY",
+              "EPHEMERAL_WRITE",
+              "NONE"
+            ]
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "SOURCE",
+              "SPEC",
+              "FIXTURE",
+              "SCRATCH",
+              "DEVICE",
+              "SOCKET",
+              "DATASTORE"
+            ]
+          },
+          "scope": {
+            "type": "string",
+            "enum": [
+              "SNAPSHOT",
+              "ISOLATED_TEST"
+            ]
+          },
+          "cleanup_required": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "resource_id",
+          "access",
+          "kind",
+          "scope",
+          "cleanup_required"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0
+    },
+    "effects": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "resource_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "operation": {
+            "type": "string",
+            "enum": [
+              "CREATE",
+              "MUTATE",
+              "DELETE",
+              "READ"
+            ]
+          },
+          "expected": {
+            "type": "boolean"
+          },
+          "cleanup_status": {
+            "type": "string",
+            "enum": [
+              "CLEAN",
+              "DIRTY",
+              "UNKNOWN"
+            ]
+          },
+          "event_digest": {
+            "type": "string",
+            "pattern": "^sha256:[0-9a-f]{64}$"
+          }
+        },
+        "required": [
+          "resource_id",
+          "operation",
+          "expected",
+          "cleanup_status",
+          "event_digest"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0
+    },
+    "production_touched": {
+      "type": "boolean"
+    },
+    "unapproved_side_effects": {
+      "type": "boolean"
+    },
+    "cleanup_state": {
+      "type": "string",
+      "enum": [
+        "CLEAN",
+        "DIRTY",
+        "UNKNOWN"
+      ]
+    },
+    "cleanup_evidence_digest": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "host_confirmed": {
+      "type": "boolean"
+    },
+    "synthetic_example": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "schema_version",
+    "ledger_id",
+    "run_id",
+    "task_id",
+    "attempt_id",
+    "isolation_scope_id",
+    "resources",
+    "effects",
+    "production_touched",
+    "unapproved_side_effects",
+    "cleanup_state",
+    "cleanup_evidence_digest",
+    "host_confirmed",
+    "synthetic_example"
+  ],
+  "additionalProperties": false
+}

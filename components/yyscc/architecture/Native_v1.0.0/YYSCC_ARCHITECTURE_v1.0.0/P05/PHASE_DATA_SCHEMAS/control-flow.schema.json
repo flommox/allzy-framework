@@ -1,0 +1,193 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:yy:scc:p05:control-flow:v1",
+  "title": "control-flow",
+  "description": "P05 architecture-only supplemental schema; cross-object checks are mandatory",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "baseline": {
+      "type": "object",
+      "properties": {
+        "spec_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "code_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "policy_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "tool_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "environment_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        }
+      },
+      "required": [
+        "spec_digest",
+        "code_digest",
+        "policy_digest",
+        "tool_digest",
+        "environment_digest"
+      ],
+      "additionalProperties": false
+    },
+    "contract_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "contract_revision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "criterion_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "verification_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scope_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "task_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "state_machine_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "cfg_closure": {
+      "type": "string",
+      "enum": [
+        "CLOSED",
+        "OPEN"
+      ]
+    },
+    "declared_states": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "observed_states": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "transitions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "from": {
+            "type": "string",
+            "minLength": 1
+          },
+          "to": {
+            "type": "string",
+            "minLength": 1
+          },
+          "trigger": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reachability": {
+            "type": "string",
+            "enum": [
+              "PROVEN",
+              "UNKNOWN"
+            ]
+          },
+          "forbidden": {
+            "type": "boolean"
+          },
+          "witness_ref": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "from",
+          "to",
+          "trigger",
+          "reachability",
+          "forbidden",
+          "witness_ref"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0
+    },
+    "error_code_parity": {
+      "type": "string",
+      "enum": [
+        "MATCH",
+        "MISMATCH",
+        "UNRESOLVED"
+      ]
+    },
+    "outcome": {
+      "type": "string",
+      "enum": [
+        "PROVEN",
+        "CONTRADICTED",
+        "INCONCLUSIVE"
+      ]
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "schema_version",
+    "run_id",
+    "baseline",
+    "contract_id",
+    "contract_revision",
+    "criterion_id",
+    "verification_id",
+    "scope_id",
+    "task_id",
+    "state_machine_ref",
+    "cfg_closure",
+    "declared_states",
+    "observed_states",
+    "transitions",
+    "error_code_parity",
+    "outcome",
+    "limitations"
+  ],
+  "additionalProperties": false
+}

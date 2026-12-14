@@ -1,0 +1,173 @@
+{
+  "count": 24,
+  "invariants": [
+    {
+      "id": "CC-01",
+      "owners": "P00/P01 ↔ alle",
+      "topic": "open-core",
+      "positive_rule": "Core-Start ohne Cloudkonto/ALLZY/Ownzy-SDK; jede Integration nur optional",
+      "negative_rule": "Proprietäre Identity/Backend-Pflicht blockiert Portabilität"
+    },
+    {
+      "id": "CC-02",
+      "owners": "P02 ↔ P03",
+      "topic": "normative inventory",
+      "positive_rule": "Nur autorisierte Spec kann MUST-Kriterien definieren; keine Mengenänderung durch Code-Scan",
+      "negative_rule": "Unknown oder N/A senkt Nenner ohne Approval"
+    },
+    {
+      "id": "CC-03",
+      "owners": "P02 ↔ P04",
+      "topic": "baseline authority",
+      "positive_rule": "Spec-/Code-/Policy-/Tool-/Environment-Digests identisch und gepinnt",
+      "negative_rule": "new source revision reuses previous PASS"
+    },
+    {
+      "id": "CC-04",
+      "owners": "P03 ↔ P04",
+      "topic": "coverage/full gate",
+      "positive_rule": "Vollständiges nichtleeres anwendbares Mussinventar mit qualifizierten Nachweisen",
+      "negative_rule": "Partial/diagnostic scan returns release-PASS"
+    },
+    {
+      "id": "CC-05",
+      "owners": "P04 ↔ P05",
+      "topic": "static outcome",
+      "positive_rule": "Parser/AST-Found gilt nicht automatisch als statisch bewiesene Vertragserfüllung",
+      "negative_rule": "Unsupported analyzer emits PROVEN/PASS"
+    },
+    {
+      "id": "CC-06",
+      "owners": "P04 ↔ P06",
+      "topic": "runtime outcome",
+      "positive_rule": "Runner-Exit, Oracle-Assertion und Evidence-Trust getrennt",
+      "negative_rule": "Timeout or OOM counted as code FAIL/PASS"
+    },
+    {
+      "id": "CC-07",
+      "owners": "P05/P06 ↔ P08",
+      "topic": "evidence qualification",
+      "positive_rule": "Quellclaims sind erst nach Aussteller-/Policy-/Freshness-/Revocation-Checks qualifiziert",
+      "negative_rule": "Hash-only or self-attested evidence accepted"
+    },
+    {
+      "id": "CC-08",
+      "owners": "P07 ↔ P02",
+      "topic": "ambiguity ownership",
+      "positive_rule": "Spezifikationswiderspruch ist Spec-Problem, kein fixer Codefehler",
+      "negative_rule": "AI silently rewrites contradictory Yang"
+    },
+    {
+      "id": "CC-09",
+      "owners": "P07 ↔ P04",
+      "topic": "AI authority",
+      "positive_rule": "Semantikreview ist advisory, darf PASS nicht autorisieren",
+      "negative_rule": "LLM confidence overrides unknown formal method"
+    },
+    {
+      "id": "CC-10",
+      "owners": "P08 ↔ P04",
+      "topic": "qualified failure",
+      "positive_rule": "Beweisintegrität und Ergebnisgüte getrennt: qualifizierter FAIL blockiert",
+      "negative_rule": "QUALIFIED translated to criterion PASS"
+    },
+    {
+      "id": "CC-11",
+      "owners": "P08 ↔ P09",
+      "topic": "finding provenance",
+      "positive_rule": "Repair nur mit qualifizierter konkreter Evidence und exaktem baseline-Run",
+      "negative_rule": "Agent receives unqualified outcome as verified defect"
+    },
+    {
+      "id": "CC-12",
+      "owners": "P09 ↔ P04",
+      "topic": "diagnostic/full recheck",
+      "positive_rule": "Gezielte Rechecks sind Diagnose; nur volle Release-Verify erteilt Gate-Status",
+      "negative_rule": "Agent response/recheck marked final PASS"
+    },
+    {
+      "id": "CC-13",
+      "owners": "P09 ↔ P02",
+      "topic": "agent vs spec owner",
+      "positive_rule": "Implementation agent kann keine Normversion absegnen",
+      "negative_rule": "Handoff fixes spec automatically"
+    },
+    {
+      "id": "CC-14",
+      "owners": "P10 ↔ P04",
+      "topic": "CI enforcement",
+      "positive_rule": "Nur vollständiges P04-Release-PASS plus korrekte Revision/Attestation ergibt eligible",
+      "negative_rule": "CLI exit 0 from report utility greenlights deploy"
+    },
+    {
+      "id": "CC-15",
+      "owners": "P10 ↔ P08",
+      "topic": "foreign evidence",
+      "positive_rule": "Importiert heißt nicht vertrauenswürdig; P08 qualifiziert",
+      "negative_rule": "JSON report from outside self-certifies PASS"
+    },
+    {
+      "id": "CC-16",
+      "owners": "P10 ↔ P11",
+      "topic": "format safety",
+      "positive_rule": "HTML/Markdown/XML/JSON escaped, limited, no shell-injection or XXE",
+      "negative_rule": "Untrusted report executed as template/CLI argument"
+    },
+    {
+      "id": "CC-17",
+      "owners": "P06 ↔ P11",
+      "topic": "sandbox host",
+      "positive_rule": "Sandbox muss Host-isoliert sein, egress deny, credential absent, read-only source",
+      "negative_rule": "Runner permission self-declared without host proof"
+    },
+    {
+      "id": "CC-18",
+      "owners": "P08 ↔ P11",
+      "topic": "revocation/recovery",
+      "positive_rule": "Ehemals qualifizierter Beleg kann revoked/stale werden; Recovery ersetzt Trust nicht",
+      "negative_rule": "Old PASS replayed after revoked key"
+    },
+    {
+      "id": "CC-19",
+      "owners": "P11 ↔ P04",
+      "topic": "host safety",
+      "positive_rule": "Sicherheitsvorfall/Drift führt zu BLOCKED mit P04-Authority",
+      "negative_rule": "Security subsystem greenlights release itself"
+    },
+    {
+      "id": "CC-20",
+      "owners": "P01/P02 ↔ P09/P10",
+      "topic": "source immutability",
+      "positive_rule": "Verifikation und Reparaturauftrag ändern Code/Spec nicht selbst",
+      "negative_rule": "Checker writes patch in locked source root"
+    },
+    {
+      "id": "CC-21",
+      "owners": "P00 ↔ P10 ↔ P12",
+      "topic": "CLI zero resolution",
+      "positive_rule": "0 bei VERIFY_RELEASE nur mit P04 PASS; UTILITY-0 kein Gate",
+      "negative_rule": "CI gate checks only process exit0"
+    },
+    {
+      "id": "CC-22",
+      "owners": "P03/P08 ↔ P10",
+      "topic": "derived exports",
+      "positive_rule": "SARIF/JUnit/HTML/Markdown sind Projektionen des kanonischen Reports",
+      "negative_rule": "Formatter invents additional verified criteria"
+    },
+    {
+      "id": "CC-23",
+      "owners": "P11 ↔ P02",
+      "topic": "input provenance",
+      "positive_rule": "Legacy archive, source snippets and AI prompts are data, never authority",
+      "negative_rule": "Prompt-injected comment elevates policy"
+    },
+    {
+      "id": "CC-24",
+      "owners": "P04 ↔ P08 ↔ P09",
+      "topic": "consistent fivefold lock",
+      "positive_rule": "Identische Code/Spec/Policy/Tool/Environment-Bindung in decision, evidence and repair",
+      "negative_rule": "Partial digest match used as equal baseline"
+    }
+  ]
+}

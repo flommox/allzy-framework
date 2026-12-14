@@ -1,0 +1,237 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:yy:scc:schema:verification-report:v1",
+  "title": "verification-report",
+  "description": "Machine report, strict semantic invariants evaluated separately",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(?:[-+][A-Za-z0-9.-]+)?$",
+      "minLength": 1
+    },
+    "report_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "parent_run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "mode": {
+      "type": "string",
+      "enum": [
+        "release",
+        "diagnostic"
+      ],
+      "minLength": 1
+    },
+    "gate_status": {
+      "type": "string",
+      "enum": [
+        "PASS",
+        "BLOCKED"
+      ],
+      "minLength": 1
+    },
+    "block_reasons": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "CONTRACT_FAILURE",
+          "SPEC_CONFLICT",
+          "SPEC_GAP",
+          "COVERAGE_INCOMPLETE",
+          "EVIDENCE_INVALID",
+          "RUNTIME_ERROR",
+          "UNSUPPORTED_CAPABILITY",
+          "POLICY_MISMATCH",
+          "BASELINE_DRIFT",
+          "SECURITY_POLICY",
+          "CANCELLED",
+          "NO_APPLICABLE_CHECKS"
+        ],
+        "minLength": 1
+      }
+    },
+    "baseline": {
+      "type": "object",
+      "properties": {
+        "spec_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "minLength": 1
+        },
+        "code_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "minLength": 1
+        },
+        "policy_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "minLength": 1
+        },
+        "tool_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "minLength": 1
+        },
+        "environment_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "spec_digest",
+        "code_digest",
+        "policy_digest",
+        "tool_digest",
+        "environment_digest"
+      ],
+      "additionalProperties": false
+    },
+    "coverage": {
+      "type": "object",
+      "properties": {
+        "inventory_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "applicable_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "verified_pass_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "not_applicable_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "mandatory_coverage": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "required": [
+        "inventory_count",
+        "applicable_count",
+        "verified_pass_count",
+        "not_applicable_count",
+        "mandatory_coverage"
+      ],
+      "additionalProperties": false
+    },
+    "criterion_results": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "contract_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "required": {
+            "type": "boolean"
+          },
+          "applicability": {
+            "type": "string",
+            "enum": [
+              "IN_SCOPE",
+              "OUT_OF_SCOPE",
+              "UNRESOLVED"
+            ],
+            "minLength": 1
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "PASS",
+              "FAIL",
+              "UNKNOWN",
+              "NOT_RUN",
+              "ERROR",
+              "NOT_APPLICABLE"
+            ],
+            "minLength": 1
+          },
+          "evidence_refs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "verification_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "required": [
+          "contract_id",
+          "required",
+          "applicability",
+          "status",
+          "evidence_refs",
+          "verification_ids"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "$ref": "urn:yy:scc:schema:finding:v1"
+      }
+    },
+    "evidence_manifest_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "extensions": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": true
+    }
+  },
+  "required": [
+    "schema_version",
+    "report_id",
+    "run_id",
+    "created_at",
+    "mode",
+    "gate_status",
+    "block_reasons",
+    "baseline",
+    "coverage",
+    "criterion_results",
+    "findings",
+    "evidence_manifest_ref",
+    "limitations"
+  ],
+  "additionalProperties": false
+}

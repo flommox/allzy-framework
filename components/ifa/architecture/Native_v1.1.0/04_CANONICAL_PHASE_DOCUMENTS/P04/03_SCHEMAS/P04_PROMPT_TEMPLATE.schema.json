@@ -1,0 +1,91 @@
+{
+  "$id": "https://example.invalid/ifa/p04/P04_PROMPT_TEMPLATE.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "display_name": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "enabled": {
+      "type": "boolean"
+    },
+    "format_profile_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "id": {
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+      "type": "string"
+    },
+    "language": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "license": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "origin": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "output_contract_ref": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "phase": {
+      "enum": [
+        "GENESIS",
+        "SEGMENTATION",
+        "MODULARIZATION",
+        "SPECIFICATION",
+        "IMPLEMENTATION_DOCS",
+        "IMPLEMENTATION",
+        "REPAIR",
+        "CROSS_AUDIT"
+      ]
+    },
+    "required_slots": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "type": "array",
+      "uniqueItems": true
+    },
+    "revision": {
+      "minimum": 1,
+      "type": "integer"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "sha256": {
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "template_path": {
+      "pattern": "^(?!/)(?!.*\\.\\.)[A-Za-z0-9_./-]+$",
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "id",
+    "revision",
+    "phase",
+    "display_name",
+    "template_path",
+    "sha256",
+    "format_profile_id",
+    "required_slots",
+    "output_contract_ref",
+    "license",
+    "origin",
+    "language",
+    "enabled"
+  ],
+  "title": "P04_PROMPT_TEMPLATE",
+  "type": "object"
+}

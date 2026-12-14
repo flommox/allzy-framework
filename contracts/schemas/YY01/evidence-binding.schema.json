@@ -1,0 +1,153 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:yy:method:schema:evidence-binding:v1",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "binding_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(?:[-+][A-Za-z0-9.-]+)?$"
+    },
+    "scope_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "authority_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "spec_baseline": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+    },
+    "code_baseline": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "enum": [
+            "EXISTING",
+            "NEW",
+            "NO_CODE"
+          ]
+        },
+        "identity": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "kind",
+        "identity",
+        "sha256",
+        "reason"
+      ],
+      "additionalProperties": false
+    },
+    "policy": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+    },
+    "verification": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+    },
+    "verifier": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+    },
+    "trust_profile": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+    },
+    "native_status": {
+      "type": "string",
+      "minLength": 1
+    },
+    "native_status_namespace": {
+      "type": "string",
+      "minLength": 1
+    },
+    "evidence_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "actual_execution": {
+      "enum": [
+        "OBSERVED",
+        "NOT_RUN",
+        "INCONCLUSIVE",
+        "NOT_APPLICABLE"
+      ]
+    },
+    "notes": {
+      "type": "string",
+      "minLength": 1
+    },
+    "extensions": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/extensions"
+    },
+    "required_extensions": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/required_extensions"
+    },
+    "result_record": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+    },
+    "environment_ref": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+    }
+  },
+  "required": [
+    "schema_version",
+    "binding_id",
+    "revision",
+    "scope_id",
+    "authority_ref",
+    "spec_baseline",
+    "code_baseline",
+    "policy",
+    "verification",
+    "verifier",
+    "trust_profile",
+    "native_status",
+    "native_status_namespace",
+    "evidence_refs",
+    "actual_execution",
+    "notes"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "actual_execution": {
+            "const": "OBSERVED"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "evidence_refs": {
+            "minItems": 1
+          }
+        },
+        "required": [
+          "result_record",
+          "environment_ref"
+        ]
+      }
+    }
+  ]
+}

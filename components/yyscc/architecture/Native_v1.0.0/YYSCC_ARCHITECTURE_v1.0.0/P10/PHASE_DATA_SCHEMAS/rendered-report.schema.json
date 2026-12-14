@@ -1,0 +1,113 @@
+{
+  "$id": "urn:yy:scc:p10:rendered-report:v1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Human report renderer provenance and security claims.",
+  "properties": {
+    "baseline_visible": {
+      "type": "boolean"
+    },
+    "block_reasons_visible": {
+      "type": "boolean"
+    },
+    "companion_manifest_ref": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "escape_profile": {
+      "enum": [
+        "SAFE_MARKDOWN_V1",
+        "STATIC_HTML_V1"
+      ],
+      "minLength": 1,
+      "type": "string"
+    },
+    "format": {
+      "enum": [
+        "md",
+        "html"
+      ],
+      "minLength": 1,
+      "type": "string"
+    },
+    "losses": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "code": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "field_path": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "reason": {
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "required": [
+          "code",
+          "field_path",
+          "reason"
+        ],
+        "type": "object"
+      },
+      "minItems": 0,
+      "type": "array"
+    },
+    "output_ref": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "redaction_status": {
+      "enum": [
+        "NONE",
+        "APPLIED",
+        "BLOCKED"
+      ],
+      "minLength": 1,
+      "type": "string"
+    },
+    "remote_assets_allowed": {
+      "type": "boolean"
+    },
+    "render_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "source_report_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "source_sha256": {
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "untrusted_source_executed": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "schema_version",
+    "render_id",
+    "source_report_id",
+    "source_sha256",
+    "format",
+    "output_ref",
+    "escape_profile",
+    "remote_assets_allowed",
+    "untrusted_source_executed",
+    "block_reasons_visible",
+    "baseline_visible",
+    "losses",
+    "redaction_status",
+    "companion_manifest_ref"
+  ],
+  "title": "rendered-report",
+  "type": "object"
+}

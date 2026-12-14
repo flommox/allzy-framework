@@ -1,0 +1,264 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:yy:scc:p06:runtime-test-result:v1",
+  "title": "runtime-test-result",
+  "description": "P06 architecture-only contract; cross-object semantic validation is additionally required",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "task_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "attempt_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "test_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "contract_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "contract_revision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "criterion_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "verification_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scope_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "baseline": {
+      "type": "object",
+      "properties": {
+        "spec_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "code_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "policy_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "tool_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "environment_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        }
+      },
+      "required": [
+        "spec_digest",
+        "code_digest",
+        "policy_digest",
+        "tool_digest",
+        "environment_digest"
+      ],
+      "additionalProperties": false
+    },
+    "result_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "test_digest": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "oracle_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "environment_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "execution_record_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "side_effect_ledger_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "outcome": {
+      "type": "string",
+      "enum": [
+        "ASSERTED_PASS",
+        "ASSERTED_FAIL",
+        "INCONCLUSIVE",
+        "NOT_RUN",
+        "EXECUTION_ERROR"
+      ]
+    },
+    "case_type": {
+      "type": "string",
+      "enum": [
+        "POSITIVE",
+        "NEGATIVE",
+        "INTEGRATION",
+        "RACE",
+        "FAULT_INJECTION"
+      ]
+    },
+    "assertions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "assertion_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "oracle_predicate_ref": {
+            "type": "string",
+            "minLength": 1
+          },
+          "observation_ref": {
+            "type": "string",
+            "minLength": 1
+          },
+          "expected": {
+            "type": "string",
+            "minLength": 1
+          },
+          "observed": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "PASS",
+              "FAIL",
+              "INCONCLUSIVE"
+            ]
+          },
+          "host_evaluated": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "assertion_id",
+          "oracle_predicate_ref",
+          "observation_ref",
+          "expected",
+          "observed",
+          "status",
+          "host_evaluated"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0
+    },
+    "observations_digest": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "error": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "type": "string",
+              "enum": [
+                "TIMEOUT",
+                "OOM",
+                "CPU_LIMIT",
+                "IO_LIMIT",
+                "OUTPUT_LIMIT",
+                "PROCESS_LIMIT",
+                "NETWORK_LIMIT",
+                "RUNNER_DISCONNECT",
+                "SANDBOX_POLICY",
+                "CLEANUP_FAILED",
+                "INPUT_INVALID",
+                "ORACLE_UNAVAILABLE",
+                "RUNNER_INTERNAL"
+              ]
+            },
+            "details": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "kind",
+            "details"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "cleanup_state": {
+      "type": "string",
+      "enum": [
+        "CLEAN",
+        "DIRTY",
+        "UNKNOWN"
+      ]
+    },
+    "trust_state": {
+      "const": "NOT_QUALIFIED"
+    },
+    "qualifiable_candidate": {
+      "type": "boolean"
+    },
+    "synthetic_example": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "schema_version",
+    "run_id",
+    "task_id",
+    "attempt_id",
+    "test_id",
+    "contract_id",
+    "contract_revision",
+    "criterion_id",
+    "verification_id",
+    "scope_id",
+    "baseline",
+    "result_id",
+    "test_digest",
+    "oracle_ref",
+    "environment_id",
+    "execution_record_ref",
+    "side_effect_ledger_ref",
+    "outcome",
+    "case_type",
+    "assertions",
+    "observations_digest",
+    "error",
+    "cleanup_state",
+    "trust_state",
+    "qualifiable_candidate",
+    "synthetic_example"
+  ],
+  "additionalProperties": false
+}

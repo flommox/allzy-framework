@@ -1,0 +1,222 @@
+{
+  "$id": "urn:yy:execution:1.0.1:execution-return",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "attempt": {
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+      "type": "string"
+    },
+    "authority_snapshot": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+    },
+    "changes": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "artifact_type": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "operation": {
+            "enum": [
+              "CREATE",
+              "UPDATE",
+              "DELETE"
+            ]
+          },
+          "path": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "postimage": {
+            "anyOf": [
+              {
+                "pattern": "^[0-9a-f]{64}$",
+                "type": "string"
+              },
+              {
+                "const": "ABSENT"
+              }
+            ]
+          },
+          "preimage": {
+            "anyOf": [
+              {
+                "pattern": "^[0-9a-f]{64}$",
+                "type": "string"
+              },
+              {
+                "const": "ABSENT"
+              }
+            ]
+          }
+        },
+        "required": [
+          "path",
+          "operation",
+          "preimage",
+          "postimage",
+          "artifact_type"
+        ],
+        "type": "object"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "code_baseline": {
+      "additionalProperties": false,
+      "properties": {
+        "identity": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "EXISTING",
+            "NEW",
+            "NO_CODE"
+          ]
+        },
+        "reason": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "identity",
+        "sha256",
+        "reason"
+      ],
+      "type": "object"
+    },
+    "context": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+    },
+    "deviations": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "environment": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "evidence": {
+      "items": {
+        "$ref": "urn:yy:method:schema:evidence-binding:v1"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "executor": {
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+      "type": "string"
+    },
+    "gaps": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "code": {
+            "enum": [
+              "MISSING_AUTHORITY",
+              "STALE_PIN",
+              "DENIED",
+              "INSUFFICIENT_REDACTION",
+              "OVER_BUDGET",
+              "CONFLICT",
+              "UNKNOWN_COVERAGE",
+              "MEMORY_NOT_AVAILABLE",
+              "INDEX_STALE_OR_UNKNOWN",
+              "OTHER"
+            ]
+          },
+          "required": {
+            "type": "boolean"
+          },
+          "safe_detail": {
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "required": [
+          "code",
+          "required",
+          "safe_detail"
+        ],
+        "type": "object"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "id": {
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+      "type": "string"
+    },
+    "instructions": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+    },
+    "plan": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+    },
+    "policy": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+    },
+    "recovery": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "revision": {
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(?:[-+][A-Za-z0-9.-]+)?$",
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "state": {
+      "enum": [
+        "RETURNED",
+        "QUARANTINED",
+        "REVIEW_REQUIRED"
+      ]
+    },
+    "unit": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+    }
+  },
+  "required": [
+    "schema_version",
+    "id",
+    "revision",
+    "unit",
+    "plan",
+    "authority_snapshot",
+    "code_baseline",
+    "policy",
+    "context",
+    "instructions",
+    "attempt",
+    "executor",
+    "environment",
+    "changes",
+    "evidence",
+    "deviations",
+    "gaps",
+    "recovery",
+    "state"
+  ],
+  "title": "execution-return",
+  "type": "object"
+}

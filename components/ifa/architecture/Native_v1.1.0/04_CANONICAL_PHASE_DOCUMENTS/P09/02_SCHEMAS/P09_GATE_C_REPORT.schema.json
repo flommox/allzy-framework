@@ -1,0 +1,226 @@
+{
+  "$id": "https://example.invalid/ifa/p09/P09_GATE_C_REPORT.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Draft architecture contract; fixtures synthetic, not product runtime evidence",
+  "properties": {
+    "algorithm_version": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "approved_docset_digest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "approved_spec_digest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "attempt_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "check_results": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "algorithm_version": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "check_id": {
+            "enum": [
+              "C01",
+              "C02",
+              "C03",
+              "C04",
+              "C05",
+              "C06",
+              "C07",
+              "C08",
+              "C09",
+              "C10"
+            ],
+            "type": "string"
+          },
+          "evidence_refs": {
+            "items": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "minItems": 0,
+            "type": "array",
+            "uniqueItems": true
+          },
+          "finding_ids": {
+            "items": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "minItems": 0,
+            "type": "array",
+            "uniqueItems": true
+          },
+          "result": {
+            "enum": [
+              "PASSED",
+              "FAILED",
+              "BLOCKED",
+              "NEEDS_REVIEW",
+              "NOT_RUN"
+            ],
+            "type": "string"
+          },
+          "source_digest": {
+            "pattern": "^[0-9a-f]{64}$",
+            "type": "string"
+          }
+        },
+        "required": [
+          "check_id",
+          "result",
+          "algorithm_version",
+          "evidence_refs",
+          "source_digest",
+          "finding_ids"
+        ],
+        "type": "object"
+      },
+      "minItems": 10,
+      "type": "array"
+    },
+    "checked_at": {
+      "format": "date-time",
+      "type": "string"
+    },
+    "code_manifest_digest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "finding_ids": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "freshness": {
+      "enum": [
+        "CURRENT",
+        "STALE"
+      ],
+      "type": "string"
+    },
+    "implementation_revision": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "package_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "project_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "report_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "report_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "runtime_evidence_status": {
+      "enum": [
+        "VERIFIED",
+        "MISSING",
+        "NOT_RUN",
+        "UNVERIFIED",
+        "STALE"
+      ],
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "semantic_review_refs": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "source_snapshot_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "static_result": {
+      "enum": [
+        "PASSED",
+        "FAILED",
+        "BLOCKED",
+        "NEEDS_REVIEW"
+      ],
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "PASSED",
+        "FAILED",
+        "BLOCKED",
+        "NEEDS_REVIEW",
+        "NOT_RUN"
+      ],
+      "type": "string"
+    },
+    "test_evidence_ids": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "traceability_map_digest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "work_unit_id": {
+      "minLength": 1,
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "project_id",
+    "package_id",
+    "work_unit_id",
+    "source_snapshot_id",
+    "report_id",
+    "attempt_id",
+    "implementation_revision",
+    "approved_spec_digest",
+    "approved_docset_digest",
+    "code_manifest_digest",
+    "check_results",
+    "test_evidence_ids",
+    "traceability_map_digest",
+    "finding_ids",
+    "static_result",
+    "runtime_evidence_status",
+    "status",
+    "freshness",
+    "checked_at",
+    "algorithm_version",
+    "semantic_review_refs",
+    "report_sha256"
+  ],
+  "title": "P09_GATE_C_REPORT",
+  "type": "object"
+}

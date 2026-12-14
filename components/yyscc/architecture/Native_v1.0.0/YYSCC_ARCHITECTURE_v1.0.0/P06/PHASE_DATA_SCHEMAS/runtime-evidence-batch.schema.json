@@ -1,0 +1,131 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:yy:scc:p06:runtime-evidence-batch:v1",
+  "title": "runtime-evidence-batch",
+  "description": "P06 architecture-only contract; cross-object semantic validation is additionally required",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "batch_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "stage_id": {
+      "const": "RUNTIME_CHECKS"
+    },
+    "baseline": {
+      "type": "object",
+      "properties": {
+        "spec_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "code_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "policy_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "tool_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "environment_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        }
+      },
+      "required": [
+        "spec_digest",
+        "code_digest",
+        "policy_digest",
+        "tool_digest",
+        "environment_digest"
+      ],
+      "additionalProperties": false
+    },
+    "plan_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "environment_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "result_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "execution_record_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "side_effect_ledger_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "test_definition_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "integrity_stage": {
+      "const": "PENDING_P08"
+    },
+    "gate_decision_claim": {
+      "const": "NONE"
+    },
+    "synthetic_example": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "schema_version",
+    "run_id",
+    "batch_id",
+    "stage_id",
+    "baseline",
+    "plan_ref",
+    "environment_refs",
+    "result_refs",
+    "execution_record_refs",
+    "side_effect_ledger_refs",
+    "test_definition_refs",
+    "integrity_stage",
+    "gate_decision_claim",
+    "synthetic_example"
+  ],
+  "additionalProperties": false
+}

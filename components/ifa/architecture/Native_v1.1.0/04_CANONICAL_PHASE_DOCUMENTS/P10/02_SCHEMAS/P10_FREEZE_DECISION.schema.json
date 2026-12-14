@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/ifa/p10/P10_FREEZE_DECISION.schema.json",
+  "title": "P10_FREEZE_DECISION",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "decision_id",
+    "architecture_status",
+    "public_distribution_status",
+    "runtime_status",
+    "owner_signoff",
+    "source_lock_digest"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "decision_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "architecture_status": {
+      "enum": [
+        "ARCHITECTURE_FINAL_CANDIDATE",
+        "ARCHITECTURE_FINAL_FROZEN",
+        "ARCHITECTURE_BLOCKED"
+      ]
+    },
+    "public_distribution_status": {
+      "enum": [
+        "BLOCKED_LICENSE",
+        "APPROVED_RIGHTS_VERIFIED"
+      ]
+    },
+    "runtime_status": {
+      "enum": [
+        "NOT_IMPLEMENTED",
+        "TESTED_WITH_EVIDENCE"
+      ]
+    },
+    "owner_signoff": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source_lock_digest": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "rights_evidence_ref": {
+      "type": "string",
+      "minLength": 8
+    },
+    "notes": {
+      "type": "string",
+      "maxLength": 2000
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "architecture_status": {
+            "const": "ARCHITECTURE_FINAL_FROZEN"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "owner_signoff": {
+            "type": "string",
+            "minLength": 8
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "public_distribution_status": {
+            "const": "APPROVED_RIGHTS_VERIFIED"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "rights_evidence_ref"
+        ]
+      }
+    }
+  ]
+}

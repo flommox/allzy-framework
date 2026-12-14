@@ -1,0 +1,131 @@
+{
+  "$id": "https://example.invalid/ifa/p04/P04_RENDERED_HANDOFF.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "canonical_docs_digest": {
+      "anyOf": [
+        {
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "content_digest": {
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "expected_outputs": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "type": "array",
+      "uniqueItems": true
+    },
+    "export_files": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "path": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "sha256": {
+            "pattern": "^sha256:[0-9a-f]{64}$",
+            "type": "string"
+          }
+        },
+        "required": [
+          "path",
+          "sha256"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "handoff_id": {
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+      "type": "string"
+    },
+    "render_revision": {
+      "minimum": 1,
+      "type": "integer"
+    },
+    "renderer_version": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "selected_profile_refs": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "format_profile_id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "model_id": {
+            "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+            "type": "string"
+          },
+          "model_revision": {
+            "minimum": 1,
+            "type": "integer"
+          },
+          "prompt_file": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "prompt_sha256": {
+            "pattern": "^sha256:[0-9a-f]{64}$",
+            "type": "string"
+          }
+        },
+        "required": [
+          "model_id",
+          "model_revision",
+          "prompt_file",
+          "prompt_sha256",
+          "format_profile_id"
+        ],
+        "type": "object"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
+    "source_manifest_sha256": {
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "source_snapshot_id": {
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+      "type": "string"
+    },
+    "stage": {
+      "minLength": 1,
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "handoff_id",
+    "source_snapshot_id",
+    "stage",
+    "render_revision",
+    "renderer_version",
+    "source_manifest_sha256",
+    "canonical_docs_digest",
+    "selected_profile_refs",
+    "expected_outputs",
+    "content_digest",
+    "export_files"
+  ],
+  "title": "P04_RENDERED_HANDOFF",
+  "type": "object"
+}

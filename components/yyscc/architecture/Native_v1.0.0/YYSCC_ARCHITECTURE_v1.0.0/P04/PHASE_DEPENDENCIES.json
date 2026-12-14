@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0.0",
+  "phase_id": "P04",
+  "owner_scope": "GATE_ENGINE",
+  "status": "ARCHITECTURE_FINAL_FROZEN",
+  "hard_dependencies": [
+    {
+      "phase_id": "P00",
+      "filename": "YYSCC_P00_ARCHITECTURE_BASELINE_FINAL_FROZEN_v1.0.0_2026-11-13.zip",
+      "sha256": "e4870728abd5979e7eb738ed1808da5b2ab0392a53c2b09a80f79c47542faa78",
+      "kind": "direct_baseline"
+    },
+    {
+      "phase_id": "P01",
+      "filename": "YYSCC_P01_PRODUCT_MASTER_ARCHITECTURE_FINAL_v1.0.0.zip",
+      "sha256": "33493c0da42e1e102f93829a1a38409d3f647d14135ed7c18b52f9a9e3e889b0",
+      "kind": "transitive_hard"
+    },
+    {
+      "phase_id": "P02",
+      "filename": "YYSCC_P02_CONTRACT_MODEL_ARCHITECTURE_FINAL_v1.0.0.zip",
+      "sha256": "6c7229d07c374c4d290e5bb7059e563585ec6c3dc693f0c30bdfe0e1d0816db0",
+      "kind": "direct_hard"
+    },
+    {
+      "phase_id": "P03",
+      "filename": "YYSCC_P03_TRACEABILITY_ARCHITECTURE_FINAL_v1.0.0.zip",
+      "sha256": "9b448f732eb716fef0e8feb4f629f1958c8112f763fffac8f3702aa9b351fc03",
+      "kind": "direct_hard"
+    }
+  ],
+  "next_phase": "P05",
+  "next_final_filename": "YYSCC_P05_STATIC_ARCHITECTURE_FINAL_v1.0.0.zip",
+  "no_runtime_claim": true
+}

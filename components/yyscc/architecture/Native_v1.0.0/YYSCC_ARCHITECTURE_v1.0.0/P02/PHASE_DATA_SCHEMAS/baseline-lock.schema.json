@@ -1,0 +1,173 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:yy:scc:p02:schema:baseline-lock:v1",
+  "title": "baseline-lock",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(?:[-+][A-Za-z0-9.-]+)?$"
+    },
+    "payload": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "type": "string",
+          "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(?:[-+][A-Za-z0-9.-]+)?$"
+        },
+        "baseline_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "manifest_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "manifest_revision": {
+          "type": "string",
+          "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(?:[-+][A-Za-z0-9.-]+)?$"
+        },
+        "manifest_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "inventory_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "scope_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "policy_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "policy_revision": {
+          "type": "string",
+          "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(?:[-+][A-Za-z0-9.-]+)?$"
+        },
+        "owner_ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "trust_profile_ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "canonicalization": {
+          "type": "string",
+          "enum": [
+            "RFC8785-JCS"
+          ]
+        },
+        "source_snapshots": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "source_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "role": {
+                "type": "string",
+                "enum": [
+                  "YIN",
+                  "YANG",
+                  "POLICY",
+                  "MANIFEST",
+                  "REFERENCE"
+                ]
+              },
+              "digest": {
+                "type": "string",
+                "pattern": "^sha256:[0-9a-f]{64}$"
+              },
+              "revision": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "source_id",
+              "role",
+              "digest",
+              "revision"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 3
+        }
+      },
+      "required": [
+        "schema_version",
+        "baseline_id",
+        "manifest_id",
+        "manifest_revision",
+        "manifest_digest",
+        "inventory_digest",
+        "scope_id",
+        "policy_digest",
+        "policy_revision",
+        "owner_ref",
+        "trust_profile_ref",
+        "canonicalization",
+        "source_snapshots"
+      ],
+      "additionalProperties": false
+    },
+    "lock_digest": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "provenance": {
+      "type": "object",
+      "properties": {
+        "publisher_claim": {
+          "type": "string",
+          "minLength": 1
+        },
+        "authority_ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "trust_profile_ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "attestation_type": {
+          "type": "string",
+          "enum": [
+            "local_owner",
+            "signature",
+            "repository_attestation"
+          ]
+        },
+        "verification_state": {
+          "type": "string",
+          "enum": [
+            "UNVERIFIED",
+            "VERIFIED",
+            "REJECTED"
+          ]
+        }
+      },
+      "required": [
+        "publisher_claim",
+        "authority_ref",
+        "trust_profile_ref",
+        "attestation_type",
+        "verification_state"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schema_version",
+    "payload",
+    "lock_digest",
+    "provenance"
+  ]
+}

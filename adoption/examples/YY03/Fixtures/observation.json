@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0.0",
+  "id": "fixture.observation",
+  "revision": "1.0.0",
+  "plan": {
+    "id": "fixture.plan",
+    "revision": "1.0.0",
+    "sha256": "5186ca5c9b300345e4bae24324ac92670447d26b4815edc55568d87552e11457"
+  },
+  "criterion": {
+    "id": "fixture.criterion",
+    "revision": "1.0.0",
+    "sha256": "cbaa10c97b45213f483a72e97ebc78ed05ba9380d3f8673319a17cf245594655"
+  },
+  "obligations": [
+    {
+      "id": "fixture.obligation",
+      "revision": "1.0.0",
+      "sha256": "3adf285573a2f29a415352bd9b01d716265c557db794efb9492d24e4dd0ded4e"
+    }
+  ],
+  "kind": "DETERMINISTIC",
+  "target_scope": "DOCUMENT",
+  "binding": {
+    "schema_version": "1.0.0",
+    "binding_id": "fixture.binding",
+    "revision": "1.0.0",
+    "scope_id": "fixture.document",
+    "authority_ref": "fixture.authority",
+    "spec_baseline": {
+      "id": "fixture.spec",
+      "revision": "1.0.0",
+      "sha256": "1b4afcb0ab128989bedb41a574c0abb37cc41c64077daf0ea93e7f24f397f3d3"
+    },
+    "code_baseline": {
+      "kind": "NO_CODE",
+      "identity": "fixture.no-code",
+      "sha256": "40a03f102073b537934f0426cddcebde7c1515553c9b3fd31bd872db69618c31",
+      "reason": "Synthetic document shape only"
+    },
+    "policy": {
+      "id": "fixture.policy",
+      "revision": "1.0.0",
+      "sha256": "002ba0185a5e1b4347cda1ed0e51a6ec535e80641766f34cbc920ddbbcc4dcf1"
+    },
+    "verification": {
+      "id": "fixture.criterion",
+      "revision": "1.0.0",
+      "sha256": "cbaa10c97b45213f483a72e97ebc78ed05ba9380d3f8673319a17cf245594655"
+    },
+    "verifier": {
+      "id": "fixture.verifier",
+      "revision": "1.0.0",
+      "sha256": "62d9cc85b619cbdc58981da61dd2aa0e74fea388a6c6b87628e7c2ce863e7c4a"
+    },
+    "trust_profile": {
+      "id": "fixture.trust",
+      "revision": "1.0.0",
+      "sha256": "debcc28f9b8f84354e61f30e4222d6c9506cb17e68cdb70929c061839807fb9d"
+    },
+    "native_status": "PASS",
+    "native_status_namespace": "IFA.P09.external-test-evidence",
+    "evidence_refs": [
+      {
+        "id": "fixture.ifa.native.evidence",
+        "revision": "1.0.0",
+        "sha256": "5e7777eb5d3333a55da8e53d807ba6e8d2fdf8680bc1b978494a2885cb8cf8ee"
+      }
+    ],
+    "actual_execution": "NOT_RUN",
+    "notes": "Original synthetic fixture is not an actual runtime observation"
+  },
+  "binding_ref": {
+    "id": "fixture.binding",
+    "revision": "1.0.0",
+    "sha256": "1c539e0c44c2b79257913fabd860ad2facad80a992fbdaea5a68fa3c467920df"
+  },
+  "native": {
+    "namespace": "IFA.P09",
+    "schema_id": "https://example.invalid/ifa/p09/P09_EXTERNAL_TEST_EVIDENCE.schema.json",
+    "schema_revision": "1.0.0",
+    "record": {
+      "id": "fixture.ifa.native.evidence",
+      "revision": "1.0.0",
+      "sha256": "5e7777eb5d3333a55da8e53d807ba6e8d2fdf8680bc1b978494a2885cb8cf8ee"
+    },
+    "visibility": "LOCAL_AUTHORIZED",
+    "representation": "ORIGINAL_BYTES",
+    "original_ref": {
+      "id": "fixture.ifa.native.evidence",
+      "revision": "1.0.0",
+      "sha256": "5e7777eb5d3333a55da8e53d807ba6e8d2fdf8680bc1b978494a2885cb8cf8ee"
+    },
+    "axes": [
+      {
+        "namespace": "IFA.P09",
+        "pointer": "/result",
+        "value": "PASS"
+      },
+      {
+        "namespace": "IFA.P09",
+        "pointer": "/provenance_class",
+        "value": "PROVIDED_BY_EXTERNAL_TOOL"
+      },
+      {
+        "namespace": "IFA.P09",
+        "pointer": "/authenticity_status",
+        "value": "VERIFIED_PRIMARY"
+      },
+      {
+        "namespace": "IFA.P09",
+        "pointer": "/exit_code",
+        "value": 0
+      },
+      {
+        "namespace": "IFA.P09",
+        "pointer": "/producer_kind",
+        "value": "EXTERNAL_LOCAL"
+      }
+    ]
+  },
+  "applicability": "IN_SCOPE",
+  "applicability_decision": {
+    "id": "fixture.applicability.decision",
+    "revision": "1.0.0",
+    "sha256": "91a8944a70d6a290c4ae68964b567bb2be722da7ec6ecafe4b7a490e8e6264ad"
+  },
+  "qualification": "NOT_ASSESSED",
+  "qualification_ref": null,
+  "freshness": "CURRENT",
+  "freshness_ref": {
+    "id": "fixture.freshness",
+    "revision": "1.0.0",
+    "sha256": "f09250d6d73cd46004589584752121700d906d7280891f25951bb524f4b07dac"
+  },
+  "oracle_result": "NOT_EVALUATED",
+  "review_refs": [],
+  "limitations": [
+    "Synthetic shape fixture; no trusted run, no native gate, no actual approval."
+  ],
+  "common_status": "NOT_RUN"
+}

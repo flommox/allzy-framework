@@ -1,0 +1,20 @@
+{
+  "archives": [
+    {
+      "name": "01_Yin_Yang_Spec_to_Code_Conformance_Check.zip",
+      "size_bytes": 145125,
+      "sha256": "729fb00c45ebdcc45badbb10fc6a109b9ee825feeee72628dcb5d66055556d00",
+      "baseline_hash_equal": true
+    },
+    {
+      "name": "Archive(1).zip",
+      "size_bytes": 18102326,
+      "sha256": "62cd42892293f1d3889926de882942a1eb404641282183b0974f003f1eca6830",
+      "baseline_hash_equal": true
+    }
+  ],
+  "source_entry_count": 12,
+  "all_source_entry_hashes_verified": true,
+  "failures": [],
+  "privacy_note": "Legacy source filenames excluded from distributable result"
+}

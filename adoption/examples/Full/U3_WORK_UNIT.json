@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.0.0",
+  "unit_id": "example.yy04.full.u3",
+  "revision": "1.0.0",
+  "scope_id": "example.yy04.full",
+  "authority_ref": "example.owner",
+  "responsibilities": [
+    {
+      "id": "example.yy04.full.modularization",
+      "revision": "1.0.0",
+      "sha256": "7f44da7f23530d63ccd655522b0dccd7e29e33326896bf575644dea9f4ed3835"
+    }
+  ],
+  "route_decision": {
+    "id": "example.yy04.full.route",
+    "revision": "1.0.0",
+    "sha256": "b4a0b1f4c6debe4b651748c4ea84d092d7ad895ff6cff59693194ecfc5f1d928"
+  },
+  "graph_sha256": "f375cffbb037e663ca887f77a06d51ac66726d5aed1d053e8284cda33c5c570d",
+  "code_baseline": {
+    "kind": "EXISTING",
+    "identity": "example.yy04.full.baseline",
+    "sha256": "04c2e8e464fbeb760a88bff872562ad2cba8dfb91925ad4b07177931edc3fe38",
+    "reason": "Synthetic baseline record, not actual repository; existing/new fixture described in brief"
+  },
+  "normative_refs": [
+    {
+      "id": "example.yy04.full.genesis",
+      "revision": "1.0.0",
+      "sha256": "7f44da7f23530d63ccd655522b0dccd7e29e33326896bf575644dea9f4ed3835"
+    },
+    {
+      "id": "example.yy04.full.specification",
+      "revision": "1.0.0",
+      "sha256": "7f44da7f23530d63ccd655522b0dccd7e29e33326896bf575644dea9f4ed3835"
+    },
+    {
+      "id": "example.yy04.full.policy",
+      "revision": "1.0.0",
+      "sha256": "7f44da7f23530d63ccd655522b0dccd7e29e33326896bf575644dea9f4ed3835"
+    }
+  ],
+  "verification_refs": [
+    {
+      "id": "example.yy04.full.verification",
+      "revision": "1.0.0",
+      "sha256": "7f44da7f23530d63ccd655522b0dccd7e29e33326896bf575644dea9f4ed3835"
+    }
+  ],
+  "read_scope": [
+    {
+      "kind": "FILE",
+      "locator": "09_Adoption/Examples/Full/BRIEF.md",
+      "reason": "Current fixture contract"
+    },
+    {
+      "kind": "FILE",
+      "locator": "09_Adoption/Examples/Full/BASELINE.txt",
+      "reason": "Current fixture baseline"
+    }
+  ],
+  "write_scope": [
+    {
+      "kind": "FILE",
+      "locator": "evidence/export-integration.example",
+      "reason": "Illustrative candidate scope only"
+    }
+  ],
+  "external_resource_scope": [],
+  "non_goals": [
+    "No external effects, production data, unrelated changes, deployment or privilege escalation"
+  ],
+  "prerequisites": [
+    {
+      "id": "example.yy04.full.u1",
+      "revision": "1.0.0",
+      "sha256": "5c1b90e41995921e900e0a8e306657fdee5b81627beab6fabf4c71603f8d874c"
+    },
+    {
+      "id": "example.yy04.full.u2",
+      "revision": "1.0.0",
+      "sha256": "88f161cc872d3a6e0a1b4966aaeea9e5900476c82474b65606263398a880e7d7"
+    }
+  ],
+  "recovery": "Quarantine affected staged result, stop export; rollback only scoped interface/candidate after guard, preserve unrelated changes; reconcile unknown external effects.",
+  "expected_output": "Illustrative isolated candidate or review record; no actual work performed",
+  "permission_policy_refs": [
+    {
+      "id": "example.yy04.full.policy",
+      "revision": "1.0.0",
+      "sha256": "7f44da7f23530d63ccd655522b0dccd7e29e33326896bf575644dea9f4ed3835"
+    }
+  ],
+  "permitted_actions": [
+    "READ",
+    "WRITE"
+  ]
+}

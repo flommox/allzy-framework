@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/ifa/p07/P07_HANDOFF_INDEX.schema.json",
+  "title": "P07_HANDOFF_INDEX",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "project_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "package_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "docset_digest": {
+      "type": "string",
+      "pattern": "^sha256:[a-f0-9]{64}$"
+    },
+    "approved_source_snapshot_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "canonical_file_names": {
+      "const": [
+        "AGENTS.md",
+        "CONTEXT.md",
+        "ACCEPTANCE.md"
+      ]
+    },
+    "model_variants": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "model_profile_id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+          },
+          "prompt_path": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 512,
+            "pattern": "^(?!/|[A-Za-z]:|.*(?:^|/)\\.\\.(?:/|$))[^\\\\\\x00]+$"
+          },
+          "prompt_sha256": {
+            "type": "string",
+            "pattern": "^sha256:[a-f0-9]{64}$"
+          },
+          "format_profile_id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+          }
+        },
+        "required": [
+          "model_profile_id",
+          "prompt_path",
+          "prompt_sha256",
+          "format_profile_id"
+        ]
+      },
+      "minItems": 1
+    },
+    "instructions_doc_ref": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "profile_independent_docs": {
+      "const": true
+    }
+  },
+  "required": [
+    "schema_version",
+    "project_id",
+    "package_id",
+    "docset_digest",
+    "approved_source_snapshot_id",
+    "canonical_file_names",
+    "model_variants",
+    "instructions_doc_ref",
+    "profile_independent_docs"
+  ]
+}

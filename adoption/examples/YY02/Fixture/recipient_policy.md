@@ -1,0 +1,1 @@
+Synthetic fixture policy only. Owner: example.owner. Local authorized reader and recipient: example.local. Purpose: title utility test. Allow exact example contract, scope, inventory, baseline and route files; no external egress, no secret. No real grant.

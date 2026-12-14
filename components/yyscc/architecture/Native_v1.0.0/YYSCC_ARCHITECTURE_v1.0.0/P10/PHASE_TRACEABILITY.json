@@ -1,0 +1,207 @@
+{
+  "count": 11,
+  "normative_owner_scope": "INTEGRATIONS",
+  "phase_id": "P10",
+  "requirements": [
+    {
+      "normative_contract": "P10-INT-001",
+      "normative_document": "PHASE_CLI_PROTOCOL.md",
+      "phase_owner": "P10",
+      "requirement_id": "YYSCC-INT-001",
+      "source_authority": "P00:registries/requirements.json",
+      "status": "ARCHITECTURE_SPECIFIED_NOT_IMPLEMENTED",
+      "test_ids": [
+        "TEST-P10-001-P01",
+        "TEST-P10-001-P02",
+        "TEST-P10-001-P03",
+        "TEST-P10-001-P04",
+        "TEST-P10-001-N01",
+        "TEST-P10-001-N02",
+        "TEST-P10-001-N03",
+        "TEST-P10-001-N04"
+      ]
+    },
+    {
+      "normative_contract": "P10-INT-002",
+      "normative_document": "PHASE_JSON_AND_VERSIONING.md",
+      "phase_owner": "P10",
+      "requirement_id": "YYSCC-INT-002",
+      "source_authority": "P00:registries/requirements.json",
+      "status": "ARCHITECTURE_SPECIFIED_NOT_IMPLEMENTED",
+      "test_ids": [
+        "TEST-P10-002-P01",
+        "TEST-P10-002-P02",
+        "TEST-P10-002-P03",
+        "TEST-P10-002-P04",
+        "TEST-P10-002-N01",
+        "TEST-P10-002-N02",
+        "TEST-P10-002-N03",
+        "TEST-P10-002-N04"
+      ]
+    },
+    {
+      "normative_contract": "P10-INT-003",
+      "normative_document": "PHASE_SARIF_MAPPING.md",
+      "phase_owner": "P10",
+      "requirement_id": "YYSCC-INT-003",
+      "source_authority": "P00:registries/requirements.json",
+      "status": "ARCHITECTURE_SPECIFIED_NOT_IMPLEMENTED",
+      "test_ids": [
+        "TEST-P10-003-P01",
+        "TEST-P10-003-P02",
+        "TEST-P10-003-P03",
+        "TEST-P10-003-P04",
+        "TEST-P10-003-N01",
+        "TEST-P10-003-N02",
+        "TEST-P10-003-N03",
+        "TEST-P10-003-N04"
+      ]
+    },
+    {
+      "normative_contract": "P10-INT-004",
+      "normative_document": "PHASE_JUNIT_MAPPING.md",
+      "phase_owner": "P10",
+      "requirement_id": "YYSCC-INT-004",
+      "source_authority": "P00:registries/requirements.json",
+      "status": "ARCHITECTURE_SPECIFIED_NOT_IMPLEMENTED",
+      "test_ids": [
+        "TEST-P10-004-P01",
+        "TEST-P10-004-P02",
+        "TEST-P10-004-P03",
+        "TEST-P10-004-P04",
+        "TEST-P10-004-N01",
+        "TEST-P10-004-N02",
+        "TEST-P10-004-N03",
+        "TEST-P10-004-N04"
+      ]
+    },
+    {
+      "normative_contract": "P10-INT-005",
+      "normative_document": "PHASE_HUMAN_RENDERING.md",
+      "phase_owner": "P10",
+      "requirement_id": "YYSCC-INT-005",
+      "source_authority": "P00:registries/requirements.json",
+      "status": "ARCHITECTURE_SPECIFIED_NOT_IMPLEMENTED",
+      "test_ids": [
+        "TEST-P10-005-P01",
+        "TEST-P10-005-P02",
+        "TEST-P10-005-P03",
+        "TEST-P10-005-P04",
+        "TEST-P10-005-N01",
+        "TEST-P10-005-N02",
+        "TEST-P10-005-N03",
+        "TEST-P10-005-N04"
+      ]
+    },
+    {
+      "normative_contract": "P10-INT-006",
+      "normative_document": "PHASE_CI_ENFORCEMENT.md",
+      "phase_owner": "P10",
+      "requirement_id": "YYSCC-INT-006",
+      "source_authority": "P00:registries/requirements.json",
+      "status": "ARCHITECTURE_SPECIFIED_NOT_IMPLEMENTED",
+      "test_ids": [
+        "TEST-P10-006-P01",
+        "TEST-P10-006-P02",
+        "TEST-P10-006-P03",
+        "TEST-P10-006-P04",
+        "TEST-P10-006-N01",
+        "TEST-P10-006-N02",
+        "TEST-P10-006-N03",
+        "TEST-P10-006-N04"
+      ]
+    },
+    {
+      "normative_contract": "P10-INT-007",
+      "normative_document": "PHASE_ADAPTER_EXTENSION.md",
+      "phase_owner": "P10",
+      "requirement_id": "YYSCC-INT-007",
+      "source_authority": "P00:registries/requirements.json",
+      "status": "ARCHITECTURE_SPECIFIED_NOT_IMPLEMENTED",
+      "test_ids": [
+        "TEST-P10-007-P01",
+        "TEST-P10-007-P02",
+        "TEST-P10-007-P03",
+        "TEST-P10-007-P04",
+        "TEST-P10-007-N01",
+        "TEST-P10-007-N02",
+        "TEST-P10-007-N03",
+        "TEST-P10-007-N04"
+      ]
+    },
+    {
+      "normative_contract": "P10-INT-008",
+      "normative_document": "PHASE_OFFLINE_LOCAL.md",
+      "phase_owner": "P10",
+      "requirement_id": "YYSCC-INT-008",
+      "source_authority": "P00:registries/requirements.json",
+      "status": "ARCHITECTURE_SPECIFIED_NOT_IMPLEMENTED",
+      "test_ids": [
+        "TEST-P10-008-P01",
+        "TEST-P10-008-P02",
+        "TEST-P10-008-P03",
+        "TEST-P10-008-P04",
+        "TEST-P10-008-N01",
+        "TEST-P10-008-N02",
+        "TEST-P10-008-N03",
+        "TEST-P10-008-N04"
+      ]
+    },
+    {
+      "normative_contract": "P10-INT-009",
+      "normative_document": "PHASE_API_TRANSPORT.md",
+      "phase_owner": "P10",
+      "requirement_id": "YYSCC-INT-009",
+      "source_authority": "P00:registries/requirements.json",
+      "status": "ARCHITECTURE_SPECIFIED_NOT_IMPLEMENTED",
+      "test_ids": [
+        "TEST-P10-009-P01",
+        "TEST-P10-009-P02",
+        "TEST-P10-009-P03",
+        "TEST-P10-009-P04",
+        "TEST-P10-009-N01",
+        "TEST-P10-009-N02",
+        "TEST-P10-009-N03",
+        "TEST-P10-009-N04"
+      ]
+    },
+    {
+      "normative_contract": "P10-INT-010",
+      "normative_document": "PHASE_FOREIGN_EVIDENCE.md",
+      "phase_owner": "P10",
+      "requirement_id": "YYSCC-INT-010",
+      "source_authority": "P00:registries/requirements.json",
+      "status": "ARCHITECTURE_SPECIFIED_NOT_IMPLEMENTED",
+      "test_ids": [
+        "TEST-P10-010-P01",
+        "TEST-P10-010-P02",
+        "TEST-P10-010-P03",
+        "TEST-P10-010-P04",
+        "TEST-P10-010-N01",
+        "TEST-P10-010-N02",
+        "TEST-P10-010-N03",
+        "TEST-P10-010-N04"
+      ]
+    },
+    {
+      "normative_contract": "P10-INT-011",
+      "normative_document": "PHASE_EXPORT_BUNDLE.md",
+      "phase_owner": "P10",
+      "requirement_id": "YYSCC-INT-011",
+      "source_authority": "P00:registries/requirements.json",
+      "status": "ARCHITECTURE_SPECIFIED_NOT_IMPLEMENTED",
+      "test_ids": [
+        "TEST-P10-011-P01",
+        "TEST-P10-011-P02",
+        "TEST-P10-011-P03",
+        "TEST-P10-011-P04",
+        "TEST-P10-011-N01",
+        "TEST-P10-011-N02",
+        "TEST-P10-011-N03",
+        "TEST-P10-011-N04"
+      ]
+    }
+  ],
+  "schema_version": "1.0.0",
+  "test_count": 88
+}

@@ -1,0 +1,2356 @@
+{
+  "release": "YYSCC-ARCHITECTURE-PUBLICATION-EXPORT",
+  "release_version": "1.0.0",
+  "snapshot_date": "2026-11-14",
+  "scope": "documentary_architecture_only",
+  "excluded_source_artefacts": [
+    "upstream_archives",
+    "raw_historical_sources",
+    "builders",
+    "validator_code",
+    "synthetic_examples",
+    "phase_start_handoffs"
+  ],
+  "files": [
+    {
+      "path": "P00/01_P00_MASTER.md",
+      "sha256": "e9f23dbf03a3703430ebc44bcd96f4068721b57088a5eee2519312acde2a1e32",
+      "bytes": 10866,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P00/02_AUFGABEN_UND_AUTHORITY.md",
+      "sha256": "0bc061ade6dab73d038ad3f63e4c3ce450e2e486eddbc949cd208965016756ff",
+      "bytes": 7549,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P00/03_REQUIREMENTS_AND_SCOPE.md",
+      "sha256": "b6259589ddddc8566e660bb1498645f804a3faecc865d5c825eafcb2064ff5fe",
+      "bytes": 24390,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P00/04_CONTRACT_AND_TRACE.md",
+      "sha256": "ed18ee00318093329ad05326f346926511c962236c29911d217e3c895237bf93",
+      "bytes": 10045,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P00/05_VERIFICATION_AND_GATE.md",
+      "sha256": "232be88f8395c1174cee377779b6c670eda6cf237f1d5c7c141de5252e581eac",
+      "bytes": 9944,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P00/06_ADAPTERS_REPORTS_REPAIR.md",
+      "sha256": "314987b5394fc3daf07bad7e81a947df8466c8b11a0e004c659fb9c8dcf60f62",
+      "bytes": 10333,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P00/07_SECURITY_OPERATIONS.md",
+      "sha256": "b4f880eb903f1851924bbb6375183286a9c767ff2456a0b8a9726d5ac8eaeb42",
+      "bytes": 9629,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P00/08_PHASES_AND_HANDOFF.md",
+      "sha256": "c0613352231b27d567a6f66fcc7b6cb7772e866cb1153689dcab7df4f6bc1ef3",
+      "bytes": 7391,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P00/09_TEST_AND_ACCEPTANCE.md",
+      "sha256": "354d21e8f59a01834d6d186c4aac21ab7027ebc934fd94b84667588e45dfc1b3",
+      "bytes": 7810,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P00/10_PORTABILITY_RISKS_AND_PUBLICATION.md",
+      "sha256": "1f5ef1ecd59429af85701d1cc05b67b78fa53178be206108f7308be8493b958a",
+      "bytes": 7281,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P00/AUDIT/P00_CROSS_AUDIT.md",
+      "sha256": "cd622e424733ce1ea776a003a12b753a0625fecd1beaf8cba4279f68c1543b66",
+      "bytes": 6682,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P00/AUDIT/P00_VALIDATION_RESULT.json",
+      "sha256": "5f27a289b39fa1619080ccf72d9dbe9c70acc1a7caeb82f4bd4e4d2cbf809cd0",
+      "bytes": 1757,
+      "kind": "audit_evidence_document"
+    },
+    {
+      "path": "P00/AUDIT/PLANNED_ACCEPTANCE_TESTS.json",
+      "sha256": "0b5a5732d13a98ce98648907d8615d8fd004cdc783e58bd03d4ae41dd6eae427",
+      "bytes": 50061,
+      "kind": "audit_evidence_document"
+    },
+    {
+      "path": "P00/registries/decisions.json",
+      "sha256": "a9c9985f491931a65feb5f00efef8db63838a69be27c78c03cdbc6cf0287896e",
+      "bytes": 6976,
+      "kind": "normative_registry"
+    },
+    {
+      "path": "P00/registries/phases.json",
+      "sha256": "a9298c3633c88c8c63a98fc2317f71700bdc1a27c5bf507c5dd5582b6cad49fb",
+      "bytes": 6221,
+      "kind": "normative_registry"
+    },
+    {
+      "path": "P00/registries/requirements.json",
+      "sha256": "daa4b60bd3067a797ad1aa93ae63598a68a2929ce405c8d7564bd7c772b04227",
+      "bytes": 51757,
+      "kind": "normative_registry"
+    },
+    {
+      "path": "P00/schemas/SCHEMA_BOUNDARIES.md",
+      "sha256": "c49fdf33139ff9e2ccebdf8dc781715033759d27af6301b35cd7c543119e1db0",
+      "bytes": 3497,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P00/schemas/adapter-descriptor.schema.json",
+      "sha256": "a4fa3a98be9f210e0667a8ec208d8f6148b0018f2afb0b7e656f7c503531cc9b",
+      "bytes": 2959,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P00/schemas/contract-anchor.schema.json",
+      "sha256": "3fb2cc127939c3548535a39eb0934f02c5c29f54bcbf6c46e02106a50a8b5a9c",
+      "bytes": 4937,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P00/schemas/evidence-manifest.schema.json",
+      "sha256": "e0d27d1a85ec3d62697e07a109e62918e8711014acc526ea61e444103e2aed98",
+      "bytes": 4248,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P00/schemas/finding.schema.json",
+      "sha256": "d27f0218367ec446b6688b8a0030509317d37608b21074beca6e68961a229898",
+      "bytes": 2829,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P00/schemas/repair-handoff.schema.json",
+      "sha256": "b06dcf03b1f700a6d38d8f78487e8f58e33d07ac21d8a4c7d13b64cba844e6f3",
+      "bytes": 6157,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P00/schemas/verification-policy.schema.json",
+      "sha256": "6447a64043640f3cabf71a819baa9049eccc2b4cbeb6075cc1f2bd7111cc3992",
+      "bytes": 2232,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P00/schemas/verification-report.schema.json",
+      "sha256": "6fd3916713bcd77e9c1f3db63f7f976eec5a9734b0b28a5d5b19bd7f7d8bb91e",
+      "bytes": 5341,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P00/schemas/verification-request.schema.json",
+      "sha256": "85eabd4a57cf816bfddb08c3e15991c0248771e2dd58740ddda9aa0c133b3f60",
+      "bytes": 4151,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P01/AUDIT/P01_VALIDATION_RESULT.json",
+      "sha256": "c01b763835729a020ebbced99cecfeb4e21e2c636ac2922ae5eb652bb1b008c9",
+      "bytes": 752,
+      "kind": "audit_evidence_document"
+    },
+    {
+      "path": "P01/AUDIT/PLANNED_P01_TESTS.json",
+      "sha256": "2e99e71c4f859261ed9d63f333c014f4fa59a3c6e6b9344a568eeb1c535bff9f",
+      "bytes": 18068,
+      "kind": "audit_evidence_document"
+    },
+    {
+      "path": "P01/PHASE_ACCEPTANCE_TESTS.md",
+      "sha256": "35feeb54850f89677de9a29876aa0c4b5ff6cc8c208609233f2d95863b0aa527",
+      "bytes": 49806,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P01/PHASE_BOUNDARIES.md",
+      "sha256": "7f837423b393aa5db203bfb1602eb11f7539553babd0b76438f091f280a3dd74",
+      "bytes": 6551,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P01/PHASE_CONTRACTS.md",
+      "sha256": "aaf26ab2c8e00273c93deb075db69f93352e5d0e78c6a94df7f282ce42960d73",
+      "bytes": 9966,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P01/PHASE_CROSS_AUDIT.md",
+      "sha256": "a00f73f9119fb4ed9d0d8ea8e5c3da855cac907d3809ff311395b8c2799d4611",
+      "bytes": 6695,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P01/PHASE_DATA_SCHEMAS/authority-change.schema.json",
+      "sha256": "8ab892341b8657366ff2d1fae6d23973aa2af63a8658c6cef1c69478cdafbc8e",
+      "bytes": 2049,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P01/PHASE_DATA_SCHEMAS/boundary-profile.schema.json",
+      "sha256": "ed5c29000d497333b368173c598573c5d39861d448fd67522a2c1443c42fb4e5",
+      "bytes": 3332,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P01/PHASE_DEPENDENCIES.json",
+      "sha256": "e2b6ef4d63e9ae63c935ed875c2f1bbbc305859c6b379f6c365960612211d52b",
+      "bytes": 1113,
+      "kind": "normative_phase_register"
+    },
+    {
+      "path": "P01/PHASE_JOURNEYS.md",
+      "sha256": "67468975c8976ab7d72bb6385df09c0025b0b5e8e8cb679062674f765a36b5e4",
+      "bytes": 7304,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P01/PHASE_MASTER.md",
+      "sha256": "834060d1196d0401f0e685b81bb3716a190187449dd50724ccc2511c6f58890b",
+      "bytes": 16447,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P01/PHASE_PORTABILITY_AND_GOVERNANCE.md",
+      "sha256": "d817a6cb41518a135f9fafb6b82f664cacf51e62036fcc12684a01219417ef98",
+      "bytes": 6588,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P01/PHASE_PRODUCT_REQUIREMENTS.md",
+      "sha256": "f5e47e849f1ab719997a127d943446c5fa95017b7137361d4a6f381237361b42",
+      "bytes": 19320,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P01/PHASE_TRACEABILITY.json",
+      "sha256": "2abd330bdf0bbd69b8d3e39acc4263c5bbbbe3b5eecc5ca01a21176c89a531a5",
+      "bytes": 9792,
+      "kind": "normative_phase_register"
+    },
+    {
+      "path": "P01/SOURCE_CROSSWALK.md",
+      "sha256": "021799a6a664a32b87d08305eb15ce0da389b3f8232ddbd63a4f285f86a35817",
+      "bytes": 3609,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P02/AUDIT/P02_VALIDATION_RESULT.json",
+      "sha256": "5d0510c08dd39ad9a8693c594b0a468571843175d52fd23958bc0090381a0716",
+      "bytes": 1127,
+      "kind": "audit_evidence_document"
+    },
+    {
+      "path": "P02/AUDIT/PLANNED_P02_TESTS.json",
+      "sha256": "a64cdc8c256cf9b08b4a16aff926de25ecb140492b233c63544b56adc8a99f31",
+      "bytes": 39293,
+      "kind": "audit_evidence_document"
+    },
+    {
+      "path": "P02/PHASE_ACCEPTANCE_TESTS.md",
+      "sha256": "0f7657cb109ce43393f70c4a20786e98b35d9771f6ae2b3704904ab495b4bba5",
+      "bytes": 41065,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P02/PHASE_APPLICABILITY_AND_FORMALIZATION.md",
+      "sha256": "35efa61375293844f76244221df3bee951fffe87ffd03e2c4028014ec2215977",
+      "bytes": 5706,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P02/PHASE_BASELINE_LOCK_AND_CHANGE.md",
+      "sha256": "42411024c52e06de8b7bf5d36c6459086bb053150e943f0bee20454626dd3f4a",
+      "bytes": 5469,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P02/PHASE_CONTRACTS.md",
+      "sha256": "2904014a53ed88c625b58f3686a0a9c06d8afd7ea33afbf3038e62655fa502a0",
+      "bytes": 10668,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P02/PHASE_CROSS_AUDIT.md",
+      "sha256": "52ff597ab9c65621811c771fec479953edd9b0fa28b34ac23e2ff8bdb4c78e53",
+      "bytes": 5269,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P02/PHASE_DATA_SCHEMAS/applicability-expression.schema.json",
+      "sha256": "2ed485c2a7947a87c65d1615be683d09c3812d738ea2034929be80289696e5ae",
+      "bytes": 4360,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P02/PHASE_DATA_SCHEMAS/baseline-lock.schema.json",
+      "sha256": "848f0405e09afd1f566e4855c40b7ee8ac6a185b780d111749ad779109946e64",
+      "bytes": 4255,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P02/PHASE_DATA_SCHEMAS/change-request.schema.json",
+      "sha256": "92058306aeff50ade9613fb81e107e11eb7759637b6000f56a9b078f120ef4b5",
+      "bytes": 2868,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P02/PHASE_DATA_SCHEMAS/contract-registry.schema.json",
+      "sha256": "4ee6c10090e178f17f15f10a85ac3737b6507757e33839c78f830061b728d3b4",
+      "bytes": 2556,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P02/PHASE_DATA_SCHEMAS/spec-manifest.schema.json",
+      "sha256": "63cba4def80f97a81c2e2db15623ce051cb13f5a04765920109e0c01a4f5d6f1",
+      "bytes": 3988,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P02/PHASE_DATA_SCHEMAS/vendor/p00-contract-anchor.schema.json",
+      "sha256": "3fb2cc127939c3548535a39eb0934f02c5c29f54bcbf6c46e02106a50a8b5a9c",
+      "bytes": 4937,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P02/PHASE_DATA_SCHEMAS/verification-profile.schema.json",
+      "sha256": "f52ab7c4c1d3688d0d58c2c45ac42a146082af146e811e0e5a242a6314ba67a6",
+      "bytes": 2637,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P02/PHASE_DATA_SCHEMAS/yang-obligation.schema.json",
+      "sha256": "dff81834ed783f58943531802bde5d037528dbffb719c5ecb74ee6167937f5df",
+      "bytes": 2436,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P02/PHASE_DATA_SCHEMAS/yin-intent.schema.json",
+      "sha256": "4f8570f6ead0573a03f3e16bec7d384567d8f98e39d70f05fe9aa18aa980108b",
+      "bytes": 2321,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P02/PHASE_DEPENDENCIES.json",
+      "sha256": "653694a2fed70dd479e72f39322ae3c2556c441566c725da8b4dd3e0843cfc65",
+      "bytes": 1236,
+      "kind": "normative_phase_register"
+    },
+    {
+      "path": "P02/PHASE_HANDOFF_AND_DEPENDENCIES.md",
+      "sha256": "d4d9377f5e610feeacef3b1a68c20e50d971de780f4e44bd037e9e8a8623db0a",
+      "bytes": 3179,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P02/PHASE_IDENTITY_AND_YIN_YANG_MAPPING.md",
+      "sha256": "abba0e8d7a1afa18d92f51ee12b3dd34c8fdb0c783c648fe1b5a4034bc64b5ba",
+      "bytes": 5692,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P02/PHASE_MASTER.md",
+      "sha256": "c84b8d5aa85340416ad2dff77226eace4d28ff9090d72c2f98863a74e1b3f944",
+      "bytes": 14814,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P02/PHASE_REQUIREMENTS.md",
+      "sha256": "3ec5b5e462de52f42badc1dfdd4d9f289ed47d7ab6ffa39cbec06932aaf93a6b",
+      "bytes": 5833,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P02/PHASE_SCHEMA_AND_FORMAT_CONTRACT.md",
+      "sha256": "a9cedcc2809bd76415ec5094855c4e24f5d7ad969900ce0a1c01658f7d10e11f",
+      "bytes": 6369,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P02/PHASE_TRACEABILITY.json",
+      "sha256": "f1d604aaa16fa0c31c7bb5f8dd3f87665b372cdfb8e99404ed95afd749f758f7",
+      "bytes": 9054,
+      "kind": "normative_phase_register"
+    },
+    {
+      "path": "P02/SOURCE_CROSSWALK.md",
+      "sha256": "a53740f0030c780ebd7972fb3637668e33598ff60e0d41679202719e6bca98ac",
+      "bytes": 2462,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P03/AUDIT/P03_VALIDATION_RESULT.json",
+      "sha256": "3efc31ed2b12dacb5f4b4f0fb8b570089768f5828b4fccb7be11db594d60e3ee",
+      "bytes": 664,
+      "kind": "audit_evidence_document"
+    },
+    {
+      "path": "P03/AUDIT/PLANNED_P03_TESTS.json",
+      "sha256": "de19a28cd903f1fec2fa0e4196dd564f1a65bc95cf99cc167a070cfbe35c8b88",
+      "bytes": 26944,
+      "kind": "audit_evidence_document"
+    },
+    {
+      "path": "P03/PHASE_ACCEPTANCE_TESTS.md",
+      "sha256": "0074e43743edebc6b6df0b094be2a8c94471ecbe6911045496226dec60add173",
+      "bytes": 11703,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P03/PHASE_APPLICABILITY.md",
+      "sha256": "8e216d1392a9f6b61dc2be0ca4039ea2fecff924a5387b4ef1e0200d83388fb3",
+      "bytes": 2853,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P03/PHASE_CAPABILITIES_AND_TEST_LINKS.md",
+      "sha256": "a762cbaa0bab174259c92f6fb6bb3804bb83eace4bf88c18d19f279353929621",
+      "bytes": 3077,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P03/PHASE_CONTRACTS.md",
+      "sha256": "f3f1b8d0fcfffc7afb9a31a36c41042bc08df489f3aaa1048a6070fbd6c737e4",
+      "bytes": 9247,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P03/PHASE_COVERAGE_ALGEBRA.md",
+      "sha256": "92b21847afff40f8cff167a56e827c83d29ee0f85cdedc576c68017eb79695f8",
+      "bytes": 6512,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P03/PHASE_CROSS_AUDIT.md",
+      "sha256": "a722383287e82f7ef36296ca3177b7c0d7a642248ff9b5cd07abe11a0813a0ed",
+      "bytes": 3282,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P03/PHASE_CROSS_MODULE_AND_DIFF.md",
+      "sha256": "d349878263c586bc0556e8c75afc2c3354ae3555327d4c50dee99d7e2a8a1b88",
+      "bytes": 2956,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P03/PHASE_DATA_SCHEMAS/applicability-decision.schema.json",
+      "sha256": "602884e20248a093e5ef44831d5715672284c6f77560487f9d6d7262474923f3",
+      "bytes": 2184,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P03/PHASE_DATA_SCHEMAS/capability-map.schema.json",
+      "sha256": "907c09d1cee167034629174da930dc211338180e81a043929f27ff47f9aa1f16",
+      "bytes": 3460,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P03/PHASE_DATA_SCHEMAS/coverage-plan.schema.json",
+      "sha256": "976cf36016db1373c842dd1e479dc35a626a706f0fcfcfc0f85da927bd5e027e",
+      "bytes": 4846,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P03/PHASE_DATA_SCHEMAS/coverage-report.schema.json",
+      "sha256": "a4bb5d2d643ea08009132523d74181e3d2da9324e77f6bb2614c6e8f541ab80e",
+      "bytes": 5069,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P03/PHASE_DATA_SCHEMAS/inventory-closure.schema.json",
+      "sha256": "79ae9262ea3ef10c2e1cc20adc3a495cff9715cda5afb328d509bfeb8c09efe9",
+      "bytes": 4073,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P03/PHASE_DATA_SCHEMAS/trace-diff.schema.json",
+      "sha256": "03d4848b18a449dd8d9d4a7fe2da84b7f42c21197e75f1e7629bbe4466d52554",
+      "bytes": 3627,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P03/PHASE_DATA_SCHEMAS/trace-graph.schema.json",
+      "sha256": "0a1701a4e111ca937d800ee8ac4efee3f620d0a7e464abd70ceb380d072b1dd0",
+      "bytes": 5814,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P03/PHASE_DATA_SCHEMAS/unreferenced-code-finding.schema.json",
+      "sha256": "4f89d07f6740ffcca73ad67b9670c12dd1359ecfece7b4282dff84ad6ccc6435",
+      "bytes": 2928,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P03/PHASE_DEPENDENCIES.json",
+      "sha256": "78f8101a28604cd2a8e0dd138017a74e5df27fac877f2ec4f2e45f7c89f21d07",
+      "bytes": 1284,
+      "kind": "normative_phase_register"
+    },
+    {
+      "path": "P03/PHASE_HANDOFF_AND_DEPENDENCIES.md",
+      "sha256": "062c74ca27838a3d531bd5468c2bcf9d3969cef7b281571a27447380d80c5327",
+      "bytes": 2766,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P03/PHASE_MASTER.md",
+      "sha256": "d2a7cf1d697c2e129e5b403b1bb32660bb53d34cc32b327a06061638682e43ec",
+      "bytes": 12087,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P03/PHASE_REQUIREMENTS.md",
+      "sha256": "6d19f653cb1f1a0949c19f5f7a8a4377a26e07a66f28b69a902b2062d018aa8d",
+      "bytes": 3024,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P03/PHASE_RISKS_AND_NON_GOALS.md",
+      "sha256": "5d0adf42cc7efe3910f9f73277bb7e20a3533012233819db7bc82bff212fc144",
+      "bytes": 2583,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P03/PHASE_SCOPE_AND_PROHIBITIONS.md",
+      "sha256": "a287dfedc651078121a8c472201125d02e1cf07cf5c32a555e1ef2b8a56de3dd",
+      "bytes": 2659,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P03/PHASE_TRACEABILITY.json",
+      "sha256": "dc22115112e415f150cbfb89982ee0f04ae046996ee6496e5aae2bd1bd30887e",
+      "bytes": 8223,
+      "kind": "normative_phase_register"
+    },
+    {
+      "path": "P03/PHASE_TRACE_GRAPH.md",
+      "sha256": "c86afd3a6d82a0282f9eecf8624a2a323e081a89bb78d3ce658b439238aa192f",
+      "bytes": 5963,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P03/SOURCE_CROSSWALK.md",
+      "sha256": "2d2a34016f53f6d7bf017835807aa433eccfd438801b3257173b9e5703b457e7",
+      "bytes": 3022,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P04/AUDIT/P04_VALIDATION_RESULT.json",
+      "sha256": "9821ec3a399dd2dc59bcc35517c505245ec4bde21ea47a91b227b00d3b9d5de0",
+      "bytes": 378,
+      "kind": "audit_evidence_document"
+    },
+    {
+      "path": "P04/AUDIT/PLANNED_P04_TESTS.json",
+      "sha256": "959d6ed88954be61c187edaae0e014ee8cf9de2f864647a93b2f9fe31236f386",
+      "bytes": 77751,
+      "kind": "audit_evidence_document"
+    },
+    {
+      "path": "P04/PHASE_ACCEPTANCE_TESTS.md",
+      "sha256": "dbefa66084a802aab9c038d99d9ae28c09c10c471600f36bbba20bb1f7af3780",
+      "bytes": 58350,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P04/PHASE_AGGREGATION_AND_POLICY.md",
+      "sha256": "6f6f06b1f2b40ebba25b3adb076bdf3cf7a18cd98923ffedef0fe8bb65b604c4",
+      "bytes": 5444,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P04/PHASE_CONTRACTS.md",
+      "sha256": "dacf1cdb71422e4e6026f6fbbd5790adc0be1d509dad3ba3d5b40e76d7ae4ead",
+      "bytes": 10252,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P04/PHASE_CROSS_AUDIT.md",
+      "sha256": "376ae7ed72577ac95aad2c69fdc06bcf2e88fb0a6c9bf26e226729220f210ea4",
+      "bytes": 2481,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P04/PHASE_DAG_AND_SCHEDULING.md",
+      "sha256": "5417a830c28e9997ce610e0affc5b1b7499fac750cec50705b80dab6999ddf01",
+      "bytes": 2729,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P04/PHASE_DATA_SCHEMAS/criterion-verdict.schema.json",
+      "sha256": "1f43deaf48d4ebc6c9dd76b3017decb34959b0d3333e78228249b24ed71040f6",
+      "bytes": 2321,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P04/PHASE_DATA_SCHEMAS/decision-policy.schema.json",
+      "sha256": "1aeba83ba274fe1bac781360ee1479990dcba9e6ba9f21609ce39ef5ca0b0cfd",
+      "bytes": 1559,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P04/PHASE_DATA_SCHEMAS/enforcement-handoff.schema.json",
+      "sha256": "61a956edacdeb76a3e932441c3b1dc229ba43a45fe5edabf5d40ef3ce6a702f6",
+      "bytes": 2446,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P04/PHASE_DATA_SCHEMAS/error-classification.schema.json",
+      "sha256": "336c27ada9d670f4ceb4dbb50f643d1b3c96717b7055b71ce7ae5f3298b85ee5",
+      "bytes": 1938,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P04/PHASE_DATA_SCHEMAS/gate-decision.schema.json",
+      "sha256": "b38ce4f04c8be233e1f256c2eba9918cf3fe36d10db98ec5c61e1c83382083ad",
+      "bytes": 4092,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P04/PHASE_DATA_SCHEMAS/preflight-assessment.schema.json",
+      "sha256": "064455ef21b918181a24b7d08669b4bf4fcf5ec244a77cb877e3b11e086c058f",
+      "bytes": 3169,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P04/PHASE_DATA_SCHEMAS/run-state.schema.json",
+      "sha256": "7b112aaf173c3ceae7a324016fd7100b01374144372899c1be3c25bd41f1d158",
+      "bytes": 3225,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P04/PHASE_DATA_SCHEMAS/stage-event.schema.json",
+      "sha256": "2c602abc9b4b2ad39982a91e255dd18ebaa385dfed453788efb3e45566759c22",
+      "bytes": 1494,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P04/PHASE_DATA_SCHEMAS/stage-plan.schema.json",
+      "sha256": "2bcaca99860f0a95886ab0f1e777805c6b6dfe6ba79f657bc83e5160a8f75602",
+      "bytes": 3232,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P04/PHASE_DEPENDENCIES.json",
+      "sha256": "3bdbdebb56ce9be54c62d5b05db1e1ee7c8f4ce48954f768969b29a41925daf9",
+      "bytes": 1203,
+      "kind": "normative_phase_register"
+    },
+    {
+      "path": "P04/PHASE_ENFORCEMENT_HANDOFF.md",
+      "sha256": "1c18adce6f586a4af219ab069c9363727ecfbbebd6aea2b691707168571b8cd4",
+      "bytes": 1506,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P04/PHASE_ERRORS_AND_RETRY.md",
+      "sha256": "becd350ad3b7d3aee56c2b28a80c2682dfde3b2614cb67491acb118b68f426f0",
+      "bytes": 2117,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P04/PHASE_EVIDENCE_AND_RECHECK.md",
+      "sha256": "d69199d5795f726a46a07c8a0a1846799c1c5dec1ddb87c6a48ada5415105823",
+      "bytes": 1503,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P04/PHASE_HANDOFF_AND_DEPENDENCIES.md",
+      "sha256": "1344f1adcbfcecd3ae4364c44de69525e73cdb279aba80bb4258803fb2d4f29c",
+      "bytes": 2070,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P04/PHASE_MASTER.md",
+      "sha256": "7197c65cf4c9f3ebfa71ed0b103f4f559eac0f2ffd442173362624644a42a69f",
+      "bytes": 4003,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P04/PHASE_POLICY_AUTHORITY.md",
+      "sha256": "6ad070d80f40a0cfcc59e67645637cbac9a985513aa15867425ff65c4e2f11eb",
+      "bytes": 1631,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P04/PHASE_PREFLIGHT_AND_LOCK.md",
+      "sha256": "3b637305055db5ba28a136fc2a47b08d3a46b14f9fe8f9411341b6a593e1389d",
+      "bytes": 3286,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P04/PHASE_REQUIREMENTS.md",
+      "sha256": "64030cd90527c6e685ffb1384f73a03a9ba244c78a467806d60b8e62e89bcd3d",
+      "bytes": 12327,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P04/PHASE_STATE_MACHINE.md",
+      "sha256": "9c74c4ee78caa269d552e327b80d7b20dbfb8a02fc0a3ef556398a79929c20a4",
+      "bytes": 2268,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P04/PHASE_TRACEABILITY.json",
+      "sha256": "33a32b52b03f781e0056743b6e677dc18977ffa7414b9896988ef87816ca2e29",
+      "bytes": 10093,
+      "kind": "normative_phase_register"
+    },
+    {
+      "path": "P04/SOURCE_CROSSWALK.md",
+      "sha256": "7813fe0127821af7d511a6221e958029dc45d1163cb1d643081be6e8ad4ac94f",
+      "bytes": 2463,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P05/AUDIT/P05_VALIDATION_RESULT.json",
+      "sha256": "0d61b73e9c5a8074eab5814c1f2d80650894b9b6be071a16569ac6fc154cb4bb",
+      "bytes": 382,
+      "kind": "audit_evidence_document"
+    },
+    {
+      "path": "P05/AUDIT/PLANNED_P05_TESTS.json",
+      "sha256": "e0c1220e55d5c9fbd5f1e7aad842c14854d6acb8e41fade2e25f87a4913e9a37",
+      "bytes": 55874,
+      "kind": "audit_evidence_document"
+    },
+    {
+      "path": "P05/PHASE_ACCEPTANCE_TESTS.md",
+      "sha256": "eb45964d948d686eb063c40b21b3c4556e40e45ddcfd6d4d29446b985a85e7c0",
+      "bytes": 42990,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P05/PHASE_ADAPTER_AND_CAPABILITIES.md",
+      "sha256": "cd33cc925740efcc04803fe8ec535f6e30ff0712aee381eddece5864873b7517",
+      "bytes": 2660,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P05/PHASE_API_AND_IPC.md",
+      "sha256": "2b1b6beefc762de7f364e1cf75fb51c8ff21397f8ad49c08ff60992c83299f78",
+      "bytes": 2077,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P05/PHASE_CONTRACTS.md",
+      "sha256": "e64bae747c8123a2163f3c6010866bed21d5e5dfcef0089289ecb18bd0962196",
+      "bytes": 7852,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P05/PHASE_CROSS_AUDIT.md",
+      "sha256": "fd655075514211e2dfb7065276f0455f3303f8a55f349cd79f1f00695ebf9cc3",
+      "bytes": 3186,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P05/PHASE_DATA_SCHEMAS/analyzer-capability.schema.json",
+      "sha256": "0e9c8887f420d4d7aa5b57b85054b41bd81a21530cc3ddd4fec8954587cce620",
+      "bytes": 2755,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P05/PHASE_DATA_SCHEMAS/api-surface.schema.json",
+      "sha256": "319d2cc3b5a8f2b8530f35b7fb59c49d5236ef50c785c973655dcec60b9e825c",
+      "bytes": 4642,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P05/PHASE_DATA_SCHEMAS/control-flow.schema.json",
+      "sha256": "fe294068b6d7c0ddf7ad59117dd6195435b831c2c05ac4dc808291f6ac513bf2",
+      "bytes": 4012,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P05/PHASE_DATA_SCHEMAS/pattern-decision.schema.json",
+      "sha256": "f6fa4ae93c787d78fa7606a32ababf8036ae77f8e7f1a27012f1ccc01ec3ae94",
+      "bytes": 2942,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P05/PHASE_DATA_SCHEMAS/schema-parity.schema.json",
+      "sha256": "2fa8826aa2e360cfac23803efef84af288457e6d72504c1a00a3da2f1436038a",
+      "bytes": 9376,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P05/PHASE_DATA_SCHEMAS/source-index.schema.json",
+      "sha256": "21e149dfbab3e55b677532afb595f2d99ee23bd38030ac5296e4e4237d9c790c",
+      "bytes": 2781,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P05/PHASE_DATA_SCHEMAS/source-location.schema.json",
+      "sha256": "837bf5eb8116b1044cd728f2fbd85f770f18b9703c84a2a1c26102131f0002d7",
+      "bytes": 3645,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P05/PHASE_DATA_SCHEMAS/static-assertion.schema.json",
+      "sha256": "9108761a79e3d7ee7b41803367d32a06041641d7004983b7081f176fadecd872",
+      "bytes": 4051,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P05/PHASE_DATA_SCHEMAS/static-batch.schema.json",
+      "sha256": "3153a52dacd1e90d6fabb56020cac82fe8c2cf25310b8a24f136599f0e013071",
+      "bytes": 2635,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P05/PHASE_DATA_SCHEMAS/static-task.schema.json",
+      "sha256": "f7bb4b701dc2b5a288023220e552b4576c99295520aa99b0158461220ed28aef",
+      "bytes": 2834,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P05/PHASE_DEPENDENCIES.json",
+      "sha256": "616196f1bb53d1edd6ad0e822704eface3ab2eb8e459c2a6dc4ee753d018b24e",
+      "bytes": 1422,
+      "kind": "normative_phase_register"
+    },
+    {
+      "path": "P05/PHASE_EVIDENCE_AND_OUTCOMES.md",
+      "sha256": "858224b2e7993c9da19982c5689e25582ffddc1bca1c4eb5389932ba6d5312cf",
+      "bytes": 2970,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P05/PHASE_HANDOFF_AND_DEPENDENCIES.md",
+      "sha256": "9827ca397cb96640d13d2b87e482f7e75b7c16d4b80e80550d9f51db3a9abbcd",
+      "bytes": 2566,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P05/PHASE_INVARIANTS_AND_BOUNDARIES.md",
+      "sha256": "65095396e7e7dc9571562c2ba9e5c15a29fe5027258103d1eb09cefe14dcd4a8",
+      "bytes": 1927,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P05/PHASE_MASTER.md",
+      "sha256": "35b007a2173d2f8513dfda950165a90273af145ea5b4495952e06e8302717307",
+      "bytes": 3536,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P05/PHASE_PATTERN_AND_SCOPE.md",
+      "sha256": "d765c0abc4f43da2e381c7a61350b5cae4e53cf5b076d8a1d273bc9c74347a07",
+      "bytes": 1499,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P05/PHASE_REQUIREMENTS.md",
+      "sha256": "866e6b9985286f29ca56e8a447cb0963480df1839f4af94e3a2a8cb5b2f51034",
+      "bytes": 9626,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P05/PHASE_RISKS_AND_TEST_STRATEGY.md",
+      "sha256": "6a3bc03bcc632c5ff3b027de2bcae8ff4c41af34bd9b48912eff3c2a617c39d7",
+      "bytes": 3419,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P05/PHASE_SCHEMAS_REGISTER.json",
+      "sha256": "85d235586ed8be41b0374e5dcf5463b56dfef33c08191175f8fab74e2d45f0ec",
+      "bytes": 2018,
+      "kind": "normative_phase_register"
+    },
+    {
+      "path": "P05/PHASE_SCHEMA_AND_TYPES.md",
+      "sha256": "a2639b22680b267d54baa230241001f772ca331e4e7430576146a95ca7d434a0",
+      "bytes": 2257,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P05/PHASE_SNAPSHOT_AND_ANALYSIS.md",
+      "sha256": "b64290d159cb1fba58c2c67a957a92bccf80b45bfd32168ad49928da7fc04cc5",
+      "bytes": 2744,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P05/PHASE_SOURCE_LOCATIONS.md",
+      "sha256": "6943de2f541b2b341dcc68bd57fd18894bef950e9735d4c1b9ecf61fa5bd4d8f",
+      "bytes": 1798,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P05/PHASE_STATES_ERRORS_AND_CFG.md",
+      "sha256": "aa9bc86693e6204ca8524b908687318ef985dfe248bd7a007847ae6219c459e0",
+      "bytes": 1853,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P05/PHASE_TRACEABILITY.json",
+      "sha256": "aea2ddd298b16ee2ea55a3b666bd13692d087a314c638956e62135d25900e551",
+      "bytes": 6565,
+      "kind": "normative_phase_register"
+    },
+    {
+      "path": "P05/SOURCE_CROSSWALK.md",
+      "sha256": "ebccf5eaf7457de2d569aad0656e9f41dc947e6df071998686e0fbb082e488ee",
+      "bytes": 3783,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P06/AUDIT/P06_VALIDATION_RESULT.json",
+      "sha256": "e1a25e57896dcb54cd83cd542a0c9a5c763d6e32a5b50a0e428bb7737dd6112d",
+      "bytes": 575,
+      "kind": "audit_evidence_document"
+    },
+    {
+      "path": "P06/AUDIT/PLANNED_P06_TESTS.json",
+      "sha256": "14d7d81e7b2c7391127a3a57629fa265b01cc4ed3afc66edbea18813757e4149",
+      "bytes": 31467,
+      "kind": "audit_evidence_document"
+    },
+    {
+      "path": "P06/PHASE_ACCEPTANCE_TESTS.md",
+      "sha256": "76e8c4e3e261f044a22ce3176d11906b247d53127ed772999ec70172318a8afd",
+      "bytes": 10310,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P06/PHASE_BUDGET_TIMEOUT_CLEANUP.md",
+      "sha256": "70c57bb1c78baca72f6ab60209f2f8cde9895b4ad03ad72b0eb3f223eb9e16ef",
+      "bytes": 1853,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P06/PHASE_CONCURRENCY_AND_SIDE_EFFECTS.md",
+      "sha256": "5bf6631845c311568212adc53954c585f9cc4ea95985e213d61ae62c87b84e6a",
+      "bytes": 1776,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P06/PHASE_CONTRACTS.md",
+      "sha256": "72bf1bd7d4b9329fdfb6e2d583cc1e9b3c99d7f0a300b47a0d0aa0958cbbb57a",
+      "bytes": 11847,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P06/PHASE_CROSS_AUDIT.md",
+      "sha256": "b8eb96799f063a39c07334ffde77c1d93ba6ee9c6ec1f6846452761eda0633cb",
+      "bytes": 3702,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P06/PHASE_DATA_SCHEMAS/isolation-policy.schema.json",
+      "sha256": "93cfaa5f16d5f101c0e4544bbecdaceee21aed292af61d6e17e4bda8cdfe7b96",
+      "bytes": 4394,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P06/PHASE_DATA_SCHEMAS/runner-capability.schema.json",
+      "sha256": "77187bfca14a1bdba6a0497ca6c5e25347b63fb714b164a2ad00093fd54e4a06",
+      "bytes": 2964,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P06/PHASE_DATA_SCHEMAS/runtime-authorization.schema.json",
+      "sha256": "69d1fb76b7105992ca95b04332fc07e761c6ee2280ebb95f1e2fff887bbf56b8",
+      "bytes": 2032,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P06/PHASE_DATA_SCHEMAS/runtime-environment.schema.json",
+      "sha256": "488e0ee2ec91bbcd329e874d01c077cf0b735ee66e9b8bd1d363a7138d894349",
+      "bytes": 4272,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P06/PHASE_DATA_SCHEMAS/runtime-evidence-batch.schema.json",
+      "sha256": "7727e5ada1d4c5a1fd233963a961833b05c715dfe2585158269203dbd6bc87a9",
+      "bytes": 2883,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P06/PHASE_DATA_SCHEMAS/runtime-execution-record.schema.json",
+      "sha256": "7de555484a801fb76449d4d1ab9ee40915032070708319a0fe40ca842d3df15e",
+      "bytes": 5183,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P06/PHASE_DATA_SCHEMAS/runtime-side-effect-ledger.schema.json",
+      "sha256": "43165cc57da3ba8401205aa617f5a967332ef0b9ae34175e3df667475ab94d2e",
+      "bytes": 3673,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P06/PHASE_DATA_SCHEMAS/runtime-test-definition.schema.json",
+      "sha256": "88f7d8e7bfaa020e4db1659c6f9e341a7dfb610e95f9e64653031c61f62f4f25",
+      "bytes": 3752,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P06/PHASE_DATA_SCHEMAS/runtime-test-plan.schema.json",
+      "sha256": "a99dee867ba60fd06c9d3a2eece4a46a2b0a91a2584d64f53c09bef7d09b414d",
+      "bytes": 4399,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P06/PHASE_DATA_SCHEMAS/runtime-test-result.schema.json",
+      "sha256": "6c1af3c45a00db3a97a51a6a645c6a4438daf9309397a3113a6f7323f07f752c",
+      "bytes": 5728,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P06/PHASE_DEPENDENCIES.json",
+      "sha256": "4f77dc146332b7d0f209403a9ccf06d725a7cd19f9cb4104e96ff28b98be2869",
+      "bytes": 1808,
+      "kind": "normative_phase_register"
+    },
+    {
+      "path": "P06/PHASE_ENVIRONMENT_REPRODUCIBILITY.md",
+      "sha256": "789b7620b1c86392abfe9fc93958763ae8205a3c7c91974ab56e73290822d878",
+      "bytes": 1918,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P06/PHASE_GENERATED_TESTS_GOVERNANCE.md",
+      "sha256": "7eb0ee808509b0fd0a9c629fd3cc2eb38eb06464ba0eec92ed72aafb7b86683a",
+      "bytes": 1772,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P06/PHASE_HANDOFF_AND_DEPENDENCIES.md",
+      "sha256": "715bc91773c0eb7a24c933cee4da5cf97f6295c8d2d5440ce04aceea058ed329",
+      "bytes": 2126,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P06/PHASE_ISOLATION_AND_TRUST.md",
+      "sha256": "4688e99a84f1fae8c323dcbb2f5e512fa102d178e57dd7b646d3bd2855e760e6",
+      "bytes": 2851,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P06/PHASE_MASTER.md",
+      "sha256": "a6c1111ffaf2a10714b2c09670dfe3e9aa03b1ebc9d4e0c945679994353d89ce",
+      "bytes": 4565,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P06/PHASE_REQUIREMENTS.md",
+      "sha256": "d76cbaed32320b30dda9af15f3dccc25106a225c7678d112d85d4538e20fff1a",
+      "bytes": 3013,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P06/PHASE_RESULTS_AND_EVIDENCE.md",
+      "sha256": "2533b46b1b90eb15d27444c2f4b1c324ae9db12915b66a5d970127393c67b86b",
+      "bytes": 2747,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P06/PHASE_RISKS_AND_NON_GOALS.md",
+      "sha256": "688d6225c88e32c7ee3ffa7d6068c2c22bb25e465728b68d16fa4306ed3454e5",
+      "bytes": 1986,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P06/PHASE_RUNNER_PROTOCOL.md",
+      "sha256": "7c5df02b6c6b45a03e8c144d8b3a6e3705c6f38ef85a814099e46316f75bd54e",
+      "bytes": 2468,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P06/PHASE_SCHEMA_REGISTER.json",
+      "sha256": "98466d08d26caf7fd469c437e6f27aa50b3e1e85025d183d850daa7e0ac2ae28",
+      "bytes": 2628,
+      "kind": "normative_phase_register"
+    },
+    {
+      "path": "P06/PHASE_SCHEMA_REGISTER.md",
+      "sha256": "746115a0e29b542408cc188cd1f62c6c7afca944736069755a827ccaa3a2ce9c",
+      "bytes": 3986,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P06/PHASE_TEST_DEFINITIONS_AND_ORACLES.md",
+      "sha256": "212f50ce7295efd711d20ae691010f870a7c55b61c90c751bef1a7eb70390bcf",
+      "bytes": 3019,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P06/PHASE_TRACEABILITY.json",
+      "sha256": "8cc354e67f80da8c95fd48971699ec40a638d00ddef6982fd6ef314c6efa4817",
+      "bytes": 6748,
+      "kind": "normative_phase_register"
+    },
+    {
+      "path": "P06/SOURCE_CROSSWALK.md",
+      "sha256": "f3a950c15042ef6369e17107ce70b0ff6db6432d8ad4842535bd791f1fd815a8",
+      "bytes": 3256,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P07/AUDIT/P07_VALIDATION_RESULT.json",
+      "sha256": "a1aebbfd3347cc003a19f288a607957581b4195d44473f9d686b2ad794ce17f3",
+      "bytes": 293,
+      "kind": "audit_evidence_document"
+    },
+    {
+      "path": "P07/AUDIT/PLANNED_P07_TESTS.json",
+      "sha256": "f7f10720191c46e0ab39d175e596d57fc724a7e68e7efd0850766f467c53eeba",
+      "bytes": 19530,
+      "kind": "audit_evidence_document"
+    },
+    {
+      "path": "P07/PHASE_ACCEPTANCE_TESTS.md",
+      "sha256": "739b7270e47fc6857fbe176c1a9f310438cf7a1c732d34a410aba415a9876661",
+      "bytes": 12615,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P07/PHASE_ADVISORY_AND_PRIVACY.md",
+      "sha256": "26d1a501b60eef12b4478d243cdad84a3e1a0c9ace6bf50d57457960f08b8554",
+      "bytes": 2573,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P07/PHASE_AMBIGUITY.md",
+      "sha256": "fac668ba1f68ade6dafc2490650367159fe85794601080dcc2b6b291a876eb68",
+      "bytes": 1897,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P07/PHASE_CONTRACTS.md",
+      "sha256": "2d1ff87995f5f9a8b46bf689ff223d8a0ae2c047087ee7090c620214210cda98",
+      "bytes": 12477,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P07/PHASE_CROSS_AUDIT.md",
+      "sha256": "be762ea5de65c3734126951a77344a413feeffdfdf17bcfc37400d2fd1c61492",
+      "bytes": 2709,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P07/PHASE_CROSS_STATE_SECURITY.md",
+      "sha256": "64dbd0ca8b8010c1648108e2bcd8a35c9c2e6a752aca9ba670956aef76dd6dc6",
+      "bytes": 2041,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P07/PHASE_DATA_SCHEMAS/advisory-review.schema.json",
+      "sha256": "6b39b4e15d9e3aa733e24907537a46c70d40dbbb12a6d0a782077f23b3d37d9e",
+      "bytes": 6584,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P07/PHASE_DATA_SCHEMAS/conflict-finding.schema.json",
+      "sha256": "acc807ade32f900adcd19b6befbfca379fbdb663002dbbbb532ac69839773b62",
+      "bytes": 5277,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P07/PHASE_DATA_SCHEMAS/cross-interface-pair.schema.json",
+      "sha256": "66b54660147c4b88763e2a757ba0f529fba6ca9cba1d4aae8b56d017aafec110",
+      "bytes": 8789,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P07/PHASE_DATA_SCHEMAS/cross-state-invariant.schema.json",
+      "sha256": "c66b23e958ff52800499834aa7e633b2d8e4b85faf269c29fb3a492d33052377",
+      "bytes": 5141,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P07/PHASE_DATA_SCHEMAS/normalized-claim.schema.json",
+      "sha256": "73b3d8ca963fbd2f6762ab318257f4e59a2d73dc47eae8441eb0059b3bbb9d69",
+      "bytes": 3627,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P07/PHASE_DATA_SCHEMAS/semantic-adapter.schema.json",
+      "sha256": "a071e74ca8e2e98d02288bd53eaaa4cd8df3eafb055d905e7c4e009f7e29a757",
+      "bytes": 2315,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P07/PHASE_DATA_SCHEMAS/semantic-assessment.schema.json",
+      "sha256": "d235f6cdf85b12906c3ec34513c5410d8d439a15e1b217f36d75b8f9b0f3d8e9",
+      "bytes": 3907,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P07/PHASE_DATA_SCHEMAS/semantic-batch.schema.json",
+      "sha256": "91b94da5370c57f0969a4e0a0258ceb6a8d2a425560a12e63e60f78620b76f98",
+      "bytes": 3673,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P07/PHASE_DATA_SCHEMAS/semantic-review-request.schema.json",
+      "sha256": "aaa1e5b2ece6de75ed93ab37174d761af2c156012ca2af8527e4d982513d4792",
+      "bytes": 3774,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P07/PHASE_DEPENDENCIES.json",
+      "sha256": "48988b788d1885ae38479f47b954e7b36bbeff4e6273cdab6ed2547d81eb2f50",
+      "bytes": 2051,
+      "kind": "normative_phase_register"
+    },
+    {
+      "path": "P07/PHASE_HANDOFF_AND_DEPENDENCIES.md",
+      "sha256": "fea2831f9679a35c9ec845261f851645366fb940fff5a56a0c9c7dbc9e118655",
+      "bytes": 2189,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P07/PHASE_INTERFACE_PARITY.md",
+      "sha256": "d4facc8c023a582ce1ebe785deb416e4bab345e1201fb01cfc57fb3982176c64",
+      "bytes": 2551,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P07/PHASE_MASTER.md",
+      "sha256": "d9b88074fbe3527aa2e86b6d1cb989dfcdc78dfd9ce62406f276463833541c2a",
+      "bytes": 5551,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P07/PHASE_METHODS_AND_COMPLETENESS.md",
+      "sha256": "898b6a5b24956773819bd2c25716e464538d96e472e767f01bab3160e1f13fc0",
+      "bytes": 1694,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P07/PHASE_PROOF_PRIORITY.md",
+      "sha256": "5bfbdcb6158615229ca458d3f35211f9ad0f40d890ec312f3c99d32c8071d177",
+      "bytes": 2070,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P07/PHASE_REQUIREMENTS.md",
+      "sha256": "d429a08b0a4c987748d9b94348cd31e494288005a7f28d62937d4c3f11117de0",
+      "bytes": 4643,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P07/PHASE_RISKS_AND_NON_GOALS.md",
+      "sha256": "6ad6049b386509a46554734b0f41b34840af7753251d084becad683be587e2da",
+      "bytes": 1587,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P07/PHASE_SCHEMA_REGISTER.json",
+      "sha256": "a81c602ab9613011c6db4711da2e2f123298edf9319683bef6e2c35cff969b00",
+      "bytes": 1742,
+      "kind": "normative_phase_register"
+    },
+    {
+      "path": "P07/PHASE_SCHEMA_REGISTER.md",
+      "sha256": "0ecab96c31d67f9aa79064fca2d5043eaea66e5669787d92c317531f92bb5da9",
+      "bytes": 2000,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P07/PHASE_SPEC_CONFLICTS.md",
+      "sha256": "15db1b06aa53991bdf0f6a33c29ddf5d2f42127c0f1b0b2d3d893fb4ce863f43",
+      "bytes": 2714,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P07/PHASE_TRACEABILITY.json",
+      "sha256": "46ea50102168b78e7e9887a72dbf605b24ec14b4c316cc13e26072eb4a212ee2",
+      "bytes": 6733,
+      "kind": "normative_phase_register"
+    },
+    {
+      "path": "P07/PHASE_UNTRUSTED_INPUT.md",
+      "sha256": "d7002bfc653c1518ec0c7f1fa3c3a78737593b2711b51d4c14b72d68ff09a5e0",
+      "bytes": 2039,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P07/SOURCE_CROSSWALK.md",
+      "sha256": "495d60c186bd7b3e41730af22cdd348748bfb7637a6819a51af6a74001107fe8",
+      "bytes": 3305,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P08/AUDIT/P08_VALIDATION_RESULT.json",
+      "sha256": "d149fcb0e64c6fb638fa5963411e009027531c74cb789f26de3d8259231ffdd1",
+      "bytes": 311,
+      "kind": "audit_evidence_document"
+    },
+    {
+      "path": "P08/AUDIT/PLANNED_P08_TESTS.json",
+      "sha256": "9895ce60cb7af52884c8075dcd98d24bd1d93c187f8150338ddb4caa1d63622b",
+      "bytes": 51586,
+      "kind": "audit_evidence_document"
+    },
+    {
+      "path": "P08/PHASE_ACCEPTANCE_TESTS.md",
+      "sha256": "e83333def938d029c1fa092de3e038ccd53fb9833d90807bb2d96ddddf12da35",
+      "bytes": 3324,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P08/PHASE_ATTESTATION_AND_TRUST.md",
+      "sha256": "829dbd71ec0cdae0ff092b1de1a8888cbf4a0d3575e3452cad904c81565c543a",
+      "bytes": 3275,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P08/PHASE_BINDING_AND_PROVENANCE.md",
+      "sha256": "d2729ef34a0d5a8431fffe0bb73e0a3fd48108aeaa127dcf0cc2a19f0a6b4063",
+      "bytes": 3162,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P08/PHASE_CONTRACTS.md",
+      "sha256": "6ff2047977a45725348001f3cab0db62551540395d49583045b742b625711540",
+      "bytes": 6629,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P08/PHASE_CROSS_AUDIT.md",
+      "sha256": "0a2908560b133550f0344a1d0a584ceb47f0d67317fd906c156f07cf1a2caa3d",
+      "bytes": 2599,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P08/PHASE_DATA_SCHEMAS/attestation-verification.schema.json",
+      "sha256": "de2ee4e1ea8b1632543972f7f9c952ecd6d91e8990d205ef6bf3f2bfff134bd2",
+      "bytes": 8657,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P08/PHASE_DATA_SCHEMAS/detached-audit-package.schema.json",
+      "sha256": "a7da10c42826ed0ecf63f14c7c6c3bc4a852b6f4f789be2913c5056f4697711c",
+      "bytes": 18576,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P08/PHASE_DATA_SCHEMAS/evidence-batch.schema.json",
+      "sha256": "4aa24a848c9e352c98e2e52d58300730600e195d3483de5860d36ae9d15fef07",
+      "bytes": 4948,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P08/PHASE_DATA_SCHEMAS/evidence-qualification.schema.json",
+      "sha256": "2206bda37d97b587945b8f28eaf4979b44122b296ffcdcf30f887dc172139e50",
+      "bytes": 5494,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P08/PHASE_DATA_SCHEMAS/evidence-record.schema.json",
+      "sha256": "ad117638a7857767fcfd7cde7bf44ff33d9150e0152503dcb006eb800a4b3f23",
+      "bytes": 8916,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P08/PHASE_DATA_SCHEMAS/freshness-revocation-snapshot.schema.json",
+      "sha256": "32ecee97e06784edd30b7ab19b8b3f3f5eda60f0b266f19a464e5ea0e838d609",
+      "bytes": 4620,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P08/PHASE_DATA_SCHEMAS/reproducibility-bundle.schema.json",
+      "sha256": "c7858df33d8cb71ab4735d7f8d5319e7bd880ce2f71be009917f82e699335dee",
+      "bytes": 16517,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P08/PHASE_DATA_SCHEMAS/run-event.schema.json",
+      "sha256": "029e3346a753a04d61380f6fbee4e8eee57be9ab99061518fffa0a54a60922b3",
+      "bytes": 2866,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P08/PHASE_DATA_SCHEMAS/run-history.schema.json",
+      "sha256": "b70df829a8feed13d1ae42f337ad0096a51810d7ca9511e70b2fe81fd7401629",
+      "bytes": 5674,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P08/PHASE_DATA_SCHEMAS/test-inventory-seal.schema.json",
+      "sha256": "c7add5d20a84040b88e5f80ef4c43492c91067ba58a5be9c5f1b6be574af372b",
+      "bytes": 6248,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P08/PHASE_DATA_SCHEMAS/trust-policy.schema.json",
+      "sha256": "cf3b5c204584b8d49b5559ddd9d182866dc4cb230d698327d8a58bc813fc6b95",
+      "bytes": 5259,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P08/PHASE_DEPENDENCIES.json",
+      "sha256": "bea6e736c69a3bd57ba7ccbc73aa62caa06a7bbe73311393dc3715887a02fde3",
+      "bytes": 2245,
+      "kind": "normative_phase_register"
+    },
+    {
+      "path": "P08/PHASE_DETACHED_OFFLINE_VERIFIER.md",
+      "sha256": "04245eb1a10d05095dd9784d7819175aefb4dfc8c69892c665072614e962b04a",
+      "bytes": 2453,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P08/PHASE_EVENT_HISTORY.md",
+      "sha256": "e4c5f2f1dedac6327045763f040b36907ab1aefdd9395c0f2b3fa37704493d25",
+      "bytes": 2149,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P08/PHASE_FRESHNESS_REVOCATION.md",
+      "sha256": "692c676f7388fd058382b23710f053ed4820f10c6344e95b40b2385888cad6f7",
+      "bytes": 1798,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P08/PHASE_HANDOFF_AND_DEPENDENCIES.md",
+      "sha256": "51d91e63db1229fa1b3929c916a3aa62d69cb9fe251ebcdfd1158f6b4e1992d3",
+      "bytes": 3366,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P08/PHASE_INTEGRITY_AND_ANTI_TAMPER.md",
+      "sha256": "b44b4036670531d9f47ed3a22b7c0e56965febc000e8ebeaff4453692989e28e",
+      "bytes": 2337,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P08/PHASE_MASTER.md",
+      "sha256": "b32f346f2614062d3a9f1a98fa0a95a5cbdb0963dcaaa0d40e201fb230525ec0",
+      "bytes": 8630,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P08/PHASE_PRIVACY_RETENTION.md",
+      "sha256": "dbf64db000b7a4014a2d7ec9d3663262f6a81b30d85aed68ba40e626909c039a",
+      "bytes": 2484,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P08/PHASE_QUALIFICATION_ALGORITHM.md",
+      "sha256": "6b3db6d1ede24951f34fd3d59af87208b65290fe7eb0af28275b6d844661517e",
+      "bytes": 2937,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P08/PHASE_REPRODUCIBILITY.md",
+      "sha256": "ad1b8df526e909ff790d37b38a60ad9dd2de68f603d45996a73b94b9f621f9f2",
+      "bytes": 2386,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P08/PHASE_REQUIREMENTS.md",
+      "sha256": "4f8e72bcd0ea5056e78b8c5783f59562a67257f7b099aa954952ec2f1cbf975a",
+      "bytes": 4429,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P08/PHASE_RISKS_AND_NON_GOALS.md",
+      "sha256": "14b644d81bf7510a3363121b614d6864027af92cdea783ae61542cb785f3f73f",
+      "bytes": 2339,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P08/PHASE_SCHEMA_REGISTER.json",
+      "sha256": "76413b4468c298725e11c172a0d47ee7b0a727634f2526874724d7c5dea48c4a",
+      "bytes": 1736,
+      "kind": "normative_phase_register"
+    },
+    {
+      "path": "P08/PHASE_SCHEMA_REGISTER.md",
+      "sha256": "fa9a12eaa0fb99069d11425d45e5b5273816d0fe8876f8a9c38201d264bb224e",
+      "bytes": 1569,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P08/PHASE_TEST_INVENTORY_DRIFT.md",
+      "sha256": "02dd61bfa282c75949319102490470b5d8762dc1ed849ab724ceee4b7aa72f34",
+      "bytes": 2040,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P08/PHASE_TRACEABILITY.json",
+      "sha256": "f71d64af03caeb1b8dc913ade083479523a9a67ed6aaf0aca550fd787dbd46a5",
+      "bytes": 5720,
+      "kind": "normative_phase_register"
+    },
+    {
+      "path": "P08/SOURCE_CROSSWALK.md",
+      "sha256": "fbae7080d0fe88638e526314f21a535df7f4b286dd3af9c25abadabec2c43585",
+      "bytes": 2428,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P09/AUDIT/P09_VALIDATION_RESULT.json",
+      "sha256": "b33ee40ee439e3edf8603fae7456e04375769e93118c870e2653b90f0b2095d1",
+      "bytes": 682,
+      "kind": "audit_evidence_document"
+    },
+    {
+      "path": "P09/AUDIT/PLANNED_P09_TESTS.json",
+      "sha256": "03cfb175b4e500957a67782f1796932b44da1537e4c831ba333511ce95ceb59e",
+      "bytes": 46812,
+      "kind": "audit_evidence_document"
+    },
+    {
+      "path": "P09/PHASE_ACCEPTANCE_TESTS.md",
+      "sha256": "ba961868d049b79579406669ff1849142df8dff61c7779f872fc102b145d5e52",
+      "bytes": 8316,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P09/PHASE_CLASSIFICATION_AND_ROUTING.md",
+      "sha256": "515f407576355df6dea5604141e271f0d16f8cf7bd919e534da57b4962bd3410",
+      "bytes": 3029,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P09/PHASE_CONTRACTS.md",
+      "sha256": "aba82e4cf6a0eb45f753ed958815475688f3658b1f0a4951826e45853cda3fe8",
+      "bytes": 8145,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P09/PHASE_CROSS_AUDIT.md",
+      "sha256": "db6cca5d6a281e36bfdad169c1cf38d47e1af5c1706f2622e8e2f689e770539e",
+      "bytes": 2097,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P09/PHASE_DATA_SCHEMAS/agent-response.schema.json",
+      "sha256": "9466339fc74cb26439cdb3d6fe83751e83e77eafabb5f4c350dd5282e2dcf621",
+      "bytes": 1754,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P09/PHASE_DATA_SCHEMAS/delivery-receipt.schema.json",
+      "sha256": "89fd711fbffa4be03887e3667f38ac8b645c7382457eacc6e2aafe1e162c1cbe",
+      "bytes": 1813,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P09/PHASE_DATA_SCHEMAS/dispute-record.schema.json",
+      "sha256": "3c24cf16cc4a721f26366744deb15df00878f320d42a5e4e574127355428fb6f",
+      "bytes": 3218,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P09/PHASE_DATA_SCHEMAS/finding-detail.schema.json",
+      "sha256": "7ed773b7d042f164bf17358db515e0dff84d6e37d37bacfcc736fbba6803da99",
+      "bytes": 5331,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P09/PHASE_DATA_SCHEMAS/loop-policy.schema.json",
+      "sha256": "1bd88d92701764c714d0d728457ebe78f2ebd402f6fe5e9c7fabcb41ddedd674",
+      "bytes": 1576,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P09/PHASE_DATA_SCHEMAS/loop-state.schema.json",
+      "sha256": "720ad39785c2181a6242b97772c90a5ddd830c89cc98e3252c6a07d192631eed",
+      "bytes": 2450,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P09/PHASE_DATA_SCHEMAS/recheck-plan.schema.json",
+      "sha256": "c85e5e78becf892534a7bbe42d1edab7c7974300a2bfe05a67554c0cd6e88967",
+      "bytes": 4421,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P09/PHASE_DATA_SCHEMAS/redaction-record.schema.json",
+      "sha256": "1da7aa031d8356fc265aa39269bc12009785f8fbb1988d329292f3ae1603579e",
+      "bytes": 2104,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P09/PHASE_DATA_SCHEMAS/regression-diff.schema.json",
+      "sha256": "965b397431b45d0b0cefe7369459ecbe3008003402f020e2e1e6e70ea19dc2b9",
+      "bytes": 4120,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P09/PHASE_DATA_SCHEMAS/repair-attempt.schema.json",
+      "sha256": "42f08eadadbdada9414613257e499a9d8ea27f2fb7527e8c559eaba5b0937065",
+      "bytes": 2118,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P09/PHASE_DATA_SCHEMAS/repair-envelope.schema.json",
+      "sha256": "eb3933390d0f03144b808ebaff0a6f1f143fd1d862e2d02ce8a4fe9145d76af9",
+      "bytes": 2069,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P09/PHASE_DATA_SCHEMAS/triage-batch.schema.json",
+      "sha256": "57342c65a6de52aa653c743302d2a3fbf6a70ace4076fdec56631fb42cbbc80e",
+      "bytes": 2994,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P09/PHASE_DEPENDENCIES.json",
+      "sha256": "f1ab609c34d7e2f8150121526a1dc4fd0b63b3d309d7870a48b90c3be64856d1",
+      "bytes": 2494,
+      "kind": "normative_phase_register"
+    },
+    {
+      "path": "P09/PHASE_DISPUTES_AND_UNCERTAINTY.md",
+      "sha256": "1626cc68eb65b4e38e65c446230b385b0e6ef72938095832936fd10f0755cc0f",
+      "bytes": 2119,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P09/PHASE_FINDINGS_AND_TRIAGE.md",
+      "sha256": "eae47ea306b457f1277024ad6ca8e70ff9bf42435aa06327b717ae298d030180",
+      "bytes": 3982,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P09/PHASE_HANDOFF_AND_DEPENDENCIES.md",
+      "sha256": "09c4ad51c7378acc351bd4ba9aa1f3dab45545832af5b5b97d5ee693ca567af3",
+      "bytes": 2391,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P09/PHASE_HANDOFF_PROTOCOL.md",
+      "sha256": "be37c88d64282b85ebe885537515ab4765058e6b1ca4b8beeb35ab97f32ba387",
+      "bytes": 3962,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P09/PHASE_LOOP_GUARD.md",
+      "sha256": "0850be7635d391f11fb4db1a9576a7e25d0f8e60b3b6fb8a1a3ad9bd57ab2aaa",
+      "bytes": 3311,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P09/PHASE_MASTER.md",
+      "sha256": "d3887e4af4cb0e24459b68bf2ce48f34b7c3f191a9f435c76b878a4bf35d8d13",
+      "bytes": 5187,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P09/PHASE_PRIVACY_AND_UNTRUSTED_INPUT.md",
+      "sha256": "fb5c9642775c25d4bde1794f78ca3796c528ff10cd920d02dbdd74c5e6974249",
+      "bytes": 2836,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P09/PHASE_READ_ONLY_AND_AUTHORITY.md",
+      "sha256": "d7f3eceb5022de4a57f8f19afc5d261e57eed9d691311216d63724db03bcc735",
+      "bytes": 2508,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P09/PHASE_RECHECK_AND_VERIFICATION.md",
+      "sha256": "2d70af7045b3421b84438820ce0eb4770ac945c185ddfc89cb8a85e733bb8d99",
+      "bytes": 3439,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P09/PHASE_REGRESSION_AND_DIFF.md",
+      "sha256": "17027d407fbd2d6aab94569cde8e210b82cef0df657485ec7c6acf8856382563",
+      "bytes": 2723,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P09/PHASE_REQUIREMENTS.md",
+      "sha256": "af8920c34520eed20eac74f174b1b289e1ca7d5c19411bf0c2b248aa5a845de4",
+      "bytes": 2292,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P09/PHASE_SCHEMA_REGISTER.json",
+      "sha256": "e551eb56cdd65bdaa99babed93bf1a520168ad2382db6ed833d132d8651b1d98",
+      "bytes": 2695,
+      "kind": "normative_phase_register"
+    },
+    {
+      "path": "P09/PHASE_SCHEMA_REGISTER.md",
+      "sha256": "59e0c9ddad55f948c60649fb569eac8719eb80a8575684c1ce8ddca39038315a",
+      "bytes": 3147,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P09/PHASE_SECURITY_RISKS_AND_NON_GOALS.md",
+      "sha256": "e01cdbb5d7ff3e8ae7c33fd641ab8c531ce1d837c814ada377dd5c25c60b470b",
+      "bytes": 2097,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P09/PHASE_TRACEABILITY.json",
+      "sha256": "2667ae318f373b63bc8a8fd68062d869e55a82a902f278e9fc01f4579571643a",
+      "bytes": 6851,
+      "kind": "normative_phase_register"
+    },
+    {
+      "path": "P09/PHASE_TRANSPORT_AND_RECEIPTS.md",
+      "sha256": "5ab663c479d93bc8977c6d1a5b55e1d8f7724cf64ad1896d4e300d7527a8a871",
+      "bytes": 2411,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P09/SOURCE_CROSSWALK.md",
+      "sha256": "86f367afcc0de5dd6aa4535def0cf6a16990520dcc29447e9705e95153eb741d",
+      "bytes": 2681,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P10/AUDIT/P10_VALIDATION_RESULT.json",
+      "sha256": "e85f7f320d0b029e0a33f604e1eb8e9a43d0c3c6f51ace39642828ed726eb0be",
+      "bytes": 635,
+      "kind": "audit_evidence_document"
+    },
+    {
+      "path": "P10/AUDIT/PLANNED_P10_TESTS.json",
+      "sha256": "bba0e193c21af430cd253c30bdc02a619c6a969fb2ff31c8fff19c2a5359d93f",
+      "bytes": 42108,
+      "kind": "audit_evidence_document"
+    },
+    {
+      "path": "P10/PHASE_ACCEPTANCE_TESTS.md",
+      "sha256": "678aa99d60bfd2151c77dfdfed110550820b0563127c878dcdd311b635749610",
+      "bytes": 10547,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P10/PHASE_ADAPTER_EXTENSION.md",
+      "sha256": "f7d15bade86f4ba906ad84c5d12429a0643b35abde39c1d78d47385965d3a67f",
+      "bytes": 3089,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P10/PHASE_API_TRANSPORT.md",
+      "sha256": "3c47af7c23021f87e7ae351a60086eacde9181c9461988d6478f6806e83dda2c",
+      "bytes": 3100,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P10/PHASE_CI_ENFORCEMENT.md",
+      "sha256": "0d266fc76c30ba6d0e9bfda8dd7ca0986f67000e856a4c9998d458f52e5840b4",
+      "bytes": 2799,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P10/PHASE_CLI_PROTOCOL.md",
+      "sha256": "12d81bc500d0a0c656ad8199bc3b734529b6d4f73e892980af19878e6e2f760f",
+      "bytes": 4574,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P10/PHASE_CONTRACTS.md",
+      "sha256": "f217e3a5fcba7abc600ea2d4652204ad782dbfc534417d189460ab70504c98fd",
+      "bytes": 7185,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P10/PHASE_CROSS_AUDIT.md",
+      "sha256": "03cfabd09791424bd9dbdb27df339fd88a52f8ddd4adeb2be3f02aad2e8d4383",
+      "bytes": 4581,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P10/PHASE_DATA_SCHEMAS/adapter-probe.schema.json",
+      "sha256": "bba77e58f9eab4225344d5c2bb9bad96e438f45c45f2148821bc2f7606242c17",
+      "bytes": 1973,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P10/PHASE_DATA_SCHEMAS/adapter-selection.schema.json",
+      "sha256": "6df5d0d38beced0ae182bde7f40feefe79e2e39159b82606804399b5123cd0c5",
+      "bytes": 2009,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P10/PHASE_DATA_SCHEMAS/ci-verdict.schema.json",
+      "sha256": "ce8c92a755bb81169a1a5be5977b6b3c9777e74ca03e16d3ade0ff2d09657c04",
+      "bytes": 2505,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P10/PHASE_DATA_SCHEMAS/cli-invocation.schema.json",
+      "sha256": "64c8540442366d692be5a5fea22c868bfe457972e2ea511739812c929149bf5e",
+      "bytes": 1997,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P10/PHASE_DATA_SCHEMAS/cli-result.schema.json",
+      "sha256": "43d5cde96ed71f75afcaa7cd7e843383532f0cd719ba3fd8646215d6da53ec80",
+      "bytes": 2732,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P10/PHASE_DATA_SCHEMAS/export-bundle.schema.json",
+      "sha256": "096a8129bfb3367cd9b158e029cba2de9eaf958354d4fd0f4e0bc54ce81c2ac4",
+      "bytes": 4955,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P10/PHASE_DATA_SCHEMAS/foreign-evidence-import.schema.json",
+      "sha256": "78fc14186cd7715437fa2509f1b6d35df2e66bf23f91085d0c0490c11c12f7bf",
+      "bytes": 2954,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P10/PHASE_DATA_SCHEMAS/junit-mapping.schema.json",
+      "sha256": "0492f7ec234b9a0cf7ddc67eaa0692a52dd311a2804f70c6b6eee0c1c9c73933",
+      "bytes": 2758,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P10/PHASE_DATA_SCHEMAS/operation-envelope.schema.json",
+      "sha256": "2fe68c6c01e2419db3405f25a070fabcbe4dc461b5e6dacb296c34545f5fc6e5",
+      "bytes": 2804,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P10/PHASE_DATA_SCHEMAS/rendered-report.schema.json",
+      "sha256": "d1190d7815712542dd89dfb3033b1b6405bb054de8edb009809b92b225a79d42",
+      "bytes": 2325,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P10/PHASE_DATA_SCHEMAS/report-projection.schema.json",
+      "sha256": "9d65a9c35ebda8afc630536f61f423ce6d443a583e89b8c02c23e3eeb0e47d81",
+      "bytes": 3267,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P10/PHASE_DATA_SCHEMAS/sarif-mapping.schema.json",
+      "sha256": "af8d095da33473be62d7228917e0dfc29d8eb503cfacce0bc91d1bd7521a67ad",
+      "bytes": 2226,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P10/PHASE_DEPENDENCIES.json",
+      "sha256": "d562ff69a006ce2374d7a9bbe69d3e29807507c6d55541db9a32a58e21c383c2",
+      "bytes": 2584,
+      "kind": "normative_phase_register"
+    },
+    {
+      "path": "P10/PHASE_EXPORT_BUNDLE.md",
+      "sha256": "4f0c31e9835b6c3836b9b6e49ac47485300f57abab7f2f875c057258f48d9990",
+      "bytes": 2815,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P10/PHASE_FOREIGN_EVIDENCE.md",
+      "sha256": "9c7adb12524340be7cc45ea18c68db5b929d0b25afaf2f763e8b5d525a0f38fc",
+      "bytes": 2621,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P10/PHASE_HANDOFF_AND_DEPENDENCIES.md",
+      "sha256": "40717bf6c87c4a16973015a9105f54d9dae66db953d35fc268fdd5d4c573f42f",
+      "bytes": 2709,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P10/PHASE_HUMAN_RENDERING.md",
+      "sha256": "c12c4e3a3b15d40e4e7c3dfd09fdc6f23774f35b1881eb9ca75b8069bd24c66e",
+      "bytes": 2449,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P10/PHASE_JSON_AND_VERSIONING.md",
+      "sha256": "76bcfb3821e27f1986780f3ac2a67ee79ea9e2ac5c9626410d9ca9a42b809960",
+      "bytes": 3628,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P10/PHASE_JUNIT_MAPPING.md",
+      "sha256": "ab629bcf94bc1fd3e03157d55d122fd937f8ff69b6df085b9bd5c5730fd82220",
+      "bytes": 2410,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P10/PHASE_MASTER.md",
+      "sha256": "3f42d8a96dbb8e2c62ed66e4aa11e94e43fbbe99f2a1f6973a31d6c88b92c589",
+      "bytes": 7415,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P10/PHASE_OFFLINE_LOCAL.md",
+      "sha256": "a9ddfcb467d5c41d5218ed84c394f8d843ef36051fb8a908c66fcd5a8462bea1",
+      "bytes": 2398,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P10/PHASE_REQUIREMENTS.md",
+      "sha256": "9166f94c12726d0772c67127c601283db3ca380ac0869f47c4fe81901eaaa113",
+      "bytes": 4218,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P10/PHASE_RISKS_AND_NON_GOALS.md",
+      "sha256": "3fb589b51668b1ed0b74d3b56f08e322c58018e5d5bb4e81373d1c331a42d4ab",
+      "bytes": 2161,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P10/PHASE_SARIF_MAPPING.md",
+      "sha256": "c7636f8163fcb834c2ebbc2083b28f8fd11d73d45dfb82951be0c90d4523e33e",
+      "bytes": 2872,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P10/PHASE_SCHEMA_REGISTER.md",
+      "sha256": "9ea87bb4e2fee92f6983856a4e4da8e1c1a01339fc98428c29f0434a21b5ac3c",
+      "bytes": 2233,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P10/PHASE_SECURITY_AND_OPERATIONS.md",
+      "sha256": "8610ea81c9d7dc98f9ba3721d8e63172913b0c98e15f2b2c474d3346cc170e66",
+      "bytes": 2194,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P10/PHASE_TRACEABILITY.json",
+      "sha256": "7cb22e7d8aaf89e7ec03350db6dfa5fcbe70a408bacc8e42698c4c91a310fd73",
+      "bytes": 6220,
+      "kind": "normative_phase_register"
+    },
+    {
+      "path": "P10/SOURCE_CROSSWALK.md",
+      "sha256": "ab1ca3183ba33afb5dfb47dc35e705be256170529f2bb22427876f446d22a8e0",
+      "bytes": 2198,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P11/AUDIT/P11_VALIDATION_RESULT.json",
+      "sha256": "b08b6e871b51931147daecbd38737350d6f6676d833a01e0abc4d7d093be90ee",
+      "bytes": 709,
+      "kind": "audit_evidence_document"
+    },
+    {
+      "path": "P11/AUDIT/PLANNED_P11_TESTS.json",
+      "sha256": "e9cb212eb47657eff0061b091d62879e081566d5c1740987b0a9d5989468ab7a",
+      "bytes": 90141,
+      "kind": "audit_evidence_document"
+    },
+    {
+      "path": "P11/PHASE_ACCEPTANCE_TESTS.md",
+      "sha256": "9f019b08bb8a888940aead2f4db70e138f818c9500e55c9cee3e67bc35d760b0",
+      "bytes": 19952,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P11/PHASE_CONTRACTS.md",
+      "sha256": "480b90fe5bd0ca87cb1151c040323115062be443806b3bc15f4efc8c9202452b",
+      "bytes": 8725,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P11/PHASE_CROSS_AUDIT.md",
+      "sha256": "4ee00260188c19aa645eb9d0f644d9cf2c282fff1a757862f503e4b2a3ce17ef",
+      "bytes": 2838,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P11/PHASE_CROSS_OWNER_AUDIT.md",
+      "sha256": "9dfc117cd206b1288e5bbffe1e8981d7cf36d68582f8158e35d169491ebf052a",
+      "bytes": 3070,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P11/PHASE_DATA_CLASSIFICATION_AND_REDACTION.md",
+      "sha256": "233d47eaf66c18b565c78d250670be6601b802df37de38ea8b0e625cb1cd9187",
+      "bytes": 3378,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P11/PHASE_DEPENDENCIES.json",
+      "sha256": "26cf9306a19447cba14bc315d15f9a0a1a20083e4547e74abcf6495d08d2c631",
+      "bytes": 3140,
+      "kind": "normative_phase_register"
+    },
+    {
+      "path": "P11/PHASE_HANDOFF_AND_DEPENDENCIES.md",
+      "sha256": "9d12c251fc0f66d6623509b96d1db96b13b2da1c4a295f71f8f4b7a989653f36",
+      "bytes": 2353,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P11/PHASE_HEADLESS_COMPLIANCE_ACCESSIBILITY.md",
+      "sha256": "bf7dc7fb5636acf3e758a66372b4f40dced37eb3a25a6fa641ecef31ec49c907",
+      "bytes": 2844,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P11/PHASE_INTEGRITY_SUPPLY_CHAIN.md",
+      "sha256": "534ea0f0091f171f2b8dba5fc5b254958248006688be31eebd950e78aac79072",
+      "bytes": 2947,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P11/PHASE_LEAST_PRIVILEGE_AND_FILESYSTEM.md",
+      "sha256": "44b49297342c69c024b2ec10e42bf46e660d8ee720de343db0849781b7798dbb",
+      "bytes": 3095,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P11/PHASE_MASTER.md",
+      "sha256": "5cbb2cfd27dd5954407ca6f1a66eca700e9b59932bb698b0c04a41b270408922",
+      "bytes": 5285,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P11/PHASE_NETWORK_DEFAULT_DENY.md",
+      "sha256": "bf6e5e24a843aca01c30e7b7d78e9824aec411453c02c1c3b5f9366037ad534c",
+      "bytes": 3258,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P11/PHASE_OPERATIONAL_ASSURANCE.md",
+      "sha256": "72d4021c01064a89ee7fcf47cebcdc8c4c016de31c5b0e096d5aa64aad346dca",
+      "bytes": 2765,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P11/PHASE_RECOVERY_IDEMPOTENCE.md",
+      "sha256": "d8c80bd9414c13f99ef633d71fe4f58580c6d21771a5b6d1fa29382e53c96239",
+      "bytes": 3468,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P11/PHASE_REQUIREMENTS.md",
+      "sha256": "26a25a3be476413292478c6dd3cfa1e9c1a27bed13b1708a76f3e8ab1660768c",
+      "bytes": 1772,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P11/PHASE_RESOURCE_LIMITS_AND_LIFECYCLE.md",
+      "sha256": "d5ef41368b4e39e72498e516e5aa0991e03cf45987f576c162d0944adf53d1a3",
+      "bytes": 3325,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P11/PHASE_RISKS_AND_DECISIONS.md",
+      "sha256": "2e65841e36459317a873e3a82d8f8db48cc79e702a4445fe5d062fd67caf9908",
+      "bytes": 2402,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P11/PHASE_SAFE_ARCHIVE_AND_INPUT_PARSING.md",
+      "sha256": "b6676ac83556756784b4f042a7003c4db45b8869e3ebcba3c02a602dd4239b25",
+      "bytes": 3383,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P11/PHASE_SAFE_UPDATES_AND_MIGRATIONS.md",
+      "sha256": "4fa2bf6e29287fd4aaeaa40ccc10b0e543d698dcdf69ded8879e1788bda17479",
+      "bytes": 3102,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P11/PHASE_SANDBOX_AND_UNTRUSTED_EXECUTION.md",
+      "sha256": "4afe56da4b68e25aa52159cd884451f0572e54e6ac1e2a94fe9097b0d8c1ad79",
+      "bytes": 4691,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P11/PHASE_SCHEMA_REGISTER.md",
+      "sha256": "1baa0f26ba4aaaf464df022a6969e1e43173e13408bb8056fe2233119d1a2a0e",
+      "bytes": 1702,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P11/PHASE_STORAGE_RETENTION_PRIVACY.md",
+      "sha256": "98b5f4b7c95a50048055614510582ce4c06106c02c27463f7834e6c7c276352b",
+      "bytes": 2979,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P11/PHASE_THREAT_MODEL.md",
+      "sha256": "9d0d360d4869a67b1b59436b161e4d6370ea064babb4284869bbe53f46d6f9cb",
+      "bytes": 4957,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P11/PHASE_TRACEABILITY.json",
+      "sha256": "a2f9919b2bde0f279ed3a45385ce074b99f1b66104c98184b03fe265573c34f7",
+      "bytes": 7387,
+      "kind": "normative_phase_register"
+    },
+    {
+      "path": "P11/PHASE_TRUST_DOMAINS_AND_PROMPT_INJECTION.md",
+      "sha256": "cc8b624288bdcbf3a9886939f00cb8fcf0ba77bcb5a98236a484d453bb5c63d0",
+      "bytes": 3253,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P11/REGISTRIES/schema_index.json",
+      "sha256": "b4071b2ea399abfa6b00635178be6d62abb580e3f3b43144c773240499c4f9a1",
+      "bytes": 2620,
+      "kind": "normative_registry"
+    },
+    {
+      "path": "P11/SCHEMAS/archive-preflight.schema.json",
+      "sha256": "fcf6a2398476e0a1701274fb9d6211e4fc6bbb4460db786b240146373f1f31b6",
+      "bytes": 2167,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P11/SCHEMAS/artifact-qualification-input.schema.json",
+      "sha256": "070d42960acb01ac9121b8b5e19d6d38871a4856370d0ac7303359b7411734c7",
+      "bytes": 1885,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P11/SCHEMAS/boundary-grant.schema.json",
+      "sha256": "968cdb6d4e580af802ab1bfc82dcdc2b0fd6e298f94c5c1fb3d32d6946a5d8a9",
+      "bytes": 2310,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P11/SCHEMAS/disclosure-review.schema.json",
+      "sha256": "0cec09d0d208f6446455bfcfb2aaa629c53911983798ed9a7aa9443151794113",
+      "bytes": 1839,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P11/SCHEMAS/file-lease.schema.json",
+      "sha256": "0350afd299239d63a2b9024165c6e3d0990ee128c67bf64632e177cf1937e681",
+      "bytes": 1751,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P11/SCHEMAS/headless-access.schema.json",
+      "sha256": "62d104c3cafd8703843b28522b3288a737286ac88b59412b5d188162c0467f7d",
+      "bytes": 1546,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P11/SCHEMAS/migration-evaluation.schema.json",
+      "sha256": "74a9aa171089f6201f17118ba0f8a69ce971f4345803620e894f00f2659cf343",
+      "bytes": 1936,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P11/SCHEMAS/network-exception.schema.json",
+      "sha256": "d06fd095c07c8bc2ffe796881c20747184772986a171b02010a212c68328b65f",
+      "bytes": 2261,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P11/SCHEMAS/resource-observation.schema.json",
+      "sha256": "d0dd5c0011cc340a17a36b8ef8315b74e16ff82d850c567203b05ed0960bd0b3",
+      "bytes": 1786,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P11/SCHEMAS/resume-decision.schema.json",
+      "sha256": "679c458e40b207496cc3f835f3c5ee938dea9b2c6812a65a1ba07cd8fb999e9a",
+      "bytes": 2147,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P11/SCHEMAS/retention-action.schema.json",
+      "sha256": "fd8583b8f92d2bb39eb637d1f64a620abdb5bce95772d0ed68047f7b2c2c2d05",
+      "bytes": 1909,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P11/SCHEMAS/sandbox-lease.schema.json",
+      "sha256": "10c54eefbcdd83bb561e087826bbc61c454e80903ff73c4cb4f58ce90fc62e67",
+      "bytes": 1818,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P11/SOURCE_CROSSWALK.md",
+      "sha256": "517ffc6cda49e2667b3bae8d2d557800ac4f2e91ff6bd276ef0616e0baebc85c",
+      "bytes": 1590,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P12/AUDIT/AUTHOR_VALIDATOR_REPLAYS.json",
+      "sha256": "5253c411dfe49bff5f002d55d916b8375bb0d2a71ac874e7f1f6c9eb50ea886c",
+      "bytes": 6896,
+      "kind": "audit_evidence_document"
+    },
+    {
+      "path": "P12/AUDIT/INDEPENDENT_STATIC_RESULT.json",
+      "sha256": "2497cafb9c2711e9db4066d9933e85e2b87151e79dd6158125ab3707fea7fafc",
+      "bytes": 6810,
+      "kind": "audit_evidence_document"
+    },
+    {
+      "path": "P12/AUDIT/ORIGINAL_ARCHIVE_HASHES.json",
+      "sha256": "d29b2f5a940667488c77ddd53b894f36a17818bf07160294797c852648d269ce",
+      "bytes": 2804,
+      "kind": "audit_evidence_document"
+    },
+    {
+      "path": "P12/AUDIT/P12_122_REQUIREMENTS.csv",
+      "sha256": "9134c8046430d3a5b7f615a36b5d6f8477705687548adfe68aeb714de3c2c68c",
+      "bytes": 24261,
+      "kind": "audit_evidence_document"
+    },
+    {
+      "path": "P12/AUDIT/P12_CROSS_CONTRACT_RULES.json",
+      "sha256": "208c687c4390592e0566473aef49bc020eec6609251bdb3d9a7c38d7e0f10e65",
+      "bytes": 6519,
+      "kind": "audit_evidence_document"
+    },
+    {
+      "path": "P12/AUDIT/P12_ISSUE_REGISTER.json",
+      "sha256": "c02eb57d876459bc0cef0d7f44441c54a4d33f900a82e5f379a8341770c79059",
+      "bytes": 1014,
+      "kind": "audit_evidence_document"
+    },
+    {
+      "path": "P12/AUDIT/P12_PLANNED_TESTS.json",
+      "sha256": "6ff014f4943571852e13f9d328b0fabd17347020c428f3c1c23ff85a740c6e10",
+      "bytes": 15462,
+      "kind": "audit_evidence_document"
+    },
+    {
+      "path": "P12/AUDIT/P12_REQUIREMENT_TRACE.json",
+      "sha256": "99f818da926ac16619de8ec4730e970ecb2ef204c698d00a714f70611a29df5b",
+      "bytes": 65674,
+      "kind": "audit_evidence_document"
+    },
+    {
+      "path": "P12/AUDIT/P12_VALIDATION_RESULT.json",
+      "sha256": "b1ada6364d046aab405b53e981aa0077ce6e39502706db19b23ee7b0829ec12b",
+      "bytes": 1091,
+      "kind": "audit_evidence_document"
+    },
+    {
+      "path": "P12/AUDIT/SOURCE_PROVENANCE_RESULT.json",
+      "sha256": "433c48355dc180688500f878b9452620cdea0d40d1e576efb540cf99df533d21",
+      "bytes": 609,
+      "kind": "audit_evidence_document"
+    },
+    {
+      "path": "P12/P12_122_REQUIREMENT_TRACE.md",
+      "sha256": "4151346b62f677d638f212b417e4ab72f2fd6507098c694e202a5fbdcc40ecbb",
+      "bytes": 26781,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P12/P12_ACCEPTANCE_TEST_PLAN.md",
+      "sha256": "e07a60def23508f1194809beac133f2163884287000d1adb13a4eaa8903c01e0",
+      "bytes": 5390,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P12/P12_AUDIT_AUTHORITY_SCOPE.md",
+      "sha256": "ce49ce97573b5779b512ecea1a0839ced1432912fb977757f1be08504b76626c",
+      "bytes": 2464,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P12/P12_CLI_EXITCODE_RESOLUTION.md",
+      "sha256": "1364e673abbea36937a68754fce2ec4ac90b8932b663002c86b1f13f1ed799f8",
+      "bytes": 2716,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P12/P12_CROSS_CONTRACT_MATRIX.md",
+      "sha256": "e5c44cc55c842b7d63f4a6871c67a6fa70b7329ebb0dcfc2c6d65fbd748b2985",
+      "bytes": 4838,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P12/P12_DEPENDENCY_INTEGRITY.md",
+      "sha256": "ac1766c82d6b455d600fa9b9cc96ab51a030bb369ae414bb30ac369ab7224498",
+      "bytes": 3084,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P12/P12_FINAL_FREEZE_DECISION.json",
+      "sha256": "087b27d9a03f62acafe0e1ef6429e0c951893dc572ce74bfd7addb685a9962d7",
+      "bytes": 348,
+      "kind": "normative_phase_register"
+    },
+    {
+      "path": "P12/P12_FINAL_FREEZE_DECISION.md",
+      "sha256": "c91638e2ce41fbb09f9d96d47e16d6d1ba68852c0df8813f0739218378fe4abc",
+      "bytes": 4212,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P12/P12_FIN_REQUIREMENTS.md",
+      "sha256": "0681c0e076458fef806a7188a0f614d0b6706ed44b7277e90fb00eede27757d7",
+      "bytes": 2810,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P12/P12_FREEZE_RISKS_LIMITATIONS.md",
+      "sha256": "45ea12f12cbbcbe86eac77df3ed8fc629d82ee17fcd6f9639a6ef3708593050f",
+      "bytes": 3200,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P12/P12_GLOBAL_CROSS_AUDIT.md",
+      "sha256": "9c19aade1b531c159224c6200fd66d7291b5a0b6fe52fea03dc47a70cca56eaf",
+      "bytes": 3984,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P12/P12_HANDOFF_NEXT.md",
+      "sha256": "66f435dda437febf3867bf1beab933954686d05ad848039e6720ee9c2ea3d1a5",
+      "bytes": 1718,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P12/P12_NORMATIVE_DECISIONS_AND_DEBT.md",
+      "sha256": "ff2804bb39942ef5ae31abd29b56c83309011f7692f03cc0edbba22784d9a3cd",
+      "bytes": 3161,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P12/P12_PER_PHASE_AUDIT.md",
+      "sha256": "fc304584b4d0e95ea1c6357450dd4e6705c4e797b2f0af324afb72338ec1e7a1",
+      "bytes": 3643,
+      "kind": "architecture_markdown"
+    },
+    {
+      "path": "P12/SCHEMAS/freeze-decision.schema.json",
+      "sha256": "c976be3ef07d445be7364f126ff26c2675d717886a03b1d31711b2ebaeeaa190",
+      "bytes": 1029,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P12/SCHEMAS/issue-register.schema.json",
+      "sha256": "84262b8344f37f0fb4c2455122073ef7a9ccb628e3d35102db2ccd750ac6a9dd",
+      "bytes": 605,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P12/SCHEMAS/requirement-closure.schema.json",
+      "sha256": "74e6f554dada92b1e461f8f812f00b64e0f88977661e2689f36537ac3d880c9b",
+      "bytes": 820,
+      "kind": "normative_schema"
+    },
+    {
+      "path": "P12/SCHEMAS/source-closure.schema.json",
+      "sha256": "a5130c57ea9a5d91b8d1fdfa2e595c0ffbd6ee3730feb39076c6e58b794b34d5",
+      "bytes": 781,
+      "kind": "normative_schema"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.0.0",
+  "decision_id": "example.yy04.compact.route",
+  "revision": "1.0.0",
+  "scope_id": "example.yy04.compact",
+  "authority_ref": "example.owner",
+  "facts": {
+    "authority_resolved": "YES",
+    "material_conflict": "NO",
+    "scope_known": "YES",
+    "existing_accepted_intent": "NO",
+    "normative_behavior_change": "YES",
+    "readily_reversible": "YES",
+    "targeted_evidence_known": "YES",
+    "bounded_recoverable": "YES",
+    "material_security_privacy_safety": "NO",
+    "shared_contract_or_cross_owner": "NO",
+    "material_data_state_or_external_effect": "NO",
+    "material_reliability_performance_concurrency": "NO",
+    "hard_recovery_or_broad_scope": "NO",
+    "material_uncertainty_or_major_architecture": "NO",
+    "dependencies_known": "YES"
+  },
+  "profile_floor": "DIRECT",
+  "profile_refs": [],
+  "route": "COMPACT",
+  "execution_disposition": "READY_FOR_PREFLIGHT",
+  "reasons": [
+    "MODERATE bounded behavior change; known local responsibility, dependencies and oracle; no material shared/security/external effects.",
+    "Synthetic route classification; no actual authority or execution claimed."
+  ],
+  "obligations": [
+    {
+      "stage": "GENESIS",
+      "state": "SATISFIED_NEW",
+      "witnesses": [
+        {
+          "id": "example.yy04.compact.genesis",
+          "revision": "1.0.0",
+          "sha256": "c81de4f5366cca28333adcd87cfb0c744bb3fbe2de651ec2093fb81b0835e988"
+        }
+      ],
+      "reason": "Synthetic brief contains corresponding logical outcome; not actual project acceptance."
+    },
+    {
+      "stage": "SEGMENTATION",
+      "state": "SATISFIED_NEW",
+      "witnesses": [
+        {
+          "id": "example.yy04.compact.segmentation",
+          "revision": "1.0.0",
+          "sha256": "c81de4f5366cca28333adcd87cfb0c744bb3fbe2de651ec2093fb81b0835e988"
+        }
+      ],
+      "reason": "Synthetic brief contains corresponding logical outcome; not actual project acceptance."
+    },
+    {
+      "stage": "MODULARIZATION",
+      "state": "SATISFIED_NEW",
+      "witnesses": [
+        {
+          "id": "example.yy04.compact.modularization",
+          "revision": "1.0.0",
+          "sha256": "c81de4f5366cca28333adcd87cfb0c744bb3fbe2de651ec2093fb81b0835e988"
+        }
+      ],
+      "reason": "Synthetic brief contains corresponding logical outcome; not actual project acceptance."
+    },
+    {
+      "stage": "SPECIFICATION",
+      "state": "SATISFIED_NEW",
+      "witnesses": [
+        {
+          "id": "example.yy04.compact.specification",
+          "revision": "1.0.0",
+          "sha256": "c81de4f5366cca28333adcd87cfb0c744bb3fbe2de651ec2093fb81b0835e988"
+        }
+      ],
+      "reason": "Synthetic brief contains corresponding logical outcome; not actual project acceptance."
+    },
+    {
+      "stage": "EXECUTION",
+      "state": "UNRESOLVED",
+      "witnesses": [],
+      "reason": "Actual execution and acceptance NOT_RUN."
+    }
+  ]
+}

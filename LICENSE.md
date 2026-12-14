@@ -1,213 +1,29 @@
-# Allzy Framework License
+# Allzy Framework Source-Available License 1.0 (local final text; public activation pending)
 
-**Version 1.0 — Effective 2026-06-14**
+**License identifier:** `LicenseRef-YY-Source-Available-1.0` (custom; not an SPDX-listed standard or OSI-approved open-source license).
 
-Copyright © 2026 Flommox.
+**Activation.** These terms are a proposed public grant. They become effective for a specific file only when the person or entity with authority over that file expressly approves the exact release and its SHA-256-bound license manifest identifies the file as covered. This locally finalized edition is not that authorization. An authenticated batch grant may cover all exact members under a common verified rights basis; exceptions retain their own terms or are omitted. Existing third-party terms, previously granted licenses and unlicensed historical material are not changed by this text. No rights are granted by mere possession of a candidate archive. After a valid initial grant, a compliant recipient may exercise the granted modification and redistribution rights without obtaining a new exact-member approval from the original licensor for every downstream copy or adaptation. The restrictions continue to apply to the protected Covered Material incorporated in adaptations; independently authored additions retain their own rights. Preserve the source release identity and applicable attribution and license notices.
 
-All rights reserved except as expressly permitted in this license.
+## 1. Covered Material and permitted purpose
+“Covered Material” means the rights-cleared original text, templates, schemas, software and examples expressly identified under this license in an authorized release. Subject to the terms below, the licensor grants a worldwide, royalty-free, nonexclusive copyright and applicable database-rights license to read, reproduce, execute, apply, modify, translate and adapt Covered Material, for commercial and noncommercial purposes, including building and operating software and services. Independently developed project outputs are not subject to this license merely because they use the methodology. No payment, account, telemetry or mandatory framework service is required. The grant lasts for the term of the licensed rights unless terminated under section 6.
 
----
+## 2. Distribution and attribution
+You may share and redistribute Covered Material and adaptations, including in commercial contexts, provided you retain applicable copyright, attribution, license and third-party notices, supply this license text or a durable link to it, identify substantial modifications, and make the scope of Covered Material clear. Do not remove the training reservation from Covered Material, grant recipients broader rights over Covered Material than you received, or misrepresent modified material as the official release. Your independent additions may be licensed separately; this license does not require disclosure of unrelated project code or private project documents. No trademark, endorsement, certification or patent license is implied. Accurate factual references to the project are permitted. Separate third-party permissions remain necessary.
 
-## 1. Rights Holder and Scope
+## 3. Permitted AI use (inference and retrieval)
+You may read, index, search, summarize, cite, embed and retrieve Covered Material for non-training retrieval-augmented generation, contextual reasoning and task execution, including with human-assisted or autonomous agents. You may send necessary material to a processor solely for such use, subject to lawful access, confidentiality and terms that do not grant the processor training rights in the material. Context-window processing, local caches, search indexes and vector stores used solely for retrieval, and ordinary project-specific memory that does not update or improve a model through training are permitted. Reasonable retention and deletion are governed by applicable privacy/security obligations. A user of an agent is not required to train a model to use the framework. Distribution of substantial copies remains subject to section 2. This permission does not override project access controls or authorize disclosure of private data.
 
-The Allzy Framework materials in this repository are owned by Flommox unless otherwise stated.
+## 4. Rights reserved for AI training and text/data mining
+To the extent of the licensor's enforceable rights, no permission is granted to use Covered Material, substantial extracts, or adaptations of Covered Material as training, fine-tuning, alignment, reinforcement-learning, distillation, synthetic training-data generation, or other model-development datasets intended to update model parameters or teach a model reusable behavior from the Covered Material. Do not collect, reproduce, extract or supply Covered Material for these purposes, or use a retrieval permission as a pretext to build such datasets. Separate written permission is required for otherwise restricted acts. Ordinary inference-time use, retrieval-only embeddings and evaluating the result of a project task without model training are not prohibited. This reservation concerns protected material and acts within the licensor's rights, not ownership of abstract ideas, facts, independently developed implementations or all model outputs. No restriction is asserted on acts that do not require permission or on mandatory statutory exceptions. The licensor expressly reserves rights for text and data mining under applicable law (including Article 4(3), Directive (EU) 2019/790 and § 44b(3) UrhG) except for the expressly licensed retrieval/inference purposes. See `ai.txt` and `tdm-policy.json`; these notices describe, not enlarge, this grant.
 
-Protected materials include, where legally protectable:
+## 5. Third-party material; no retroactive revocation
+The file-specific authorized manifest controls the initial license scope. For a downstream copy or adaptation, identify the authorized source material and retain its applicable notices. A portable adoption package may carry the release identity and exact source-member grant evidence without carrying the entire framework. Third-party materials retain their own licenses and notices, and must not be subjected to incompatible additional restrictions. Historical public grants already validly made remain governed by their own terms; new restrictions do not retroactively revoke them. Private source evidence, personal data and trademarks are not granted here. If you lack rights to a particular file, obtain permission or omit it.
 
-- written documentation
-- prompt texts
-- templates
-- examples
-- terminology descriptions
-- diagrams
-- public-facing framework descriptions
-- named framework materials
-- related written materials
-- the selection, arrangement, and organization of the repository materials
+## 6. Compliance and termination
+If you violate these terms, the grant terminates for the affected use, subject to mandatory law. The licensor may reinstate the grant in writing; a lawful recipient's separate compliant grant is not automatically terminated by another recipient's breach. Terms concerning attribution, reserved rights, liability and third-party rights survive to the extent applicable.
 
-The names **Allzy**, **Allzy Framework**, **Prism**, and **Splice** are used as project, product, framework, or utility names associated with the Allzy ecosystem.
+## 7. Warranty and liability
+Covered Material is provided as is, without warranties to the maximum extent permitted by law. The licensor is not liable for losses arising from use to the maximum extent permitted by law. Nothing excludes liability that cannot lawfully be excluded, including mandatory consumer protections and liability for intent or gross negligence where applicable. Users remain responsible for their own implementation, verification, security, and legal compliance. Invalid provisions are limited to the extent required by mandatory law; remaining provisions continue where legally possible.
 
-No permission is granted to use these names, or confusingly similar names, in a way that implies official affiliation, endorsement, certification, sponsorship, compatibility, or origin from Allzy or Flommox without prior written permission.
-
-This license does not claim exclusive ownership over general ideas, abstract methods, generic concepts, common workflow patterns, functional principles, procedures, systems, or terms that are not legally protectable on their own.
-
-This license applies to the protected expression, wording, structure, selection, arrangement, documentation, prompts, templates, examples, names, and materials provided in this repository.
-
----
-
-## 2. Permitted Uses
-
-The following uses are permitted without prior written permission:
-
-- **Personal learning** — You may read, study, and understand the framework for your own education.
-- **Internal application** — You may apply the framework methodology within your own private or internal organizational work.
-- **Private documentation** — You may reference the framework in private notes, private wikis, internal documentation, or internal planning materials.
-- **Attribution-based reference** — You may cite, quote, or discuss limited portions of the framework in articles, blog posts, research, commentary, videos, or presentations, provided proper attribution is given.
-- **Non-public evaluation** — You may evaluate the framework internally to decide whether it is useful for your own work.
-
-These permissions are limited to uses that do not redistribute, repackage, publish, embed, train on, commercialize, or productize the framework materials beyond what is expressly permitted in this license.
-
----
-
-## 3. Prohibited Uses
-
-The following uses are prohibited without prior written permission from Flommox:
-
-### 3.1 Redistribution and Republication
-
-You may not copy, mirror, republish, repackage, sublicense, sell, or redistribute the Allzy Framework materials, in original or modified form, as a public resource, downloadable package, product, service, dataset, documentation set, course, template library, prompt library, or competing framework.
-
-### 3.2 Competing Framework or Product Use
-
-You may not copy, restructure, substantially reproduce, adapt, or derive from the protected expression, structure, documentation, prompt texts, templates, examples, named framework materials, or public-facing framework descriptions to create, operate, market, or improve a competing framework, methodology product, prompt system, documentation system, workflow system, or commercial software product.
-
-### 3.3 AI Training, Integration, and Model Use
-
-No part of the Allzy Framework materials may be used, without prior written permission, to train, fine-tune, align, evaluate, benchmark, distill, embed, encode, index, vectorize, systematize, or otherwise integrate into any artificial intelligence system, machine learning model, AI assistant, agent platform, developer tool, prompt platform, retrieval system, workflow automation system, commercial software product, or competing product.
-
-This includes use as or in:
-
-- training data
-- fine-tuning data
-- alignment data
-- evaluation data
-- benchmark data
-- distillation data
-- embedding databases
-- vector stores
-- retrieval-augmented generation systems
-- AI agent instructions
-- system prompts
-- prompt libraries
-- workflow automation logic
-- developer tooling
-- product behavior design
-- commercial AI product features
-
-This restriction does not prevent individuals or organizations from using the framework internally to understand, plan, document, debug, or implement their own projects, provided the framework materials themselves are not redistributed, embedded into a product, used for AI training or model/tool behavior design, or used as the basis for a competing commercial offering.
-
-For the avoidance of doubt, the "Internal application" permission in Section 2 covers applying the framework's methodology and concepts to your own non-AI work product. It does not authorize incorporating the protected materials into the configuration, prompts, instructions, or behavior of any AI system, model, or agent — including purely internal or non-distributed AI tooling.
-
-### 3.4 Scraping and Bulk Extraction
-
-You may not scrape, crawl, bulk download, programmatically extract, harvest, or convert the framework materials for dataset creation, indexing, embedding, training, benchmarking, product ingestion, or redistribution.
-
-### 3.5 Unauthorized Name Use
-
-You may not use the names **Allzy**, **Allzy Framework**, **Prism**, **Splice**, or confusingly similar names in a way that suggests official affiliation, endorsement, certification, sponsorship, compatibility, or origin from Allzy or Flommox without prior written permission.
-
-Third-party tools, scripts, integrations, articles, or references must not present themselves as official Allzy tools or official Allzy Framework extensions unless explicitly authorized.
-
----
-
-## 4. Attribution Requirements
-
-When referencing the Allzy Framework in any permitted public context, you must:
-
-- clearly identify **Allzy Framework** as the source
-- credit **Flommox** as the author or rights holder
-- link to the official repository when practical
-- not present the framework, its materials, or its named components as your own original work
-- not remove or obscure copyright, authorship, license, or attribution notices
-- not imply that your work is official, endorsed, certified, sponsored, or maintained by Allzy or Flommox without prior written permission
-
-Suggested attribution:
-
-> Allzy Framework by Flommox
-
----
-
-## 5. Official Tooling Boundary
-
-**Prism** and **Splice** are official Allzy utilities.
-
-Their names, public descriptions, documentation, and associated written materials are part of the Allzy ecosystem materials protected by this license where legally protectable.
-
-Independent third-party tools, scripts, integrations, or adaptations:
-
-- must not use the names **Prism** or **Splice** in a way that implies they are official Allzy tools
-- must not claim official compatibility, certification, sponsorship, or endorsement by Allzy or Flommox
-- must not present themselves as official extensions or continuations of the Allzy Framework
-- must include a clear disclaimer if they reference Allzy Framework concepts publicly
-
-This boundary exists to reduce user confusion and preserve the integrity of official Allzy tooling.
-
----
-
-## 6. No Trademark Grant
-
-This license does not grant any trademark, service mark, trade name, brand, logo, domain name, or other naming rights.
-
-Use of the names **Allzy**, **Allzy Framework**, **Prism**, or **Splice** is only permitted for truthful attribution, reference, or commentary, and only in a way that does not imply official affiliation, endorsement, certification, sponsorship, compatibility, or origin.
-
-Trademark, service mark, trade name, brand, logo, domain name, or other naming rights may require separate registration, enforcement, or written permission.
-
----
-
-## 7. No Open Source Grant
-
-This repository is publicly visible, but it is not licensed as open source software or open content.
-
-No permission is granted for unrestricted copying, modification, redistribution, commercial use, AI training, model integration, product integration, or derivative product development except where expressly permitted in this license.
-
-All rights not explicitly granted are reserved.
-
----
-
-## 8. No Warranty
-
-The Allzy Framework materials are provided as-is, without warranty of any kind, express or implied.
-
-Flommox makes no representations or warranties regarding the accuracy, completeness, reliability, suitability, availability, legal status, or fitness for a particular purpose of the materials.
-
-Use of the framework is at your own discretion and risk.
-
----
-
-## 9. Limitation of Liability
-
-To the maximum extent permitted by applicable law, Flommox shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or for any loss of profits, revenue, data, or goodwill, arising out of or in connection with the use of, or inability to use, the Allzy Framework materials, regardless of the legal theory on which such liability is based.
-
-This limitation applies even if Flommox has been advised of the possibility of such damages and even if a remedy set out in this license fails of its essential purpose.
-
-Nothing in this license excludes or limits liability that cannot be excluded or limited under applicable mandatory law, including liability for death, personal injury, or fraud.
-
----
-
-## 10. Permission Requests
-
-For licensing inquiries, permission requests, commercial use, AI-related use, integration requests, or questions about permitted use, contact:
-
-**contact@allzy.de**
-
----
-
-## 11. General Provisions
-
-**Severability.** If any provision of this license is found to be invalid, illegal, or unenforceable, that provision shall be limited or removed to the minimum extent necessary, and the remaining provisions shall remain in full force and effect.
-
-**Governing Law and Jurisdiction.** This license is governed by the laws of Germany, excluding its conflict-of-laws rules and the United Nations Convention on Contracts for the International Sale of Goods. Subject to any mandatory consumer-protection rules of your jurisdiction, the courts of Germany have exclusive jurisdiction over any dispute arising out of or in connection with this license.
-
-**Entire Agreement.** This license constitutes the entire agreement between you and Flommox regarding the Allzy Framework materials and supersedes any prior or contemporaneous agreements or understandings, written or oral, regarding their subject matter.
-
-**Changes to This License.** Flommox may update this license for future versions of the Allzy Framework materials. Changes apply prospectively from the date of publication and do not retroactively alter the terms under which a previously obtained copy was licensed, except as required by applicable law.
-
----
-
-## 12. Human-Readable Summary
-
-This summary is provided for convenience only. The license sections above govern.
-
-You may read, study, reference, and internally apply the Allzy Framework.
-
-You may cite or discuss limited portions publicly with proper attribution.
-
-You may not copy, repackage, redistribute, scrape, train AI systems on, embed into products, or use the protected materials to create competing frameworks, prompt systems, AI tools, workflow platforms, or commercial products without prior written permission.
-
-You may not use the names **Allzy**, **Allzy Framework**, **Prism**, or **Splice** in a way that creates confusion or implies official affiliation.
-
-The materials are provided as-is, with no warranty and limited liability (Sections 8–9).
-
-This license is governed by German law, with disputes subject to German courts (Section 11).
-
-All rights not explicitly granted are reserved.
+## 8. Separate permission
+For other uses contact the verified maintainer through the repository's contact channel. See the release authorization procedure (`release/publication-gate.md`) in the full framework repository; in an extracted adoption package use the source release identity in SOURCE.md. The procedure does not create legal authority by itself. No general training license is implied by public access, an agent instruction file, or retrieval availability. The license text prevails over summaries. This is the final local license text, not a legal opinion or a public grant. Actual title and compatibility with applicable law and third-party rights must be established before public activation.

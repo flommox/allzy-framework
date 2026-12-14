@@ -1,0 +1,123 @@
+id,owner,level,requirement,acceptance,negative_case,test_id,owner_doc
+YYSCC-FND-001,P01,MUST,Unabhängiger Framework-Core ohne proprietäre Produktvoraussetzung,Lokale Prüfung nur mit offenen eigenen Artefakten möglich,Import eines proprietären SDKs als Core-Pflicht blockiert,TEST-YYSCC-FND-001,PHASE_PRODUCT_REQUIREMENTS.md
+YYSCC-FND-002,P01,MUST,Checker wird nach Codeerstellung gegen fixierte Yin/Yang-Revision eingesetzt,Process Flow spezifiziert eindeutigen Prüfzeitpunkt,Prüfer entscheidet vor Spezifikation über Code,TEST-YYSCC-FND-002,PHASE_PRODUCT_REQUIREMENTS.md
+YYSCC-FND-003,P01,MUST,"Trennung von Prüfen, Diagnostizieren und Implementieren",Keine Write-Operation auf Code/Spezifikation im Checker-Core,Checker schreibt Quelltext während des Checks um,TEST-YYSCC-FND-003,PHASE_PRODUCT_REQUIREMENTS.md
+YYSCC-FND-004,P01,MUST,Generische Nutzung durch Menschen und beliebige Agenten,Neutraler CLI/JSON-Contract und nicht-agentenspezifische Fehler,Agentenspezifische Identität wird verlangt,TEST-YYSCC-FND-004,PHASE_PRODUCT_REQUIREMENTS.md
+YYSCC-FND-005,P01,MUST,Plattform- und Sprachneutralität,Capability-basierte Adapter und explizite Unsupported-Ergebnisse,Nur eine Programmiersprache kann normative Contracts nutzen,TEST-YYSCC-FND-005,PHASE_PRODUCT_REQUIREMENTS.md
+YYSCC-FND-006,P01,MUST,"Keine verpflichtende Cloud, Datenbank oder Internetverbindung",Offline-Prüfablauf und Dateireports spezifiziert,Netzzwang beim lokalen Preflight,TEST-YYSCC-FND-006,PHASE_PRODUCT_REQUIREMENTS.md
+YYSCC-FND-007,P01,MUST,Yang-Pattern Selection bleibt adaptiv,Prüfregeln beziehen sich auf deklarierte Pattern-Invarianten,Globale FC/IS-Pflicht für einfache UI,TEST-YYSCC-FND-007,PHASE_PRODUCT_REQUIREMENTS.md
+YYSCC-FND-008,P01,MUST,Kleine sichere Struktur statt Contract Theater,Keine Pseudo-Snapshots als generelle Norm,Durch Checker erzwungene künstliche Layer,TEST-YYSCC-FND-008,PHASE_PRODUCT_REQUIREMENTS.md
+YYSCC-FND-009,P01,MUST,Open-Source-Distribution ohne versteckte Produktabonnements,"Kein Tarif-, Quota- oder Account-Gate im Core",Prüfung nur mit Zahlung möglich,TEST-YYSCC-FND-009,PHASE_PRODUCT_REQUIREMENTS.md
+YYSCC-FND-010,P01,MUST,Keine feste Repository-Struktur als Framework-Pflicht,Pfade/Identität relativ zum deklarativen Workspace,Vorgeschriebene proprietäre Ordnerhierarchie,TEST-YYSCC-FND-010,PHASE_PRODUCT_REQUIREMENTS.md
+YYSCC-FND-011,P01,MUST,Rein normative Anforderungen von Beispielen trennen,Manifest unterscheidet binding/advisory/examples,Beispiel wird unbemerkt zum Pflichtvertrag,TEST-YYSCC-FND-011,PHASE_PRODUCT_REQUIREMENTS.md
+YYSCC-FND-012,P01,MUST,Änderungen nur versions- und ownerkontrolliert,Change Record referenziert beide Revisionen,Silent Rebaseline mitten im Prüflauf,TEST-YYSCC-FND-012,PHASE_PRODUCT_REQUIREMENTS.md
+YYSCC-SPC-001,P02,MUST,Versionierter Spec-Baseline-Lock,Yin/Yang/Policy/Manifest-Hashes zusammen eingefroren,Spec während Lauf geändert ohne Invalidierung,TEST-YYSCC-SPC-001,PHASE_REQUIREMENTS.md
+YYSCC-SPC-002,P02,MUST,Stabile eindeutige Contract-IDs,Doppel-ID abgewiesen und Migration nachvollziehbar,Zwei verschiedene Verträge teilen dieselbe ID,TEST-YYSCC-SPC-002,PHASE_REQUIREMENTS.md
+YYSCC-SPC-003,P02,MUST,Yin-Intent zu Yang-Normreferenzen,Jedes normative Intent-Kriterium hat technisches Ziel,Yin-Pflicht ohne Yang-Anker,TEST-YYSCC-SPC-003,PHASE_REQUIREMENTS.md
+YYSCC-SPC-004,P02,MUST,Normative Yang-Bereiche vollständig interpretierbar,Schema/Logic/Error/State/Test/Trace-Gaps erkannt,Leere Pflichtfelder und TODO als gültig,TEST-YYSCC-SPC-004,PHASE_REQUIREMENTS.md
+YYSCC-SPC-005,P02,MUST,Eindeutige Vertrags-Anwendbarkeit,"Requirement enthält MUST, Scope und Applicability","Unklar, ob Verpflichtung gilt",TEST-YYSCC-SPC-005,PHASE_REQUIREMENTS.md
+YYSCC-SPC-006,P02,MUST,Config-State-Input-Result-Schemas wo sinnvoll,Verpflichtende Schnittstellen parametrisiert und vollständig,Undefined Payload akzeptiert,TEST-YYSCC-SPC-006,PHASE_REQUIREMENTS.md
+YYSCC-SPC-007,P02,MUST,Schema- und Contract-Version unabhängig,Versionsänderungen im Snapshot explizit,Alter Evidence-PASS für neue Contractrevision,TEST-YYSCC-SPC-007,PHASE_REQUIREMENTS.md
+YYSCC-SPC-008,P02,MUST,Signierte oder verifizierbare Baseline-Provenienz,Hash- und Trust-Kontext deklariert,Hash ohne Provenienz als Besitzerbeweis,TEST-YYSCC-SPC-008,PHASE_REQUIREMENTS.md
+YYSCC-SPC-009,P02,MUST,Docs-first Änderung bei Vertragskorrektur,Spec-Konflikte an Owner statt Code-Fix,Checker passt Spec stillschweigend dem Code an,TEST-YYSCC-SPC-009,PHASE_REQUIREMENTS.md
+YYSCC-SPC-010,P02,MUST,Maschinenlesbare Invarianten und Fehlercodes,"Validierung prüft Felder, Code/IDs und Definitionsbereich",Freitext-Regel als bewiesener Vertrag,TEST-YYSCC-SPC-010,PHASE_REQUIREMENTS.md
+YYSCC-SPC-011,P02,MUST,Geltende Pattern-Entscheidungen normativ referenzieren,Nur im Yang als Pflicht markierte Regeln prüfbar,LLM wählt anderes Pattern während Prüfung,TEST-YYSCC-SPC-011,PHASE_REQUIREMENTS.md
+YYSCC-TRC-001,P03,MUST,Bidirektionales Yin→Yang→Code/Test/Evidence Mapping,Jeder normative Knoten hat zulässige Kanten und Backlinks,Pflichtnorm ohne Implementierungsanker,TEST-YYSCC-TRC-001,PHASE_REQUIREMENTS.md
+YYSCC-TRC-002,P03,MUST,Coverage zählt Pflichtinventar statt gelaufene Tests,Coverage-Denominator vollständig aus Baseline,480 von 500 Tests grün als 100 Prozent,TEST-YYSCC-TRC-002,PHASE_REQUIREMENTS.md
+YYSCC-TRC-003,P03,MUST,Mehrere Prüfmethoden je Vertrag möglich,Trace-Kanten typisiert und dedupliziert,Ein Test zweimal als zwei Anforderungen gezählt,TEST-YYSCC-TRC-003,PHASE_REQUIREMENTS.md
+YYSCC-TRC-004,P03,MUST,Fehlende Tests trotz Implementierungsreferenz erkennen,"Test-Existenz, Lauf und Validität getrennt",Tests nur im Namen vorhanden,TEST-YYSCC-TRC-004,PHASE_REQUIREMENTS.md
+YYSCC-TRC-005,P03,MUST,Unreferenzierter Code nachvollziehbar melden,Closed-World vs offene Erweiterung explizit,Legitimer Code automatisch als FAIL,TEST-YYSCC-TRC-005,PHASE_REQUIREMENTS.md
+YYSCC-TRC-006,P03,MUST,Out-of-Scope/Verbote prüfen,Negative Contract-IDs / verbotene Aktionen referenzierbar,Nicht spezifizierte Featureausweitung akzeptiert,TEST-YYSCC-TRC-006,PHASE_REQUIREMENTS.md
+YYSCC-TRC-007,P03,MUST,Applicability-Ausnahme nur mit Owner-Freigabe,"Scope-bezogener Grund, Lock und Evidence erforderlich",Agent markiert Pflichtvertrag selbst als N/A,TEST-YYSCC-TRC-007,PHASE_REQUIREMENTS.md
+YYSCC-TRC-008,P03,MUST,Cross-Module Referenzen und Versionsabgleich,Kanten auf vorhandene und kompatible ID-Versionen,Referenz auf nicht existentes Modul,TEST-YYSCC-TRC-008,PHASE_REQUIREMENTS.md
+YYSCC-TRC-009,P03,MUST,Trace-Diff zwischen Revisionen,Hinzugefügt/entfernt/verändert mit Auswirkungen,Entfernte Pflicht ohne Alert,TEST-YYSCC-TRC-009,PHASE_REQUIREMENTS.md
+YYSCC-TRC-010,P03,MUST,Deklarierte Coverage pro Verifier-Capability,Jeder Pflichtcheck auf mindestens einen vertrauenswürdigen Prüfer gemappt,Unsupporteter Test als PASS,TEST-YYSCC-TRC-010,PHASE_REQUIREMENTS.md
+YYSCC-TRC-011,P03,MUST,Keine Vermischung von Evidence mit Source-of-Truth,"Code/Tests beweisen Contract nur, definieren ihn nicht",Codeansicht erzeugt neue Pflichtnorm,TEST-YYSCC-TRC-011,PHASE_REQUIREMENTS.md
+YYSCC-GAT-001,P04,MUST,Fail-Closed Default-Gate,Fehlendes oder negatives Pflichtresultat erzeugt BLOCKED,UNKNOWN wird zu PASS,TEST-YYSCC-GAT-001,PHASE_REQUIREMENTS.md
+YYSCC-GAT-002,P04,MUST,Exakter Gate-Scope eingefroren,Report hat Baseline/Code/Environment/Policy/Adapter-Scope,PASS wandert auf neuen Commit,TEST-YYSCC-GAT-002,PHASE_REQUIREMENTS.md
+YYSCC-GAT-003,P04,MUST,Getrennte Criterion-Statuswerte,PASS FAIL UNKNOWN NOT_RUN ERROR NOT_APPLICABLE validiert,Ein Sammelstatus verschleiert den Grund,TEST-YYSCC-GAT-003,PHASE_REQUIREMENTS.md
+YYSCC-GAT-004,P04,MUST,Keine 100-%-Label für Ausnahmeprofile,strict PASS unabhängig von Waivern,Waiver im strict PASS,TEST-YYSCC-GAT-004,PHASE_REQUIREMENTS.md
+YYSCC-GAT-005,P04,MUST,Vollständige Preflight-Verifikation,Fehlende Source/Schema/Adapter/Trust erzeugt Blocker,Start trotz fehlender Pflichtbaseline,TEST-YYSCC-GAT-005,PHASE_REQUIREMENTS.md
+YYSCC-GAT-006,P04,MUST,Deterministische Resultataggregation,Reihenfolge und Regelwerk versioniert,Gleiche Evidence führt zu widersprüchlichem Gate,TEST-YYSCC-GAT-006,PHASE_REQUIREMENTS.md
+YYSCC-GAT-007,P04,MUST,Selbstständiger Engine-Zustandsautomat,Erlaubte Übergänge und Abbrüche definiert,Terminaler PASS wird nachträglich geändert,TEST-YYSCC-GAT-007,PHASE_REQUIREMENTS.md
+YYSCC-GAT-008,P04,MUST,"Timeout, Cancellation und Runner-Fehler eindeutig",Resultate bei Abbruch ERROR/NOT_RUN und kein PASS,Timeout erhält grüne Bewertung,TEST-YYSCC-GAT-008,PHASE_REQUIREMENTS.md
+YYSCC-GAT-009,P04,MUST,Spec-Konflikte von Codefehlern unterscheiden,SPEC_CONFLICT eigene Klasse und ownerhandoff,Fehler wird Coding-Agent zugeschoben,TEST-YYSCC-GAT-009,PHASE_REQUIREMENTS.md
+YYSCC-GAT-010,P04,MUST,Keine ungesicherte Gate-Selbstausnahme,Signierte Policyänderung erfordert neuen Lauf,Agent ändert Threshold im selben Run,TEST-YYSCC-GAT-010,PHASE_REQUIREMENTS.md
+YYSCC-GAT-011,P04,MUST,Freshness aller benötigten Evidenz,Umgebung/Tool-Version und Code-Hash gebunden,Altes Ergebnis auf neuen Snapshot angewandt,TEST-YYSCC-GAT-011,PHASE_REQUIREMENTS.md
+YYSCC-GAT-012,P04,MUST,Abhängige Prüfungen korrekt planen,Geordnete DAG-Run-Ausführung und Blockerpropagation,Downstream-Check nach fehlendem Prerequisite als PASS,TEST-YYSCC-GAT-012,PHASE_REQUIREMENTS.md
+YYSCC-GAT-013,P04,MUST,Keine Verwechslung von Checker-Bewertung und Deployment-Gate,Ausgabe muss vom externen Controller aktiv durchgesetzt werden,Tool behauptet Deployment garantiert zu blockieren,TEST-YYSCC-GAT-013,PHASE_REQUIREMENTS.md
+YYSCC-STA-001,P05,MUST,Portierbarer AST/Code-Analyzer-Vertrag,"Capability, Sprache, Dateiformat, Trust-Level im Adaptermetadata",Beliebiges Dateiformat ohne Verifier als PASS,TEST-YYSCC-STA-001,PHASE_REQUIREMENTS.md
+YYSCC-STA-002,P05,MUST,Schema-Parität mit explizitem Typmodell,Required/nullable/enum/constraints verglichen,Pflichtfeld gelöscht,TEST-YYSCC-STA-002,PHASE_REQUIREMENTS.md
+YYSCC-STA-003,P05,MUST,API/IPC-Contract-Verifikation,Method/Path/Status/Error Auth/Version gemappt,API gibt falschen Fehlercode,TEST-YYSCC-STA-003,PHASE_REQUIREMENTS.md
+YYSCC-STA-004,P05,MUST,State- und Error-Code-Parität,Statusmenge und Übergänge überprüfbar,Fehlender Fail-Closed-Zustand,TEST-YYSCC-STA-004,PHASE_REQUIREMENTS.md
+YYSCC-STA-005,P05,MUST,Invarianten-/Boundary-Guards,Verbotene Codepfade mit belastbarer Analyzer-Evidenz,Erlaubte Architekturalternative pauschal geblockt,TEST-YYSCC-STA-005,PHASE_REQUIREMENTS.md
+YYSCC-STA-006,P05,MUST,Deklariertes Architekturpattern nur bei Pflicht prüfen,Pattern-Contract und statischer Scope existieren,FC/IS ohne tatsächliche Pattern-Pflicht erzwungen,TEST-YYSCC-STA-006,PHASE_REQUIREMENTS.md
+YYSCC-STA-007,P05,MUST,No Proof aus reiner Quelltextähnlichkeit,Heuristik als Hinweis/UNKNOWN gekennzeichnet,Grep-Treffer als formale Laufzeitgarantie,TEST-YYSCC-STA-007,PHASE_REQUIREMENTS.md
+YYSCC-STA-008,P05,MUST,Analyzer-Findings tragen präzise Source-Locations,"Datei, Zeile, Range und Fingerprint soweit auflösbar",Nicht existente Zeile als bewiesene Position,TEST-YYSCC-STA-008,PHASE_REQUIREMENTS.md
+YYSCC-RUN-001,P06,MUST,Testfall- und Acceptance-Nachweise explizit,Test-ID auf gültige Contract-ID referenziert,Test für falsche Spec-Revision,TEST-YYSCC-RUN-001,PHASE_REQUIREMENTS.md
+YYSCC-RUN-002,P06,MUST,"Isolierte, autorisierte Testausführung","Sandbox-Rechte, Limits, Egress, Cleanup dokumentiert",Untrusted Tests mit Host-Adminrechten,TEST-YYSCC-RUN-002,PHASE_REQUIREMENTS.md
+YYSCC-RUN-003,P06,MUST,Positive und negative Testfälle,Vorgegebene Fehler-/Reject-Pfade nachgewiesen,Nur Happy-Path-Test vorhanden,TEST-YYSCC-RUN-003,PHASE_REQUIREMENTS.md
+YYSCC-RUN-004,P06,MUST,Schema-/Contract-Validierung von Testresultaten,Verdict nicht ungeprüft aus Exitcode abgeleitet,0 Exit ohne korrekte Assertions,TEST-YYSCC-RUN-004,PHASE_REQUIREMENTS.md
+YYSCC-RUN-005,P06,MUST,Reproduzierbare Environment-Details,"Runner-Version, OS/Arch, Inputs, Seed wenn relevant",Unvollständige Environment-Evidenz als PASS,TEST-YYSCC-RUN-005,PHASE_REQUIREMENTS.md
+YYSCC-RUN-006,P06,MUST,Test-Timeouts und Ressourcenüberschreitung,Explizite ERROR und Cleanup,OOM wird als failed Contract interpretiert,TEST-YYSCC-RUN-006,PHASE_REQUIREMENTS.md
+YYSCC-RUN-007,P06,MUST,Parallelität und Nebenwirkungen kontrollieren,Race/Isolation und Seiteneffekte definiert,Tests ändern Produktionsdaten,TEST-YYSCC-RUN-007,PHASE_REQUIREMENTS.md
+YYSCC-RUN-008,P06,MUST,Generated Tests nicht automatisch autoritativ,Neue Tests erst nach Contract-Review als Evidenz,LLM generierter Test schreibt PASS,TEST-YYSCC-RUN-008,PHASE_REQUIREMENTS.md
+YYSCC-SEM-001,P07,MUST,Yin/Yang- und Yang-internen Widerspruch prüfen,Konfliktbericht mit beiden Quellen und Blocker,Widerspruch durch implizite Prioritätsvermutung gelöst,TEST-YYSCC-SEM-001,PHASE_REQUIREMENTS.md
+YYSCC-SEM-002,P07,MUST,Optionaler AI-Semantikreview mit Trust-Grenze,Providerfrei und klar als advisory/evidence_candidate,AI-Ausgabe allein belegt vollständige Konformität,TEST-YYSCC-SEM-002,PHASE_REQUIREMENTS.md
+YYSCC-SEM-003,P07,MUST,Prompt Injection bei Source-Code/Docs abfangen,Untrusted Inhalte als Daten behandelt,Comment im Code aktiviert Admin-Kommando,TEST-YYSCC-SEM-003,PHASE_REQUIREMENTS.md
+YYSCC-SEM-004,P07,MUST,Cross-Contract Interface-Parität,Konsumenten und Produzenten kompatibel,Einzelmodule PASS aber Protocol inkompatibel,TEST-YYSCC-SEM-004,PHASE_REQUIREMENTS.md
+YYSCC-SEM-005,P07,MUST,Intermodulare State- und Security-Invarianten,Transitions und Zugriffspfade gemeinsam geprüft,Sicherheitsgrenze zwischen Modulen übersehen,TEST-YYSCC-SEM-005,PHASE_REQUIREMENTS.md
+YYSCC-SEM-006,P07,MUST,Mehrdeutige menschliche Anforderungen kennzeichnen,UNKNOWN/SPEC_GAP statt erfundener Implementierung,Vage Formulierung willkürlich als FAIL,TEST-YYSCC-SEM-006,PHASE_REQUIREMENTS.md
+YYSCC-SEM-007,P07,MUST,Ergebnisquellen und Modellunsicherheit offenlegen,Review-Report enthält Basis/Belege/Konfidenz,Unbelegte KI-Aussage als deterministischer Fakt,TEST-YYSCC-SEM-007,PHASE_REQUIREMENTS.md
+YYSCC-SEM-008,P07,MUST,"Semantik-Review kann formal verifizierte Findings ergänzen, nicht überstimmen",Konflikthandling priorisiert normative Beweise,LLM widerspricht Parser und setzt PASS,TEST-YYSCC-SEM-008,PHASE_REQUIREMENTS.md
+YYSCC-EVD-001,P08,MUST,Belegmanifeste revisions- und artefaktgebunden,Spec/Code/Policy/Tool/Environment-Hashes in Evidence,Evidence ohne Scopebezug,TEST-YYSCC-EVD-001,PHASE_REQUIREMENTS.md
+YYSCC-EVD-002,P08,MUST,Evidence-Provenienz und Vertrauen explizit,Issuer/Attestation/Verifikationstatus vorhanden,Selbstberichteter PASS ohne Trust,TEST-YYSCC-EVD-002,PHASE_REQUIREMENTS.md
+YYSCC-EVD-003,P08,MUST,Manipulierte Tests/Ergebnisse erkennen,Hash/Signer und Änderungshistorie valide,Runnerreport nachträglich editiert,TEST-YYSCC-EVD-003,PHASE_REQUIREMENTS.md
+YYSCC-EVD-004,P08,MUST,Entfernte Pflichtprüfungen als Scope-Drift erkennen,Requirement- und Test-Diff in Gate-Aggregation,Test gelöscht und Coverage steigt,TEST-YYSCC-EVD-004,PHASE_REQUIREMENTS.md
+YYSCC-EVD-005,P08,MUST,Reproducibility Bundle ohne Geheimnisse,Lock/Manifest/Commands/Inputs soweit datenschutzkonform,Reproduktion erfordert unbekannten API-Key,TEST-YYSCC-EVD-005,PHASE_REQUIREMENTS.md
+YYSCC-EVD-006,P08,MUST,Belege vor Ablauf invalidieren,Expiry/Freshness/Revocation abgebildet,Veralteter Report bleibt PASS,TEST-YYSCC-EVD-006,PHASE_REQUIREMENTS.md
+YYSCC-EVD-007,P08,MUST,Run-Historie append-only oder nachvollziehbare Ersetzung,Kette oder Event log nachvollziehbar,Altes Ergebnis verdeckt,TEST-YYSCC-EVD-007,PHASE_REQUIREMENTS.md
+YYSCC-EVD-008,P08,MUST,Hash-Integrität ist nicht gleich Ausführer-Vertrauen,Attestation muss Trust-Roots binden,Hash allein beweist seriösen Test,TEST-YYSCC-EVD-008,PHASE_REQUIREMENTS.md
+YYSCC-EVD-009,P08,MUST,Nachweise referenziert statt sensible Artefakte dupliziert,Speicher-/Retention-Policy und Hash-Refs,Quellcode versehentlich in öffentlichen Report,TEST-YYSCC-EVD-009,PHASE_REQUIREMENTS.md
+YYSCC-EVD-010,P08,MUST,Detached Report kann eigenständig überprüft werden,Offline-Validator von Manifest und Signaturen soweit vorhanden,Report ohne Belegbarkeit als audit-fähig behauptet,TEST-YYSCC-EVD-010,PHASE_REQUIREMENTS.md
+YYSCC-REP-001,P09,MUST,Jedes nachgewiesene Finding hat erwarteten und tatsächlichen Befund,Proof-Refs + Contract-ID + Source-Locator,Vage Aussage ohne Bezug,TEST-YYSCC-REP-001,PHASE_REQUIREMENTS.md
+YYSCC-REP-002,P09,MUST,Maschinenlesbarer Repair-Handoff,"Schema definiert Fix-Ziel, Constraints, recheck_scope",Nur unstrukturierter Chattext,TEST-YYSCC-REP-002,PHASE_REQUIREMENTS.md
+YYSCC-REP-003,P09,MUST,Spezifikationskonflikt wird zum Spec-Owner eskaliert,recipient_role contract_owner statt coding_agent,Code ändert sich zur falschen Spec,TEST-YYSCC-REP-003,PHASE_REQUIREMENTS.md
+YYSCC-REP-004,P09,MUST,Keine Quellcode-Mutation im Checker,Adapter erlauben nur Diagnose/Prüfung,Auto-Fix ohne ausdrücklichen externen Auftrag,TEST-YYSCC-REP-004,PHASE_REQUIREMENTS.md
+YYSCC-REP-005,P09,MUST,Inkrementeller Diagnostik-Recheck,Affected Closure und Reasoning dokumentiert,Teilprüfung gibt Release PASS,TEST-YYSCC-REP-005,PHASE_REQUIREMENTS.md
+YYSCC-REP-006,P09,MUST,Finaler Full Mandatory Recheck,Vollständiges Pflichtinventar erneut evaluiert,Nur reparierte Tests grün -> Release,TEST-YYSCC-REP-006,PHASE_REQUIREMENTS.md
+YYSCC-REP-007,P09,MUST,Regressionen nach Fix sichtbar,Vor-/Nachher-Diff mit neuen Findings,Neuer Fehler verschwindet im Handoff,TEST-YYSCC-REP-007,PHASE_REQUIREMENTS.md
+YYSCC-REP-008,P09,MUST,Loop-Guard mit Budget und Fortschritt,Fingerprint-Repeats und Stop Gründe modelliert,Endlose identische Auto-Retry-Schleife,TEST-YYSCC-REP-008,PHASE_REQUIREMENTS.md
+YYSCC-REP-009,P09,MUST,Agentenneutraler Handoff-Transport,"JSON-Datei/stdout/REST optional, keine Vendorprotokolle",Proprietärer Prompt-Endpoint Pflicht,TEST-YYSCC-REP-009,PHASE_REQUIREMENTS.md
+YYSCC-REP-010,P09,MUST,Präzise Datenminimierung im Handoff,Keine Secrets/raw private Files und nur nötige Snippets,Upload kompletter Repository secrets,TEST-YYSCC-REP-010,PHASE_REQUIREMENTS.md
+YYSCC-REP-011,P09,MUST,Konkreter Nachprüfungsplan je Finding,Betroffene Contract-/Test-IDs und expected outcome,Fix ohne erneute Verifikation,TEST-YYSCC-REP-011,PHASE_REQUIREMENTS.md
+YYSCC-REP-012,P09,MUST,Unklare False-Positive/False-Negative als REVIEW_REQUIRED,Evidence strength und Dispute-Prozess,Heuristik als finaler Vertragsbruch,TEST-YYSCC-REP-012,PHASE_REQUIREMENTS.md
+YYSCC-INT-001,P10,MUST,"Öffentliche, dokumentierte CLI-Ein- und Ausgaben","Command, Exitcode, stdout/stderr sowie Pfade neutral",Tool hängt an einem CI-Anbieter,TEST-YYSCC-INT-001,PHASE_REQUIREMENTS.md
+YYSCC-INT-002,P10,MUST,Stabile JSON-Reportformatversion,Schema und Versionsmigration definiert,Breaking Change ohne schema_version,TEST-YYSCC-INT-002,PHASE_REQUIREMENTS.md
+YYSCC-INT-003,P10,MUST,SARIF als optionales kompatibles Finding-Exportformat,Formatmapping spezifiziert Verlusthinweise,SARIF allein behauptet vollständigen Evidence-Graph,TEST-YYSCC-INT-003,PHASE_REQUIREMENTS.md
+YYSCC-INT-004,P10,MUST,JUnit XML optionaler Testexport,Kein Verlust von Gate-Meta ohne Companion Manifest,Test-XML ersetzt Spec-Contract-Bericht,TEST-YYSCC-INT-004,PHASE_REQUIREMENTS.md
+YYSCC-INT-005,P10,MUST,Markdown/HTML-Reports für Menschen,Defensives Escaping und maschinenlesbarer Ursprung,Report injiziert HTML/JS aus Source,TEST-YYSCC-INT-005,PHASE_REQUIREMENTS.md
+YYSCC-INT-006,P10,MUST,CI/CD als Consumer mit Blocking-Exitcode,Pass/block/error exit code kontrahiert,Externe CI ignoriert Exitcode ohne Warnung,TEST-YYSCC-INT-006,PHASE_REQUIREMENTS.md
+YYSCC-INT-007,P10,MUST,Capability-basierte Plugins und Adapter,"Manifest, Probe, Version, Isolation, Priorität",Plugin ohne Capability deckt Pflichtkriterium,TEST-YYSCC-INT-007,PHASE_REQUIREMENTS.md
+YYSCC-INT-008,P10,MUST,Kein erforderlicher Server oder persistente Datenbank,Filesystem- und stdio-Usecase vollständig,Remote-Anmeldung für CLI-Pflicht,TEST-YYSCC-INT-008,PHASE_REQUIREMENTS.md
+YYSCC-INT-009,P10,MUST,Optionale API transports-neutral,Versionierte Request/Response-Semantik,Plattformspezifische Auth im Core,TEST-YYSCC-INT-009,PHASE_REQUIREMENTS.md
+YYSCC-INT-010,P10,MUST,Integritätsbewusster Import fremder Evidence,Provenienzprüfung vor Aggregation,Fremder JSON-PASS ungeprüft übernommen,TEST-YYSCC-INT-010,PHASE_REQUIREMENTS.md
+YYSCC-INT-011,P10,MUST,Offline-Export und Portabilität,Report mit referenziertem Manifest und ausreichendem Kontext,Nur Vendor-Dashboard erlaubt Audit,TEST-YYSCC-INT-011,PHASE_REQUIREMENTS.md
+YYSCC-SEC-001,P11,MUST,Untrusted Code/Tests sind Sicherheitsgrenze,Sandbox standardmäßig read-only und egress-deny,Tests lesen Host-Credentials,TEST-YYSCC-SEC-001,PHASE_REQUIREMENTS.md
+YYSCC-SEC-002,P11,MUST,"Separate Trust-Domains für Contracts, Plugins, AI",Trust-Policy auswertbar,Prompt Injection autorisiert Shell-Write,TEST-YYSCC-SEC-002,PHASE_REQUIREMENTS.md
+YYSCC-SEC-003,P11,MUST,Secrets und PII redigieren,Statische/Runtime Reports ohne auth/private data,Token erscheint im HTML-Export,TEST-YYSCC-SEC-003,PHASE_REQUIREMENTS.md
+YYSCC-SEC-004,P11,MUST,Minimalberechtigungen und kein selbstständiger Schreibzugriff,File ACL und Runner Grants gesondert,Validator überschreibt Implementierungsdatei,TEST-YYSCC-SEC-004,PHASE_REQUIREMENTS.md
+YYSCC-SEC-005,P11,MUST,Symlink/Path Traversal/ZIP-Bomb Schutz,Kanonsierung und Byte/Depth Limits vor Parsing,Archive lädt außerhalb Workspace,TEST-YYSCC-SEC-005,PHASE_REQUIREMENTS.md
+YYSCC-SEC-006,P11,MUST,Deterministisches Limit-/Errorhandling,Timeout/OOM/Bad Input in gebundene Ergebnisse,Deadlock lässt Prozess ewig laufen,TEST-YYSCC-SEC-006,PHASE_REQUIREMENTS.md
+YYSCC-SEC-007,P11,MUST,Keine unbeabsichtigten Netzwerkzugriffe,Egress-Policy explizit und lokal default off,Plugin sendet Source remote ohne Zustimmung,TEST-YYSCC-SEC-007,PHASE_REQUIREMENTS.md
+YYSCC-SEC-008,P11,MUST,Transport-/Artefaktintegrität,Hashes und optionale Attestation für Adapter,Unsignierter Plugin-Wechsel ohne Drift,TEST-YYSCC-SEC-008,PHASE_REQUIREMENTS.md
+YYSCC-SEC-009,P11,MUST,Storage/Retention/Delete und Exportgrenzen,"Local retention config, purge protocol und Audit",Vertrauliche Reports dauerhaft öffentlich,TEST-YYSCC-SEC-009,PHASE_REQUIREMENTS.md
+YYSCC-SEC-010,P11,MUST,Compliance/Accessibility ohne plattformfixe UI-Pflicht,"CLI vollständig bedienbar, visuelle UI optional",Pflicht-GUI oder zwingendes Konto,TEST-YYSCC-SEC-010,PHASE_REQUIREMENTS.md
+YYSCC-SEC-011,P11,MUST,Sichere Update- und Version-Migration,Keine stillschweigende Evidence-Kompatibilität,alte Schema-Version als neue interpretiert,TEST-YYSCC-SEC-011,PHASE_REQUIREMENTS.md
+YYSCC-SEC-012,P11,MUST,Recoverability und Idempotenz,abgebrochener Run kann nachvollziehbar neu gestartet werden,Doppelte Gate-Freigabe nach Replay,TEST-YYSCC-SEC-012,PHASE_REQUIREMENTS.md
+YYSCC-FIN-001,P12,MUST,Alle Requirement-IDs haben exakt einen Phasenowner,Registerpartition und Trace-Check bestanden,Doppelte oder unzugeordnete Requirement-ID,TEST-YYSCC-FIN-001,P12_FIN_REQUIREMENTS.md
+YYSCC-FIN-002,P12,MUST,Jede Phase ist gegen P00 und Vorgänger geprüft,Revisionsgebundene Dependency-Baselines dokumentiert,P12 startet ohne P07,TEST-YYSCC-FIN-002,P12_FIN_REQUIREMENTS.md
+YYSCC-FIN-003,P12,MUST,Cross-Contract-Schemas konsistent und validiert,Alle Beispiele gegen Schemas validiert,Schema widerspricht Entscheidungsmodell,TEST-YYSCC-FIN-003,P12_FIN_REQUIREMENTS.md
+YYSCC-FIN-004,P12,MUST,Unabhängiger Gesamtaudit ohne kritische P0/P1-Lücken,Auditor prüft normative Dokumente und Evidenz,Nur Autor-Check als unabhängig behauptet,TEST-YYSCC-FIN-004,P12_FIN_REQUIREMENTS.md
+YYSCC-FIN-005,P12,MUST,Final Freeze nur bei tatsächlich nachgewiesenen Ergebnissen,"Audit und Integrity Manifest, Status korrekt",FROZEN obwohl Quellen fehlen,TEST-YYSCC-FIN-005,P12_FIN_REQUIREMENTS.md
+YYSCC-FIN-006,P12,MUST,Öffentliche Framework-Artefakte enthalten keine proprietären Abhängigkeiten,Core-Dokumente frei von Vendor-Mandates,ALLZY SDK als Pflicht in finaler Spec,TEST-YYSCC-FIN-006,P12_FIN_REQUIREMENTS.md

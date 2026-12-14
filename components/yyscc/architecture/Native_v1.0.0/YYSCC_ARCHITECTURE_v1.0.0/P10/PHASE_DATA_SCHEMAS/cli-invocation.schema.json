@@ -1,0 +1,84 @@
+{
+  "$id": "urn:yy:scc:p10:cli-invocation:v1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Canonical CLI invocation metadata; flags are command-specific.",
+  "properties": {
+    "command": {
+      "enum": [
+        "validate",
+        "verify",
+        "report",
+        "handoff",
+        "inspect"
+      ],
+      "minLength": 1,
+      "type": "string"
+    },
+    "command_kind": {
+      "enum": [
+        "VERIFY_RELEASE",
+        "VERIFY_DIAGNOSTIC",
+        "UTILITY"
+      ],
+      "minLength": 1,
+      "type": "string"
+    },
+    "input_path": {
+      "pattern": "^(?!/)(?![A-Za-z]:)(?!.*(?:^|/)\\.\\.(?:/|$))(?!.*\\\\)[A-Za-z0-9_.\\-/]+$",
+      "type": "string"
+    },
+    "invocation_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "network_opt_in": {
+      "type": "boolean"
+    },
+    "output_path": {
+      "pattern": "^(?!/)(?![A-Za-z]:)(?!.*(?:^|/)\\.\\.(?:/|$))(?!.*\\\\)[A-Za-z0-9_.\\-/]+$",
+      "type": "string"
+    },
+    "policy_path": {
+      "pattern": "^(?!/)(?![A-Za-z]:)(?!.*(?:^|/)\\.\\.(?:/|$))(?!.*\\\\)[A-Za-z0-9_.\\-/]+$",
+      "type": "string"
+    },
+    "request_path": {
+      "pattern": "^(?!/)(?![A-Za-z]:)(?!.*(?:^|/)\\.\\.(?:/|$))(?!.*\\\\)[A-Za-z0-9_.\\-/]+$",
+      "type": "string"
+    },
+    "requested_at": {
+      "format": "date-time",
+      "type": "string"
+    },
+    "requested_format": {
+      "enum": [
+        "json",
+        "sarif",
+        "junit",
+        "md",
+        "html"
+      ],
+      "minLength": 1,
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "workspace_root": {
+      "pattern": "^(?!/)(?![A-Za-z]:)(?!.*(?:^|/)\\.\\.(?:/|$))(?!.*\\\\)[A-Za-z0-9_.\\-/]+$",
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "invocation_id",
+    "command",
+    "command_kind",
+    "workspace_root",
+    "network_opt_in",
+    "requested_at"
+  ],
+  "title": "cli-invocation",
+  "type": "object"
+}

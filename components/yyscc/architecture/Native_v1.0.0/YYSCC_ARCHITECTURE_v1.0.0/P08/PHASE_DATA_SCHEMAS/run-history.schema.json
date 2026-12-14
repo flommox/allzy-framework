@@ -1,0 +1,226 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "log_id": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 200,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$"
+    },
+    "binding": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "run_id": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 200,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$"
+        },
+        "scope_id": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 200,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$"
+        },
+        "baseline": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "spec_digest": {
+              "type": "string",
+              "pattern": "^sha256:[0-9a-f]{64}$"
+            },
+            "code_digest": {
+              "type": "string",
+              "pattern": "^sha256:[0-9a-f]{64}$"
+            },
+            "policy_digest": {
+              "type": "string",
+              "pattern": "^sha256:[0-9a-f]{64}$"
+            },
+            "tool_digest": {
+              "type": "string",
+              "pattern": "^sha256:[0-9a-f]{64}$"
+            },
+            "environment_digest": {
+              "type": "string",
+              "pattern": "^sha256:[0-9a-f]{64}$"
+            }
+          },
+          "required": [
+            "spec_digest",
+            "code_digest",
+            "policy_digest",
+            "tool_digest",
+            "environment_digest"
+          ]
+        },
+        "lock_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "test_inventory_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "required_contract_inventory_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        }
+      },
+      "required": [
+        "run_id",
+        "scope_id",
+        "baseline",
+        "lock_digest",
+        "test_inventory_digest",
+        "required_contract_inventory_digest"
+      ]
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "event_id": {
+            "type": "string",
+            "minLength": 3,
+            "maxLength": 200,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$"
+          },
+          "sequence": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "event_type": {
+            "type": "string",
+            "enum": [
+              "RUN_CREATED",
+              "EVIDENCE_INGESTED",
+              "EVIDENCE_QUALIFIED",
+              "EVIDENCE_REVOKED",
+              "RECHECK_REQUIRED",
+              "RUN_BLOCKED",
+              "RUN_SEALED",
+              "SUPERSEDED"
+            ]
+          },
+          "run_id": {
+            "type": "string",
+            "minLength": 3,
+            "maxLength": 200,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$"
+          },
+          "previous_event_digest": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^sha256:[0-9a-f]{64}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "event_digest": {
+            "type": "string",
+            "pattern": "^sha256:[0-9a-f]{64}$"
+          },
+          "payload_digest": {
+            "type": "string",
+            "pattern": "^sha256:[0-9a-f]{64}$"
+          },
+          "actor_id": {
+            "type": "string",
+            "minLength": 3,
+            "maxLength": 200,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$"
+          },
+          "occurred_at": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "required": [
+          "event_id",
+          "sequence",
+          "event_type",
+          "run_id",
+          "previous_event_digest",
+          "event_digest",
+          "payload_digest",
+          "actor_id",
+          "occurred_at"
+        ]
+      },
+      "minItems": 1
+    },
+    "expected_event_count": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "sealed_head_digest": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "checkpoint_signature_ref": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "maxLength": 2048
+    },
+    "audit_state": {
+      "type": "string",
+      "enum": [
+        "TAMPER_EVIDENT",
+        "UNVERIFIED",
+        "BROKEN"
+      ]
+    },
+    "persistence_class": {
+      "type": "string",
+      "enum": [
+        "APPEND_ONLY_STORE",
+        "HASH_CHAIN_WITH_CHECKPOINT",
+        "EXTERNAL_TRANSPARENCY_LOG"
+      ]
+    },
+    "retention_policy_ref": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 200,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$"
+    },
+    "next_run_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "maxLength": 200
+    }
+  },
+  "required": [
+    "schema_version",
+    "log_id",
+    "binding",
+    "events",
+    "expected_event_count",
+    "sealed_head_digest",
+    "checkpoint_signature_ref",
+    "audit_state",
+    "persistence_class",
+    "retention_policy_ref",
+    "next_run_id"
+  ],
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:yy:scc:p08:run-history:v1",
+  "title": "run-history",
+  "description": "YYSCC P08 architecture-only contract; cross-object semantics require independent verification"
+}

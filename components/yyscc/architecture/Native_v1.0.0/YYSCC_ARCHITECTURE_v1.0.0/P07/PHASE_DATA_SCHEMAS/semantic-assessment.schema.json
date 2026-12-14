@@ -1,0 +1,165 @@
+{
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "binding",
+    "assessment_id",
+    "mandatory_method_status",
+    "finding_refs",
+    "review_refs",
+    "handoff",
+    "block_reasons",
+    "release_gate_authority",
+    "evidence_integrity_authority",
+    "disclaimer"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "binding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "run_id",
+        "baseline_digest",
+        "scope_id",
+        "spec_digest",
+        "code_digest",
+        "policy_digest"
+      ],
+      "properties": {
+        "run_id": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 180,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9:._/-]*$"
+        },
+        "baseline_digest": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "scope_id": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 180,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9:._/-]*$"
+        },
+        "spec_digest": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "code_digest": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "policy_digest": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      }
+    },
+    "assessment_id": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 180,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9:._/-]*$"
+    },
+    "mandatory_method_status": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "additionalProperties": false,
+        "required": [
+          "method",
+          "state",
+          "evidence_refs"
+        ],
+        "properties": {
+          "method": {
+            "enum": [
+              "SPEC_CONSISTENCY",
+              "INTERFACE_PARITY",
+              "CROSS_STATE_INVARIANT",
+              "SEMANTIC_ADVISORY"
+            ]
+          },
+          "state": {
+            "enum": [
+              "SATISFIED_CANDIDATE",
+              "VIOLATION",
+              "UNKNOWN",
+              "NOT_RUN",
+              "ERROR"
+            ]
+          },
+          "evidence_refs": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "minLength": 3,
+              "maxLength": 180,
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9:._/-]*$"
+            }
+          }
+        }
+      }
+    },
+    "finding_refs": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 3,
+        "maxLength": 180,
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9:._/-]*$"
+      }
+    },
+    "review_refs": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 3,
+        "maxLength": 180,
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9:._/-]*$"
+      }
+    },
+    "handoff": {
+      "enum": [
+        "NO_NEW_BLOCKER",
+        "BLOCKED"
+      ]
+    },
+    "block_reasons": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "SPEC_CONFLICT",
+          "SPEC_GAP",
+          "COVERAGE_INCOMPLETE",
+          "UNSUPPORTED_CAPABILITY",
+          "EVIDENCE_INVALID",
+          "RUNTIME_ERROR",
+          "SECURITY_POLICY"
+        ]
+      }
+    },
+    "release_gate_authority": {
+      "const": "P04_ONLY"
+    },
+    "evidence_integrity_authority": {
+      "const": "P08"
+    },
+    "disclaimer": {
+      "const": "Assessment is not a release gate verdict"
+    }
+  },
+  "$id": "https://example.invalid/yyscc/p07/semantic-assessment.schema.json"
+}

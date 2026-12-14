@@ -1,0 +1,181 @@
+{
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "claim_id",
+    "contract_id",
+    "revision",
+    "source_class",
+    "origin",
+    "modality",
+    "scope_id",
+    "subject",
+    "predicate",
+    "operator",
+    "operand",
+    "condition",
+    "temporal_window",
+    "source_ref",
+    "formalization"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "claim_id": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 180,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9:._/-]*$"
+    },
+    "contract_id": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 180,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9:._/-]*$"
+    },
+    "revision": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "source_class": {
+      "const": "NORMATIVE"
+    },
+    "origin": {
+      "enum": [
+        "YIN",
+        "YANG"
+      ]
+    },
+    "modality": {
+      "enum": [
+        "MUST",
+        "MUST_NOT",
+        "SHOULD",
+        "MAY"
+      ]
+    },
+    "scope_id": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 180,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9:._/-]*$"
+    },
+    "subject": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 180,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9:._/-]*$"
+    },
+    "predicate": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 180,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9:._/-]*$"
+    },
+    "operator": {
+      "enum": [
+        "EQ",
+        "NEQ",
+        "LT",
+        "LTE",
+        "GT",
+        "GTE",
+        "IMPLIES",
+        "EXCLUDES",
+        "REQUIRES",
+        "TRANSITION",
+        "ALLOWS",
+        "FORBIDS"
+      ]
+    },
+    "operand": {
+      "type": "object",
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "value",
+        "unit"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "STRING",
+            "NUMBER",
+            "BOOLEAN",
+            "SYMBOL",
+            "SET"
+          ]
+        },
+        "value": {
+          "type": [
+            "number",
+            "string",
+            "boolean",
+            "array"
+          ]
+        },
+        "unit": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "condition": {
+      "type": "string",
+      "minLength": 1
+    },
+    "temporal_window": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source_id",
+        "source_digest",
+        "locator"
+      ],
+      "properties": {
+        "source_id": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 180,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9:._/-]*$"
+        },
+        "source_digest": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "locator": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1500
+        },
+        "authority": {
+          "enum": [
+            "NORMATIVE",
+            "INFORMATIVE",
+            "EXAMPLE",
+            "HISTORICAL",
+            "EXCLUDED"
+          ]
+        }
+      }
+    },
+    "formalization": {
+      "enum": [
+        "CANONICAL",
+        "OWNER_APPROVED",
+        "AMBIGUOUS"
+      ]
+    }
+  },
+  "$id": "https://example.invalid/yyscc/p07/normalized-claim.schema.json"
+}

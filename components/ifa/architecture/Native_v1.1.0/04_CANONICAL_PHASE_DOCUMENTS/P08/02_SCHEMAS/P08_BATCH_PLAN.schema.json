@@ -1,0 +1,141 @@
+{
+  "$id": "https://example.invalid/ifa/p08/P08_BATCH_PLAN.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "batch_id": {
+      "maxLength": 512,
+      "minLength": 1,
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+      "type": "string"
+    },
+    "batch_revision": {
+      "minimum": 1,
+      "type": "integer"
+    },
+    "dependency_edges": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "predecessor_handoff_id": {
+            "maxLength": 512,
+            "minLength": 1,
+            "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+            "type": "string"
+          },
+          "successor_handoff_id": {
+            "maxLength": 512,
+            "minLength": 1,
+            "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+            "type": "string"
+          }
+        },
+        "required": [
+          "predecessor_handoff_id",
+          "successor_handoff_id"
+        ],
+        "type": "object"
+      },
+      "minItems": 0,
+      "type": "array"
+    },
+    "freshness": {
+      "const": "CURRENT"
+    },
+    "handoff_items": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "fragment_set_ids": {
+            "items": {
+              "maxLength": 512,
+              "minLength": 1,
+              "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+              "type": "string"
+            },
+            "minItems": 0,
+            "type": "array",
+            "uniqueItems": true
+          },
+          "handoff_id": {
+            "maxLength": 512,
+            "minLength": 1,
+            "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+            "type": "string"
+          },
+          "model_profile_id": {
+            "maxLength": 512,
+            "minLength": 1,
+            "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+            "type": "string"
+          },
+          "source_snapshot_id": {
+            "maxLength": 512,
+            "minLength": 1,
+            "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+            "type": "string"
+          },
+          "transport_status": {
+            "enum": [
+              "PREPARED",
+              "PARTIAL",
+              "COPIED",
+              "DOWNLOADED",
+              "DISPATCHED",
+              "BLOCKED"
+            ]
+          }
+        },
+        "required": [
+          "handoff_id",
+          "source_snapshot_id",
+          "fragment_set_ids",
+          "model_profile_id",
+          "transport_status"
+        ],
+        "type": "object"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
+    "max_entries": {
+      "minimum": 1,
+      "type": "integer"
+    },
+    "max_total_bytes": {
+      "minimum": 1,
+      "type": "integer"
+    },
+    "project_id": {
+      "maxLength": 512,
+      "minLength": 1,
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "transport_kind": {
+      "enum": [
+        "COPY_PROMPT",
+        "FILE_EXPORT",
+        "ZIP_EXPORT",
+        "DIRECT_ADAPTER"
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "batch_id",
+    "project_id",
+    "batch_revision",
+    "transport_kind",
+    "handoff_items",
+    "dependency_edges",
+    "max_total_bytes",
+    "max_entries",
+    "freshness"
+  ],
+  "title": "P08_BATCH_PLAN",
+  "type": "object"
+}

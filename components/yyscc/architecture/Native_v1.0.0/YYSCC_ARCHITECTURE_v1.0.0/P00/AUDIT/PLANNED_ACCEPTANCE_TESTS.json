@@ -1,0 +1,1227 @@
+{
+  "schema_version": "1.0.0",
+  "test_status": "PLANNED_NOT_EXECUTED",
+  "generated_from_requirements": 122,
+  "cases": [
+    {
+      "test_id": "TEST-YYSCC-FND-001",
+      "requirement_id": "YYSCC-FND-001",
+      "owner_phase": "P01",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Lokale Prüfung nur mit offenen eigenen Artefakten möglich",
+      "negative_case": "Import eines proprietären SDKs als Core-Pflicht blockiert",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-FND-002",
+      "requirement_id": "YYSCC-FND-002",
+      "owner_phase": "P01",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Process Flow spezifiziert eindeutigen Prüfzeitpunkt",
+      "negative_case": "Prüfer entscheidet vor Spezifikation über Code",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-FND-003",
+      "requirement_id": "YYSCC-FND-003",
+      "owner_phase": "P01",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Keine Write-Operation auf Code/Spezifikation im Checker-Core",
+      "negative_case": "Checker schreibt Quelltext während des Checks um",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-FND-004",
+      "requirement_id": "YYSCC-FND-004",
+      "owner_phase": "P01",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Neutraler CLI/JSON-Contract und nicht-agentenspezifische Fehler",
+      "negative_case": "Agentenspezifische Identität wird verlangt",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-FND-005",
+      "requirement_id": "YYSCC-FND-005",
+      "owner_phase": "P01",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Capability-basierte Adapter und explizite Unsupported-Ergebnisse",
+      "negative_case": "Nur eine Programmiersprache kann normative Contracts nutzen",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-FND-006",
+      "requirement_id": "YYSCC-FND-006",
+      "owner_phase": "P01",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Offline-Prüfablauf und Dateireports spezifiziert",
+      "negative_case": "Netzzwang beim lokalen Preflight",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-FND-007",
+      "requirement_id": "YYSCC-FND-007",
+      "owner_phase": "P01",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Prüfregeln beziehen sich auf deklarierte Pattern-Invarianten",
+      "negative_case": "Globale FC/IS-Pflicht für einfache UI",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-FND-008",
+      "requirement_id": "YYSCC-FND-008",
+      "owner_phase": "P01",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Keine Pseudo-Snapshots als generelle Norm",
+      "negative_case": "Durch Checker erzwungene künstliche Layer",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-FND-009",
+      "requirement_id": "YYSCC-FND-009",
+      "owner_phase": "P01",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Kein Tarif-, Quota- oder Account-Gate im Core",
+      "negative_case": "Prüfung nur mit Zahlung möglich",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-FND-010",
+      "requirement_id": "YYSCC-FND-010",
+      "owner_phase": "P01",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Pfade/Identität relativ zum deklarativen Workspace",
+      "negative_case": "Vorgeschriebene proprietäre Ordnerhierarchie",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-FND-011",
+      "requirement_id": "YYSCC-FND-011",
+      "owner_phase": "P01",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Manifest unterscheidet binding/advisory/examples",
+      "negative_case": "Beispiel wird unbemerkt zum Pflichtvertrag",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-FND-012",
+      "requirement_id": "YYSCC-FND-012",
+      "owner_phase": "P01",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Change Record referenziert beide Revisionen",
+      "negative_case": "Silent Rebaseline mitten im Prüflauf",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-SPC-001",
+      "requirement_id": "YYSCC-SPC-001",
+      "owner_phase": "P02",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Yin/Yang/Policy/Manifest-Hashes zusammen eingefroren",
+      "negative_case": "Spec während Lauf geändert ohne Invalidierung",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-SPC-002",
+      "requirement_id": "YYSCC-SPC-002",
+      "owner_phase": "P02",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Doppel-ID abgewiesen und Migration nachvollziehbar",
+      "negative_case": "Zwei verschiedene Verträge teilen dieselbe ID",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-SPC-003",
+      "requirement_id": "YYSCC-SPC-003",
+      "owner_phase": "P02",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Jedes normative Intent-Kriterium hat technisches Ziel",
+      "negative_case": "Yin-Pflicht ohne Yang-Anker",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-SPC-004",
+      "requirement_id": "YYSCC-SPC-004",
+      "owner_phase": "P02",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Schema/Logic/Error/State/Test/Trace-Gaps erkannt",
+      "negative_case": "Leere Pflichtfelder und TODO als gültig",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-SPC-005",
+      "requirement_id": "YYSCC-SPC-005",
+      "owner_phase": "P02",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Requirement enthält MUST, Scope und Applicability",
+      "negative_case": "Unklar, ob Verpflichtung gilt",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-SPC-006",
+      "requirement_id": "YYSCC-SPC-006",
+      "owner_phase": "P02",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Verpflichtende Schnittstellen parametrisiert und vollständig",
+      "negative_case": "Undefined Payload akzeptiert",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-SPC-007",
+      "requirement_id": "YYSCC-SPC-007",
+      "owner_phase": "P02",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Versionsänderungen im Snapshot explizit",
+      "negative_case": "Alter Evidence-PASS für neue Contractrevision",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-SPC-008",
+      "requirement_id": "YYSCC-SPC-008",
+      "owner_phase": "P02",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Hash- und Trust-Kontext deklariert",
+      "negative_case": "Hash ohne Provenienz als Besitzerbeweis",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-SPC-009",
+      "requirement_id": "YYSCC-SPC-009",
+      "owner_phase": "P02",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Spec-Konflikte an Owner statt Code-Fix",
+      "negative_case": "Checker passt Spec stillschweigend dem Code an",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-SPC-010",
+      "requirement_id": "YYSCC-SPC-010",
+      "owner_phase": "P02",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Validierung prüft Felder, Code/IDs und Definitionsbereich",
+      "negative_case": "Freitext-Regel als bewiesener Vertrag",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-SPC-011",
+      "requirement_id": "YYSCC-SPC-011",
+      "owner_phase": "P02",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Nur im Yang als Pflicht markierte Regeln prüfbar",
+      "negative_case": "LLM wählt anderes Pattern während Prüfung",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-TRC-001",
+      "requirement_id": "YYSCC-TRC-001",
+      "owner_phase": "P03",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Jeder normative Knoten hat zulässige Kanten und Backlinks",
+      "negative_case": "Pflichtnorm ohne Implementierungsanker",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-TRC-002",
+      "requirement_id": "YYSCC-TRC-002",
+      "owner_phase": "P03",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Coverage-Denominator vollständig aus Baseline",
+      "negative_case": "480 von 500 Tests grün als 100 Prozent",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-TRC-003",
+      "requirement_id": "YYSCC-TRC-003",
+      "owner_phase": "P03",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Trace-Kanten typisiert und dedupliziert",
+      "negative_case": "Ein Test zweimal als zwei Anforderungen gezählt",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-TRC-004",
+      "requirement_id": "YYSCC-TRC-004",
+      "owner_phase": "P03",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Test-Existenz, Lauf und Validität getrennt",
+      "negative_case": "Tests nur im Namen vorhanden",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-TRC-005",
+      "requirement_id": "YYSCC-TRC-005",
+      "owner_phase": "P03",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Closed-World vs offene Erweiterung explizit",
+      "negative_case": "Legitimer Code automatisch als FAIL",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-TRC-006",
+      "requirement_id": "YYSCC-TRC-006",
+      "owner_phase": "P03",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Negative Contract-IDs / verbotene Aktionen referenzierbar",
+      "negative_case": "Nicht spezifizierte Featureausweitung akzeptiert",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-TRC-007",
+      "requirement_id": "YYSCC-TRC-007",
+      "owner_phase": "P03",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Scope-bezogener Grund, Lock und Evidence erforderlich",
+      "negative_case": "Agent markiert Pflichtvertrag selbst als N/A",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-TRC-008",
+      "requirement_id": "YYSCC-TRC-008",
+      "owner_phase": "P03",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Kanten auf vorhandene und kompatible ID-Versionen",
+      "negative_case": "Referenz auf nicht existentes Modul",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-TRC-009",
+      "requirement_id": "YYSCC-TRC-009",
+      "owner_phase": "P03",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Hinzugefügt/entfernt/verändert mit Auswirkungen",
+      "negative_case": "Entfernte Pflicht ohne Alert",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-TRC-010",
+      "requirement_id": "YYSCC-TRC-010",
+      "owner_phase": "P03",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Jeder Pflichtcheck auf mindestens einen vertrauenswürdigen Prüfer gemappt",
+      "negative_case": "Unsupporteter Test als PASS",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-TRC-011",
+      "requirement_id": "YYSCC-TRC-011",
+      "owner_phase": "P03",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Code/Tests beweisen Contract nur, definieren ihn nicht",
+      "negative_case": "Codeansicht erzeugt neue Pflichtnorm",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-GAT-001",
+      "requirement_id": "YYSCC-GAT-001",
+      "owner_phase": "P04",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Fehlendes oder negatives Pflichtresultat erzeugt BLOCKED",
+      "negative_case": "UNKNOWN wird zu PASS",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-GAT-002",
+      "requirement_id": "YYSCC-GAT-002",
+      "owner_phase": "P04",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Report hat Baseline/Code/Environment/Policy/Adapter-Scope",
+      "negative_case": "PASS wandert auf neuen Commit",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-GAT-003",
+      "requirement_id": "YYSCC-GAT-003",
+      "owner_phase": "P04",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "PASS FAIL UNKNOWN NOT_RUN ERROR NOT_APPLICABLE validiert",
+      "negative_case": "Ein Sammelstatus verschleiert den Grund",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-GAT-004",
+      "requirement_id": "YYSCC-GAT-004",
+      "owner_phase": "P04",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "strict PASS unabhängig von Waivern",
+      "negative_case": "Waiver im strict PASS",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-GAT-005",
+      "requirement_id": "YYSCC-GAT-005",
+      "owner_phase": "P04",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Fehlende Source/Schema/Adapter/Trust erzeugt Blocker",
+      "negative_case": "Start trotz fehlender Pflichtbaseline",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-GAT-006",
+      "requirement_id": "YYSCC-GAT-006",
+      "owner_phase": "P04",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Reihenfolge und Regelwerk versioniert",
+      "negative_case": "Gleiche Evidence führt zu widersprüchlichem Gate",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-GAT-007",
+      "requirement_id": "YYSCC-GAT-007",
+      "owner_phase": "P04",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Erlaubte Übergänge und Abbrüche definiert",
+      "negative_case": "Terminaler PASS wird nachträglich geändert",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-GAT-008",
+      "requirement_id": "YYSCC-GAT-008",
+      "owner_phase": "P04",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Resultate bei Abbruch ERROR/NOT_RUN und kein PASS",
+      "negative_case": "Timeout erhält grüne Bewertung",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-GAT-009",
+      "requirement_id": "YYSCC-GAT-009",
+      "owner_phase": "P04",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "SPEC_CONFLICT eigene Klasse und ownerhandoff",
+      "negative_case": "Fehler wird Coding-Agent zugeschoben",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-GAT-010",
+      "requirement_id": "YYSCC-GAT-010",
+      "owner_phase": "P04",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Signierte Policyänderung erfordert neuen Lauf",
+      "negative_case": "Agent ändert Threshold im selben Run",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-GAT-011",
+      "requirement_id": "YYSCC-GAT-011",
+      "owner_phase": "P04",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Umgebung/Tool-Version und Code-Hash gebunden",
+      "negative_case": "Altes Ergebnis auf neuen Snapshot angewandt",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-GAT-012",
+      "requirement_id": "YYSCC-GAT-012",
+      "owner_phase": "P04",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Geordnete DAG-Run-Ausführung und Blockerpropagation",
+      "negative_case": "Downstream-Check nach fehlendem Prerequisite als PASS",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-GAT-013",
+      "requirement_id": "YYSCC-GAT-013",
+      "owner_phase": "P04",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Ausgabe muss vom externen Controller aktiv durchgesetzt werden",
+      "negative_case": "Tool behauptet Deployment garantiert zu blockieren",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-STA-001",
+      "requirement_id": "YYSCC-STA-001",
+      "owner_phase": "P05",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Capability, Sprache, Dateiformat, Trust-Level im Adaptermetadata",
+      "negative_case": "Beliebiges Dateiformat ohne Verifier als PASS",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-STA-002",
+      "requirement_id": "YYSCC-STA-002",
+      "owner_phase": "P05",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Required/nullable/enum/constraints verglichen",
+      "negative_case": "Pflichtfeld gelöscht",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-STA-003",
+      "requirement_id": "YYSCC-STA-003",
+      "owner_phase": "P05",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Method/Path/Status/Error Auth/Version gemappt",
+      "negative_case": "API gibt falschen Fehlercode",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-STA-004",
+      "requirement_id": "YYSCC-STA-004",
+      "owner_phase": "P05",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Statusmenge und Übergänge überprüfbar",
+      "negative_case": "Fehlender Fail-Closed-Zustand",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-STA-005",
+      "requirement_id": "YYSCC-STA-005",
+      "owner_phase": "P05",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Verbotene Codepfade mit belastbarer Analyzer-Evidenz",
+      "negative_case": "Erlaubte Architekturalternative pauschal geblockt",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-STA-006",
+      "requirement_id": "YYSCC-STA-006",
+      "owner_phase": "P05",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Pattern-Contract und statischer Scope existieren",
+      "negative_case": "FC/IS ohne tatsächliche Pattern-Pflicht erzwungen",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-STA-007",
+      "requirement_id": "YYSCC-STA-007",
+      "owner_phase": "P05",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Heuristik als Hinweis/UNKNOWN gekennzeichnet",
+      "negative_case": "Grep-Treffer als formale Laufzeitgarantie",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-STA-008",
+      "requirement_id": "YYSCC-STA-008",
+      "owner_phase": "P05",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Datei, Zeile, Range und Fingerprint soweit auflösbar",
+      "negative_case": "Nicht existente Zeile als bewiesene Position",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-RUN-001",
+      "requirement_id": "YYSCC-RUN-001",
+      "owner_phase": "P06",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Test-ID auf gültige Contract-ID referenziert",
+      "negative_case": "Test für falsche Spec-Revision",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-RUN-002",
+      "requirement_id": "YYSCC-RUN-002",
+      "owner_phase": "P06",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Sandbox-Rechte, Limits, Egress, Cleanup dokumentiert",
+      "negative_case": "Untrusted Tests mit Host-Adminrechten",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-RUN-003",
+      "requirement_id": "YYSCC-RUN-003",
+      "owner_phase": "P06",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Vorgegebene Fehler-/Reject-Pfade nachgewiesen",
+      "negative_case": "Nur Happy-Path-Test vorhanden",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-RUN-004",
+      "requirement_id": "YYSCC-RUN-004",
+      "owner_phase": "P06",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Verdict nicht ungeprüft aus Exitcode abgeleitet",
+      "negative_case": "0 Exit ohne korrekte Assertions",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-RUN-005",
+      "requirement_id": "YYSCC-RUN-005",
+      "owner_phase": "P06",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Runner-Version, OS/Arch, Inputs, Seed wenn relevant",
+      "negative_case": "Unvollständige Environment-Evidenz als PASS",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-RUN-006",
+      "requirement_id": "YYSCC-RUN-006",
+      "owner_phase": "P06",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Explizite ERROR und Cleanup",
+      "negative_case": "OOM wird als failed Contract interpretiert",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-RUN-007",
+      "requirement_id": "YYSCC-RUN-007",
+      "owner_phase": "P06",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Race/Isolation und Seiteneffekte definiert",
+      "negative_case": "Tests ändern Produktionsdaten",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-RUN-008",
+      "requirement_id": "YYSCC-RUN-008",
+      "owner_phase": "P06",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Neue Tests erst nach Contract-Review als Evidenz",
+      "negative_case": "LLM generierter Test schreibt PASS",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-SEM-001",
+      "requirement_id": "YYSCC-SEM-001",
+      "owner_phase": "P07",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Konfliktbericht mit beiden Quellen und Blocker",
+      "negative_case": "Widerspruch durch implizite Prioritätsvermutung gelöst",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-SEM-002",
+      "requirement_id": "YYSCC-SEM-002",
+      "owner_phase": "P07",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Providerfrei und klar als advisory/evidence_candidate",
+      "negative_case": "AI-Ausgabe allein belegt vollständige Konformität",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-SEM-003",
+      "requirement_id": "YYSCC-SEM-003",
+      "owner_phase": "P07",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Untrusted Inhalte als Daten behandelt",
+      "negative_case": "Comment im Code aktiviert Admin-Kommando",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-SEM-004",
+      "requirement_id": "YYSCC-SEM-004",
+      "owner_phase": "P07",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Konsumenten und Produzenten kompatibel",
+      "negative_case": "Einzelmodule PASS aber Protocol inkompatibel",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-SEM-005",
+      "requirement_id": "YYSCC-SEM-005",
+      "owner_phase": "P07",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Transitions und Zugriffspfade gemeinsam geprüft",
+      "negative_case": "Sicherheitsgrenze zwischen Modulen übersehen",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-SEM-006",
+      "requirement_id": "YYSCC-SEM-006",
+      "owner_phase": "P07",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "UNKNOWN/SPEC_GAP statt erfundener Implementierung",
+      "negative_case": "Vage Formulierung willkürlich als FAIL",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-SEM-007",
+      "requirement_id": "YYSCC-SEM-007",
+      "owner_phase": "P07",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Review-Report enthält Basis/Belege/Konfidenz",
+      "negative_case": "Unbelegte KI-Aussage als deterministischer Fakt",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-SEM-008",
+      "requirement_id": "YYSCC-SEM-008",
+      "owner_phase": "P07",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Konflikthandling priorisiert normative Beweise",
+      "negative_case": "LLM widerspricht Parser und setzt PASS",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-EVD-001",
+      "requirement_id": "YYSCC-EVD-001",
+      "owner_phase": "P08",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Spec/Code/Policy/Tool/Environment-Hashes in Evidence",
+      "negative_case": "Evidence ohne Scopebezug",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-EVD-002",
+      "requirement_id": "YYSCC-EVD-002",
+      "owner_phase": "P08",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Issuer/Attestation/Verifikationstatus vorhanden",
+      "negative_case": "Selbstberichteter PASS ohne Trust",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-EVD-003",
+      "requirement_id": "YYSCC-EVD-003",
+      "owner_phase": "P08",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Hash/Signer und Änderungshistorie valide",
+      "negative_case": "Runnerreport nachträglich editiert",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-EVD-004",
+      "requirement_id": "YYSCC-EVD-004",
+      "owner_phase": "P08",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Requirement- und Test-Diff in Gate-Aggregation",
+      "negative_case": "Test gelöscht und Coverage steigt",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-EVD-005",
+      "requirement_id": "YYSCC-EVD-005",
+      "owner_phase": "P08",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Lock/Manifest/Commands/Inputs soweit datenschutzkonform",
+      "negative_case": "Reproduktion erfordert unbekannten API-Key",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-EVD-006",
+      "requirement_id": "YYSCC-EVD-006",
+      "owner_phase": "P08",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Expiry/Freshness/Revocation abgebildet",
+      "negative_case": "Veralteter Report bleibt PASS",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-EVD-007",
+      "requirement_id": "YYSCC-EVD-007",
+      "owner_phase": "P08",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Kette oder Event log nachvollziehbar",
+      "negative_case": "Altes Ergebnis verdeckt",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-EVD-008",
+      "requirement_id": "YYSCC-EVD-008",
+      "owner_phase": "P08",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Attestation muss Trust-Roots binden",
+      "negative_case": "Hash allein beweist seriösen Test",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-EVD-009",
+      "requirement_id": "YYSCC-EVD-009",
+      "owner_phase": "P08",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Speicher-/Retention-Policy und Hash-Refs",
+      "negative_case": "Quellcode versehentlich in öffentlichen Report",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-EVD-010",
+      "requirement_id": "YYSCC-EVD-010",
+      "owner_phase": "P08",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Offline-Validator von Manifest und Signaturen soweit vorhanden",
+      "negative_case": "Report ohne Belegbarkeit als audit-fähig behauptet",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-REP-001",
+      "requirement_id": "YYSCC-REP-001",
+      "owner_phase": "P09",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Proof-Refs + Contract-ID + Source-Locator",
+      "negative_case": "Vage Aussage ohne Bezug",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-REP-002",
+      "requirement_id": "YYSCC-REP-002",
+      "owner_phase": "P09",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Schema definiert Fix-Ziel, Constraints, recheck_scope",
+      "negative_case": "Nur unstrukturierter Chattext",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-REP-003",
+      "requirement_id": "YYSCC-REP-003",
+      "owner_phase": "P09",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "recipient_role contract_owner statt coding_agent",
+      "negative_case": "Code ändert sich zur falschen Spec",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-REP-004",
+      "requirement_id": "YYSCC-REP-004",
+      "owner_phase": "P09",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Adapter erlauben nur Diagnose/Prüfung",
+      "negative_case": "Auto-Fix ohne ausdrücklichen externen Auftrag",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-REP-005",
+      "requirement_id": "YYSCC-REP-005",
+      "owner_phase": "P09",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Affected Closure und Reasoning dokumentiert",
+      "negative_case": "Teilprüfung gibt Release PASS",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-REP-006",
+      "requirement_id": "YYSCC-REP-006",
+      "owner_phase": "P09",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Vollständiges Pflichtinventar erneut evaluiert",
+      "negative_case": "Nur reparierte Tests grün -> Release",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-REP-007",
+      "requirement_id": "YYSCC-REP-007",
+      "owner_phase": "P09",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Vor-/Nachher-Diff mit neuen Findings",
+      "negative_case": "Neuer Fehler verschwindet im Handoff",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-REP-008",
+      "requirement_id": "YYSCC-REP-008",
+      "owner_phase": "P09",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Fingerprint-Repeats und Stop Gründe modelliert",
+      "negative_case": "Endlose identische Auto-Retry-Schleife",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-REP-009",
+      "requirement_id": "YYSCC-REP-009",
+      "owner_phase": "P09",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "JSON-Datei/stdout/REST optional, keine Vendorprotokolle",
+      "negative_case": "Proprietärer Prompt-Endpoint Pflicht",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-REP-010",
+      "requirement_id": "YYSCC-REP-010",
+      "owner_phase": "P09",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Keine Secrets/raw private Files und nur nötige Snippets",
+      "negative_case": "Upload kompletter Repository secrets",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-REP-011",
+      "requirement_id": "YYSCC-REP-011",
+      "owner_phase": "P09",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Betroffene Contract-/Test-IDs und expected outcome",
+      "negative_case": "Fix ohne erneute Verifikation",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-REP-012",
+      "requirement_id": "YYSCC-REP-012",
+      "owner_phase": "P09",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Evidence strength und Dispute-Prozess",
+      "negative_case": "Heuristik als finaler Vertragsbruch",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-INT-001",
+      "requirement_id": "YYSCC-INT-001",
+      "owner_phase": "P10",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Command, Exitcode, stdout/stderr sowie Pfade neutral",
+      "negative_case": "Tool hängt an einem CI-Anbieter",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-INT-002",
+      "requirement_id": "YYSCC-INT-002",
+      "owner_phase": "P10",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Schema und Versionsmigration definiert",
+      "negative_case": "Breaking Change ohne schema_version",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-INT-003",
+      "requirement_id": "YYSCC-INT-003",
+      "owner_phase": "P10",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Formatmapping spezifiziert Verlusthinweise",
+      "negative_case": "SARIF allein behauptet vollständigen Evidence-Graph",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-INT-004",
+      "requirement_id": "YYSCC-INT-004",
+      "owner_phase": "P10",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Kein Verlust von Gate-Meta ohne Companion Manifest",
+      "negative_case": "Test-XML ersetzt Spec-Contract-Bericht",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-INT-005",
+      "requirement_id": "YYSCC-INT-005",
+      "owner_phase": "P10",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Defensives Escaping und maschinenlesbarer Ursprung",
+      "negative_case": "Report injiziert HTML/JS aus Source",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-INT-006",
+      "requirement_id": "YYSCC-INT-006",
+      "owner_phase": "P10",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Pass/block/error exit code kontrahiert",
+      "negative_case": "Externe CI ignoriert Exitcode ohne Warnung",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-INT-007",
+      "requirement_id": "YYSCC-INT-007",
+      "owner_phase": "P10",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Manifest, Probe, Version, Isolation, Priorität",
+      "negative_case": "Plugin ohne Capability deckt Pflichtkriterium",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-INT-008",
+      "requirement_id": "YYSCC-INT-008",
+      "owner_phase": "P10",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Filesystem- und stdio-Usecase vollständig",
+      "negative_case": "Remote-Anmeldung für CLI-Pflicht",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-INT-009",
+      "requirement_id": "YYSCC-INT-009",
+      "owner_phase": "P10",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Versionierte Request/Response-Semantik",
+      "negative_case": "Plattformspezifische Auth im Core",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-INT-010",
+      "requirement_id": "YYSCC-INT-010",
+      "owner_phase": "P10",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Provenienzprüfung vor Aggregation",
+      "negative_case": "Fremder JSON-PASS ungeprüft übernommen",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-INT-011",
+      "requirement_id": "YYSCC-INT-011",
+      "owner_phase": "P10",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Report mit referenziertem Manifest und ausreichendem Kontext",
+      "negative_case": "Nur Vendor-Dashboard erlaubt Audit",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-SEC-001",
+      "requirement_id": "YYSCC-SEC-001",
+      "owner_phase": "P11",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Sandbox standardmäßig read-only und egress-deny",
+      "negative_case": "Tests lesen Host-Credentials",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-SEC-002",
+      "requirement_id": "YYSCC-SEC-002",
+      "owner_phase": "P11",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Trust-Policy auswertbar",
+      "negative_case": "Prompt Injection autorisiert Shell-Write",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-SEC-003",
+      "requirement_id": "YYSCC-SEC-003",
+      "owner_phase": "P11",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Statische/Runtime Reports ohne auth/private data",
+      "negative_case": "Token erscheint im HTML-Export",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-SEC-004",
+      "requirement_id": "YYSCC-SEC-004",
+      "owner_phase": "P11",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "File ACL und Runner Grants gesondert",
+      "negative_case": "Validator überschreibt Implementierungsdatei",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-SEC-005",
+      "requirement_id": "YYSCC-SEC-005",
+      "owner_phase": "P11",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Kanonsierung und Byte/Depth Limits vor Parsing",
+      "negative_case": "Archive lädt außerhalb Workspace",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-SEC-006",
+      "requirement_id": "YYSCC-SEC-006",
+      "owner_phase": "P11",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Timeout/OOM/Bad Input in gebundene Ergebnisse",
+      "negative_case": "Deadlock lässt Prozess ewig laufen",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-SEC-007",
+      "requirement_id": "YYSCC-SEC-007",
+      "owner_phase": "P11",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Egress-Policy explizit und lokal default off",
+      "negative_case": "Plugin sendet Source remote ohne Zustimmung",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-SEC-008",
+      "requirement_id": "YYSCC-SEC-008",
+      "owner_phase": "P11",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Hashes und optionale Attestation für Adapter",
+      "negative_case": "Unsignierter Plugin-Wechsel ohne Drift",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-SEC-009",
+      "requirement_id": "YYSCC-SEC-009",
+      "owner_phase": "P11",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Local retention config, purge protocol und Audit",
+      "negative_case": "Vertrauliche Reports dauerhaft öffentlich",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-SEC-010",
+      "requirement_id": "YYSCC-SEC-010",
+      "owner_phase": "P11",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "CLI vollständig bedienbar, visuelle UI optional",
+      "negative_case": "Pflicht-GUI oder zwingendes Konto",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-SEC-011",
+      "requirement_id": "YYSCC-SEC-011",
+      "owner_phase": "P11",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Keine stillschweigende Evidence-Kompatibilität",
+      "negative_case": "alte Schema-Version als neue interpretiert",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-SEC-012",
+      "requirement_id": "YYSCC-SEC-012",
+      "owner_phase": "P11",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "abgebrochener Run kann nachvollziehbar neu gestartet werden",
+      "negative_case": "Doppelte Gate-Freigabe nach Replay",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-FIN-001",
+      "requirement_id": "YYSCC-FIN-001",
+      "owner_phase": "P12",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Registerpartition und Trace-Check bestanden",
+      "negative_case": "Doppelte oder unzugeordnete Requirement-ID",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-FIN-002",
+      "requirement_id": "YYSCC-FIN-002",
+      "owner_phase": "P12",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Revisionsgebundene Dependency-Baselines dokumentiert",
+      "negative_case": "P12 startet ohne P07",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-FIN-003",
+      "requirement_id": "YYSCC-FIN-003",
+      "owner_phase": "P12",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Alle Beispiele gegen Schemas validiert",
+      "negative_case": "Schema widerspricht Entscheidungsmodell",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-FIN-004",
+      "requirement_id": "YYSCC-FIN-004",
+      "owner_phase": "P12",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Auditor prüft normative Dokumente und Evidenz",
+      "negative_case": "Nur Autor-Check als unabhängig behauptet",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-FIN-005",
+      "requirement_id": "YYSCC-FIN-005",
+      "owner_phase": "P12",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Audit und Integrity Manifest, Status korrekt",
+      "negative_case": "FROZEN obwohl Quellen fehlen",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    },
+    {
+      "test_id": "TEST-YYSCC-FIN-006",
+      "requirement_id": "YYSCC-FIN-006",
+      "owner_phase": "P12",
+      "test_level": "architecture_acceptance",
+      "positive_acceptance": "Core-Dokumente frei von Vendor-Mandates",
+      "negative_case": "ALLZY SDK als Pflicht in finaler Spec",
+      "expected_status": "TO_BE_SPECIFIED_AND_VERIFIED_IN_OWNER_PHASE",
+      "executed": false
+    }
+  ]
+}

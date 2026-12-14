@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:yy:scc:p12:source-closure:v1",
+  "title": "P12 source-closure",
+  "additionalProperties": false,
+  "type": "object",
+  "required": [
+    "schema_version",
+    "p00_sha256",
+    "upstream_count",
+    "upstream_ids",
+    "all_hashes_verified"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "p00_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "upstream_count": {
+      "const": 12
+    },
+    "upstream_ids": {
+      "type": "array",
+      "items": {
+        "pattern": "^P(0[0-9]|1[01])$"
+      },
+      "minItems": 12,
+      "maxItems": 12,
+      "uniqueItems": true
+    },
+    "all_hashes_verified": {
+      "type": "boolean"
+    }
+  }
+}

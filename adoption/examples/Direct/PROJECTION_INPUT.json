@@ -1,0 +1,37 @@
+{
+  "fixture_only": true,
+  "brief": {
+    "path": "09_Adoption/Examples/Direct/BRIEF.md",
+    "sha256": "bb4b0c4f3e0f8e79abfdd987596ae0247595734bb9f004e557a8f6a0236ec13f"
+  },
+  "baseline": {
+    "path": "09_Adoption/Examples/Direct/BASELINE.txt",
+    "sha256": "e210400c0824ea9c0f82b91f65d4aceba0e975aae9988e929f602d0bb4b4b0f2"
+  },
+  "route": {
+    "path": "09_Adoption/Examples/Direct/ROUTE_DECISION.json",
+    "sha256": "ae02b239a658175c81dccebedde1338a87afd1e1dc5d194d97d6170686ebdb5e"
+  },
+  "graph": {
+    "path": "09_Adoption/Examples/Direct/GRAPH.json",
+    "sha256": "90b19786cf10118f1dcf29218f362a7d5032539b43f49bd6c3bde9718a65c8f6"
+  },
+  "units": [
+    {
+      "name": "U1",
+      "unit_id": "example.yy04.direct.u1",
+      "path": "09_Adoption/Examples/Direct/U1_WORK_UNIT.json",
+      "sha256": "4e4515804e05d511fc39e4851f07c3285d585c925222566f575e02a50a73d870",
+      "criteria": [
+        "C1: The help text equals Usage: report.",
+        "C2: Previously accepted flags, exit behavior and other output remain unchanged."
+      ],
+      "prerequisites": []
+    }
+  ],
+  "all_criteria": [
+    "C1: The help text equals Usage: report.",
+    "C2: Previously accepted flags, exit behavior and other output remain unchanged."
+  ],
+  "runtime": "NOT_RUN"
+}

@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0.0",
+  "id": "fixture.assessment",
+  "revision": "1.0.0",
+  "plan": {
+    "id": "fixture.plan",
+    "revision": "1.0.0",
+    "sha256": "5186ca5c9b300345e4bae24324ac92670447d26b4815edc55568d87552e11457"
+  },
+  "authority_snapshot": {
+    "id": "fixture.authority",
+    "revision": "1.0.0",
+    "sha256": "f48f652266750beede8f5b0684684e349a2c7112aee5863c0bc631c9a9ceac39"
+  },
+  "policy": {
+    "id": "fixture.policy",
+    "revision": "1.0.0",
+    "sha256": "002ba0185a5e1b4347cda1ed0e51a6ec535e80641766f34cbc920ddbbcc4dcf1"
+  },
+  "spec_baseline": {
+    "id": "fixture.spec",
+    "revision": "1.0.0",
+    "sha256": "1b4afcb0ab128989bedb41a574c0abb37cc41c64077daf0ea93e7f24f397f3d3"
+  },
+  "code_baseline": {
+    "id": "fixture.code",
+    "revision": "1.0.0",
+    "sha256": "40a03f102073b537934f0426cddcebde7c1515553c9b3fd31bd872db69618c31"
+  },
+  "target_scope": "DOCUMENT",
+  "inventory_closed": true,
+  "entries": [
+    {
+      "criterion": {
+        "id": "fixture.criterion",
+        "revision": "1.0.0",
+        "sha256": "cbaa10c97b45213f483a72e97ebc78ed05ba9380d3f8673319a17cf245594655"
+      },
+      "observation": {
+        "id": "fixture.observation",
+        "revision": "1.0.0",
+        "sha256": "c82c52e98390743a34e43360b8a3585405d8d5c320fbe98167db5b40bd882947"
+      },
+      "status": "NOT_RUN",
+      "required": true,
+      "blocking_reasons": [
+        "No actual qualified native execution evidence"
+      ]
+    }
+  ],
+  "deferred_criteria": [
+    {
+      "id": "fixture.runtime",
+      "revision": "1.0.0",
+      "sha256": "9d7cf1498c5d215274cdab3979e3345766ac9e3a87a55fe2b7bc4742eb56de22"
+    }
+  ],
+  "native_blockers": [
+    "Native qualification NOT_RUN"
+  ],
+  "verification_status": "NOT_RUN",
+  "approval_status": "NOT_SUBMITTED",
+  "approval_ref": null,
+  "integration_status": "NOT_IN_SCOPE",
+  "integration_receipt": null,
+  "release_status": "NOT_IN_SCOPE",
+  "release_decision": null,
+  "limitations": [
+    "Synthetic illustration, not actual assessment or approval."
+  ]
+}

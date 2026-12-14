@@ -1,0 +1,225 @@
+{
+  "count": 12,
+  "normative_owner_scope": "REPAIR",
+  "phase_id": "P09",
+  "requirements": [
+    {
+      "normative_contract": "P09-REP-001",
+      "normative_document": "PHASE_FINDINGS_AND_TRIAGE.md",
+      "phase_owner": "P09",
+      "requirement_id": "YYSCC-REP-001",
+      "source_authority": "P00:registries/requirements.json",
+      "status": "ARCHITECTURE_SPECIFIED_NOT_IMPLEMENTED",
+      "test_ids": [
+        "TEST-P09-001-P01",
+        "TEST-P09-001-P02",
+        "TEST-P09-001-P03",
+        "TEST-P09-001-P04",
+        "TEST-P09-001-N01",
+        "TEST-P09-001-N02",
+        "TEST-P09-001-N03",
+        "TEST-P09-001-N04"
+      ]
+    },
+    {
+      "normative_contract": "P09-REP-002",
+      "normative_document": "PHASE_HANDOFF_PROTOCOL.md",
+      "phase_owner": "P09",
+      "requirement_id": "YYSCC-REP-002",
+      "source_authority": "P00:registries/requirements.json",
+      "status": "ARCHITECTURE_SPECIFIED_NOT_IMPLEMENTED",
+      "test_ids": [
+        "TEST-P09-002-P01",
+        "TEST-P09-002-P02",
+        "TEST-P09-002-P03",
+        "TEST-P09-002-P04",
+        "TEST-P09-002-N01",
+        "TEST-P09-002-N02",
+        "TEST-P09-002-N03",
+        "TEST-P09-002-N04"
+      ]
+    },
+    {
+      "normative_contract": "P09-REP-003",
+      "normative_document": "PHASE_CLASSIFICATION_AND_ROUTING.md",
+      "phase_owner": "P09",
+      "requirement_id": "YYSCC-REP-003",
+      "source_authority": "P00:registries/requirements.json",
+      "status": "ARCHITECTURE_SPECIFIED_NOT_IMPLEMENTED",
+      "test_ids": [
+        "TEST-P09-003-P01",
+        "TEST-P09-003-P02",
+        "TEST-P09-003-P03",
+        "TEST-P09-003-P04",
+        "TEST-P09-003-N01",
+        "TEST-P09-003-N02",
+        "TEST-P09-003-N03",
+        "TEST-P09-003-N04"
+      ]
+    },
+    {
+      "normative_contract": "P09-REP-004",
+      "normative_document": "PHASE_READ_ONLY_AND_AUTHORITY.md",
+      "phase_owner": "P09",
+      "requirement_id": "YYSCC-REP-004",
+      "source_authority": "P00:registries/requirements.json",
+      "status": "ARCHITECTURE_SPECIFIED_NOT_IMPLEMENTED",
+      "test_ids": [
+        "TEST-P09-004-P01",
+        "TEST-P09-004-P02",
+        "TEST-P09-004-P03",
+        "TEST-P09-004-P04",
+        "TEST-P09-004-N01",
+        "TEST-P09-004-N02",
+        "TEST-P09-004-N03",
+        "TEST-P09-004-N04"
+      ]
+    },
+    {
+      "normative_contract": "P09-REP-005",
+      "normative_document": "PHASE_RECHECK_AND_VERIFICATION.md",
+      "phase_owner": "P09",
+      "requirement_id": "YYSCC-REP-005",
+      "source_authority": "P00:registries/requirements.json",
+      "status": "ARCHITECTURE_SPECIFIED_NOT_IMPLEMENTED",
+      "test_ids": [
+        "TEST-P09-005-P01",
+        "TEST-P09-005-P02",
+        "TEST-P09-005-P03",
+        "TEST-P09-005-P04",
+        "TEST-P09-005-N01",
+        "TEST-P09-005-N02",
+        "TEST-P09-005-N03",
+        "TEST-P09-005-N04"
+      ]
+    },
+    {
+      "normative_contract": "P09-REP-006",
+      "normative_document": "PHASE_RECHECK_AND_VERIFICATION.md",
+      "phase_owner": "P09",
+      "requirement_id": "YYSCC-REP-006",
+      "source_authority": "P00:registries/requirements.json",
+      "status": "ARCHITECTURE_SPECIFIED_NOT_IMPLEMENTED",
+      "test_ids": [
+        "TEST-P09-006-P01",
+        "TEST-P09-006-P02",
+        "TEST-P09-006-P03",
+        "TEST-P09-006-P04",
+        "TEST-P09-006-N01",
+        "TEST-P09-006-N02",
+        "TEST-P09-006-N03",
+        "TEST-P09-006-N04"
+      ]
+    },
+    {
+      "normative_contract": "P09-REP-007",
+      "normative_document": "PHASE_REGRESSION_AND_DIFF.md",
+      "phase_owner": "P09",
+      "requirement_id": "YYSCC-REP-007",
+      "source_authority": "P00:registries/requirements.json",
+      "status": "ARCHITECTURE_SPECIFIED_NOT_IMPLEMENTED",
+      "test_ids": [
+        "TEST-P09-007-P01",
+        "TEST-P09-007-P02",
+        "TEST-P09-007-P03",
+        "TEST-P09-007-P04",
+        "TEST-P09-007-N01",
+        "TEST-P09-007-N02",
+        "TEST-P09-007-N03",
+        "TEST-P09-007-N04"
+      ]
+    },
+    {
+      "normative_contract": "P09-REP-008",
+      "normative_document": "PHASE_LOOP_GUARD.md",
+      "phase_owner": "P09",
+      "requirement_id": "YYSCC-REP-008",
+      "source_authority": "P00:registries/requirements.json",
+      "status": "ARCHITECTURE_SPECIFIED_NOT_IMPLEMENTED",
+      "test_ids": [
+        "TEST-P09-008-P01",
+        "TEST-P09-008-P02",
+        "TEST-P09-008-P03",
+        "TEST-P09-008-P04",
+        "TEST-P09-008-N01",
+        "TEST-P09-008-N02",
+        "TEST-P09-008-N03",
+        "TEST-P09-008-N04"
+      ]
+    },
+    {
+      "normative_contract": "P09-REP-009",
+      "normative_document": "PHASE_TRANSPORT_AND_RECEIPTS.md",
+      "phase_owner": "P09",
+      "requirement_id": "YYSCC-REP-009",
+      "source_authority": "P00:registries/requirements.json",
+      "status": "ARCHITECTURE_SPECIFIED_NOT_IMPLEMENTED",
+      "test_ids": [
+        "TEST-P09-009-P01",
+        "TEST-P09-009-P02",
+        "TEST-P09-009-P03",
+        "TEST-P09-009-P04",
+        "TEST-P09-009-N01",
+        "TEST-P09-009-N02",
+        "TEST-P09-009-N03",
+        "TEST-P09-009-N04"
+      ]
+    },
+    {
+      "normative_contract": "P09-REP-010",
+      "normative_document": "PHASE_PRIVACY_AND_UNTRUSTED_INPUT.md",
+      "phase_owner": "P09",
+      "requirement_id": "YYSCC-REP-010",
+      "source_authority": "P00:registries/requirements.json",
+      "status": "ARCHITECTURE_SPECIFIED_NOT_IMPLEMENTED",
+      "test_ids": [
+        "TEST-P09-010-P01",
+        "TEST-P09-010-P02",
+        "TEST-P09-010-P03",
+        "TEST-P09-010-P04",
+        "TEST-P09-010-N01",
+        "TEST-P09-010-N02",
+        "TEST-P09-010-N03",
+        "TEST-P09-010-N04"
+      ]
+    },
+    {
+      "normative_contract": "P09-REP-011",
+      "normative_document": "PHASE_RECHECK_AND_VERIFICATION.md",
+      "phase_owner": "P09",
+      "requirement_id": "YYSCC-REP-011",
+      "source_authority": "P00:registries/requirements.json",
+      "status": "ARCHITECTURE_SPECIFIED_NOT_IMPLEMENTED",
+      "test_ids": [
+        "TEST-P09-011-P01",
+        "TEST-P09-011-P02",
+        "TEST-P09-011-P03",
+        "TEST-P09-011-P04",
+        "TEST-P09-011-N01",
+        "TEST-P09-011-N02",
+        "TEST-P09-011-N03",
+        "TEST-P09-011-N04"
+      ]
+    },
+    {
+      "normative_contract": "P09-REP-012",
+      "normative_document": "PHASE_DISPUTES_AND_UNCERTAINTY.md",
+      "phase_owner": "P09",
+      "requirement_id": "YYSCC-REP-012",
+      "source_authority": "P00:registries/requirements.json",
+      "status": "ARCHITECTURE_SPECIFIED_NOT_IMPLEMENTED",
+      "test_ids": [
+        "TEST-P09-012-P01",
+        "TEST-P09-012-P02",
+        "TEST-P09-012-P03",
+        "TEST-P09-012-P04",
+        "TEST-P09-012-N01",
+        "TEST-P09-012-N02",
+        "TEST-P09-012-N03",
+        "TEST-P09-012-N04"
+      ]
+    }
+  ],
+  "schema_version": "1.0.0",
+  "test_count": 96
+}

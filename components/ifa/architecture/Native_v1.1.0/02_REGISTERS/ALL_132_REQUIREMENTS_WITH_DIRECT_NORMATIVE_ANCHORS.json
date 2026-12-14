@@ -1,0 +1,3367 @@
+[
+  {
+    "requirement_id": "IFA-BAS-001",
+    "phase": "P01",
+    "source_statement": "Keine Produkt-/Cloud-/Providerpflicht im Framework oder der Application",
+    "priority": "MUST",
+    "authority_source": "01_FOUNDATION/01_P00_AUTHORITY_AND_BOUNDARIES.md",
+    "source_test_refs": [
+      "T-001"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P01/01_PRODUCT_MASTER/05_REQUIREMENTS_AND_RISKS.md",
+        "sha256": "f9be349ff294b78b62d37053221d4d3ea11f24e9c58d60d62824fd0a71251443"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-BAS-002",
+    "phase": "P01",
+    "source_statement": "Open-Source-Nutzung ohne fremde Produktreferenzen",
+    "priority": "MUST",
+    "authority_source": "01_FOUNDATION/01_P00_AUTHORITY_AND_BOUNDARIES.md",
+    "source_test_refs": [
+      "T-101"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P01/01_PRODUCT_MASTER/05_REQUIREMENTS_AND_RISKS.md",
+        "sha256": "f9be349ff294b78b62d37053221d4d3ea11f24e9c58d60d62824fd0a71251443"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-BAS-003",
+    "phase": "P01",
+    "source_statement": "Keine Monetarisierungs-/Commercial-Gates",
+    "priority": "MUST",
+    "authority_source": "01_FOUNDATION/01_P00_AUTHORITY_AND_BOUNDARIES.md",
+    "source_test_refs": [
+      "T-094"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P01/01_PRODUCT_MASTER/05_REQUIREMENTS_AND_RISKS.md",
+        "sha256": "f9be349ff294b78b62d37053221d4d3ea11f24e9c58d60d62824fd0a71251443"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-BAS-004",
+    "phase": "P01",
+    "source_statement": "Keine versteckte fremde Identity-/Storage-Abhängigkeit",
+    "priority": "MUST",
+    "authority_source": "01_FOUNDATION/01_P00_AUTHORITY_AND_BOUNDARIES.md",
+    "source_test_refs": [
+      "T-015"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P01/01_PRODUCT_MASTER/05_REQUIREMENTS_AND_RISKS.md",
+        "sha256": "f9be349ff294b78b62d37053221d4d3ea11f24e9c58d60d62824fd0a71251443"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-BAS-005",
+    "phase": "P01",
+    "source_statement": "Keine eigene KI-Inferenz",
+    "priority": "MUST",
+    "authority_source": "01_FOUNDATION/01_P00_AUTHORITY_AND_BOUNDARIES.md",
+    "source_test_refs": [
+      "T-001"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P01/01_PRODUCT_MASTER/05_REQUIREMENTS_AND_RISKS.md",
+        "sha256": "f9be349ff294b78b62d37053221d4d3ea11f24e9c58d60d62824fd0a71251443"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-BAS-006",
+    "phase": "P01",
+    "source_statement": "Keine Agenten-/Coding-Ausführung durch App",
+    "priority": "MUST",
+    "authority_source": "01_FOUNDATION/01_P00_AUTHORITY_AND_BOUNDARIES.md",
+    "source_test_refs": [
+      "T-016"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P01/01_PRODUCT_MASTER/05_REQUIREMENTS_AND_RISKS.md",
+        "sha256": "f9be349ff294b78b62d37053221d4d3ea11f24e9c58d60d62824fd0a71251443"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-BAS-007",
+    "phase": "P01",
+    "source_statement": "Keine Code-/Build-/Testausführung in App",
+    "priority": "MUST",
+    "authority_source": "01_FOUNDATION/01_P00_AUTHORITY_AND_BOUNDARIES.md",
+    "source_test_refs": [
+      "T-065"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P01/01_PRODUCT_MASTER/05_REQUIREMENTS_AND_RISKS.md",
+        "sha256": "f9be349ff294b78b62d37053221d4d3ea11f24e9c58d60d62824fd0a71251443"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-BAS-008",
+    "phase": "P01",
+    "source_statement": "Deterministische lokale Prüfung/Paketierung erlaubt",
+    "priority": "MUST",
+    "authority_source": "01_FOUNDATION/01_P00_AUTHORITY_AND_BOUNDARIES.md",
+    "source_test_refs": [
+      "T-084"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P01/01_PRODUCT_MASTER/05_REQUIREMENTS_AND_RISKS.md",
+        "sha256": "f9be349ff294b78b62d37053221d4d3ea11f24e9c58d60d62824fd0a71251443"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-BAS-009",
+    "phase": "P01",
+    "source_statement": "Keine vollständige IDE",
+    "priority": "MUST",
+    "authority_source": "01_FOUNDATION/01_P00_AUTHORITY_AND_BOUNDARIES.md",
+    "source_test_refs": [
+      "T-001"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P01/01_PRODUCT_MASTER/05_REQUIREMENTS_AND_RISKS.md",
+        "sha256": "f9be349ff294b78b62d37053221d4d3ea11f24e9c58d60d62824fd0a71251443"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-BAS-010",
+    "phase": "P01",
+    "source_statement": "Keine zweite Memory-/Framework-Engine",
+    "priority": "MUST",
+    "authority_source": "01_FOUNDATION/01_P00_AUTHORITY_AND_BOUNDARIES.md",
+    "source_test_refs": [
+      "T-001"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P01/01_PRODUCT_MASTER/05_REQUIREMENTS_AND_RISKS.md",
+        "sha256": "f9be349ff294b78b62d37053221d4d3ea11f24e9c58d60d62824fd0a71251443"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-ONB-001",
+    "phase": "P02",
+    "source_statement": "Projekterstellung mit frei gewähltem Projektnamen",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/13_UI_UX_ONBOARDING.md",
+    "source_test_refs": [
+      "T-001"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P02/01_ONBOARDING_UX/01_PROJECT_START.md",
+        "sha256": "39adc4110ffe0fd882ccaebdc264edc5b2e6e99f2a7c0612a7bc2b6e3e64a7c0"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-ONB-002",
+    "phase": "P02",
+    "source_statement": "Zielplattformen als Mehrfachauswahl",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/13_UI_UX_ONBOARDING.md",
+    "source_test_refs": [
+      "T-002"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P02/01_ONBOARDING_UX/02_TARGET_PLATFORMS.md",
+        "sha256": "a719de3745a5377334fbf28bcb89bb10dcf8e8004188f5b67106fe527d41e836"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-ONB-003",
+    "phase": "P02",
+    "source_statement": "Desktop und Web ohne Mobile muss auswählbar sein",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/13_UI_UX_ONBOARDING.md",
+    "source_test_refs": [
+      "T-002"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P02/01_ONBOARDING_UX/02_TARGET_PLATFORMS.md",
+        "sha256": "a719de3745a5377334fbf28bcb89bb10dcf8e8004188f5b67106fe527d41e836"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-ONB-004",
+    "phase": "P02",
+    "source_statement": "Zielplattformprofile optional detaillierbar",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/13_UI_UX_ONBOARDING.md",
+    "source_test_refs": [
+      "T-014"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P02/01_ONBOARDING_UX/02_TARGET_PLATFORMS.md",
+        "sha256": "a719de3745a5377334fbf28bcb89bb10dcf8e8004188f5b67106fe527d41e836"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-ONB-005",
+    "phase": "P02",
+    "source_statement": "Genesis-Modell im Onboarding frei wählbar",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/13_UI_UX_ONBOARDING.md",
+    "source_test_refs": [
+      "T-004"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P02/01_ONBOARDING_UX/03_MODEL_DEFAULTS.md",
+        "sha256": "7b2ffa7d6a499f55cb44b681f9c7356fd6f4b0b1dfc905eead4e60ed2df1b759"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P02/01_ONBOARDING_UX/04_PROMPT_LIBRARY_SELECTION.md",
+        "sha256": "6ff0af18b56f729bb2a72559468b6af803ec07e2774b2a3558f31fd92ab9a1d7"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P02/01_ONBOARDING_UX/05_GENESIS_PROMPT_PREVIEW.md",
+        "sha256": "dfea6e22e00f14cd2a26ed1099f699704effff1bd35ceb7426cc58321281cde9"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P02/01_ONBOARDING_UX/09_HANDOFF_COPY_VIEWS.md",
+        "sha256": "6df912fa343645fa554a018059377ed8b0898b910fbd1f12bcfab4a6a2eff418"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-ONB-006",
+    "phase": "P02",
+    "source_statement": "Implementierungsmodelle als Liste konfigurierbar",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/13_UI_UX_ONBOARDING.md",
+    "source_test_refs": [
+      "T-005"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P02/01_ONBOARDING_UX/03_MODEL_DEFAULTS.md",
+        "sha256": "7b2ffa7d6a499f55cb44b681f9c7356fd6f4b0b1dfc905eead4e60ed2df1b759"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P02/01_ONBOARDING_UX/09_HANDOFF_COPY_VIEWS.md",
+        "sha256": "6df912fa343645fa554a018059377ed8b0898b910fbd1f12bcfab4a6a2eff418"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-ONB-007",
+    "phase": "P02",
+    "source_statement": "Modellwahl pro Phase veränderbar",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/13_UI_UX_ONBOARDING.md",
+    "source_test_refs": [
+      "T-004"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P02/01_ONBOARDING_UX/03_MODEL_DEFAULTS.md",
+        "sha256": "7b2ffa7d6a499f55cb44b681f9c7356fd6f4b0b1dfc905eead4e60ed2df1b759"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P02/01_ONBOARDING_UX/04_PROMPT_LIBRARY_SELECTION.md",
+        "sha256": "6ff0af18b56f729bb2a72559468b6af803ec07e2774b2a3558f31fd92ab9a1d7"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-ONB-008",
+    "phase": "P02",
+    "source_statement": "Schritt-für-Schritt-Projektdashboard",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/13_UI_UX_ONBOARDING.md",
+    "source_test_refs": [
+      "T-012"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P02/01_ONBOARDING_UX/01_PROJECT_START.md",
+        "sha256": "39adc4110ffe0fd882ccaebdc264edc5b2e6e99f2a7c0612a7bc2b6e3e64a7c0"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P02/01_ONBOARDING_UX/05_GENESIS_PROMPT_PREVIEW.md",
+        "sha256": "dfea6e22e00f14cd2a26ed1099f699704effff1bd35ceb7426cc58321281cde9"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P02/01_ONBOARDING_UX/06_IMPORT_REVIEW.md",
+        "sha256": "10d9af1704b98c4ee28cfa57b86ab4f74b5cb5fb29094017a1b41487846fb89b"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P02/01_ONBOARDING_UX/07_PIPELINE_TIMELINE.md",
+        "sha256": "411189b936ac70a41227e782f5ed83d9828adfe1570d896e1adb20b10399923a"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P02/01_ONBOARDING_UX/08_MODULE_PACKAGE_CATALOG.md",
+        "sha256": "ae800d6f7315e51735bb4c2b25a82bfe8fddfd93026019bef3ffa4a2b702519d"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P02/01_ONBOARDING_UX/09_HANDOFF_COPY_VIEWS.md",
+        "sha256": "6df912fa343645fa554a018059377ed8b0898b910fbd1f12bcfab4a6a2eff418"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P02/01_ONBOARDING_UX/11_ALL_STATES_RECOVERY.md",
+        "sha256": "b90a02b85745f9a3d87967bb402fa9f3c485503e77a8f273b7ed305aa22dd0fd"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-ONB-009",
+    "phase": "P02",
+    "source_statement": "Manuelle Aufgabencheckliste ohne Verifikationsbetrug",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/13_UI_UX_ONBOARDING.md",
+    "source_test_refs": [
+      "T-081"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P02/01_ONBOARDING_UX/07_PIPELINE_TIMELINE.md",
+        "sha256": "411189b936ac70a41227e782f5ed83d9828adfe1570d896e1adb20b10399923a"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P02/01_ONBOARDING_UX/10_VALIDATION_REPORTS.md",
+        "sha256": "327cb8581df12f6c3bc02d21e9a4bff966cc2867a8109bec698915a3d6ab6c88"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P02/01_ONBOARDING_UX/11_ALL_STATES_RECOVERY.md",
+        "sha256": "b90a02b85745f9a3d87967bb402fa9f3c485503e77a8f273b7ed305aa22dd0fd"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P02/01_ONBOARDING_UX/12_ACCESSIBILITY_AND_UX_TESTS.md",
+        "sha256": "1fb8dc37f7b0fd527e4864d4233def9cbbb776b1acf40420c813c4ea6f053e83"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-ONB-010",
+    "phase": "P02",
+    "source_statement": "Barrierefreie und verständliche Blocker-/Reviewansichten",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/13_UI_UX_ONBOARDING.md",
+    "source_test_refs": [
+      "T-002"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P02/01_ONBOARDING_UX/06_IMPORT_REVIEW.md",
+        "sha256": "10d9af1704b98c4ee28cfa57b86ab4f74b5cb5fb29094017a1b41487846fb89b"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P02/01_ONBOARDING_UX/08_MODULE_PACKAGE_CATALOG.md",
+        "sha256": "ae800d6f7315e51735bb4c2b25a82bfe8fddfd93026019bef3ffa4a2b702519d"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P02/01_ONBOARDING_UX/10_VALIDATION_REPORTS.md",
+        "sha256": "327cb8581df12f6c3bc02d21e9a4bff966cc2867a8109bec698915a3d6ab6c88"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P02/01_ONBOARDING_UX/11_ALL_STATES_RECOVERY.md",
+        "sha256": "b90a02b85745f9a3d87967bb402fa9f3c485503e77a8f273b7ed305aa22dd0fd"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P02/01_ONBOARDING_UX/12_ACCESSIBILITY_AND_UX_TESTS.md",
+        "sha256": "1fb8dc37f7b0fd527e4864d4233def9cbbb776b1acf40420c813c4ea6f053e83"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-PRO-001",
+    "phase": "P04",
+    "source_statement": "Beliebigen neuen Provider registrieren",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/04_PROVIDER_MODEL_AND_PROMPT_PROFILES.md",
+    "source_test_refs": [
+      "T-003"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/02_CONTRACTS/01_PROVIDER_REGISTRY.md",
+        "sha256": "8ab32c017ae04754e0126ae6b15967995a56e23e6c6ceaac7f9758f17577b5a7"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/02_CONTRACTS/12_MIGRATIONS_AND_ACCEPTANCE.md",
+        "sha256": "400c2e3492f7d86f52229f3c010dda665dc65267cfb1c2daf6ad63cdb9a5b724"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-PRO-002",
+    "phase": "P04",
+    "source_statement": "Lokale/self-hosted Modelle unterstützen",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/04_PROVIDER_MODEL_AND_PROMPT_PROFILES.md",
+    "source_test_refs": [
+      "T-011"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/02_CONTRACTS/01_PROVIDER_REGISTRY.md",
+        "sha256": "8ab32c017ae04754e0126ae6b15967995a56e23e6c6ceaac7f9758f17577b5a7"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/02_CONTRACTS/02_MODEL_PROFILE.md",
+        "sha256": "21461442b86579d390f32526db0195675dc5d5c0845cfc55d7d5a6534aea6341"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-PRO-003",
+    "phase": "P04",
+    "source_statement": "Modelle mit freier ID und Anzeigename führen",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/04_PROVIDER_MODEL_AND_PROMPT_PROFILES.md",
+    "source_test_refs": [
+      "T-003"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/02_CONTRACTS/02_MODEL_PROFILE.md",
+        "sha256": "21461442b86579d390f32526db0195675dc5d5c0845cfc55d7d5a6534aea6341"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-PRO-004",
+    "phase": "P04",
+    "source_statement": "Globale Standardmodelle vorgeben",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/04_PROVIDER_MODEL_AND_PROMPT_PROFILES.md",
+    "source_test_refs": [
+      "T-004"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/02_CONTRACTS/03_DEFAULT_RESOLUTION.md",
+        "sha256": "ac53eebf5689a930f06897661cf529b08a22de83e79c5e5f2ac73bfbe8652a16"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-PRO-005",
+    "phase": "P04",
+    "source_statement": "Projekt-/Phasen-/Handoff-Overrides unterstützen",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/04_PROVIDER_MODEL_AND_PROMPT_PROFILES.md",
+    "source_test_refs": [
+      "T-004"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/01_ARCHITECTURE/02_COMPOSITION_ALGORITHM.md",
+        "sha256": "95e651394747e10f24986729a751811524486d283c9dd369693a24a1d6481546"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/02_CONTRACTS/03_DEFAULT_RESOLUTION.md",
+        "sha256": "ac53eebf5689a930f06897661cf529b08a22de83e79c5e5f2ac73bfbe8652a16"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/02_CONTRACTS/09_LANGUAGE_AND_PLATFORMS.md",
+        "sha256": "59fd0129eec46c96ee91c7d5cab7e6aae134c707bf37a301171c888be0c07cfb"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-PRO-006",
+    "phase": "P04",
+    "source_statement": "Provider-/Model und Agentenplattform trennen",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/04_PROVIDER_MODEL_AND_PROMPT_PROFILES.md",
+    "source_test_refs": [
+      "T-006"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/01_ARCHITECTURE/01_COMPONENT_BOUNDARIES.md",
+        "sha256": "f9ac200a99bead7c5b5c0daf898e3cf2370ecb1bceafde6a8019fdf4564e99c7"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/02_CONTRACTS/09_LANGUAGE_AND_PLATFORMS.md",
+        "sha256": "59fd0129eec46c96ee91c7d5cab7e6aae134c707bf37a301171c888be0c07cfb"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-PRO-007",
+    "phase": "P04",
+    "source_statement": "Promptvorlagen frei importieren/versionieren",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/04_PROVIDER_MODEL_AND_PROMPT_PROFILES.md",
+    "source_test_refs": [
+      "T-008"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/01_ARCHITECTURE/02_COMPOSITION_ALGORITHM.md",
+        "sha256": "95e651394747e10f24986729a751811524486d283c9dd369693a24a1d6481546"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/02_CONTRACTS/04_TEMPLATE_REGISTRY.md",
+        "sha256": "8da9742ed8a3c4b0faa45ac72120058b9cf93561e41ec5d868df9fde11e6b8d8"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/02_CONTRACTS/07_INPUT_OUTPUT_CONFORMANCE.md",
+        "sha256": "4c2b9571f3eb77f20cdbbbf59cbde328f0a50c47b5fc118d1e2b94a06cb8a044"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/02_CONTRACTS/10_LIBRARY_IMPORT_VERSIONING.md",
+        "sha256": "409011214efeb3c900b048840aa9ea9cc9c8072e16eb906021d73c75a49c062d"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/02_CONTRACTS/11_INJECTION_AND_TRUST.md",
+        "sha256": "dd811d98448c4d98aebd1033c37243898d3eedb67c834cfd46e652a3a176a77e"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/02_CONTRACTS/12_MIGRATIONS_AND_ACCEPTANCE.md",
+        "sha256": "400c2e3492f7d86f52229f3c010dda665dc65267cfb1c2daf6ad63cdb9a5b724"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-PRO-008",
+    "phase": "P04",
+    "source_statement": "Claude XML als optionales Formatprofil anbieten",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/04_PROVIDER_MODEL_AND_PROMPT_PROFILES.md",
+    "source_test_refs": [
+      "T-007"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/01_ARCHITECTURE/02_COMPOSITION_ALGORITHM.md",
+        "sha256": "95e651394747e10f24986729a751811524486d283c9dd369693a24a1d6481546"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/02_CONTRACTS/05_FORMAT_CLAUDE_XML.md",
+        "sha256": "19e42dcb3d33946fadee7bbc382dbb73bf20901c74b8934a4378955afb39bd32"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-PRO-009",
+    "phase": "P04",
+    "source_statement": "ChatGPT/Gemini/Custom Promptvarianten erlauben",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/04_PROVIDER_MODEL_AND_PROMPT_PROFILES.md",
+    "source_test_refs": [
+      "T-005"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/01_ARCHITECTURE/02_COMPOSITION_ALGORITHM.md",
+        "sha256": "95e651394747e10f24986729a751811524486d283c9dd369693a24a1d6481546"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/02_CONTRACTS/06_CUSTOM_FORMATS.md",
+        "sha256": "f9a611ce37fd89759e00da8699466bcc00b90b992f63d86f3699ea68ef392f51"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-PRO-010",
+    "phase": "P04",
+    "source_statement": "Modellspezifische Formate ohne kanonische Docsänderung",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/04_PROVIDER_MODEL_AND_PROMPT_PROFILES.md",
+    "source_test_refs": [
+      "T-006"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/01_ARCHITECTURE/01_COMPONENT_BOUNDARIES.md",
+        "sha256": "f9ac200a99bead7c5b5c0daf898e3cf2370ecb1bceafde6a8019fdf4564e99c7"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/01_ARCHITECTURE/02_COMPOSITION_ALGORITHM.md",
+        "sha256": "95e651394747e10f24986729a751811524486d283c9dd369693a24a1d6481546"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/02_CONTRACTS/03_DEFAULT_RESOLUTION.md",
+        "sha256": "ac53eebf5689a930f06897661cf529b08a22de83e79c5e5f2ac73bfbe8652a16"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/02_CONTRACTS/05_FORMAT_CLAUDE_XML.md",
+        "sha256": "19e42dcb3d33946fadee7bbc382dbb73bf20901c74b8934a4378955afb39bd32"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/02_CONTRACTS/06_CUSTOM_FORMATS.md",
+        "sha256": "f9a611ce37fd89759e00da8699466bcc00b90b992f63d86f3699ea68ef392f51"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/02_CONTRACTS/07_INPUT_OUTPUT_CONFORMANCE.md",
+        "sha256": "4c2b9571f3eb77f20cdbbbf59cbde328f0a50c47b5fc118d1e2b94a06cb8a044"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/02_CONTRACTS/11_INJECTION_AND_TRUST.md",
+        "sha256": "dd811d98448c4d98aebd1033c37243898d3eedb67c834cfd46e652a3a176a77e"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-PRO-011",
+    "phase": "P04",
+    "source_statement": "Kontextlimit prüfen und unbekannt kennzeichnen",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/04_PROVIDER_MODEL_AND_PROMPT_PROFILES.md",
+    "source_test_refs": [
+      "T-009",
+      "T-010"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/01_ARCHITECTURE/02_COMPOSITION_ALGORITHM.md",
+        "sha256": "95e651394747e10f24986729a751811524486d283c9dd369693a24a1d6481546"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/02_CONTRACTS/02_MODEL_PROFILE.md",
+        "sha256": "21461442b86579d390f32526db0195675dc5d5c0845cfc55d7d5a6534aea6341"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/02_CONTRACTS/08_CONTEXT_BUDGETS.md",
+        "sha256": "52283b49bb482c38998c42fa320dce03fd51c9d0fd0657bec45b0a1e31882faf"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-PRO-012",
+    "phase": "P04",
+    "source_statement": "Fehlende Optimierungsreferenz als universellen Fallback deklarieren",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/04_PROVIDER_MODEL_AND_PROMPT_PROFILES.md",
+    "source_test_refs": [
+      "T-008"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/01_ARCHITECTURE/02_COMPOSITION_ALGORITHM.md",
+        "sha256": "95e651394747e10f24986729a751811524486d283c9dd369693a24a1d6481546"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/02_CONTRACTS/04_TEMPLATE_REGISTRY.md",
+        "sha256": "8da9742ed8a3c4b0faa45ac72120058b9cf93561e41ec5d868df9fde11e6b8d8"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/02_CONTRACTS/10_LIBRARY_IMPORT_VERSIONING.md",
+        "sha256": "409011214efeb3c900b048840aa9ea9cc9c8072e16eb906021d73c75a49c062d"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/02_CONTRACTS/12_MIGRATIONS_AND_ACCEPTANCE.md",
+        "sha256": "400c2e3492f7d86f52229f3c010dda665dc65267cfb1c2daf6ad63cdb9a5b724"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-GEN-001",
+    "phase": "P05",
+    "source_statement": "Genesis-Prompt vorbereiten und exportieren",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/06_GENESIS_SEGMENTATION_MODULARIZATION.md",
+    "source_test_refs": [
+      "T-016"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/01_CONTRACTS/01_GENESIS_FULL_COMPACT.md",
+        "sha256": "d63e0aabb27417510715847faf3cab8972eb04e38fa6923dee03581f03484464"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/01_CONTRACTS/02_GENESIS_START_HANDOFF.md",
+        "sha256": "7d5eb034add25df96b4c43595e198e6b9b7b9f0698ea267e8e4aa20faf67c894"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/05_GOVERNANCE/07_REQUIREMENT_TRACE_SUMMARY.md",
+        "sha256": "f71962116b2429edea84330437e9f265b22e673e4f98a15e7f2fd72d89420c98"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-GEN-002",
+    "phase": "P05",
+    "source_statement": "Genesis in externer KI ausarbeiten lassen",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/06_GENESIS_SEGMENTATION_MODULARIZATION.md",
+    "source_test_refs": [
+      "T-016"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/01_CONTRACTS/02_GENESIS_START_HANDOFF.md",
+        "sha256": "7d5eb034add25df96b4c43595e198e6b9b7b9f0698ea267e8e4aa20faf67c894"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/01_CONTRACTS/03_EXTERNAL_GENESIS_RESULT.md",
+        "sha256": "6ca06d36889e12c8a4baebdbd47fa8030e01f70fb929509976f815e975c7fa58"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/05_GOVERNANCE/07_REQUIREMENT_TRACE_SUMMARY.md",
+        "sha256": "f71962116b2429edea84330437e9f265b22e673e4f98a15e7f2fd72d89420c98"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-GEN-003",
+    "phase": "P05",
+    "source_statement": "Genesis-ZIP sicher zurückimportieren",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/06_GENESIS_SEGMENTATION_MODULARIZATION.md",
+    "source_test_refs": [
+      "T-017"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/01_CONTRACTS/03_EXTERNAL_GENESIS_RESULT.md",
+        "sha256": "6ca06d36889e12c8a4baebdbd47fa8030e01f70fb929509976f815e975c7fa58"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/01_CONTRACTS/04_SAFE_GENESIS_IMPORT.md",
+        "sha256": "9cfbd83012620825b88d67a7373585a43d621caf09d3497a14930fd35af5d88e"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/05_GOVERNANCE/07_REQUIREMENT_TRACE_SUMMARY.md",
+        "sha256": "f71962116b2429edea84330437e9f265b22e673e4f98a15e7f2fd72d89420c98"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-GEN-004",
+    "phase": "P05",
+    "source_statement": "Genesis Master/Compact und offene Fragen unterscheiden",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/06_GENESIS_SEGMENTATION_MODULARIZATION.md",
+    "source_test_refs": [
+      "T-018",
+      "T-027"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/01_CONTRACTS/01_GENESIS_FULL_COMPACT.md",
+        "sha256": "d63e0aabb27417510715847faf3cab8972eb04e38fa6923dee03581f03484464"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/01_CONTRACTS/05_GENESIS_SOURCE_REVIEW.md",
+        "sha256": "e2d62d714d82d661a2a5e457f3bb3f3901fcf580e7c474b13f9a46e7fa49e2a8"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/05_GOVERNANCE/07_REQUIREMENT_TRACE_SUMMARY.md",
+        "sha256": "f71962116b2429edea84330437e9f265b22e673e4f98a15e7f2fd72d89420c98"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-GEN-005",
+    "phase": "P05",
+    "source_statement": "Genesis nicht zu finalen Modulen/Code erweitern",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/06_GENESIS_SEGMENTATION_MODULARIZATION.md",
+    "source_test_refs": [
+      "T-019",
+      "T-028",
+      "T-029"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/01_CONTRACTS/01_GENESIS_FULL_COMPACT.md",
+        "sha256": "d63e0aabb27417510715847faf3cab8972eb04e38fa6923dee03581f03484464"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/01_CONTRACTS/05_GENESIS_SOURCE_REVIEW.md",
+        "sha256": "e2d62d714d82d661a2a5e457f3bb3f3901fcf580e7c474b13f9a46e7fa49e2a8"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/05_GOVERNANCE/07_REQUIREMENT_TRACE_SUMMARY.md",
+        "sha256": "f71962116b2429edea84330437e9f265b22e673e4f98a15e7f2fd72d89420c98"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-GEN-006",
+    "phase": "P05",
+    "source_statement": "Segmentation-Aufträge extern erstellen lassen",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/06_GENESIS_SEGMENTATION_MODULARIZATION.md",
+    "source_test_refs": [
+      "T-020"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/01_CONTRACTS/06_SEGMENTATION_HANDOFF.md",
+        "sha256": "b57edfe60cd83dad536b85029a983633c245fab64ec2bd079b557243d0d2b450"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/05_GOVERNANCE/07_REQUIREMENT_TRACE_SUMMARY.md",
+        "sha256": "f71962116b2429edea84330437e9f265b22e673e4f98a15e7f2fd72d89420c98"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-GEN-007",
+    "phase": "P05",
+    "source_statement": "Segmentierungsblocks mit Genesis-Quelle verknüpfen",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/06_GENESIS_SEGMENTATION_MODULARIZATION.md",
+    "source_test_refs": [
+      "T-021",
+      "T-024"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/01_CONTRACTS/07_BLOCK_TRACEABILITY.md",
+        "sha256": "d4b91b851d8a12971de6ece3386e26639a356f09124aad3aae8568d4c931b041"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/05_GOVERNANCE/07_REQUIREMENT_TRACE_SUMMARY.md",
+        "sha256": "f71962116b2429edea84330437e9f265b22e673e4f98a15e7f2fd72d89420c98"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-GEN-008",
+    "phase": "P05",
+    "source_statement": "Modularization-Aufträge extern erstellen lassen",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/06_GENESIS_SEGMENTATION_MODULARIZATION.md",
+    "source_test_refs": [
+      "T-022"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/01_CONTRACTS/08_MODULARIZATION_HANDOFF.md",
+        "sha256": "938813c1fa2ca9f6b88d0296c2bbf0055e5d6716e79d9d8ad8bdc8408f55948f"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/05_GOVERNANCE/07_REQUIREMENT_TRACE_SUMMARY.md",
+        "sha256": "f71962116b2429edea84330437e9f265b22e673e4f98a15e7f2fd72d89420c98"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-GEN-009",
+    "phase": "P05",
+    "source_statement": "Module/Submodule mit eindeutiger Ownership nachweisen",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/06_GENESIS_SEGMENTATION_MODULARIZATION.md",
+    "source_test_refs": [
+      "T-023",
+      "T-030"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/01_CONTRACTS/09_MODULE_OWNERSHIP.md",
+        "sha256": "b28eea42089895d0d07d75c0207d3a832f5c13196e9eb719e92337844f992444"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/01_CONTRACTS/12_PLAN_APPROVAL.md",
+        "sha256": "992f8aa4486895901c87f76ccae001b0f0bbe0c01d5be58b621d4e7554215443"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/05_GOVERNANCE/07_REQUIREMENT_TRACE_SUMMARY.md",
+        "sha256": "f71962116b2429edea84330437e9f265b22e673e4f98a15e7f2fd72d89420c98"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-GEN-010",
+    "phase": "P05",
+    "source_statement": "Abhängigkeits- und Scopeplan vor Specification prüfen",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/06_GENESIS_SEGMENTATION_MODULARIZATION.md",
+    "source_test_refs": [
+      "T-025"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/01_CONTRACTS/10_DEPENDENCY_GRAPH.md",
+        "sha256": "6315fda3f0854c22943f5298dc2fbf53465f1c320c41b50826174aa8635fe73b"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/01_CONTRACTS/12_PLAN_APPROVAL.md",
+        "sha256": "992f8aa4486895901c87f76ccae001b0f0bbe0c01d5be58b621d4e7554215443"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/05_GOVERNANCE/07_REQUIREMENT_TRACE_SUMMARY.md",
+        "sha256": "f71962116b2429edea84330437e9f265b22e673e4f98a15e7f2fd72d89420c98"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-GEN-011",
+    "phase": "P05",
+    "source_statement": "Package-Planung aus autorisiertem externem Ergebnis übernehmen",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/06_GENESIS_SEGMENTATION_MODULARIZATION.md",
+    "source_test_refs": [
+      "T-026"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/01_CONTRACTS/11_PACKAGE_PLANNING_HANDOFF.md",
+        "sha256": "b3f075c16d76502bef200e96717862c261d0cbaf81f5f0f1fa5e25f92ab81a66"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/01_CONTRACTS/12_PLAN_APPROVAL.md",
+        "sha256": "992f8aa4486895901c87f76ccae001b0f0bbe0c01d5be58b621d4e7554215443"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/05_GOVERNANCE/07_REQUIREMENT_TRACE_SUMMARY.md",
+        "sha256": "f71962116b2429edea84330437e9f265b22e673e4f98a15e7f2fd72d89420c98"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-GEN-012",
+    "phase": "P05",
+    "source_statement": "Keine fachliche automatische Paketzerlegung erfinden",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/06_GENESIS_SEGMENTATION_MODULARIZATION.md",
+    "source_test_refs": [
+      "T-026"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/01_CONTRACTS/11_PACKAGE_PLANNING_HANDOFF.md",
+        "sha256": "b3f075c16d76502bef200e96717862c261d0cbaf81f5f0f1fa5e25f92ab81a66"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/01_CONTRACTS/12_PLAN_APPROVAL.md",
+        "sha256": "992f8aa4486895901c87f76ccae001b0f0bbe0c01d5be58b621d4e7554215443"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/05_GOVERNANCE/07_REQUIREMENT_TRACE_SUMMARY.md",
+        "sha256": "f71962116b2429edea84330437e9f265b22e673e4f98a15e7f2fd72d89420c98"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-YYA-001",
+    "phase": "P06",
+    "source_statement": "Yin/Yang von externem Specification-Agenten schreiben lassen",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/07_YIN_YANG_AND_GATE_A.md",
+    "source_test_refs": [
+      "T-032"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/01_CONTRACTS/01_AUTHORITY_AND_SCOPE.md",
+        "sha256": "71a1acdb0bc71742016018269cd41afec0f7087be211c3cd8ab66368233f7666"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/01_CONTRACTS/03_SPECIFICATION_TASK_HANDOFF.md",
+        "sha256": "aa557938a1af1a5aaee6a73ceca8a86501fdd11433930cc12a5c830015f1f323"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/01_CONTRACTS/12_REPAIR_APPROVAL_FREEZE_AND_P07_HANDOFF.md",
+        "sha256": "2ce39a310d1866706bcc2ef432ad00b78c2dbcaf021154370d1e02ad998b2e9b"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/05_GOVERNANCE/06_REQUIREMENTS_AND_TEST_MAPPING.md",
+        "sha256": "f1770f00234f780a14fec0c2c10b050ed82f0cc3ca4832f0e95cbb98526756db"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/05_GOVERNANCE/07_CROSS_AUDIT.md",
+        "sha256": "694ab472fb6b3971702722a9d77412211a007e307627c87f6fb0472b39b11de4"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-YYA-002",
+    "phase": "P06",
+    "source_statement": "Original-Templates als reale Inhalte bereitstellen",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/07_YIN_YANG_AND_GATE_A.md",
+    "source_test_refs": [
+      "T-031",
+      "T-045"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/01_CONTRACTS/02_INPUT_SNAPSHOT_AND_TEMPLATE_GATES.md",
+        "sha256": "b0559b588fc6c0edac9d81a7442403908b4fb71862db1beb0f6eb477d4009d32"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/01_CONTRACTS/03_SPECIFICATION_TASK_HANDOFF.md",
+        "sha256": "aa557938a1af1a5aaee6a73ceca8a86501fdd11433930cc12a5c830015f1f323"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/01_CONTRACTS/10_RETURN_IMPORT_AND_VALIDATOR.md",
+        "sha256": "de7f93a253032899339b77f7a7bdbfae4ddd9e39ed33258ddb2d5ccce35603f0"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/05_GOVERNANCE/06_REQUIREMENTS_AND_TEST_MAPPING.md",
+        "sha256": "f1770f00234f780a14fec0c2c10b050ed82f0cc3ca4832f0e95cbb98526756db"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-YYA-003",
+    "phase": "P06",
+    "source_statement": "Template fehlt: keine Spec-Freigabe",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/07_YIN_YANG_AND_GATE_A.md",
+    "source_test_refs": [
+      "T-031"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/01_CONTRACTS/02_INPUT_SNAPSHOT_AND_TEMPLATE_GATES.md",
+        "sha256": "b0559b588fc6c0edac9d81a7442403908b4fb71862db1beb0f6eb477d4009d32"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/01_CONTRACTS/12_REPAIR_APPROVAL_FREEZE_AND_P07_HANDOFF.md",
+        "sha256": "2ce39a310d1866706bcc2ef432ad00b78c2dbcaf021154370d1e02ad998b2e9b"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/05_GOVERNANCE/06_REQUIREMENTS_AND_TEST_MAPPING.md",
+        "sha256": "f1770f00234f780a14fec0c2c10b050ed82f0cc3ca4832f0e95cbb98526756db"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-YYA-004",
+    "phase": "P06",
+    "source_statement": "Full/Compact/Direct nach Risiko wählen",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/07_YIN_YANG_AND_GATE_A.md",
+    "source_test_refs": [
+      "T-041"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/01_CONTRACTS/03_SPECIFICATION_TASK_HANDOFF.md",
+        "sha256": "aa557938a1af1a5aaee6a73ceca8a86501fdd11433930cc12a5c830015f1f323"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/01_CONTRACTS/04_YIN_CONTRACT.md",
+        "sha256": "cdd42146df27e4b89495191b965fbfbece0375e19864da9716aebbd9f671ca60"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/01_CONTRACTS/07_LANGUAGE_FORMAT_AND_RISK_POLICY.md",
+        "sha256": "cd81cdb14aa1b14bc935b2d5204fb76b1b77a2b4a6be502118c17220c85fab2c"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/05_GOVERNANCE/06_REQUIREMENTS_AND_TEST_MAPPING.md",
+        "sha256": "f1770f00234f780a14fec0c2c10b050ed82f0cc3ca4832f0e95cbb98526756db"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-YYA-005",
+    "phase": "P06",
+    "source_statement": "Kein Compact Yang als eigener Dokumenttyp",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/07_YIN_YANG_AND_GATE_A.md",
+    "source_test_refs": [
+      "T-042"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/01_CONTRACTS/05_YANG_CONTRACT.md",
+        "sha256": "4eab351e5ea2996cce911fd1f019e1a8d0b1df5dd1e5161e9b306f647d4728cd"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/01_CONTRACTS/06_PAIRING_IDS_AND_DOCUMENT_INDEX.md",
+        "sha256": "2232054d2bdd6998eb8bd84de5ffc479d29ca44cb93b2582760238445c74d2d8"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/01_CONTRACTS/07_LANGUAGE_FORMAT_AND_RISK_POLICY.md",
+        "sha256": "cd81cdb14aa1b14bc935b2d5204fb76b1b77a2b4a6be502118c17220c85fab2c"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/05_GOVERNANCE/06_REQUIREMENTS_AND_TEST_MAPPING.md",
+        "sha256": "f1770f00234f780a14fec0c2c10b050ed82f0cc3ca4832f0e95cbb98526756db"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-YYA-006",
+    "phase": "P06",
+    "source_statement": "Konfigurierbare Yin-Sprache, Yang Englisch",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/07_YIN_YANG_AND_GATE_A.md",
+    "source_test_refs": [
+      "T-033",
+      "T-034"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/01_CONTRACTS/04_YIN_CONTRACT.md",
+        "sha256": "cdd42146df27e4b89495191b965fbfbece0375e19864da9716aebbd9f671ca60"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/01_CONTRACTS/05_YANG_CONTRACT.md",
+        "sha256": "4eab351e5ea2996cce911fd1f019e1a8d0b1df5dd1e5161e9b306f647d4728cd"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/01_CONTRACTS/07_LANGUAGE_FORMAT_AND_RISK_POLICY.md",
+        "sha256": "cd81cdb14aa1b14bc935b2d5204fb76b1b77a2b4a6be502118c17220c85fab2c"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/05_GOVERNANCE/06_REQUIREMENTS_AND_TEST_MAPPING.md",
+        "sha256": "f1770f00234f780a14fec0c2c10b050ed82f0cc3ca4832f0e95cbb98526756db"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-YYA-007",
+    "phase": "P06",
+    "source_statement": "Yin/Yang IDs und Paarbeziehungen validieren",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/07_YIN_YANG_AND_GATE_A.md",
+    "source_test_refs": [
+      "T-035",
+      "T-044"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/01_CONTRACTS/06_PAIRING_IDS_AND_DOCUMENT_INDEX.md",
+        "sha256": "2232054d2bdd6998eb8bd84de5ffc479d29ca44cb93b2582760238445c74d2d8"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/01_CONTRACTS/10_RETURN_IMPORT_AND_VALIDATOR.md",
+        "sha256": "de7f93a253032899339b77f7a7bdbfae4ddd9e39ed33258ddb2d5ccce35603f0"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/05_GOVERNANCE/06_REQUIREMENTS_AND_TEST_MAPPING.md",
+        "sha256": "f1770f00234f780a14fec0c2c10b050ed82f0cc3ca4832f0e95cbb98526756db"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-YYA-008",
+    "phase": "P06",
+    "source_statement": "Quellen- und Requirement-Abdeckung nachvollziehen",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/07_YIN_YANG_AND_GATE_A.md",
+    "source_test_refs": [
+      "T-036",
+      "T-037",
+      "T-038"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/01_CONTRACTS/04_YIN_CONTRACT.md",
+        "sha256": "cdd42146df27e4b89495191b965fbfbece0375e19864da9716aebbd9f671ca60"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/01_CONTRACTS/08_COVERAGE_TRACEABILITY.md",
+        "sha256": "f100340e8b74d6bfb932bf68ee7dd6e637997dda0afc34f5353fd7f91d9fbb09"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/01_CONTRACTS/10_RETURN_IMPORT_AND_VALIDATOR.md",
+        "sha256": "de7f93a253032899339b77f7a7bdbfae4ddd9e39ed33258ddb2d5ccce35603f0"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/01_CONTRACTS/11_GATE_A_REPORT_AND_EVIDENCE.md",
+        "sha256": "ea31af20b7c69c1b57f4df53a8d4e6b5b96a97dc9936a6eb2c51f66c42c076cf"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/05_GOVERNANCE/06_REQUIREMENTS_AND_TEST_MAPPING.md",
+        "sha256": "f1770f00234f780a14fec0c2c10b050ed82f0cc3ca4832f0e95cbb98526756db"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-YYA-009",
+    "phase": "P06",
+    "source_statement": "Verträge und Modul-Owner auf Konflikte prüfen",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/07_YIN_YANG_AND_GATE_A.md",
+    "source_test_refs": [
+      "T-039"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/01_CONTRACTS/09_CROSS_MODULE_AND_FUNCTIONAL_CORE.md",
+        "sha256": "55a625052d9da992537bf1cca61dbbe3fabf426e26d621ef155a7dc5d0c7115f"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/05_GOVERNANCE/06_REQUIREMENTS_AND_TEST_MAPPING.md",
+        "sha256": "f1770f00234f780a14fec0c2c10b050ed82f0cc3ca4832f0e95cbb98526756db"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-YYA-010",
+    "phase": "P06",
+    "source_statement": "Functional Core/Imperative Shell und Actions berücksichtigen",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/07_YIN_YANG_AND_GATE_A.md",
+    "source_test_refs": [
+      "T-043",
+      "T-046"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/01_CONTRACTS/05_YANG_CONTRACT.md",
+        "sha256": "4eab351e5ea2996cce911fd1f019e1a8d0b1df5dd1e5161e9b306f647d4728cd"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/01_CONTRACTS/09_CROSS_MODULE_AND_FUNCTIONAL_CORE.md",
+        "sha256": "55a625052d9da992537bf1cca61dbbe3fabf426e26d621ef155a7dc5d0c7115f"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/05_GOVERNANCE/06_REQUIREMENTS_AND_TEST_MAPPING.md",
+        "sha256": "f1770f00234f780a14fec0c2c10b050ed82f0cc3ca4832f0e95cbb98526756db"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-YYA-011",
+    "phase": "P06",
+    "source_statement": "Semantische Lücken als Review markieren",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/07_YIN_YANG_AND_GATE_A.md",
+    "source_test_refs": [
+      "T-040"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/01_CONTRACTS/01_AUTHORITY_AND_SCOPE.md",
+        "sha256": "71a1acdb0bc71742016018269cd41afec0f7087be211c3cd8ab66368233f7666"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/01_CONTRACTS/08_COVERAGE_TRACEABILITY.md",
+        "sha256": "f100340e8b74d6bfb932bf68ee7dd6e637997dda0afc34f5353fd7f91d9fbb09"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/01_CONTRACTS/10_RETURN_IMPORT_AND_VALIDATOR.md",
+        "sha256": "de7f93a253032899339b77f7a7bdbfae4ddd9e39ed33258ddb2d5ccce35603f0"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/01_CONTRACTS/11_GATE_A_REPORT_AND_EVIDENCE.md",
+        "sha256": "ea31af20b7c69c1b57f4df53a8d4e6b5b96a97dc9936a6eb2c51f66c42c076cf"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/01_CONTRACTS/12_REPAIR_APPROVAL_FREEZE_AND_P07_HANDOFF.md",
+        "sha256": "2ce39a310d1866706bcc2ef432ad00b78c2dbcaf021154370d1e02ad998b2e9b"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/05_GOVERNANCE/06_REQUIREMENTS_AND_TEST_MAPPING.md",
+        "sha256": "f1770f00234f780a14fec0c2c10b050ed82f0cc3ca4832f0e95cbb98526756db"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-YYA-012",
+    "phase": "P06",
+    "source_statement": "Gate A Revision/Approval/Evidence einfrieren",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/07_YIN_YANG_AND_GATE_A.md",
+    "source_test_refs": [
+      "T-047"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/01_CONTRACTS/01_AUTHORITY_AND_SCOPE.md",
+        "sha256": "71a1acdb0bc71742016018269cd41afec0f7087be211c3cd8ab66368233f7666"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/01_CONTRACTS/02_INPUT_SNAPSHOT_AND_TEMPLATE_GATES.md",
+        "sha256": "b0559b588fc6c0edac9d81a7442403908b4fb71862db1beb0f6eb477d4009d32"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/01_CONTRACTS/11_GATE_A_REPORT_AND_EVIDENCE.md",
+        "sha256": "ea31af20b7c69c1b57f4df53a8d4e6b5b96a97dc9936a6eb2c51f66c42c076cf"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/01_CONTRACTS/12_REPAIR_APPROVAL_FREEZE_AND_P07_HANDOFF.md",
+        "sha256": "2ce39a310d1866706bcc2ef432ad00b78c2dbcaf021154370d1e02ad998b2e9b"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/05_GOVERNANCE/06_REQUIREMENTS_AND_TEST_MAPPING.md",
+        "sha256": "f1770f00234f780a14fec0c2c10b050ed82f0cc3ca4832f0e95cbb98526756db"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/05_GOVERNANCE/07_CROSS_AUDIT.md",
+        "sha256": "694ab472fb6b3971702722a9d77412211a007e307627c87f6fb0472b39b11de4"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-DOC-001",
+    "phase": "P07",
+    "source_statement": "Externer Agent erstellt AGENTS.md",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/08_IMPLEMENTATION_DOCUMENTS_AND_GATE_B.md",
+    "source_test_refs": [
+      "T-048"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/01_CONTRACTS/03_DOCS_TASK_HANDOFF_AND_TRANSPORT.md",
+        "sha256": "cad4289e6eb8c8d1b0018486169f8428e9e223830422f9fb7dbab1dec3b03801"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/01_CONTRACTS/04_AGENTS_DOCUMENT_CONTRACT.md",
+        "sha256": "3c59b39b3a2a22e27c09bdc7a8f96595729e73aa67ff0cb882476be3b976280d"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/01_CONTRACTS/09_SAFE_RETURN_IMPORT_AND_BUNDLE_PARSER.md",
+        "sha256": "9f7cf194d60d6a962a6d3b40f29b90d615e71d577ca706ccbfac74c4e64c5830"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/05_GOVERNANCE/02_GATE_B_DETAILED_CHECKLIST.md",
+        "sha256": "da3379bdb6c5a5c03e0095be941351a88137dbe802d0ff24498d60a6a9245d81"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-DOC-002",
+    "phase": "P07",
+    "source_statement": "Externer Agent erstellt CONTEXT.md",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/08_IMPLEMENTATION_DOCUMENTS_AND_GATE_B.md",
+    "source_test_refs": [
+      "T-048",
+      "T-049"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/01_CONTRACTS/03_DOCS_TASK_HANDOFF_AND_TRANSPORT.md",
+        "sha256": "cad4289e6eb8c8d1b0018486169f8428e9e223830422f9fb7dbab1dec3b03801"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/01_CONTRACTS/05_CONTEXT_DOCUMENT_CONTRACT.md",
+        "sha256": "3ac5c11b42820a062f3542c12006d857fd4677a6f8b048e560126ae5bc5ec9ce"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/01_CONTRACTS/09_SAFE_RETURN_IMPORT_AND_BUNDLE_PARSER.md",
+        "sha256": "9f7cf194d60d6a962a6d3b40f29b90d615e71d577ca706ccbfac74c4e64c5830"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-DOC-003",
+    "phase": "P07",
+    "source_statement": "Externer Agent erstellt ACCEPTANCE.md",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/08_IMPLEMENTATION_DOCUMENTS_AND_GATE_B.md",
+    "source_test_refs": [
+      "T-048"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/01_CONTRACTS/03_DOCS_TASK_HANDOFF_AND_TRANSPORT.md",
+        "sha256": "cad4289e6eb8c8d1b0018486169f8428e9e223830422f9fb7dbab1dec3b03801"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/01_CONTRACTS/06_ACCEPTANCE_DOCUMENT_CONTRACT.md",
+        "sha256": "ac65beabfbcebb0c04d10ef8acd24d1d36bf307fdf9b7f8b7ab7f4b0e5a067ad"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/01_CONTRACTS/09_SAFE_RETURN_IMPORT_AND_BUNDLE_PARSER.md",
+        "sha256": "9f7cf194d60d6a962a6d3b40f29b90d615e71d577ca706ccbfac74c4e64c5830"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-DOC-004",
+    "phase": "P07",
+    "source_statement": "App generiert für die Docs nur Handoff-Auftrag und Inputs",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/08_IMPLEMENTATION_DOCUMENTS_AND_GATE_B.md",
+    "source_test_refs": [
+      "T-048",
+      "T-050"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/01_CONTRACTS/01_AUTHORITY_SOURCE_BOUNDARY.md",
+        "sha256": "fa74edd6cc0438dd32cefb2befb2b9b6f1a30758afeef424d3120ee3f8c2babf"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/01_CONTRACTS/02_APPROVED_INPUT_SNAPSHOT.md",
+        "sha256": "52983cd7df9d21452bc79b4dd4a27efa9ed61c80dd0f3d185f0ccde28e29724b"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/01_CONTRACTS/03_DOCS_TASK_HANDOFF_AND_TRANSPORT.md",
+        "sha256": "cad4289e6eb8c8d1b0018486169f8428e9e223830422f9fb7dbab1dec3b03801"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/05_GOVERNANCE/02_GATE_B_DETAILED_CHECKLIST.md",
+        "sha256": "da3379bdb6c5a5c03e0095be941351a88137dbe802d0ff24498d60a6a9245d81"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-DOC-005",
+    "phase": "P07",
+    "source_statement": "AGENTS enthält alle Work Units und Grenzen",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/08_IMPLEMENTATION_DOCUMENTS_AND_GATE_B.md",
+    "source_test_refs": [
+      "T-051",
+      "T-054"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/01_CONTRACTS/04_AGENTS_DOCUMENT_CONTRACT.md",
+        "sha256": "3c59b39b3a2a22e27c09bdc7a8f96595729e73aa67ff0cb882476be3b976280d"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/01_CONTRACTS/07_WORK_UNIT_COVERAGE_AND_OWNERSHIP.md",
+        "sha256": "25b8fd7d3718383970e910674f1b41afb2cb6e491a2acdc482c8b9f596725fef"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/01_CONTRACTS/10_GATE_B_CHECK_REGISTRY_AND_DECISION.md",
+        "sha256": "7078647e335b8672d12c55d5faacfc47e26045b7b2b8184996c4f15ad51c8d88"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/05_GOVERNANCE/02_GATE_B_DETAILED_CHECKLIST.md",
+        "sha256": "da3379bdb6c5a5c03e0095be941351a88137dbe802d0ff24498d60a6a9245d81"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-DOC-006",
+    "phase": "P07",
+    "source_statement": "CONTEXT enthält minimal vollständige Source/Contract Slices",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/08_IMPLEMENTATION_DOCUMENTS_AND_GATE_B.md",
+    "source_test_refs": [
+      "T-052",
+      "T-062"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/01_CONTRACTS/05_CONTEXT_DOCUMENT_CONTRACT.md",
+        "sha256": "3ac5c11b42820a062f3542c12006d857fd4677a6f8b048e560126ae5bc5ec9ce"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/01_CONTRACTS/07_WORK_UNIT_COVERAGE_AND_OWNERSHIP.md",
+        "sha256": "25b8fd7d3718383970e910674f1b41afb2cb6e491a2acdc482c8b9f596725fef"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/01_CONTRACTS/10_GATE_B_CHECK_REGISTRY_AND_DECISION.md",
+        "sha256": "7078647e335b8672d12c55d5faacfc47e26045b7b2b8184996c4f15ad51c8d88"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/05_GOVERNANCE/02_GATE_B_DETAILED_CHECKLIST.md",
+        "sha256": "da3379bdb6c5a5c03e0095be941351a88137dbe802d0ff24498d60a6a9245d81"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-DOC-007",
+    "phase": "P07",
+    "source_statement": "ACCEPTANCE enthält alle source-backed Tests und Completion Signals",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/08_IMPLEMENTATION_DOCUMENTS_AND_GATE_B.md",
+    "source_test_refs": [
+      "T-053",
+      "T-055"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/01_CONTRACTS/06_ACCEPTANCE_DOCUMENT_CONTRACT.md",
+        "sha256": "ac65beabfbcebb0c04d10ef8acd24d1d36bf307fdf9b7f8b7ab7f4b0e5a067ad"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/01_CONTRACTS/07_WORK_UNIT_COVERAGE_AND_OWNERSHIP.md",
+        "sha256": "25b8fd7d3718383970e910674f1b41afb2cb6e491a2acdc482c8b9f596725fef"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/01_CONTRACTS/10_GATE_B_CHECK_REGISTRY_AND_DECISION.md",
+        "sha256": "7078647e335b8672d12c55d5faacfc47e26045b7b2b8184996c4f15ad51c8d88"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/05_GOVERNANCE/02_GATE_B_DETAILED_CHECKLIST.md",
+        "sha256": "da3379bdb6c5a5c03e0095be941351a88137dbe802d0ff24498d60a6a9245d81"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-DOC-008",
+    "phase": "P07",
+    "source_statement": "Ein Coding-Aufruf bearbeitet genau eine benannte Work Unit",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/08_IMPLEMENTATION_DOCUMENTS_AND_GATE_B.md",
+    "source_test_refs": [
+      "T-060"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/01_CONTRACTS/04_AGENTS_DOCUMENT_CONTRACT.md",
+        "sha256": "3c59b39b3a2a22e27c09bdc7a8f96595729e73aa67ff0cb882476be3b976280d"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/01_CONTRACTS/07_WORK_UNIT_COVERAGE_AND_OWNERSHIP.md",
+        "sha256": "25b8fd7d3718383970e910674f1b41afb2cb6e491a2acdc482c8b9f596725fef"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/01_CONTRACTS/12_P08_P09_HANDOFF_AND_PHASE_CLOSURE.md",
+        "sha256": "637f110a9776e878779eae9e0f193011a0776e1be1507bea14a14b0a5dc732dd"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-DOC-009",
+    "phase": "P07",
+    "source_statement": "Keine fachliche Modellvariante der drei kanonischen Docs",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/08_IMPLEMENTATION_DOCUMENTS_AND_GATE_B.md",
+    "source_test_refs": [
+      "T-057"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/01_CONTRACTS/08_MODEL_VARIANTS_AND_HANDOFF_INDEX.md",
+        "sha256": "0c974db9fbf1d36d3bb7ffa41c5b8705ec185a24283ee74978834e8f69711e74"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/01_CONTRACTS/10_GATE_B_CHECK_REGISTRY_AND_DECISION.md",
+        "sha256": "7078647e335b8672d12c55d5faacfc47e26045b7b2b8184996c4f15ad51c8d88"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/05_GOVERNANCE/02_GATE_B_DETAILED_CHECKLIST.md",
+        "sha256": "da3379bdb6c5a5c03e0095be941351a88137dbe802d0ff24498d60a6a9245d81"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-DOC-010",
+    "phase": "P07",
+    "source_statement": "Zielmodelle erhalten getrennte Execution-Prompts/Index",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/08_IMPLEMENTATION_DOCUMENTS_AND_GATE_B.md",
+    "source_test_refs": [
+      "T-056",
+      "T-058"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/01_CONTRACTS/08_MODEL_VARIANTS_AND_HANDOFF_INDEX.md",
+        "sha256": "0c974db9fbf1d36d3bb7ffa41c5b8705ec185a24283ee74978834e8f69711e74"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/01_CONTRACTS/12_P08_P09_HANDOFF_AND_PHASE_CLOSURE.md",
+        "sha256": "637f110a9776e878779eae9e0f193011a0776e1be1507bea14a14b0a5dc732dd"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-DOC-011",
+    "phase": "P07",
+    "source_statement": "Gate B überprüft drei Dateien gegen freigegebene Yin/Yang",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/08_IMPLEMENTATION_DOCUMENTS_AND_GATE_B.md",
+    "source_test_refs": [
+      "T-053"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/01_CONTRACTS/01_AUTHORITY_SOURCE_BOUNDARY.md",
+        "sha256": "fa74edd6cc0438dd32cefb2befb2b9b6f1a30758afeef424d3120ee3f8c2babf"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/01_CONTRACTS/09_SAFE_RETURN_IMPORT_AND_BUNDLE_PARSER.md",
+        "sha256": "9f7cf194d60d6a962a6d3b40f29b90d615e71d577ca706ccbfac74c4e64c5830"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/01_CONTRACTS/10_GATE_B_CHECK_REGISTRY_AND_DECISION.md",
+        "sha256": "7078647e335b8672d12c55d5faacfc47e26045b7b2b8184996c4f15ad51c8d88"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/01_CONTRACTS/11_REPAIR_REVIEW_APPROVAL_AND_STALENESS.md",
+        "sha256": "1d636bd62b1938fdf0e7d472846ec61f75788936169b1748d98fed0c4e261d22"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/01_CONTRACTS/12_P08_P09_HANDOFF_AND_PHASE_CLOSURE.md",
+        "sha256": "637f110a9776e878779eae9e0f193011a0776e1be1507bea14a14b0a5dc732dd"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/05_GOVERNANCE/02_GATE_B_DETAILED_CHECKLIST.md",
+        "sha256": "da3379bdb6c5a5c03e0095be941351a88137dbe802d0ff24498d60a6a9245d81"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-DOC-012",
+    "phase": "P07",
+    "source_statement": "Source- oder Work-Unit-Änderungen invalidieren Gate B",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/08_IMPLEMENTATION_DOCUMENTS_AND_GATE_B.md",
+    "source_test_refs": [
+      "T-059"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/01_CONTRACTS/02_APPROVED_INPUT_SNAPSHOT.md",
+        "sha256": "52983cd7df9d21452bc79b4dd4a27efa9ed61c80dd0f3d185f0ccde28e29724b"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/01_CONTRACTS/11_REPAIR_REVIEW_APPROVAL_AND_STALENESS.md",
+        "sha256": "1d636bd62b1938fdf0e7d472846ec61f75788936169b1748d98fed0c4e261d22"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/05_GOVERNANCE/02_GATE_B_DETAILED_CHECKLIST.md",
+        "sha256": "da3379bdb6c5a5c03e0095be941351a88137dbe802d0ff24498d60a6a9245d81"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-HOF-001",
+    "phase": "P08",
+    "source_statement": "Handoff als Prompt kopierbar",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/05_HANDOFF_AND_PACKAGE_FORMATS.md",
+    "source_test_refs": [
+      "T-084"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/03_COPY_FILE_ZIP_MANUAL_TRANSPORT.md",
+        "sha256": "3fa4df0e406593808d4bbec8030b95ef639dd3706d2008b7e2021fe624bbe83e"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/12_P09_P10_HANDOFF_ACCEPTANCE.md",
+        "sha256": "84cd16a737d1b1338aa0ef3afac35a61cbca35f91b643398c8c837d731ddfc0e"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/05_GOVERNANCE/02_REQUIREMENT_AND_DECISION_COVERAGE.md",
+        "sha256": "4a92a9d26f5255eff2a990ca15e071594bb3facb1242061fa79a6f76df7260e6"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-HOF-002",
+    "phase": "P08",
+    "source_statement": "Handoff als ZIP exportierbar",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/05_HANDOFF_AND_PACKAGE_FORMATS.md",
+    "source_test_refs": [
+      "T-084"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/03_COPY_FILE_ZIP_MANUAL_TRANSPORT.md",
+        "sha256": "3fa4df0e406593808d4bbec8030b95ef639dd3706d2008b7e2021fe624bbe83e"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-HOF-003",
+    "phase": "P08",
+    "source_statement": "Handoff als Einzeldateien exportierbar",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/05_HANDOFF_AND_PACKAGE_FORMATS.md",
+    "source_test_refs": [
+      "T-084"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/03_COPY_FILE_ZIP_MANUAL_TRANSPORT.md",
+        "sha256": "3fa4df0e406593808d4bbec8030b95ef639dd3706d2008b7e2021fe624bbe83e"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-HOF-004",
+    "phase": "P08",
+    "source_statement": "Alle Handoffs tragen IDs/Version/Source-Digests",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/05_HANDOFF_AND_PACKAGE_FORMATS.md",
+    "source_test_refs": [
+      "T-084"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/02_ENVELOPE_IDENTITY_AND_SOURCE_BINDING.md",
+        "sha256": "9d41a184a338d2290ec55434bdc6007a7d2349764e5734df01e7d75003a32b65"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/09_REPAIR_HANDOFF_AND_DIAGNOSTICS.md",
+        "sha256": "13dd63002e7983cc2d79b2b5b7fcd076cd3f9a413843aa0b8e789f0d00655143"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-HOF-005",
+    "phase": "P08",
+    "source_statement": "Transport manifestiert erwartete Rückgabe",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/05_HANDOFF_AND_PACKAGE_FORMATS.md",
+    "source_test_refs": [
+      "T-084"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/02_ENVELOPE_IDENTITY_AND_SOURCE_BINDING.md",
+        "sha256": "9d41a184a338d2290ec55434bdc6007a7d2349764e5734df01e7d75003a32b65"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/09_REPAIR_HANDOFF_AND_DIAGNOSTICS.md",
+        "sha256": "13dd63002e7983cc2d79b2b5b7fcd076cd3f9a413843aa0b8e789f0d00655143"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-HOF-006",
+    "phase": "P08",
+    "source_statement": "Formatprofile materialisieren neutrale Quellen",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/05_HANDOFF_AND_PACKAGE_FORMATS.md",
+    "source_test_refs": [
+      "T-084"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/02_ENVELOPE_IDENTITY_AND_SOURCE_BINDING.md",
+        "sha256": "9d41a184a338d2290ec55434bdc6007a7d2349764e5734df01e7d75003a32b65"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-HOF-007",
+    "phase": "P08",
+    "source_statement": "Copy/ZIP/Datei vollständig ohne Adapter benutzbar",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/05_HANDOFF_AND_PACKAGE_FORMATS.md",
+    "source_test_refs": [
+      "T-012"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/01_CONTRACT_BOUNDARY_AND_OWNER_AUTHORITY.md",
+        "sha256": "6041e6e33b6ef4a4feda11f33bb13f1ad3cae3e9039e4f5b734daa755010c48c"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/03_COPY_FILE_ZIP_MANUAL_TRANSPORT.md",
+        "sha256": "3fa4df0e406593808d4bbec8030b95ef639dd3706d2008b7e2021fe624bbe83e"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/10_DELIVERY_RECEIPTS_FAILURE_RECOVERY.md",
+        "sha256": "56ba1919c18adc723cf04b50577972cef0ed8bfb2340b2f9c6cb5fe50aa99e1a"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-HOF-008",
+    "phase": "P08",
+    "source_statement": "Ergebnisse als ZIP oder Dateien zurückimportierbar",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/05_HANDOFF_AND_PACKAGE_FORMATS.md",
+    "source_test_refs": [
+      "T-077"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/08_RETURN_IMPORT_AND_ATTRIBUTION.md",
+        "sha256": "97bf75b3e978277edc6aa23d22db65bb92a6930803153596c977ddef7c1d7e19"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/12_P09_P10_HANDOFF_ACCEPTANCE.md",
+        "sha256": "84cd16a737d1b1338aa0ef3afac35a61cbca35f91b643398c8c837d731ddfc0e"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-HOF-009",
+    "phase": "P08",
+    "source_statement": "Korrektur-Handoff mit konkretem Fehlerbericht exportieren",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/05_HANDOFF_AND_PACKAGE_FORMATS.md",
+    "source_test_refs": [
+      "T-075"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/09_REPAIR_HANDOFF_AND_DIAGNOSTICS.md",
+        "sha256": "13dd63002e7983cc2d79b2b5b7fcd076cd3f9a413843aa0b8e789f0d00655143"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-HOF-010",
+    "phase": "P08",
+    "source_statement": "Unklare Rückgabezuordnung manuell bestätigen",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/05_HANDOFF_AND_PACKAGE_FORMATS.md",
+    "source_test_refs": [
+      "T-076"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/07_FRAGMENT_MANIFEST_REASSEMBLY.md",
+        "sha256": "b155f2a6b2ed7a67ba6680d5ea28448c9988875a8bdd5bae1a272ea7282f587a"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/08_RETURN_IMPORT_AND_ATTRIBUTION.md",
+        "sha256": "97bf75b3e978277edc6aa23d22db65bb92a6930803153596c977ddef7c1d7e19"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/11_BATCH_AND_ADAPTER_UI_ACCESSIBILITY.md",
+        "sha256": "b4929b2f00c8712b1d1005fda5037e341e32840ea0a79faf4179a2ea01e2750c"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-HOF-011",
+    "phase": "P08",
+    "source_statement": "ZIP-Pfade/Hash/Duplikate sicher behandeln",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/05_HANDOFF_AND_PACKAGE_FORMATS.md",
+    "source_test_refs": [
+      "T-086"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/05_CONSENT_EXPORT_RIGHTS_AND_PRIVACY.md",
+        "sha256": "0954aaaefeb35491e2c437b17721ed6e4911db1f53cd914e26a56206f9824bd2"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/08_RETURN_IMPORT_AND_ATTRIBUTION.md",
+        "sha256": "97bf75b3e978277edc6aa23d22db65bb92a6930803153596c977ddef7c1d7e19"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-HOF-012",
+    "phase": "P08",
+    "source_statement": "Reproduzierbarer Payload ohne unbemerkte Source-Auslassung",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/05_HANDOFF_AND_PACKAGE_FORMATS.md",
+    "source_test_refs": [
+      "T-084"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/02_ENVELOPE_IDENTITY_AND_SOURCE_BINDING.md",
+        "sha256": "9d41a184a338d2290ec55434bdc6007a7d2349764e5734df01e7d75003a32b65"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/06_BATCH_PLANNING_AND_PARTITION.md",
+        "sha256": "c1a155975e77316eef0c55fa1b43d76c5bca85ed0b845a0b66d67d99e25ab0ce"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-EXT-001",
+    "phase": "P08",
+    "source_statement": "Optionale generische externe Tooladapter",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/12_EXTERNAL_ADAPTERS_BATCH_AND_OFFLINE.md",
+    "source_test_refs": [
+      "T-093"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/04_ADAPTER_CAPABILITIES_AND_TRUST.md",
+        "sha256": "33108321c77049a24de36f529ea3a337532d73c23581cabe9a2a4ea5fcaeeb22"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/12_P09_P10_HANDOFF_ACCEPTANCE.md",
+        "sha256": "84cd16a737d1b1338aa0ef3afac35a61cbca35f91b643398c8c837d731ddfc0e"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/05_GOVERNANCE/02_REQUIREMENT_AND_DECISION_COVERAGE.md",
+        "sha256": "4a92a9d26f5255eff2a990ca15e071594bb3facb1242061fa79a6f76df7260e6"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-EXT-002",
+    "phase": "P08",
+    "source_statement": "Adapter unabhängig von Drittproduktnamen",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/12_EXTERNAL_ADAPTERS_BATCH_AND_OFFLINE.md",
+    "source_test_refs": [
+      "T-101"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/01_CONTRACT_BOUNDARY_AND_OWNER_AUTHORITY.md",
+        "sha256": "6041e6e33b6ef4a4feda11f33bb13f1ad3cae3e9039e4f5b734daa755010c48c"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/04_ADAPTER_CAPABILITIES_AND_TRUST.md",
+        "sha256": "33108321c77049a24de36f529ea3a337532d73c23581cabe9a2a4ea5fcaeeb22"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-EXT-003",
+    "phase": "P08",
+    "source_statement": "Lokale/OS/URI/IPC/CLI-Handofftypen erlauben soweit sicher",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/12_EXTERNAL_ADAPTERS_BATCH_AND_OFFLINE.md",
+    "source_test_refs": [
+      "T-093"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/04_ADAPTER_CAPABILITIES_AND_TRUST.md",
+        "sha256": "33108321c77049a24de36f529ea3a337532d73c23581cabe9a2a4ea5fcaeeb22"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-EXT-004",
+    "phase": "P08",
+    "source_statement": "Dritttool darf eigene interne Verarbeitung besitzen",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/12_EXTERNAL_ADAPTERS_BATCH_AND_OFFLINE.md",
+    "source_test_refs": [
+      "T-101"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/04_ADAPTER_CAPABILITIES_AND_TRUST.md",
+        "sha256": "33108321c77049a24de36f529ea3a337532d73c23581cabe9a2a4ea5fcaeeb22"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-EXT-005",
+    "phase": "P08",
+    "source_statement": "App führt keine Agentenexecution über Adapter selbst aus",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/12_EXTERNAL_ADAPTERS_BATCH_AND_OFFLINE.md",
+    "source_test_refs": [
+      "T-093"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/01_CONTRACT_BOUNDARY_AND_OWNER_AUTHORITY.md",
+        "sha256": "6041e6e33b6ef4a4feda11f33bb13f1ad3cae3e9039e4f5b734daa755010c48c"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/04_ADAPTER_CAPABILITIES_AND_TRUST.md",
+        "sha256": "33108321c77049a24de36f529ea3a337532d73c23581cabe9a2a4ea5fcaeeb22"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-EXT-006",
+    "phase": "P08",
+    "source_statement": "Batch für viele Fragmente und Pakete",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/12_EXTERNAL_ADAPTERS_BATCH_AND_OFFLINE.md",
+    "source_test_refs": [
+      "T-092"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/06_BATCH_PLANNING_AND_PARTITION.md",
+        "sha256": "c1a155975e77316eef0c55fa1b43d76c5bca85ed0b845a0b66d67d99e25ab0ce"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/11_BATCH_AND_ADAPTER_UI_ACCESSIBILITY.md",
+        "sha256": "b4929b2f00c8712b1d1005fda5037e341e32840ea0a79faf4179a2ea01e2750c"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-EXT-007",
+    "phase": "P08",
+    "source_statement": "Jedes Fragment mit eindeutiger ID und Parent Handoff",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/12_EXTERNAL_ADAPTERS_BATCH_AND_OFFLINE.md",
+    "source_test_refs": [
+      "T-090"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/06_BATCH_PLANNING_AND_PARTITION.md",
+        "sha256": "c1a155975e77316eef0c55fa1b43d76c5bca85ed0b845a0b66d67d99e25ab0ce"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/07_FRAGMENT_MANIFEST_REASSEMBLY.md",
+        "sha256": "b155f2a6b2ed7a67ba6680d5ea28448c9988875a8bdd5bae1a272ea7282f587a"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-EXT-008",
+    "phase": "P08",
+    "source_statement": "Partial/Stale/Duplicate-Returns getrennt behandeln",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/12_EXTERNAL_ADAPTERS_BATCH_AND_OFFLINE.md",
+    "source_test_refs": [
+      "T-091",
+      "T-092"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/07_FRAGMENT_MANIFEST_REASSEMBLY.md",
+        "sha256": "b155f2a6b2ed7a67ba6680d5ea28448c9988875a8bdd5bae1a272ea7282f587a"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/08_RETURN_IMPORT_AND_ATTRIBUTION.md",
+        "sha256": "97bf75b3e978277edc6aa23d22db65bb92a6930803153596c977ddef7c1d7e19"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-EXT-009",
+    "phase": "P08",
+    "source_statement": "Ohne Tooladapter funktionsfähig bleiben",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/12_EXTERNAL_ADAPTERS_BATCH_AND_OFFLINE.md",
+    "source_test_refs": [
+      "T-013"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/01_CONTRACT_BOUNDARY_AND_OWNER_AUTHORITY.md",
+        "sha256": "6041e6e33b6ef4a4feda11f33bb13f1ad3cae3e9039e4f5b734daa755010c48c"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/04_ADAPTER_CAPABILITIES_AND_TRUST.md",
+        "sha256": "33108321c77049a24de36f529ea3a337532d73c23581cabe9a2a4ea5fcaeeb22"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/10_DELIVERY_RECEIPTS_FAILURE_RECOVERY.md",
+        "sha256": "56ba1919c18adc723cf04b50577972cef0ed8bfb2340b2f9c6cb5fe50aa99e1a"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/11_BATCH_AND_ADAPTER_UI_ACCESSIBILITY.md",
+        "sha256": "b4929b2f00c8712b1d1005fda5037e341e32840ea0a79faf4179a2ea01e2750c"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-EXT-010",
+    "phase": "P08",
+    "source_statement": "Direkte Datenweitergabe erfordert Nutzerconsent",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/12_EXTERNAL_ADAPTERS_BATCH_AND_OFFLINE.md",
+    "source_test_refs": [
+      "T-094"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/05_CONSENT_EXPORT_RIGHTS_AND_PRIVACY.md",
+        "sha256": "0954aaaefeb35491e2c437b17721ed6e4911db1f53cd914e26a56206f9824bd2"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/10_DELIVERY_RECEIPTS_FAILURE_RECOVERY.md",
+        "sha256": "56ba1919c18adc723cf04b50577972cef0ed8bfb2340b2f9c6cb5fe50aa99e1a"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/12_P09_P10_HANDOFF_ACCEPTANCE.md",
+        "sha256": "84cd16a737d1b1338aa0ef3afac35a61cbca35f91b643398c8c837d731ddfc0e"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-DAT-001",
+    "phase": "P03",
+    "source_statement": "IDs für Projekt/Modul/Submodul/Package/Unit/Handoff",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/10_DATA_AND_STATE_MODEL.md",
+    "source_test_refs": [
+      "T-098"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/01_ARCHITECTURE/02_ENTITY_CATALOG.md",
+        "sha256": "cb69e771fd6316131d5e67e55d1edb4fd9e22d12a0a3c23cd770d57a65480920"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/02_CONTRACTS/03_IDENTIFIERS_REVISIONS.md",
+        "sha256": "e28c5029b5ddc391eccf766acf283b50474535b294915cfcdf37fbbee455ec09"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/02_CONTRACTS/04_LEDGER_AND_FK.md",
+        "sha256": "309470b3cb56dc07bb41e9eb549e79e4f6f63eda77d0d353fc95083e88804c14"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/02_CONTRACTS/09_RETURN_ATTRIBUTION.md",
+        "sha256": "52c409e8a1834e30cf76dce4122216ada53167069dfc1a794da942463136c8c8"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/05_GOVERNANCE/13_ACCEPTANCE.md",
+        "sha256": "5edfe0e07989cf37c7ff0e081df40bd4fdd9fb329f78f9d9dacba5dbbda07c6b"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-DAT-002",
+    "phase": "P03",
+    "source_statement": "Unveränderte Quellen mit SHA256 erfassen",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/10_DATA_AND_STATE_MODEL.md",
+    "source_test_refs": [
+      "T-097"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/01_ARCHITECTURE/01_SCOPE_OWNER_AND_STORAGE.md",
+        "sha256": "20d7871db28730063524aeae21152367b0604815fd6ea014372144a77953878b"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/01_ARCHITECTURE/02_ENTITY_CATALOG.md",
+        "sha256": "cb69e771fd6316131d5e67e55d1edb4fd9e22d12a0a3c23cd770d57a65480920"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/02_CONTRACTS/03_IDENTIFIERS_REVISIONS.md",
+        "sha256": "e28c5029b5ddc391eccf766acf283b50474535b294915cfcdf37fbbee455ec09"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/02_CONTRACTS/07_EVENT_JOURNAL_AND_TRANSACTIONS.md",
+        "sha256": "3b38f03b587ac977fe66a41920a54eea6ac63233b85e4866ada865c9ea0f6790"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/02_CONTRACTS/09_RETURN_ATTRIBUTION.md",
+        "sha256": "52c409e8a1834e30cf76dce4122216ada53167069dfc1a794da942463136c8c8"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-DAT-003",
+    "phase": "P03",
+    "source_statement": "Source-Snapshots und Revisionen speichern",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/10_DATA_AND_STATE_MODEL.md",
+    "source_test_refs": [
+      "T-074"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/01_ARCHITECTURE/02_ENTITY_CATALOG.md",
+        "sha256": "cb69e771fd6316131d5e67e55d1edb4fd9e22d12a0a3c23cd770d57a65480920"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/02_CONTRACTS/03_IDENTIFIERS_REVISIONS.md",
+        "sha256": "e28c5029b5ddc391eccf766acf283b50474535b294915cfcdf37fbbee455ec09"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/02_CONTRACTS/05_GRAPH_IMPACT.md",
+        "sha256": "9183c490a878907bfbc3e6ae312d2ffaa39280237f97956dce980161b75cc8fc"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/02_CONTRACTS/08_CONCURRENCY_AND_MIGRATIONS.md",
+        "sha256": "34f3d9e2a2088e105d2ca794b509f0bf9475565f2df87a549f000c4d9fbd0e1c"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/02_CONTRACTS/09_RETURN_ATTRIBUTION.md",
+        "sha256": "52c409e8a1834e30cf76dce4122216ada53167069dfc1a794da942463136c8c8"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-DAT-004",
+    "phase": "P03",
+    "source_statement": "Graphabhängigkeiten mit expliziten Kantentypen",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/10_DATA_AND_STATE_MODEL.md",
+    "source_test_refs": [
+      "T-073"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/01_ARCHITECTURE/02_ENTITY_CATALOG.md",
+        "sha256": "cb69e771fd6316131d5e67e55d1edb4fd9e22d12a0a3c23cd770d57a65480920"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/02_CONTRACTS/04_LEDGER_AND_FK.md",
+        "sha256": "309470b3cb56dc07bb41e9eb549e79e4f6f63eda77d0d353fc95083e88804c14"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/02_CONTRACTS/05_GRAPH_IMPACT.md",
+        "sha256": "9183c490a878907bfbc3e6ae312d2ffaa39280237f97956dce980161b75cc8fc"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-DAT-005",
+    "phase": "P03",
+    "source_statement": "Eigene Task States getrennt von Canon",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/10_DATA_AND_STATE_MODEL.md",
+    "source_test_refs": [
+      "T-074"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/01_ARCHITECTURE/01_SCOPE_OWNER_AND_STORAGE.md",
+        "sha256": "20d7871db28730063524aeae21152367b0604815fd6ea014372144a77953878b"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/01_ARCHITECTURE/02_ENTITY_CATALOG.md",
+        "sha256": "cb69e771fd6316131d5e67e55d1edb4fd9e22d12a0a3c23cd770d57a65480920"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/02_CONTRACTS/04_LEDGER_AND_FK.md",
+        "sha256": "309470b3cb56dc07bb41e9eb549e79e4f6f63eda77d0d353fc95083e88804c14"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/02_CONTRACTS/10_EVIDENCE_AND_APPROVALS.md",
+        "sha256": "712452e3143a5403ad62c162433387fa94fbd9beb4a663aa1901d3d421636fdf"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/02_CONTRACTS/11_PROFILE_PRIVACY_AND_EXPORT.md",
+        "sha256": "a9565fb36fd6aaeb980275108a9a54f480b7c21b59aec9dc49704c0e1576db45"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-DAT-006",
+    "phase": "P03",
+    "source_statement": "Genehmigungen mit Actor/Timestamp/Evidence",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/10_DATA_AND_STATE_MODEL.md",
+    "source_test_refs": [
+      "T-081"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/01_ARCHITECTURE/02_ENTITY_CATALOG.md",
+        "sha256": "cb69e771fd6316131d5e67e55d1edb4fd9e22d12a0a3c23cd770d57a65480920"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/02_CONTRACTS/06_STATUS_AND_GATES.md",
+        "sha256": "c588491b9107540e7bbacc35eae9603b803e11df382f03ba948c6d7875c2f988"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/02_CONTRACTS/07_EVENT_JOURNAL_AND_TRANSACTIONS.md",
+        "sha256": "3b38f03b587ac977fe66a41920a54eea6ac63233b85e4866ada865c9ea0f6790"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/02_CONTRACTS/10_EVIDENCE_AND_APPROVALS.md",
+        "sha256": "712452e3143a5403ad62c162433387fa94fbd9beb4a663aa1901d3d421636fdf"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/02_CONTRACTS/11_PROFILE_PRIVACY_AND_EXPORT.md",
+        "sha256": "a9565fb36fd6aaeb980275108a9a54f480b7c21b59aec9dc49704c0e1576db45"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-DAT-007",
+    "phase": "P03",
+    "source_statement": "Nur zulässige State Transitions erlauben",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/10_DATA_AND_STATE_MODEL.md",
+    "source_test_refs": [
+      "T-081"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/02_CONTRACTS/06_STATUS_AND_GATES.md",
+        "sha256": "c588491b9107540e7bbacc35eae9603b803e11df382f03ba948c6d7875c2f988"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/02_CONTRACTS/08_CONCURRENCY_AND_MIGRATIONS.md",
+        "sha256": "34f3d9e2a2088e105d2ca794b509f0bf9475565f2df87a549f000c4d9fbd0e1c"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/02_CONTRACTS/10_EVIDENCE_AND_APPROVALS.md",
+        "sha256": "712452e3143a5403ad62c162433387fa94fbd9beb4a663aa1901d3d421636fdf"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-DAT-008",
+    "phase": "P03",
+    "source_statement": "Manuelles Abhaken ändert keine technische Evidence",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/10_DATA_AND_STATE_MODEL.md",
+    "source_test_refs": [
+      "T-081"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/02_CONTRACTS/06_STATUS_AND_GATES.md",
+        "sha256": "c588491b9107540e7bbacc35eae9603b803e11df382f03ba948c6d7875c2f988"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/02_CONTRACTS/10_EVIDENCE_AND_APPROVALS.md",
+        "sha256": "712452e3143a5403ad62c162433387fa94fbd9beb4a663aa1901d3d421636fdf"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-DAT-009",
+    "phase": "P03",
+    "source_statement": "Stale-Propagation bei upstream Änderungen",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/10_DATA_AND_STATE_MODEL.md",
+    "source_test_refs": [
+      "T-074",
+      "T-083"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/02_CONTRACTS/05_GRAPH_IMPACT.md",
+        "sha256": "9183c490a878907bfbc3e6ae312d2ffaa39280237f97956dce980161b75cc8fc"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/02_CONTRACTS/06_STATUS_AND_GATES.md",
+        "sha256": "c588491b9107540e7bbacc35eae9603b803e11df382f03ba948c6d7875c2f988"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/02_CONTRACTS/10_EVIDENCE_AND_APPROVALS.md",
+        "sha256": "712452e3143a5403ad62c162433387fa94fbd9beb4a663aa1901d3d421636fdf"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-DAT-010",
+    "phase": "P03",
+    "source_statement": "Atomare lokale Persistenz und Lost-Update-Schutz",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/10_DATA_AND_STATE_MODEL.md",
+    "source_test_refs": [
+      "T-098"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/01_ARCHITECTURE/01_SCOPE_OWNER_AND_STORAGE.md",
+        "sha256": "20d7871db28730063524aeae21152367b0604815fd6ea014372144a77953878b"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/02_CONTRACTS/04_LEDGER_AND_FK.md",
+        "sha256": "309470b3cb56dc07bb41e9eb549e79e4f6f63eda77d0d353fc95083e88804c14"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/02_CONTRACTS/07_EVENT_JOURNAL_AND_TRANSACTIONS.md",
+        "sha256": "3b38f03b587ac977fe66a41920a54eea6ac63233b85e4866ada865c9ea0f6790"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/02_CONTRACTS/08_CONCURRENCY_AND_MIGRATIONS.md",
+        "sha256": "34f3d9e2a2088e105d2ca794b509f0bf9475565f2df87a549f000c4d9fbd0e1c"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-DAT-011",
+    "phase": "P03",
+    "source_statement": "Import-/Export-Recovery ohne stilles Überschreiben",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/10_DATA_AND_STATE_MODEL.md",
+    "source_test_refs": [
+      "T-097",
+      "T-099"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/01_ARCHITECTURE/01_SCOPE_OWNER_AND_STORAGE.md",
+        "sha256": "20d7871db28730063524aeae21152367b0604815fd6ea014372144a77953878b"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/02_CONTRACTS/07_EVENT_JOURNAL_AND_TRANSACTIONS.md",
+        "sha256": "3b38f03b587ac977fe66a41920a54eea6ac63233b85e4866ada865c9ea0f6790"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/02_CONTRACTS/08_CONCURRENCY_AND_MIGRATIONS.md",
+        "sha256": "34f3d9e2a2088e105d2ca794b509f0bf9475565f2df87a549f000c4d9fbd0e1c"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/02_CONTRACTS/09_RETURN_ATTRIBUTION.md",
+        "sha256": "52c409e8a1834e30cf76dce4122216ada53167069dfc1a794da942463136c8c8"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-DAT-012",
+    "phase": "P03",
+    "source_statement": "Sensitive Profildaten aus Handoff-Export ausschließen",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/10_DATA_AND_STATE_MODEL.md",
+    "source_test_refs": [
+      "T-015"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/02_CONTRACTS/11_PROFILE_PRIVACY_AND_EXPORT.md",
+        "sha256": "a9565fb36fd6aaeb980275108a9a54f480b7c21b59aec9dc49704c0e1576db45"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/05_GOVERNANCE/13_ACCEPTANCE.md",
+        "sha256": "5edfe0e07989cf37c7ff0e081df40bd4fdd9fb329f78f9d9dacba5dbbda07c6b"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-COD-001",
+    "phase": "P09",
+    "source_statement": "Coding-Agent extern implementiert",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/09_CODE_RETURN_AND_GATE_C.md",
+    "source_test_refs": [
+      "T-063"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/01_CONTRACTS/01_AUTHORITY_BOUNDARY.md",
+        "sha256": "90601b93e33b79a538a3a65e24cd6f01da676f5bece051aef53de62adedbacad"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/01_CONTRACTS/02_CODING_HANDOFF.md",
+        "sha256": "62fa2de744d3b46e8f9e8a74e18a9b0c18122b4913379c6f95f1444d7086bd23"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/05_GOVERNANCE/01_AUTHORITY_DEPENDENCY_LOCK.md",
+        "sha256": "1f08d9eddf51c5624120ca346f4a2e8db65e7854537f7f749b05a768c614f5f2"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/05_GOVERNANCE/02_REQUIREMENTS_CROSS_MAP.md",
+        "sha256": "0133de7bb4601ff2ceb8c92d45c6d89a175ea1202780e5bc06080e2cfd399e2e"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/05_GOVERNANCE/09_CROSS_AUDIT.md",
+        "sha256": "f342977660657d6969c4ed9ba8217c0138341577bd9cfaeb32b585d0fcbf3248"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-COD-002",
+    "phase": "P09",
+    "source_statement": "Code und Testnachweise als Return",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/09_CODE_RETURN_AND_GATE_C.md",
+    "source_test_refs": [
+      "T-064",
+      "T-065",
+      "T-068",
+      "T-078"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/01_CONTRACTS/03_RETURN_IMPORT.md",
+        "sha256": "aa1e5b2e506bd828e7d09cca5c6f27b983df081670a7b6240421f7e28cf86ae8"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/01_CONTRACTS/04_EVIDENCE_PROVENANCE.md",
+        "sha256": "f812c65fbd24e93d73b4619405cee461e54f77a72c103dfb39b113d293fafb89"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-COD-003",
+    "phase": "P09",
+    "source_statement": "Genau eine Work Unit pro Coding-Handoff",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/09_CODE_RETURN_AND_GATE_C.md",
+    "source_test_refs": [
+      "T-061"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/01_CONTRACTS/01_AUTHORITY_BOUNDARY.md",
+        "sha256": "90601b93e33b79a538a3a65e24cd6f01da676f5bece051aef53de62adedbacad"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/01_CONTRACTS/02_CODING_HANDOFF.md",
+        "sha256": "62fa2de744d3b46e8f9e8a74e18a9b0c18122b4913379c6f95f1444d7086bd23"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/01_CONTRACTS/08_UNIT_ACCEPTANCE.md",
+        "sha256": "92e623fc3f82dbcff690a88bcd031f90f7bf7f941fd0a94bccf94ae2eb8e83f5"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-COD-004",
+    "phase": "P09",
+    "source_statement": "Spec-to-Code Gate C nutzt approved Yang/Acceptance",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/09_CODE_RETURN_AND_GATE_C.md",
+    "source_test_refs": [
+      "T-067"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/01_CONTRACTS/01_AUTHORITY_BOUNDARY.md",
+        "sha256": "90601b93e33b79a538a3a65e24cd6f01da676f5bece051aef53de62adedbacad"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/01_CONTRACTS/05_STATIC_CONFORMANCE.md",
+        "sha256": "83f8cb5ef916211b7ca744bbcd2675dded8e03dcf0b9da21495b7f7ff2ae6e0f"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/01_CONTRACTS/06_TRACE_TEST_MATRIX.md",
+        "sha256": "5aad50040fa947601824e90e1dedb072a91ecbe1629f0cc203850e9dff5a6d85"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/01_CONTRACTS/07_GATE_C_DECISION.md",
+        "sha256": "7aae4d186f2bc46667a2d0587becc37d7b41ebc6a5b768dabdfc92c52f3308b2"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-COD-005",
+    "phase": "P09",
+    "source_statement": "Statische Checks und externe Tests getrennt ausweisen",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/09_CODE_RETURN_AND_GATE_C.md",
+    "source_test_refs": [
+      "T-067",
+      "T-079"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/01_CONTRACTS/04_EVIDENCE_PROVENANCE.md",
+        "sha256": "f812c65fbd24e93d73b4619405cee461e54f77a72c103dfb39b113d293fafb89"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/01_CONTRACTS/05_STATIC_CONFORMANCE.md",
+        "sha256": "83f8cb5ef916211b7ca744bbcd2675dded8e03dcf0b9da21495b7f7ff2ae6e0f"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/01_CONTRACTS/06_TRACE_TEST_MATRIX.md",
+        "sha256": "5aad50040fa947601824e90e1dedb072a91ecbe1629f0cc203850e9dff5a6d85"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/01_CONTRACTS/07_GATE_C_DECISION.md",
+        "sha256": "7aae4d186f2bc46667a2d0587becc37d7b41ebc6a5b768dabdfc92c52f3308b2"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-COD-006",
+    "phase": "P09",
+    "source_statement": "Fehlende Tests ergeben niemals PASS",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/09_CODE_RETURN_AND_GATE_C.md",
+    "source_test_refs": [
+      "T-065",
+      "T-066",
+      "T-082"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/01_CONTRACTS/04_EVIDENCE_PROVENANCE.md",
+        "sha256": "f812c65fbd24e93d73b4619405cee461e54f77a72c103dfb39b113d293fafb89"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/01_CONTRACTS/07_GATE_C_DECISION.md",
+        "sha256": "7aae4d186f2bc46667a2d0587becc37d7b41ebc6a5b768dabdfc92c52f3308b2"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/01_CONTRACTS/12_UI_REPORTING_P10.md",
+        "sha256": "10cd46ac64146fd6cdb3caa2901921644091396df37819028d4334a265a47f4f"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-COD-007",
+    "phase": "P09",
+    "source_statement": "Scope- und Ownership-Drift erkennen",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/09_CODE_RETURN_AND_GATE_C.md",
+    "source_test_refs": [
+      "T-069"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/01_CONTRACTS/03_RETURN_IMPORT.md",
+        "sha256": "aa1e5b2e506bd828e7d09cca5c6f27b983df081670a7b6240421f7e28cf86ae8"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/01_CONTRACTS/05_STATIC_CONFORMANCE.md",
+        "sha256": "83f8cb5ef916211b7ca744bbcd2675dded8e03dcf0b9da21495b7f7ff2ae6e0f"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/01_CONTRACTS/11_REPAIR_CHANGE_REVISION.md",
+        "sha256": "83cd8f866f7a3171f186c39872f2604fc9adc5379f3f02af0b159f89a439505e"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-COD-008",
+    "phase": "P09",
+    "source_statement": "Work Units nur bei nachgewiesener DoD akzeptieren",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/09_CODE_RETURN_AND_GATE_C.md",
+    "source_test_refs": [
+      "T-070",
+      "T-072"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/01_CONTRACTS/06_TRACE_TEST_MATRIX.md",
+        "sha256": "5aad50040fa947601824e90e1dedb072a91ecbe1629f0cc203850e9dff5a6d85"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/01_CONTRACTS/07_GATE_C_DECISION.md",
+        "sha256": "7aae4d186f2bc46667a2d0587becc37d7b41ebc6a5b768dabdfc92c52f3308b2"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/01_CONTRACTS/08_UNIT_ACCEPTANCE.md",
+        "sha256": "92e623fc3f82dbcff690a88bcd031f90f7bf7f941fd0a94bccf94ae2eb8e83f5"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/01_CONTRACTS/09_PACKAGE_CLOSURE.md",
+        "sha256": "9a7d1fcdf891bd1a7dd39c4a15acd7af3d658db99c3c4804b6f488f9b07a1817"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-COD-009",
+    "phase": "P09",
+    "source_statement": "Package nur mit allen Units und Handoffs schließen",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/09_CODE_RETURN_AND_GATE_C.md",
+    "source_test_refs": [
+      "T-070"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/01_CONTRACTS/09_PACKAGE_CLOSURE.md",
+        "sha256": "9a7d1fcdf891bd1a7dd39c4a15acd7af3d658db99c3c4804b6f488f9b07a1817"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/01_CONTRACTS/10_PROJECT_RELEASE_SEPARATION.md",
+        "sha256": "72272d8973407d30d1ab9852ed73e6af66b19fa75a9b99f34dbde33d99ccead0"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-COD-010",
+    "phase": "P09",
+    "source_statement": "Projektintegration/Release getrennt prüfen",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/09_CODE_RETURN_AND_GATE_C.md",
+    "source_test_refs": [
+      "T-071"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/01_CONTRACTS/10_PROJECT_RELEASE_SEPARATION.md",
+        "sha256": "72272d8973407d30d1ab9852ed73e6af66b19fa75a9b99f34dbde33d99ccead0"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/01_CONTRACTS/12_UI_REPORTING_P10.md",
+        "sha256": "10cd46ac64146fd6cdb3caa2901921644091396df37819028d4334a265a47f4f"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-COD-011",
+    "phase": "P09",
+    "source_statement": "Modellwechsel ohne Source-Erfindung zulassen",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/09_CODE_RETURN_AND_GATE_C.md",
+    "source_test_refs": [
+      "T-075"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/01_CONTRACTS/02_CODING_HANDOFF.md",
+        "sha256": "62fa2de744d3b46e8f9e8a74e18a9b0c18122b4913379c6f95f1444d7086bd23"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/01_CONTRACTS/11_REPAIR_CHANGE_REVISION.md",
+        "sha256": "83cd8f866f7a3171f186c39872f2604fc9adc5379f3f02af0b159f89a439505e"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-COD-012",
+    "phase": "P09",
+    "source_statement": "Korrektur-/Revisionsschleife auslösen",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/09_CODE_RETURN_AND_GATE_C.md",
+    "source_test_refs": [
+      "T-076"
+    ],
+    "native_normative_anchors": [
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/01_CONTRACTS/11_REPAIR_CHANGE_REVISION.md",
+        "sha256": "83cd8f866f7a3171f186c39872f2604fc9adc5379f3f02af0b159f89a439505e"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/01_CONTRACTS/12_UI_REPORTING_P10.md",
+        "sha256": "10cd46ac64146fd6cdb3caa2901921644091396df37819028d4334a265a47f4f"
+      },
+      {
+        "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/05_GOVERNANCE/02_REQUIREMENTS_CROSS_MAP.md",
+        "sha256": "0133de7bb4601ff2ceb8c92d45c6d89a175ea1202780e5bc06080e2cfd399e2e"
+      }
+    ],
+    "corrected_p10_owner_anchors": [],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-SEC-001",
+    "phase": "P10",
+    "source_statement": "ZIP-Slip verhindern",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/11_VALIDATION_SECURITY_AND_EVIDENCE.md",
+    "source_test_refs": [
+      "T-086"
+    ],
+    "native_normative_anchors": [],
+    "corrected_p10_owner_anchors": [
+      {
+        "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/02_ARCHIVE_PARSER_PATH_QUOTAS.md",
+        "sha256": "0f6c31b8f1a78489f9a234a8f4b61560e639094eeba9f00353195e1402eb457d"
+      }
+    ],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-SEC-002",
+    "phase": "P10",
+    "source_statement": "ZIP-Bomben/Ratio/Size/Count Limits",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/11_VALIDATION_SECURITY_AND_EVIDENCE.md",
+    "source_test_refs": [
+      "T-088",
+      "T-089"
+    ],
+    "native_normative_anchors": [],
+    "corrected_p10_owner_anchors": [
+      {
+        "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/02_ARCHIVE_PARSER_PATH_QUOTAS.md",
+        "sha256": "0f6c31b8f1a78489f9a234a8f4b61560e639094eeba9f00353195e1402eb457d"
+      },
+      {
+        "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/07_MIGRATION_BACKUP_RESTORE.md",
+        "sha256": "0289891f5b81d0ca64ceecf9a476510c081eb881d27c5e2f0d41d414b9786bc4"
+      }
+    ],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-SEC-003",
+    "phase": "P10",
+    "source_statement": "Symlinks und Special File-Einträge verbieten",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/11_VALIDATION_SECURITY_AND_EVIDENCE.md",
+    "source_test_refs": [
+      "T-087"
+    ],
+    "native_normative_anchors": [],
+    "corrected_p10_owner_anchors": [
+      {
+        "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/02_ARCHIVE_PARSER_PATH_QUOTAS.md",
+        "sha256": "0f6c31b8f1a78489f9a234a8f4b61560e639094eeba9f00353195e1402eb457d"
+      }
+    ],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-SEC-004",
+    "phase": "P10",
+    "source_statement": "Kein Auto-Exec von Importcode/Sourceinstructions",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/11_VALIDATION_SECURITY_AND_EVIDENCE.md",
+    "source_test_refs": [
+      "T-100"
+    ],
+    "native_normative_anchors": [],
+    "corrected_p10_owner_anchors": [
+      {
+        "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/01_AUTHORITY_AND_THREAT_MODEL.md",
+        "sha256": "9430df1f42b634af636ce991bcbb3c649e59dfdf1626b09fe6a4cc3fdea22b7f"
+      },
+      {
+        "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/04_PROMPT_MODEL_INJECTION.md",
+        "sha256": "1150f0a5e7ae51a37a15665f122baea961da01244b8183de5b01ee5151d3f67c"
+      },
+      {
+        "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/06_OFFLINE_ADAPTER_FAILURES.md",
+        "sha256": "7475b79e3f9dcc872b7be8428a011aae773b43f321a799ff15c2f21d13530399"
+      }
+    ],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-SEC-005",
+    "phase": "P10",
+    "source_statement": "Untrusted Markdown/XML escapen",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/11_VALIDATION_SECURITY_AND_EVIDENCE.md",
+    "source_test_refs": [
+      "T-085"
+    ],
+    "native_normative_anchors": [],
+    "corrected_p10_owner_anchors": [
+      {
+        "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/04_PROMPT_MODEL_INJECTION.md",
+        "sha256": "1150f0a5e7ae51a37a15665f122baea961da01244b8183de5b01ee5151d3f67c"
+      },
+      {
+        "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/08_UI_A11Y_ERROR_RECOVERY.md",
+        "sha256": "d1f10decb0d5b2a1e4adc45585e1b8ed3d47a75c799187cc3e96153ea48e0435"
+      }
+    ],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-SEC-006",
+    "phase": "P10",
+    "source_statement": "Secrets/PII vor externem Export prüfen",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/11_VALIDATION_SECURITY_AND_EVIDENCE.md",
+    "source_test_refs": [
+      "T-095"
+    ],
+    "native_normative_anchors": [],
+    "corrected_p10_owner_anchors": [
+      {
+        "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/03_PRIVACY_SECRETS_CONSENT.md",
+        "sha256": "60e2191afc073a692377bcbb9b4a94084357325f8bb5dca278a596c5d9cf57c0"
+      },
+      {
+        "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/08_UI_A11Y_ERROR_RECOVERY.md",
+        "sha256": "d1f10decb0d5b2a1e4adc45585e1b8ed3d47a75c799187cc3e96153ea48e0435"
+      }
+    ],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-SEC-007",
+    "phase": "P10",
+    "source_statement": "Consent für jeden externen Dispatch",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/11_VALIDATION_SECURITY_AND_EVIDENCE.md",
+    "source_test_refs": [
+      "T-094"
+    ],
+    "native_normative_anchors": [],
+    "corrected_p10_owner_anchors": [
+      {
+        "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/01_AUTHORITY_AND_THREAT_MODEL.md",
+        "sha256": "9430df1f42b634af636ce991bcbb3c649e59dfdf1626b09fe6a4cc3fdea22b7f"
+      },
+      {
+        "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/03_PRIVACY_SECRETS_CONSENT.md",
+        "sha256": "60e2191afc073a692377bcbb9b4a94084357325f8bb5dca278a596c5d9cf57c0"
+      },
+      {
+        "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/06_OFFLINE_ADAPTER_FAILURES.md",
+        "sha256": "7475b79e3f9dcc872b7be8428a011aae773b43f321a799ff15c2f21d13530399"
+      }
+    ],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-SEC-008",
+    "phase": "P10",
+    "source_statement": "Offline-Nutzung ohne Cloudzwang",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/11_VALIDATION_SECURITY_AND_EVIDENCE.md",
+    "source_test_refs": [
+      "T-096"
+    ],
+    "native_normative_anchors": [],
+    "corrected_p10_owner_anchors": [
+      {
+        "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/03_PRIVACY_SECRETS_CONSENT.md",
+        "sha256": "60e2191afc073a692377bcbb9b4a94084357325f8bb5dca278a596c5d9cf57c0"
+      },
+      {
+        "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/06_OFFLINE_ADAPTER_FAILURES.md",
+        "sha256": "7475b79e3f9dcc872b7be8428a011aae773b43f321a799ff15c2f21d13530399"
+      }
+    ],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-SEC-009",
+    "phase": "P10",
+    "source_statement": "Security/Integrity Reports input-hashbasiert",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/11_VALIDATION_SECURITY_AND_EVIDENCE.md",
+    "source_test_refs": [
+      "T-084"
+    ],
+    "native_normative_anchors": [],
+    "corrected_p10_owner_anchors": [
+      {
+        "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/02_ARCHIVE_PARSER_PATH_QUOTAS.md",
+        "sha256": "0f6c31b8f1a78489f9a234a8f4b61560e639094eeba9f00353195e1402eb457d"
+      },
+      {
+        "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/05_STALE_REVISION_CONCURRENCY.md",
+        "sha256": "8147c00bf346460b788f72f43e69455ebecd806b0bb27da1b1c1e9e34c515ab5"
+      },
+      {
+        "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/07_MIGRATION_BACKUP_RESTORE.md",
+        "sha256": "0289891f5b81d0ca64ceecf9a476510c081eb881d27c5e2f0d41d414b9786bc4"
+      },
+      {
+        "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/11_NEGATIVE_QA_EVIDENCE_PROTOCOL.md",
+        "sha256": "ede9b1070a7709ffbbc047cac57e1ff611f39e33259ee395146b7fbee06370ae"
+      }
+    ],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-SEC-010",
+    "phase": "P10",
+    "source_statement": "Negative Tests in P10 definieren und durchführen",
+    "priority": "MUST",
+    "authority_source": "02_CONTRACTS/11_VALIDATION_SECURITY_AND_EVIDENCE.md",
+    "source_test_refs": [
+      "T-088"
+    ],
+    "native_normative_anchors": [],
+    "corrected_p10_owner_anchors": [
+      {
+        "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/02_ARCHIVE_PARSER_PATH_QUOTAS.md",
+        "sha256": "0f6c31b8f1a78489f9a234a8f4b61560e639094eeba9f00353195e1402eb457d"
+      },
+      {
+        "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/07_MIGRATION_BACKUP_RESTORE.md",
+        "sha256": "0289891f5b81d0ca64ceecf9a476510c081eb881d27c5e2f0d41d414b9786bc4"
+      },
+      {
+        "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/11_NEGATIVE_QA_EVIDENCE_PROTOCOL.md",
+        "sha256": "ede9b1070a7709ffbbc047cac57e1ff611f39e33259ee395146b7fbee06370ae"
+      }
+    ],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-AUD-001",
+    "phase": "P10",
+    "source_statement": "P00 bleibt versionierte unveränderte Basis für Folgephasen",
+    "priority": "MUST",
+    "authority_source": "03_GOVERNANCE/14_PHASE_P01_P10_CONTRACTS.md",
+    "source_test_refs": [
+      "T-101"
+    ],
+    "native_normative_anchors": [],
+    "corrected_p10_owner_anchors": [
+      {
+        "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/09_REQUIREMENTS_SOURCE_COVERAGE.md",
+        "sha256": "751a74e38d7374cda6039cdb55e830142871075dfd77d386e4032c25d4e255dd"
+      },
+      {
+        "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/12_FINALITY_FREEZE_RELEASE_POLICY.md",
+        "sha256": "f317505f317cb3af8061dd75add951ddd24c91c13c416e7abf7ce8b5dad3148c"
+      }
+    ],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-AUD-002",
+    "phase": "P10",
+    "source_statement": "P01–P10 mit Owner/Gates/DoD",
+    "priority": "MUST",
+    "authority_source": "03_GOVERNANCE/14_PHASE_P01_P10_CONTRACTS.md",
+    "source_test_refs": [
+      "T-101"
+    ],
+    "native_normative_anchors": [],
+    "corrected_p10_owner_anchors": [
+      {
+        "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/09_REQUIREMENTS_SOURCE_COVERAGE.md",
+        "sha256": "751a74e38d7374cda6039cdb55e830142871075dfd77d386e4032c25d4e255dd"
+      },
+      {
+        "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/12_FINALITY_FREEZE_RELEASE_POLICY.md",
+        "sha256": "f317505f317cb3af8061dd75add951ddd24c91c13c416e7abf7ce8b5dad3148c"
+      }
+    ],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-AUD-003",
+    "phase": "P10",
+    "source_statement": "Jede Folgephase vollständige Quellenprüfung",
+    "priority": "MUST",
+    "authority_source": "03_GOVERNANCE/14_PHASE_P01_P10_CONTRACTS.md",
+    "source_test_refs": [
+      "T-101"
+    ],
+    "native_normative_anchors": [],
+    "corrected_p10_owner_anchors": [
+      {
+        "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/09_REQUIREMENTS_SOURCE_COVERAGE.md",
+        "sha256": "751a74e38d7374cda6039cdb55e830142871075dfd77d386e4032c25d4e255dd"
+      },
+      {
+        "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/10_SCHEMA_INTERFACE_RECONCILIATION.md",
+        "sha256": "5862541e24355df0b3a2ef0a3724c17ca460374c7c66e492a5a181dc7665d85e"
+      }
+    ],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-AUD-004",
+    "phase": "P10",
+    "source_statement": "Alle Normrequirements in phasenbezogenen Reports nachvollziehen",
+    "priority": "MUST",
+    "authority_source": "03_GOVERNANCE/14_PHASE_P01_P10_CONTRACTS.md",
+    "source_test_refs": [
+      "T-101"
+    ],
+    "native_normative_anchors": [],
+    "corrected_p10_owner_anchors": [
+      {
+        "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/09_REQUIREMENTS_SOURCE_COVERAGE.md",
+        "sha256": "751a74e38d7374cda6039cdb55e830142871075dfd77d386e4032c25d4e255dd"
+      },
+      {
+        "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/10_SCHEMA_INTERFACE_RECONCILIATION.md",
+        "sha256": "5862541e24355df0b3a2ef0a3724c17ca460374c7c66e492a5a181dc7665d85e"
+      }
+    ],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-AUD-005",
+    "phase": "P10",
+    "source_statement": "Final Cross-Audit der Architektur statt implizitem Runtime-Attest",
+    "priority": "MUST",
+    "authority_source": "03_GOVERNANCE/14_PHASE_P01_P10_CONTRACTS.md",
+    "source_test_refs": [
+      "T-080"
+    ],
+    "native_normative_anchors": [],
+    "corrected_p10_owner_anchors": [
+      {
+        "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/05_STALE_REVISION_CONCURRENCY.md",
+        "sha256": "8147c00bf346460b788f72f43e69455ebecd806b0bb27da1b1c1e9e34c515ab5"
+      },
+      {
+        "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/08_UI_A11Y_ERROR_RECOVERY.md",
+        "sha256": "d1f10decb0d5b2a1e4adc45585e1b8ed3d47a75c799187cc3e96153ea48e0435"
+      },
+      {
+        "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/09_REQUIREMENTS_SOURCE_COVERAGE.md",
+        "sha256": "751a74e38d7374cda6039cdb55e830142871075dfd77d386e4032c25d4e255dd"
+      },
+      {
+        "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/11_NEGATIVE_QA_EVIDENCE_PROTOCOL.md",
+        "sha256": "ede9b1070a7709ffbbc047cac57e1ff611f39e33259ee395146b7fbee06370ae"
+      },
+      {
+        "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/12_FINALITY_FREEZE_RELEASE_POLICY.md",
+        "sha256": "f317505f317cb3af8061dd75add951ddd24c91c13c416e7abf7ce8b5dad3148c"
+      }
+    ],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-AUD-006",
+    "phase": "P10",
+    "source_statement": "Unbekannte Pflichten blockieren statt Erfindung",
+    "priority": "MUST",
+    "authority_source": "03_GOVERNANCE/14_PHASE_P01_P10_CONTRACTS.md",
+    "source_test_refs": [
+      "T-019"
+    ],
+    "native_normative_anchors": [],
+    "corrected_p10_owner_anchors": [
+      {
+        "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/01_AUTHORITY_AND_THREAT_MODEL.md",
+        "sha256": "9430df1f42b634af636ce991bcbb3c649e59dfdf1626b09fe6a4cc3fdea22b7f"
+      },
+      {
+        "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/04_PROMPT_MODEL_INJECTION.md",
+        "sha256": "1150f0a5e7ae51a37a15665f122baea961da01244b8183de5b01ee5151d3f67c"
+      },
+      {
+        "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/10_SCHEMA_INTERFACE_RECONCILIATION.md",
+        "sha256": "5862541e24355df0b3a2ef0a3724c17ca460374c7c66e492a5a181dc7665d85e"
+      },
+      {
+        "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/12_FINALITY_FREEZE_RELEASE_POLICY.md",
+        "sha256": "f317505f317cb3af8061dd75add951ddd24c91c13c416e7abf7ce8b5dad3148c"
+      }
+    ],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-AUD-007",
+    "phase": "P10",
+    "source_statement": "P00-Gesamtdokumentation ohne fremde Produktreferenzen",
+    "priority": "MUST",
+    "authority_source": "03_GOVERNANCE/14_PHASE_P01_P10_CONTRACTS.md",
+    "source_test_refs": [
+      "T-101"
+    ],
+    "native_normative_anchors": [],
+    "corrected_p10_owner_anchors": [
+      {
+        "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/09_REQUIREMENTS_SOURCE_COVERAGE.md",
+        "sha256": "751a74e38d7374cda6039cdb55e830142871075dfd77d386e4032c25d4e255dd"
+      },
+      {
+        "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/12_FINALITY_FREEZE_RELEASE_POLICY.md",
+        "sha256": "f317505f317cb3af8061dd75add951ddd24c91c13c416e7abf7ce8b5dad3148c"
+      }
+    ],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  },
+  {
+    "requirement_id": "IFA-AUD-008",
+    "phase": "P10",
+    "source_statement": "Stale/fehlende Fremdvorlagen dokumentieren und nicht simulieren",
+    "priority": "MUST",
+    "authority_source": "03_GOVERNANCE/14_PHASE_P01_P10_CONTRACTS.md",
+    "source_test_refs": [
+      "T-031"
+    ],
+    "native_normative_anchors": [],
+    "corrected_p10_owner_anchors": [
+      {
+        "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/03_PRIVACY_SECRETS_CONSENT.md",
+        "sha256": "60e2191afc073a692377bcbb9b4a94084357325f8bb5dca278a596c5d9cf57c0"
+      },
+      {
+        "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/05_STALE_REVISION_CONCURRENCY.md",
+        "sha256": "8147c00bf346460b788f72f43e69455ebecd806b0bb27da1b1c1e9e34c515ab5"
+      },
+      {
+        "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/09_REQUIREMENTS_SOURCE_COVERAGE.md",
+        "sha256": "751a74e38d7374cda6039cdb55e830142871075dfd77d386e4032c25d4e255dd"
+      },
+      {
+        "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/12_FINALITY_FREEZE_RELEASE_POLICY.md",
+        "sha256": "f317505f317cb3af8061dd75add951ddd24c91c13c416e7abf7ce8b5dad3148c"
+      }
+    ],
+    "audit_class": "DOCUMENT_STRUCTURE_AND_TRACEABILITY_VERIFIED"
+  }
+]

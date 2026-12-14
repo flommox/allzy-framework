@@ -1,0 +1,152 @@
+{
+  "$id": "urn:yy:scc:p10:report-projection:v1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "View provenance without changing source gate.",
+  "properties": {
+    "baseline": {
+      "additionalProperties": false,
+      "properties": {
+        "code_digest": {
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "environment_digest": {
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "policy_digest": {
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "spec_digest": {
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "tool_digest": {
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "spec_digest",
+        "code_digest",
+        "policy_digest",
+        "tool_digest",
+        "environment_digest"
+      ],
+      "type": "object"
+    },
+    "companions": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 0,
+      "type": "array"
+    },
+    "is_authoritative": {
+      "type": "boolean"
+    },
+    "losses": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "code": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "field_path": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "reason": {
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "required": [
+          "code",
+          "field_path",
+          "reason"
+        ],
+        "type": "object"
+      },
+      "minItems": 0,
+      "type": "array"
+    },
+    "output_artifact_ref": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "output_format": {
+      "enum": [
+        "json",
+        "sarif",
+        "junit",
+        "md",
+        "html"
+      ],
+      "minLength": 1,
+      "type": "string"
+    },
+    "partial": {
+      "type": "boolean"
+    },
+    "projection_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "projection_version": {
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$",
+      "type": "string"
+    },
+    "redaction_status": {
+      "enum": [
+        "NONE",
+        "APPLIED",
+        "BLOCKED"
+      ],
+      "minLength": 1,
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "source_report_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "source_run_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "source_schema_version": {
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$",
+      "type": "string"
+    },
+    "source_sha256": {
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "projection_id",
+    "source_report_id",
+    "source_run_id",
+    "source_sha256",
+    "source_schema_version",
+    "output_format",
+    "baseline",
+    "projection_version",
+    "losses",
+    "companions",
+    "redaction_status",
+    "is_authoritative",
+    "partial",
+    "output_artifact_ref"
+  ],
+  "title": "report-projection",
+  "type": "object"
+}

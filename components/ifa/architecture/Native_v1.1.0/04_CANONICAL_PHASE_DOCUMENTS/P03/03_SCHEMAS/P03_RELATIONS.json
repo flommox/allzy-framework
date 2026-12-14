@@ -1,0 +1,202 @@
+{
+  "schema_version": "1.0.0",
+  "direction_convention": "from_ref → to_ref",
+  "types": {
+    "derived_from": {
+      "allowed_from": [
+        "any"
+      ],
+      "allowed_to": [
+        "any"
+      ],
+      "impact_reverse": true,
+      "normative_impact": true,
+      "acyclic": true
+    },
+    "segmented_from": {
+      "allowed_from": [
+        "segmentation_blocks"
+      ],
+      "allowed_to": [
+        "source_artifacts"
+      ],
+      "impact_reverse": true,
+      "normative_impact": true,
+      "acyclic": true
+    },
+    "modularizes": {
+      "allowed_from": [
+        "modules",
+        "submodules"
+      ],
+      "allowed_to": [
+        "segmentation_blocks"
+      ],
+      "impact_reverse": true,
+      "normative_impact": true,
+      "acyclic": true
+    },
+    "pairs_with": {
+      "allowed_from": [
+        "specifications"
+      ],
+      "allowed_to": [
+        "specifications"
+      ],
+      "impact_reverse": false,
+      "normative_impact": false,
+      "acyclic": false,
+      "symmetric": true
+    },
+    "depends_on": {
+      "allowed_from": [
+        "packages",
+        "work_units"
+      ],
+      "allowed_to": [
+        "packages",
+        "work_units"
+      ],
+      "impact_reverse": true,
+      "normative_impact": true,
+      "acyclic": true
+    },
+    "consumes_contract": {
+      "allowed_from": [
+        "packages",
+        "work_units",
+        "handoffs"
+      ],
+      "allowed_to": [
+        "specifications",
+        "source_artifacts"
+      ],
+      "impact_reverse": true,
+      "normative_impact": true,
+      "acyclic": true
+    },
+    "owns_scope": {
+      "allowed_from": [
+        "modules",
+        "submodules",
+        "packages"
+      ],
+      "allowed_to": [
+        "requirement_refs",
+        "segmentation_blocks"
+      ],
+      "impact_reverse": false,
+      "normative_impact": false,
+      "acyclic": true
+    },
+    "implements": {
+      "allowed_from": [
+        "work_units",
+        "source_artifacts"
+      ],
+      "allowed_to": [
+        "specifications"
+      ],
+      "impact_reverse": true,
+      "normative_impact": true,
+      "acyclic": true
+    },
+    "tested_by": {
+      "allowed_from": [
+        "work_units",
+        "packages",
+        "source_artifacts"
+      ],
+      "allowed_to": [
+        "evidence",
+        "validation_reports"
+      ],
+      "impact_reverse": true,
+      "normative_impact": true,
+      "acyclic": true
+    },
+    "reviewed_in": {
+      "allowed_from": [
+        "source_artifacts",
+        "specifications",
+        "packages"
+      ],
+      "allowed_to": [
+        "validation_reports",
+        "approvals"
+      ],
+      "impact_reverse": true,
+      "normative_impact": true,
+      "acyclic": true
+    },
+    "exported_with": {
+      "allowed_from": [
+        "handoffs"
+      ],
+      "allowed_to": [
+        "source_artifacts"
+      ],
+      "impact_reverse": false,
+      "normative_impact": false,
+      "acyclic": false
+    },
+    "supersedes": {
+      "allowed_from": [
+        "any"
+      ],
+      "allowed_to": [
+        "any"
+      ],
+      "impact_reverse": false,
+      "normative_impact": false,
+      "acyclic": true
+    },
+    "related": {
+      "allowed_from": [
+        "any"
+      ],
+      "allowed_to": [
+        "any"
+      ],
+      "impact_reverse": false,
+      "normative_impact": false,
+      "acyclic": false
+    },
+    "handoff_for": {
+      "allowed_from": [
+        "handoffs"
+      ],
+      "allowed_to": [
+        "packages",
+        "work_units"
+      ],
+      "impact_reverse": true,
+      "normative_impact": true,
+      "acyclic": true
+    },
+    "produced_by": {
+      "allowed_from": [
+        "source_artifacts",
+        "returns"
+      ],
+      "allowed_to": [
+        "handoffs"
+      ],
+      "impact_reverse": false,
+      "normative_impact": false,
+      "acyclic": true
+    },
+    "invalidates": {
+      "allowed_from": [
+        "audit_events"
+      ],
+      "allowed_to": [
+        "approvals",
+        "validation_reports"
+      ],
+      "impact_reverse": false,
+      "normative_impact": false,
+      "acyclic": false
+    }
+  }
+}

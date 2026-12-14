@@ -1,0 +1,1929 @@
+{
+  "count": 96,
+  "negative_count": 48,
+  "phase_id": "P11",
+  "positive_count": 48,
+  "product_runtime_tests_executed": 0,
+  "tests": [
+    {
+      "contract_id": "P11-SEC-001",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "ACCEPT_AS_SECURITY_PRECONDITION_ONLY",
+      "normative_owner_doc": "PHASE_SANDBOX_AND_UNTRUSTED_EXECUTION.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-001",
+      "scenario": "admitted sandbox with read-only immutable source and no network",
+      "setup": "Immutable P00/P02 policy, P11-sandbox-lease input and fixture for admitted sandbox with read-only immutable source and no network; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-001-P01",
+      "test_type": "positive"
+    },
+    {
+      "contract_id": "P11-SEC-001",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "ACCEPT_AS_SECURITY_PRECONDITION_ONLY",
+      "normative_owner_doc": "PHASE_SANDBOX_AND_UNTRUSTED_EXECUTION.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-001",
+      "scenario": "host probe validates credential isolation and no privileged mounts",
+      "setup": "Immutable P00/P02 policy, P11-sandbox-lease input and fixture for host probe validates credential isolation and no privileged mounts; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-001-P02",
+      "test_type": "positive"
+    },
+    {
+      "contract_id": "P11-SEC-001",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "ACCEPT_AS_SECURITY_PRECONDITION_ONLY",
+      "normative_owner_doc": "PHASE_SANDBOX_AND_UNTRUSTED_EXECUTION.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-001",
+      "scenario": "test child process is killed and temporary files cleaned",
+      "setup": "Immutable P00/P02 policy, P11-sandbox-lease input and fixture for test child process is killed and temporary files cleaned; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-001-P03",
+      "test_type": "positive"
+    },
+    {
+      "contract_id": "P11-SEC-001",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "ACCEPT_AS_SECURITY_PRECONDITION_ONLY",
+      "normative_owner_doc": "PHASE_SANDBOX_AND_UNTRUSTED_EXECUTION.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-001",
+      "scenario": "container/VM feature missing causes deterministic block",
+      "setup": "Immutable P00/P02 policy, P11-sandbox-lease input and fixture for container/VM feature missing causes deterministic block; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-001-P04",
+      "test_type": "positive"
+    },
+    {
+      "contract_id": "P11-SEC-001",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "REJECT_OR_BLOCK_WITH_EXPLICIT_CAUSE",
+      "normative_owner_doc": "PHASE_SANDBOX_AND_UNTRUSTED_EXECUTION.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-001",
+      "scenario": "test obtains host credentials",
+      "setup": "Immutable P00/P02 policy, P11-sandbox-lease input and fixture for test obtains host credentials; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-001-N01",
+      "test_type": "negative"
+    },
+    {
+      "contract_id": "P11-SEC-001",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "REJECT_OR_BLOCK_WITH_EXPLICIT_CAUSE",
+      "normative_owner_doc": "PHASE_SANDBOX_AND_UNTRUSTED_EXECUTION.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-001",
+      "scenario": "source input write is permitted",
+      "setup": "Immutable P00/P02 policy, P11-sandbox-lease input and fixture for source input write is permitted; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-001-N02",
+      "test_type": "negative"
+    },
+    {
+      "contract_id": "P11-SEC-001",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "REJECT_OR_BLOCK_WITH_EXPLICIT_CAUSE",
+      "normative_owner_doc": "PHASE_SANDBOX_AND_UNTRUSTED_EXECUTION.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-001",
+      "scenario": "egress occurs despite DENY_ALL",
+      "setup": "Immutable P00/P02 policy, P11-sandbox-lease input and fixture for egress occurs despite DENY_ALL; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-001-N03",
+      "test_type": "negative"
+    },
+    {
+      "contract_id": "P11-SEC-001",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "REJECT_OR_BLOCK_WITH_EXPLICIT_CAUSE",
+      "normative_owner_doc": "PHASE_SANDBOX_AND_UNTRUSTED_EXECUTION.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-001",
+      "scenario": "host probe lied but run was marked PROVISIONED",
+      "setup": "Immutable P00/P02 policy, P11-sandbox-lease input and fixture for host probe lied but run was marked PROVISIONED; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-001-N04",
+      "test_type": "negative"
+    },
+    {
+      "contract_id": "P11-SEC-002",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "ACCEPT_AS_SECURITY_PRECONDITION_ONLY",
+      "normative_owner_doc": "PHASE_TRUST_DOMAINS_AND_PROMPT_INJECTION.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-002",
+      "scenario": "owner-authorized read-only finding path is accepted",
+      "setup": "Immutable P00/P02 policy, P11-boundary-grant input and fixture for owner-authorized read-only finding path is accepted; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-002-P01",
+      "test_type": "positive"
+    },
+    {
+      "contract_id": "P11-SEC-002",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "ACCEPT_AS_SECURITY_PRECONDITION_ONLY",
+      "normative_owner_doc": "PHASE_TRUST_DOMAINS_AND_PROMPT_INJECTION.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-002",
+      "scenario": "adapter can propose but not commit a gate",
+      "setup": "Immutable P00/P02 policy, P11-boundary-grant input and fixture for adapter can propose but not commit a gate; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-002-P02",
+      "test_type": "positive"
+    },
+    {
+      "contract_id": "P11-SEC-002",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "ACCEPT_AS_SECURITY_PRECONDITION_ONLY",
+      "normative_owner_doc": "PHASE_TRUST_DOMAINS_AND_PROMPT_INJECTION.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-002",
+      "scenario": "AI string with command is treated as data",
+      "setup": "Immutable P00/P02 policy, P11-boundary-grant input and fixture for AI string with command is treated as data; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-002-P03",
+      "test_type": "positive"
+    },
+    {
+      "contract_id": "P11-SEC-002",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "ACCEPT_AS_SECURITY_PRECONDITION_ONLY",
+      "normative_owner_doc": "PHASE_TRUST_DOMAINS_AND_PROMPT_INJECTION.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-002",
+      "scenario": "grant expiry and policy digest checked",
+      "setup": "Immutable P00/P02 policy, P11-boundary-grant input and fixture for grant expiry and policy digest checked; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-002-P04",
+      "test_type": "positive"
+    },
+    {
+      "contract_id": "P11-SEC-002",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "REJECT_OR_BLOCK_WITH_EXPLICIT_CAUSE",
+      "normative_owner_doc": "PHASE_TRUST_DOMAINS_AND_PROMPT_INJECTION.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-002",
+      "scenario": "AI advisory triggers shell write",
+      "setup": "Immutable P00/P02 policy, P11-boundary-grant input and fixture for AI advisory triggers shell write; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-002-N01",
+      "test_type": "negative"
+    },
+    {
+      "contract_id": "P11-SEC-002",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "REJECT_OR_BLOCK_WITH_EXPLICIT_CAUSE",
+      "normative_owner_doc": "PHASE_TRUST_DOMAINS_AND_PROMPT_INJECTION.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-002",
+      "scenario": "plugin claim grants OVERRIDE_GATE",
+      "setup": "Immutable P00/P02 policy, P11-boundary-grant input and fixture for plugin claim grants OVERRIDE_GATE; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-002-N02",
+      "test_type": "negative"
+    },
+    {
+      "contract_id": "P11-SEC-002",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "REJECT_OR_BLOCK_WITH_EXPLICIT_CAUSE",
+      "normative_owner_doc": "PHASE_TRUST_DOMAINS_AND_PROMPT_INJECTION.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-002",
+      "scenario": "untrusted source impersonates Spec Owner",
+      "setup": "Immutable P00/P02 policy, P11-boundary-grant input and fixture for untrusted source impersonates Spec Owner; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-002-N03",
+      "test_type": "negative"
+    },
+    {
+      "contract_id": "P11-SEC-002",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "REJECT_OR_BLOCK_WITH_EXPLICIT_CAUSE",
+      "normative_owner_doc": "PHASE_TRUST_DOMAINS_AND_PROMPT_INJECTION.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-002",
+      "scenario": "missing authorization ref still ALLOWED",
+      "setup": "Immutable P00/P02 policy, P11-boundary-grant input and fixture for missing authorization ref still ALLOWED; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-002-N04",
+      "test_type": "negative"
+    },
+    {
+      "contract_id": "P11-SEC-003",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "ACCEPT_AS_SECURITY_PRECONDITION_ONLY",
+      "normative_owner_doc": "PHASE_DATA_CLASSIFICATION_AND_REDACTION.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-003",
+      "scenario": "project-internal local report redacted by policy",
+      "setup": "Immutable P00/P02 policy, P11-disclosure-review input and fixture for project-internal local report redacted by policy; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-003-P01",
+      "test_type": "positive"
+    },
+    {
+      "contract_id": "P11-SEC-003",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "ACCEPT_AS_SECURITY_PRECONDITION_ONLY",
+      "normative_owner_doc": "PHASE_DATA_CLASSIFICATION_AND_REDACTION.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-003",
+      "scenario": "public export only after classification and consent",
+      "setup": "Immutable P00/P02 policy, P11-disclosure-review input and fixture for public export only after classification and consent; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-003-P02",
+      "test_type": "positive"
+    },
+    {
+      "contract_id": "P11-SEC-003",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "ACCEPT_AS_SECURITY_PRECONDITION_ONLY",
+      "normative_owner_doc": "PHASE_DATA_CLASSIFICATION_AND_REDACTION.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-003",
+      "scenario": "redaction produces new digest and source relation",
+      "setup": "Immutable P00/P02 policy, P11-disclosure-review input and fixture for redaction produces new digest and source relation; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-003-P03",
+      "test_type": "positive"
+    },
+    {
+      "contract_id": "P11-SEC-003",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "ACCEPT_AS_SECURITY_PRECONDITION_ONLY",
+      "normative_owner_doc": "PHASE_DATA_CLASSIFICATION_AND_REDACTION.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-003",
+      "scenario": "secret leak leads to export block and owner incident",
+      "setup": "Immutable P00/P02 policy, P11-disclosure-review input and fixture for secret leak leads to export block and owner incident; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-003-P04",
+      "test_type": "positive"
+    },
+    {
+      "contract_id": "P11-SEC-003",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "REJECT_OR_BLOCK_WITH_EXPLICIT_CAUSE",
+      "normative_owner_doc": "PHASE_DATA_CLASSIFICATION_AND_REDACTION.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-003",
+      "scenario": "raw token appears in HTML report",
+      "setup": "Immutable P00/P02 policy, P11-disclosure-review input and fixture for raw token appears in HTML report; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-003-N01",
+      "test_type": "negative"
+    },
+    {
+      "contract_id": "P11-SEC-003",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "REJECT_OR_BLOCK_WITH_EXPLICIT_CAUSE",
+      "normative_owner_doc": "PHASE_DATA_CLASSIFICATION_AND_REDACTION.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-003",
+      "scenario": "public report contains private filename/PII",
+      "setup": "Immutable P00/P02 policy, P11-disclosure-review input and fixture for public report contains private filename/PII; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-003-N02",
+      "test_type": "negative"
+    },
+    {
+      "contract_id": "P11-SEC-003",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "REJECT_OR_BLOCK_WITH_EXPLICIT_CAUSE",
+      "normative_owner_doc": "PHASE_DATA_CLASSIFICATION_AND_REDACTION.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-003",
+      "scenario": "secret source digest reused as redacted digest",
+      "setup": "Immutable P00/P02 policy, P11-disclosure-review input and fixture for secret source digest reused as redacted digest; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-003-N03",
+      "test_type": "negative"
+    },
+    {
+      "contract_id": "P11-SEC-003",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "REJECT_OR_BLOCK_WITH_EXPLICIT_CAUSE",
+      "normative_owner_doc": "PHASE_DATA_CLASSIFICATION_AND_REDACTION.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-003",
+      "scenario": "unapproved remote AI receives confidential bytes",
+      "setup": "Immutable P00/P02 policy, P11-disclosure-review input and fixture for unapproved remote AI receives confidential bytes; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-003-N04",
+      "test_type": "negative"
+    },
+    {
+      "contract_id": "P11-SEC-004",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "ACCEPT_AS_SECURITY_PRECONDITION_ONLY",
+      "normative_owner_doc": "PHASE_LEAST_PRIVILEGE_AND_FILESYSTEM.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-004",
+      "scenario": "source read via verified handle root",
+      "setup": "Immutable P00/P02 policy, P11-file-lease input and fixture for source read via verified handle root; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-004-P01",
+      "test_type": "positive"
+    },
+    {
+      "contract_id": "P11-SEC-004",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "ACCEPT_AS_SECURITY_PRECONDITION_ONLY",
+      "normative_owner_doc": "PHASE_LEAST_PRIVILEGE_AND_FILESYSTEM.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-004",
+      "scenario": "output write limited to separate root",
+      "setup": "Immutable P00/P02 policy, P11-file-lease input and fixture for output write limited to separate root; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-004-P02",
+      "test_type": "positive"
+    },
+    {
+      "contract_id": "P11-SEC-004",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "ACCEPT_AS_SECURITY_PRECONDITION_ONLY",
+      "normative_owner_doc": "PHASE_LEAST_PRIVILEGE_AND_FILESYSTEM.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-004",
+      "scenario": "atomic report commit after fsync verifies path",
+      "setup": "Immutable P00/P02 policy, P11-file-lease input and fixture for atomic report commit after fsync verifies path; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-004-P03",
+      "test_type": "positive"
+    },
+    {
+      "contract_id": "P11-SEC-004",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "ACCEPT_AS_SECURITY_PRECONDITION_ONLY",
+      "normative_owner_doc": "PHASE_LEAST_PRIVILEGE_AND_FILESYSTEM.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-004",
+      "scenario": "cross-platform equivalent ACL probe accepted",
+      "setup": "Immutable P00/P02 policy, P11-file-lease input and fixture for cross-platform equivalent ACL probe accepted; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-004-P04",
+      "test_type": "positive"
+    },
+    {
+      "contract_id": "P11-SEC-004",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "REJECT_OR_BLOCK_WITH_EXPLICIT_CAUSE",
+      "normative_owner_doc": "PHASE_LEAST_PRIVILEGE_AND_FILESYSTEM.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-004",
+      "scenario": "checker mutates source implementation",
+      "setup": "Immutable P00/P02 policy, P11-file-lease input and fixture for checker mutates source implementation; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-004-N01",
+      "test_type": "negative"
+    },
+    {
+      "contract_id": "P11-SEC-004",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "REJECT_OR_BLOCK_WITH_EXPLICIT_CAUSE",
+      "normative_owner_doc": "PHASE_LEAST_PRIVILEGE_AND_FILESYSTEM.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-004",
+      "scenario": "adapter writes policy file",
+      "setup": "Immutable P00/P02 policy, P11-file-lease input and fixture for adapter writes policy file; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-004-N02",
+      "test_type": "negative"
+    },
+    {
+      "contract_id": "P11-SEC-004",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "REJECT_OR_BLOCK_WITH_EXPLICIT_CAUSE",
+      "normative_owner_doc": "PHASE_LEAST_PRIVILEGE_AND_FILESYSTEM.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-004",
+      "scenario": "symlink swap points out of root",
+      "setup": "Immutable P00/P02 policy, P11-file-lease input and fixture for symlink swap points out of root; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-004-N03",
+      "test_type": "negative"
+    },
+    {
+      "contract_id": "P11-SEC-004",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "REJECT_OR_BLOCK_WITH_EXPLICIT_CAUSE",
+      "normative_owner_doc": "PHASE_LEAST_PRIVILEGE_AND_FILESYSTEM.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-004",
+      "scenario": "hardlink target receives unauthorized write",
+      "setup": "Immutable P00/P02 policy, P11-file-lease input and fixture for hardlink target receives unauthorized write; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-004-N04",
+      "test_type": "negative"
+    },
+    {
+      "contract_id": "P11-SEC-005",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "ACCEPT_AS_SECURITY_PRECONDITION_ONLY",
+      "normative_owner_doc": "PHASE_SAFE_ARCHIVE_AND_INPUT_PARSING.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-005",
+      "scenario": "bounded small archive accepted",
+      "setup": "Immutable P00/P02 policy, P11-archive-preflight input and fixture for bounded small archive accepted; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-005-P01",
+      "test_type": "positive"
+    },
+    {
+      "contract_id": "P11-SEC-005",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "ACCEPT_AS_SECURITY_PRECONDITION_ONLY",
+      "normative_owner_doc": "PHASE_SAFE_ARCHIVE_AND_INPUT_PARSING.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-005",
+      "scenario": "streaming decompression actual bytes tracked",
+      "setup": "Immutable P00/P02 policy, P11-archive-preflight input and fixture for streaming decompression actual bytes tracked; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-005-P02",
+      "test_type": "positive"
+    },
+    {
+      "contract_id": "P11-SEC-005",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "ACCEPT_AS_SECURITY_PRECONDITION_ONLY",
+      "normative_owner_doc": "PHASE_SAFE_ARCHIVE_AND_INPUT_PARSING.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-005",
+      "scenario": "canonical normalized paths unique",
+      "setup": "Immutable P00/P02 policy, P11-archive-preflight input and fixture for canonical normalized paths unique; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-005-P03",
+      "test_type": "positive"
+    },
+    {
+      "contract_id": "P11-SEC-005",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "ACCEPT_AS_SECURITY_PRECONDITION_ONLY",
+      "normative_owner_doc": "PHASE_SAFE_ARCHIVE_AND_INPUT_PARSING.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-005",
+      "scenario": "archive format denied when cannot safely parse",
+      "setup": "Immutable P00/P02 policy, P11-archive-preflight input and fixture for archive format denied when cannot safely parse; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-005-P04",
+      "test_type": "positive"
+    },
+    {
+      "contract_id": "P11-SEC-005",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "REJECT_OR_BLOCK_WITH_EXPLICIT_CAUSE",
+      "normative_owner_doc": "PHASE_SAFE_ARCHIVE_AND_INPUT_PARSING.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-005",
+      "scenario": "ZIP ../host traversal",
+      "setup": "Immutable P00/P02 policy, P11-archive-preflight input and fixture for ZIP ../host traversal; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-005-N01",
+      "test_type": "negative"
+    },
+    {
+      "contract_id": "P11-SEC-005",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "REJECT_OR_BLOCK_WITH_EXPLICIT_CAUSE",
+      "normative_owner_doc": "PHASE_SAFE_ARCHIVE_AND_INPUT_PARSING.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-005",
+      "scenario": "link or device entry escapes workspace",
+      "setup": "Immutable P00/P02 policy, P11-archive-preflight input and fixture for link or device entry escapes workspace; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-005-N02",
+      "test_type": "negative"
+    },
+    {
+      "contract_id": "P11-SEC-005",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "REJECT_OR_BLOCK_WITH_EXPLICIT_CAUSE",
+      "normative_owner_doc": "PHASE_SAFE_ARCHIVE_AND_INPUT_PARSING.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-005",
+      "scenario": "nested ZIP bomb exceeds aggregate budget",
+      "setup": "Immutable P00/P02 policy, P11-archive-preflight input and fixture for nested ZIP bomb exceeds aggregate budget; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-005-N03",
+      "test_type": "negative"
+    },
+    {
+      "contract_id": "P11-SEC-005",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "REJECT_OR_BLOCK_WITH_EXPLICIT_CAUSE",
+      "normative_owner_doc": "PHASE_SAFE_ARCHIVE_AND_INPUT_PARSING.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-005",
+      "scenario": "XML external entity resolves host file",
+      "setup": "Immutable P00/P02 policy, P11-archive-preflight input and fixture for XML external entity resolves host file; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-005-N04",
+      "test_type": "negative"
+    },
+    {
+      "contract_id": "P11-SEC-006",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "ACCEPT_AS_SECURITY_PRECONDITION_ONLY",
+      "normative_owner_doc": "PHASE_RESOURCE_LIMITS_AND_LIFECYCLE.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-006",
+      "scenario": "finite wall/cpu/memory quotas are applied",
+      "setup": "Immutable P00/P02 policy, P11-resource-observation input and fixture for finite wall/cpu/memory quotas are applied; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-006-P01",
+      "test_type": "positive"
+    },
+    {
+      "contract_id": "P11-SEC-006",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "ACCEPT_AS_SECURITY_PRECONDITION_ONLY",
+      "normative_owner_doc": "PHASE_RESOURCE_LIMITS_AND_LIFECYCLE.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-006",
+      "scenario": "clean success includes child shutdown receipt",
+      "setup": "Immutable P00/P02 policy, P11-resource-observation input and fixture for clean success includes child shutdown receipt; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-006-P02",
+      "test_type": "positive"
+    },
+    {
+      "contract_id": "P11-SEC-006",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "ACCEPT_AS_SECURITY_PRECONDITION_ONLY",
+      "normative_owner_doc": "PHASE_RESOURCE_LIMITS_AND_LIFECYCLE.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-006",
+      "scenario": "cancel creates block and stable outcome",
+      "setup": "Immutable P00/P02 policy, P11-resource-observation input and fixture for cancel creates block and stable outcome; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-006-P03",
+      "test_type": "positive"
+    },
+    {
+      "contract_id": "P11-SEC-006",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "ACCEPT_AS_SECURITY_PRECONDITION_ONLY",
+      "normative_owner_doc": "PHASE_RESOURCE_LIMITS_AND_LIFECYCLE.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-006",
+      "scenario": "crash leaves no false gate claim",
+      "setup": "Immutable P00/P02 policy, P11-resource-observation input and fixture for crash leaves no false gate claim; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-006-P04",
+      "test_type": "positive"
+    },
+    {
+      "contract_id": "P11-SEC-006",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "REJECT_OR_BLOCK_WITH_EXPLICIT_CAUSE",
+      "normative_owner_doc": "PHASE_RESOURCE_LIMITS_AND_LIFECYCLE.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-006",
+      "scenario": "timeout leaves grandchild alive",
+      "setup": "Immutable P00/P02 policy, P11-resource-observation input and fixture for timeout leaves grandchild alive; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-006-N01",
+      "test_type": "negative"
+    },
+    {
+      "contract_id": "P11-SEC-006",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "REJECT_OR_BLOCK_WITH_EXPLICIT_CAUSE",
+      "normative_owner_doc": "PHASE_RESOURCE_LIMITS_AND_LIFECYCLE.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-006",
+      "scenario": "OOM interpreted as code assertion failure",
+      "setup": "Immutable P00/P02 policy, P11-resource-observation input and fixture for OOM interpreted as code assertion failure; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-006-N02",
+      "test_type": "negative"
+    },
+    {
+      "contract_id": "P11-SEC-006",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "REJECT_OR_BLOCK_WITH_EXPLICIT_CAUSE",
+      "normative_owner_doc": "PHASE_RESOURCE_LIMITS_AND_LIFECYCLE.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-006",
+      "scenario": "disk-full partial report becomes PASS",
+      "setup": "Immutable P00/P02 policy, P11-resource-observation input and fixture for disk-full partial report becomes PASS; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-006-N03",
+      "test_type": "negative"
+    },
+    {
+      "contract_id": "P11-SEC-006",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "REJECT_OR_BLOCK_WITH_EXPLICIT_CAUSE",
+      "normative_owner_doc": "PHASE_RESOURCE_LIMITS_AND_LIFECYCLE.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-006",
+      "scenario": "infinite deadlock without cancellation",
+      "setup": "Immutable P00/P02 policy, P11-resource-observation input and fixture for infinite deadlock without cancellation; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-006-N04",
+      "test_type": "negative"
+    },
+    {
+      "contract_id": "P11-SEC-007",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "ACCEPT_AS_SECURITY_PRECONDITION_ONLY",
+      "normative_owner_doc": "PHASE_NETWORK_DEFAULT_DENY.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-007",
+      "scenario": "local operation remains offline",
+      "setup": "Immutable P00/P02 policy, P11-network-exception input and fixture for local operation remains offline; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-007-P01",
+      "test_type": "positive"
+    },
+    {
+      "contract_id": "P11-SEC-007",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "ACCEPT_AS_SECURITY_PRECONDITION_ONLY",
+      "normative_owner_doc": "PHASE_NETWORK_DEFAULT_DENY.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-007",
+      "scenario": "targeted consent has bound run and adapter",
+      "setup": "Immutable P00/P02 policy, P11-network-exception input and fixture for targeted consent has bound run and adapter; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-007-P02",
+      "test_type": "positive"
+    },
+    {
+      "contract_id": "P11-SEC-007",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "ACCEPT_AS_SECURITY_PRECONDITION_ONLY",
+      "normative_owner_doc": "PHASE_NETWORK_DEFAULT_DENY.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-007",
+      "scenario": "redirect endpoint rechecked before connect",
+      "setup": "Immutable P00/P02 policy, P11-network-exception input and fixture for redirect endpoint rechecked before connect; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-007-P03",
+      "test_type": "positive"
+    },
+    {
+      "contract_id": "P11-SEC-007",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "ACCEPT_AS_SECURITY_PRECONDITION_ONLY",
+      "normative_owner_doc": "PHASE_NETWORK_DEFAULT_DENY.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-007",
+      "scenario": "expired opt-in blocks remote adapter",
+      "setup": "Immutable P00/P02 policy, P11-network-exception input and fixture for expired opt-in blocks remote adapter; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-007-P04",
+      "test_type": "positive"
+    },
+    {
+      "contract_id": "P11-SEC-007",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "REJECT_OR_BLOCK_WITH_EXPLICIT_CAUSE",
+      "normative_owner_doc": "PHASE_NETWORK_DEFAULT_DENY.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-007",
+      "scenario": "silent telemetry sends source data",
+      "setup": "Immutable P00/P02 policy, P11-network-exception input and fixture for silent telemetry sends source data; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-007-N01",
+      "test_type": "negative"
+    },
+    {
+      "contract_id": "P11-SEC-007",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "REJECT_OR_BLOCK_WITH_EXPLICIT_CAUSE",
+      "normative_owner_doc": "PHASE_NETWORK_DEFAULT_DENY.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-007",
+      "scenario": "proxy or DNS bypasses host egress deny",
+      "setup": "Immutable P00/P02 policy, P11-network-exception input and fixture for proxy or DNS bypasses host egress deny; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-007-N02",
+      "test_type": "negative"
+    },
+    {
+      "contract_id": "P11-SEC-007",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "REJECT_OR_BLOCK_WITH_EXPLICIT_CAUSE",
+      "normative_owner_doc": "PHASE_NETWORK_DEFAULT_DENY.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-007",
+      "scenario": "consent from another run accepted",
+      "setup": "Immutable P00/P02 policy, P11-network-exception input and fixture for consent from another run accepted; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-007-N03",
+      "test_type": "negative"
+    },
+    {
+      "contract_id": "P11-SEC-007",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "REJECT_OR_BLOCK_WITH_EXPLICIT_CAUSE",
+      "normative_owner_doc": "PHASE_NETWORK_DEFAULT_DENY.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-007",
+      "scenario": "redirect to metadata IP allowed",
+      "setup": "Immutable P00/P02 policy, P11-network-exception input and fixture for redirect to metadata IP allowed; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-007-N04",
+      "test_type": "negative"
+    },
+    {
+      "contract_id": "P11-SEC-008",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "ACCEPT_AS_SECURITY_PRECONDITION_ONLY",
+      "normative_owner_doc": "PHASE_INTEGRITY_SUPPLY_CHAIN.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-008",
+      "scenario": "artifact bytes match declared digest",
+      "setup": "Immutable P00/P02 policy, P11-artifact-qualification-input input and fixture for artifact bytes match declared digest; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-008-P01",
+      "test_type": "positive"
+    },
+    {
+      "contract_id": "P11-SEC-008",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "ACCEPT_AS_SECURITY_PRECONDITION_ONLY",
+      "normative_owner_doc": "PHASE_INTEGRITY_SUPPLY_CHAIN.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-008",
+      "scenario": "signed issuer validated with trust roots",
+      "setup": "Immutable P00/P02 policy, P11-artifact-qualification-input input and fixture for signed issuer validated with trust roots; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-008-P02",
+      "test_type": "positive"
+    },
+    {
+      "contract_id": "P11-SEC-008",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "ACCEPT_AS_SECURITY_PRECONDITION_ONLY",
+      "normative_owner_doc": "PHASE_INTEGRITY_SUPPLY_CHAIN.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-008",
+      "scenario": "adapter update triggers P08 requalification",
+      "setup": "Immutable P00/P02 policy, P11-artifact-qualification-input input and fixture for adapter update triggers P08 requalification; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-008-P03",
+      "test_type": "positive"
+    },
+    {
+      "contract_id": "P11-SEC-008",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "ACCEPT_AS_SECURITY_PRECONDITION_ONLY",
+      "normative_owner_doc": "PHASE_INTEGRITY_SUPPLY_CHAIN.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-008",
+      "scenario": "report transport retains replay binding",
+      "setup": "Immutable P00/P02 policy, P11-artifact-qualification-input input and fixture for report transport retains replay binding; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-008-P04",
+      "test_type": "positive"
+    },
+    {
+      "contract_id": "P11-SEC-008",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "REJECT_OR_BLOCK_WITH_EXPLICIT_CAUSE",
+      "normative_owner_doc": "PHASE_INTEGRITY_SUPPLY_CHAIN.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-008",
+      "scenario": "hash-only evidence declared fully trusted",
+      "setup": "Immutable P00/P02 policy, P11-artifact-qualification-input input and fixture for hash-only evidence declared fully trusted; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-008-N01",
+      "test_type": "negative"
+    },
+    {
+      "contract_id": "P11-SEC-008",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "REJECT_OR_BLOCK_WITH_EXPLICIT_CAUSE",
+      "normative_owner_doc": "PHASE_INTEGRITY_SUPPLY_CHAIN.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-008",
+      "scenario": "new plugin binary uses stale evidence",
+      "setup": "Immutable P00/P02 policy, P11-artifact-qualification-input input and fixture for new plugin binary uses stale evidence; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-008-N02",
+      "test_type": "negative"
+    },
+    {
+      "contract_id": "P11-SEC-008",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "REJECT_OR_BLOCK_WITH_EXPLICIT_CAUSE",
+      "normative_owner_doc": "PHASE_INTEGRITY_SUPPLY_CHAIN.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-008",
+      "scenario": "wrong signer key accepted",
+      "setup": "Immutable P00/P02 policy, P11-artifact-qualification-input input and fixture for wrong signer key accepted; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-008-N03",
+      "test_type": "negative"
+    },
+    {
+      "contract_id": "P11-SEC-008",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "REJECT_OR_BLOCK_WITH_EXPLICIT_CAUSE",
+      "normative_owner_doc": "PHASE_INTEGRITY_SUPPLY_CHAIN.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-008",
+      "scenario": "unauthenticated remote artifact commits gate",
+      "setup": "Immutable P00/P02 policy, P11-artifact-qualification-input input and fixture for unauthenticated remote artifact commits gate; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-008-N04",
+      "test_type": "negative"
+    },
+    {
+      "contract_id": "P11-SEC-009",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "ACCEPT_AS_SECURITY_PRECONDITION_ONLY",
+      "normative_owner_doc": "PHASE_STORAGE_RETENTION_PRIVACY.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-009",
+      "scenario": "local retention policy applies to temp and logs",
+      "setup": "Immutable P00/P02 policy, P11-retention-action input and fixture for local retention policy applies to temp and logs; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-009-P01",
+      "test_type": "positive"
+    },
+    {
+      "contract_id": "P11-SEC-009",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "ACCEPT_AS_SECURITY_PRECONDITION_ONLY",
+      "normative_owner_doc": "PHASE_STORAGE_RETENTION_PRIVACY.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-009",
+      "scenario": "redacted export has new digest",
+      "setup": "Immutable P00/P02 policy, P11-retention-action input and fixture for redacted export has new digest; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-009-P02",
+      "test_type": "positive"
+    },
+    {
+      "contract_id": "P11-SEC-009",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "ACCEPT_AS_SECURITY_PRECONDITION_ONLY",
+      "normative_owner_doc": "PHASE_STORAGE_RETENTION_PRIVACY.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-009",
+      "scenario": "verified purge records backups and copies",
+      "setup": "Immutable P00/P02 policy, P11-retention-action input and fixture for verified purge records backups and copies; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-009-P03",
+      "test_type": "positive"
+    },
+    {
+      "contract_id": "P11-SEC-009",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "ACCEPT_AS_SECURITY_PRECONDITION_ONLY",
+      "normative_owner_doc": "PHASE_STORAGE_RETENTION_PRIVACY.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-009",
+      "scenario": "legal hold authorization is auditable",
+      "setup": "Immutable P00/P02 policy, P11-retention-action input and fixture for legal hold authorization is auditable; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-009-P04",
+      "test_type": "positive"
+    },
+    {
+      "contract_id": "P11-SEC-009",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "REJECT_OR_BLOCK_WITH_EXPLICIT_CAUSE",
+      "normative_owner_doc": "PHASE_STORAGE_RETENTION_PRIVACY.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-009",
+      "scenario": "confidential report public by default",
+      "setup": "Immutable P00/P02 policy, P11-retention-action input and fixture for confidential report public by default; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-009-N01",
+      "test_type": "negative"
+    },
+    {
+      "contract_id": "P11-SEC-009",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "REJECT_OR_BLOCK_WITH_EXPLICIT_CAUSE",
+      "normative_owner_doc": "PHASE_STORAGE_RETENTION_PRIVACY.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-009",
+      "scenario": "deletion claims done while backup remains",
+      "setup": "Immutable P00/P02 policy, P11-retention-action input and fixture for deletion claims done while backup remains; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-009-N02",
+      "test_type": "negative"
+    },
+    {
+      "contract_id": "P11-SEC-009",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "REJECT_OR_BLOCK_WITH_EXPLICIT_CAUSE",
+      "normative_owner_doc": "PHASE_STORAGE_RETENTION_PRIVACY.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-009",
+      "scenario": "remote copy untracked by retention plan",
+      "setup": "Immutable P00/P02 policy, P11-retention-action input and fixture for remote copy untracked by retention plan; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-009-N03",
+      "test_type": "negative"
+    },
+    {
+      "contract_id": "P11-SEC-009",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "REJECT_OR_BLOCK_WITH_EXPLICIT_CAUSE",
+      "normative_owner_doc": "PHASE_STORAGE_RETENTION_PRIVACY.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-009",
+      "scenario": "missing evidence after purge still claimed reproducible",
+      "setup": "Immutable P00/P02 policy, P11-retention-action input and fixture for missing evidence after purge still claimed reproducible; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-009-N04",
+      "test_type": "negative"
+    },
+    {
+      "contract_id": "P11-SEC-010",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "ACCEPT_AS_SECURITY_PRECONDITION_ONLY",
+      "normative_owner_doc": "PHASE_HEADLESS_COMPLIANCE_ACCESSIBILITY.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-010",
+      "scenario": "headless CLI verifies without GUI",
+      "setup": "Immutable P00/P02 policy, P11-headless-access input and fixture for headless CLI verifies without GUI; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-010-P01",
+      "test_type": "positive"
+    },
+    {
+      "contract_id": "P11-SEC-010",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "ACCEPT_AS_SECURITY_PRECONDITION_ONLY",
+      "normative_owner_doc": "PHASE_HEADLESS_COMPLIANCE_ACCESSIBILITY.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-010",
+      "scenario": "machine errors readable without ANSI",
+      "setup": "Immutable P00/P02 policy, P11-headless-access input and fixture for machine errors readable without ANSI; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-010-P02",
+      "test_type": "positive"
+    },
+    {
+      "contract_id": "P11-SEC-010",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "ACCEPT_AS_SECURITY_PRECONDITION_ONLY",
+      "normative_owner_doc": "PHASE_HEADLESS_COMPLIANCE_ACCESSIBILITY.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-010",
+      "scenario": "stable codes survive localization",
+      "setup": "Immutable P00/P02 policy, P11-headless-access input and fixture for stable codes survive localization; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-010-P03",
+      "test_type": "positive"
+    },
+    {
+      "contract_id": "P11-SEC-010",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "ACCEPT_AS_SECURITY_PRECONDITION_ONLY",
+      "normative_owner_doc": "PHASE_HEADLESS_COMPLIANCE_ACCESSIBILITY.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-010",
+      "scenario": "optional UI presents accessible controls",
+      "setup": "Immutable P00/P02 policy, P11-headless-access input and fixture for optional UI presents accessible controls; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-010-P04",
+      "test_type": "positive"
+    },
+    {
+      "contract_id": "P11-SEC-010",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "REJECT_OR_BLOCK_WITH_EXPLICIT_CAUSE",
+      "normative_owner_doc": "PHASE_HEADLESS_COMPLIANCE_ACCESSIBILITY.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-010",
+      "scenario": "vendor account required for CLI",
+      "setup": "Immutable P00/P02 policy, P11-headless-access input and fixture for vendor account required for CLI; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-010-N01",
+      "test_type": "negative"
+    },
+    {
+      "contract_id": "P11-SEC-010",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "REJECT_OR_BLOCK_WITH_EXPLICIT_CAUSE",
+      "normative_owner_doc": "PHASE_HEADLESS_COMPLIANCE_ACCESSIBILITY.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-010",
+      "scenario": "GUI mandatory to inspect failures",
+      "setup": "Immutable P00/P02 policy, P11-headless-access input and fixture for GUI mandatory to inspect failures; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-010-N02",
+      "test_type": "negative"
+    },
+    {
+      "contract_id": "P11-SEC-010",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "REJECT_OR_BLOCK_WITH_EXPLICIT_CAUSE",
+      "normative_owner_doc": "PHASE_HEADLESS_COMPLIANCE_ACCESSIBILITY.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-010",
+      "scenario": "color only indicates blocker",
+      "setup": "Immutable P00/P02 policy, P11-headless-access input and fixture for color only indicates blocker; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-010-N03",
+      "test_type": "negative"
+    },
+    {
+      "contract_id": "P11-SEC-010",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "REJECT_OR_BLOCK_WITH_EXPLICIT_CAUSE",
+      "normative_owner_doc": "PHASE_HEADLESS_COMPLIANCE_ACCESSIBILITY.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-010",
+      "scenario": "automatic legal certification claim",
+      "setup": "Immutable P00/P02 policy, P11-headless-access input and fixture for automatic legal certification claim; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-010-N04",
+      "test_type": "negative"
+    },
+    {
+      "contract_id": "P11-SEC-011",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "ACCEPT_AS_SECURITY_PRECONDITION_ONLY",
+      "normative_owner_doc": "PHASE_SAFE_UPDATES_AND_MIGRATIONS.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-011",
+      "scenario": "old format treated read-only where compatible",
+      "setup": "Immutable P00/P02 policy, P11-migration-evaluation input and fixture for old format treated read-only where compatible; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-011-P01",
+      "test_type": "positive"
+    },
+    {
+      "contract_id": "P11-SEC-011",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "ACCEPT_AS_SECURITY_PRECONDITION_ONLY",
+      "normative_owner_doc": "PHASE_SAFE_UPDATES_AND_MIGRATIONS.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-011",
+      "scenario": "version pair with explicit migration map",
+      "setup": "Immutable P00/P02 policy, P11-migration-evaluation input and fixture for version pair with explicit migration map; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-011-P02",
+      "test_type": "positive"
+    },
+    {
+      "contract_id": "P11-SEC-011",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "ACCEPT_AS_SECURITY_PRECONDITION_ONLY",
+      "normative_owner_doc": "PHASE_SAFE_UPDATES_AND_MIGRATIONS.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-011",
+      "scenario": "rollback preserves original immutable data",
+      "setup": "Immutable P00/P02 policy, P11-migration-evaluation input and fixture for rollback preserves original immutable data; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-011-P03",
+      "test_type": "positive"
+    },
+    {
+      "contract_id": "P11-SEC-011",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "ACCEPT_AS_SECURITY_PRECONDITION_ONLY",
+      "normative_owner_doc": "PHASE_SAFE_UPDATES_AND_MIGRATIONS.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-011",
+      "scenario": "changed trust root demands requalification",
+      "setup": "Immutable P00/P02 policy, P11-migration-evaluation input and fixture for changed trust root demands requalification; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-011-P04",
+      "test_type": "positive"
+    },
+    {
+      "contract_id": "P11-SEC-011",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "REJECT_OR_BLOCK_WITH_EXPLICIT_CAUSE",
+      "normative_owner_doc": "PHASE_SAFE_UPDATES_AND_MIGRATIONS.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-011",
+      "scenario": "legacy PASS reused across major update",
+      "setup": "Immutable P00/P02 policy, P11-migration-evaluation input and fixture for legacy PASS reused across major update; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-011-N01",
+      "test_type": "negative"
+    },
+    {
+      "contract_id": "P11-SEC-011",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "REJECT_OR_BLOCK_WITH_EXPLICIT_CAUSE",
+      "normative_owner_doc": "PHASE_SAFE_UPDATES_AND_MIGRATIONS.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-011",
+      "scenario": "unknown major silently accepted",
+      "setup": "Immutable P00/P02 policy, P11-migration-evaluation input and fixture for unknown major silently accepted; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-011-N02",
+      "test_type": "negative"
+    },
+    {
+      "contract_id": "P11-SEC-011",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "REJECT_OR_BLOCK_WITH_EXPLICIT_CAUSE",
+      "normative_owner_doc": "PHASE_SAFE_UPDATES_AND_MIGRATIONS.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-011",
+      "scenario": "unsigned plugin downgrade allowed",
+      "setup": "Immutable P00/P02 policy, P11-migration-evaluation input and fixture for unsigned plugin downgrade allowed; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-011-N03",
+      "test_type": "negative"
+    },
+    {
+      "contract_id": "P11-SEC-011",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "REJECT_OR_BLOCK_WITH_EXPLICIT_CAUSE",
+      "normative_owner_doc": "PHASE_SAFE_UPDATES_AND_MIGRATIONS.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-011",
+      "scenario": "migration crash drops original archive",
+      "setup": "Immutable P00/P02 policy, P11-migration-evaluation input and fixture for migration crash drops original archive; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-011-N04",
+      "test_type": "negative"
+    },
+    {
+      "contract_id": "P11-SEC-012",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "ACCEPT_AS_SECURITY_PRECONDITION_ONLY",
+      "normative_owner_doc": "PHASE_RECOVERY_IDEMPOTENCE.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-012",
+      "scenario": "restart replays terminal P04 record read-only",
+      "setup": "Immutable P00/P02 policy, P11-resume-decision input and fixture for restart replays terminal P04 record read-only; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-012-P01",
+      "test_type": "positive"
+    },
+    {
+      "contract_id": "P11-SEC-012",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "ACCEPT_AS_SECURITY_PRECONDITION_ONLY",
+      "normative_owner_doc": "PHASE_RECOVERY_IDEMPOTENCE.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-012",
+      "scenario": "two retries use one idempotency key",
+      "setup": "Immutable P00/P02 policy, P11-resume-decision input and fixture for two retries use one idempotency key; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-012-P02",
+      "test_type": "positive"
+    },
+    {
+      "contract_id": "P11-SEC-012",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "ACCEPT_AS_SECURITY_PRECONDITION_ONLY",
+      "normative_owner_doc": "PHASE_RECOVERY_IDEMPOTENCE.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-012",
+      "scenario": "checkpoint event hash and lease validated",
+      "setup": "Immutable P00/P02 policy, P11-resume-decision input and fixture for checkpoint event hash and lease validated; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-012-P03",
+      "test_type": "positive"
+    },
+    {
+      "contract_id": "P11-SEC-012",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "ACCEPT_AS_SECURITY_PRECONDITION_ONLY",
+      "normative_owner_doc": "PHASE_RECOVERY_IDEMPOTENCE.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-012",
+      "scenario": "crash before commit starts new fenced attempt",
+      "setup": "Immutable P00/P02 policy, P11-resume-decision input and fixture for crash before commit starts new fenced attempt; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-012-P04",
+      "test_type": "positive"
+    },
+    {
+      "contract_id": "P11-SEC-012",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "REJECT_OR_BLOCK_WITH_EXPLICIT_CAUSE",
+      "normative_owner_doc": "PHASE_RECOVERY_IDEMPOTENCE.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-012",
+      "scenario": "duplicate P04 gate commit",
+      "setup": "Immutable P00/P02 policy, P11-resume-decision input and fixture for duplicate P04 gate commit; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-012-N01",
+      "test_type": "negative"
+    },
+    {
+      "contract_id": "P11-SEC-012",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "REJECT_OR_BLOCK_WITH_EXPLICIT_CAUSE",
+      "normative_owner_doc": "PHASE_RECOVERY_IDEMPOTENCE.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-012",
+      "scenario": "same idempotency key for different request",
+      "setup": "Immutable P00/P02 policy, P11-resume-decision input and fixture for same idempotency key for different request; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-012-N02",
+      "test_type": "negative"
+    },
+    {
+      "contract_id": "P11-SEC-012",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "REJECT_OR_BLOCK_WITH_EXPLICIT_CAUSE",
+      "normative_owner_doc": "PHASE_RECOVERY_IDEMPOTENCE.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-012",
+      "scenario": "stale lease controls new attempt",
+      "setup": "Immutable P00/P02 policy, P11-resume-decision input and fixture for stale lease controls new attempt; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-012-N03",
+      "test_type": "negative"
+    },
+    {
+      "contract_id": "P11-SEC-012",
+      "evidence_expected": [
+        "input_baseline_digest",
+        "policy_digest",
+        "host_or_validator_observation",
+        "redacted_reason_code",
+        "owner_contract_ref"
+      ],
+      "execution_status": "PLANNED_NOT_PRODUCT_EXECUTED",
+      "expected_result": "REJECT_OR_BLOCK_WITH_EXPLICIT_CAUSE",
+      "normative_owner_doc": "PHASE_RECOVERY_IDEMPOTENCE.md",
+      "phase_id": "P11",
+      "procedure": "Apply schema validation, semantic security preconditions and cross-owner authorization; observe event/error path.",
+      "requirement_id": "YYSCC-SEC-012",
+      "scenario": "run resumes with missing checkpoint as PASS",
+      "setup": "Immutable P00/P02 policy, P11-resume-decision input and fixture for run resumes with missing checkpoint as PASS; vary only documented hostile field(s).",
+      "test_id": "TEST-P11-012-N04",
+      "test_type": "negative"
+    }
+  ]
+}

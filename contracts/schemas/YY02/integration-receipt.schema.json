@@ -1,0 +1,154 @@
+{
+  "$id": "urn:yy:execution:1.0.1:integration-receipt",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "acceptance_owner": {
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+      "type": "string"
+    },
+    "authority_snapshot": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+    },
+    "changes": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "artifact_type": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "operation": {
+            "enum": [
+              "CREATE",
+              "UPDATE",
+              "DELETE"
+            ]
+          },
+          "path": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "postimage": {
+            "anyOf": [
+              {
+                "pattern": "^[0-9a-f]{64}$",
+                "type": "string"
+              },
+              {
+                "const": "ABSENT"
+              }
+            ]
+          },
+          "preimage": {
+            "anyOf": [
+              {
+                "pattern": "^[0-9a-f]{64}$",
+                "type": "string"
+              },
+              {
+                "const": "ABSENT"
+              }
+            ]
+          }
+        },
+        "required": [
+          "path",
+          "operation",
+          "preimage",
+          "postimage",
+          "artifact_type"
+        ],
+        "type": "object"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "decision_ref": {
+      "anyOf": [
+        {
+          "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "evidence_refs": {
+      "items": {
+        "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "id": {
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+      "type": "string"
+    },
+    "policy": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+    },
+    "reason": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "result_baseline": {
+      "anyOf": [
+        {
+          "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "return_ref": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+    },
+    "revision": {
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(?:[-+][A-Za-z0-9.-]+)?$",
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "state": {
+      "enum": [
+        "STAGED",
+        "ACCEPTED",
+        "ALREADY_APPLIED",
+        "CONFLICT",
+        "RECOVERY_REQUIRED",
+        "REJECTED"
+      ]
+    },
+    "transaction_digest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "unit": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+    }
+  },
+  "required": [
+    "schema_version",
+    "id",
+    "revision",
+    "transaction_digest",
+    "return_ref",
+    "unit",
+    "authority_snapshot",
+    "policy",
+    "acceptance_owner",
+    "changes",
+    "evidence_refs",
+    "decision_ref",
+    "state",
+    "result_baseline",
+    "reason"
+  ],
+  "title": "integration-receipt",
+  "type": "object"
+}

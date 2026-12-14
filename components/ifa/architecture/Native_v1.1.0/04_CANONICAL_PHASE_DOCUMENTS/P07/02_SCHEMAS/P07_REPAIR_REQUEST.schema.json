@@ -1,0 +1,109 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/ifa/p07/P07_REPAIR_REQUEST.schema.json",
+  "title": "P07_REPAIR_REQUEST",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "project_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "package_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "repair_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "original_attempt_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "gate_b_report_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "source_snapshot_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "allowed_change_scope": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "AGENTS.md",
+          "CONTEXT.md",
+          "ACCEPTANCE.md"
+        ]
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "immutable_source_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "expected_return_paths": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 512,
+        "pattern": "^(?!/|[A-Za-z]:|.*(?:^|/)\\.\\.(?:/|$))[^\\\\\\x00]+$"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "target_model_profile_ref": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "repair_instruction_ref": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "new_attempt_required": {
+      "const": true
+    },
+    "source_snapshot_digest": {
+      "type": "string",
+      "pattern": "^sha256:[a-f0-9]{64}$"
+    }
+  },
+  "required": [
+    "schema_version",
+    "project_id",
+    "package_id",
+    "repair_id",
+    "original_attempt_id",
+    "gate_b_report_id",
+    "source_snapshot_id",
+    "findings",
+    "allowed_change_scope",
+    "immutable_source_refs",
+    "expected_return_paths",
+    "target_model_profile_ref",
+    "repair_instruction_ref",
+    "new_attempt_required",
+    "source_snapshot_digest"
+  ]
+}

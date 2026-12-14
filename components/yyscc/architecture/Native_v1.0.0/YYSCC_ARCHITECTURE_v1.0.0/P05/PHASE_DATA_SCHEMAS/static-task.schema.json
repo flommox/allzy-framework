@@ -1,0 +1,137 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:yy:scc:p05:static-task:v1",
+  "title": "static-task",
+  "description": "P05 architecture-only supplemental schema; cross-object checks are mandatory",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "baseline": {
+      "type": "object",
+      "properties": {
+        "spec_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "code_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "policy_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "tool_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "environment_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        }
+      },
+      "required": [
+        "spec_digest",
+        "code_digest",
+        "policy_digest",
+        "tool_digest",
+        "environment_digest"
+      ],
+      "additionalProperties": false
+    },
+    "contract_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "contract_revision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "criterion_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "verification_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scope_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "task_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "adapter_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "capability_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "method": {
+      "const": "static"
+    },
+    "rule_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "oracle_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_index_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "required_proof_grade": {
+      "type": "string",
+      "enum": [
+        "SOUND",
+        "BOUNDED_SOUND"
+      ]
+    },
+    "task_kind": {
+      "type": "string",
+      "enum": [
+        "SCHEMA",
+        "API_IPC",
+        "STATE_ERROR",
+        "BOUNDARY",
+        "PATTERN"
+      ]
+    },
+    "execution_authorized": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "schema_version",
+    "run_id",
+    "baseline",
+    "contract_id",
+    "contract_revision",
+    "criterion_id",
+    "verification_id",
+    "scope_id",
+    "task_id",
+    "adapter_id",
+    "capability_id",
+    "method",
+    "rule_id",
+    "oracle_ref",
+    "source_index_ref",
+    "required_proof_grade",
+    "task_kind",
+    "execution_authorized"
+  ],
+  "additionalProperties": false
+}

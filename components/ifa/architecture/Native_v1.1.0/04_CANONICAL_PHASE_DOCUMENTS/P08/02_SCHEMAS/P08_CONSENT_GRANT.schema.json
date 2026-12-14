@@ -1,0 +1,88 @@
+{
+  "$id": "https://example.invalid/ifa/p08/P08_CONSENT_GRANT.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "actor_id": {
+      "maxLength": 512,
+      "minLength": 1,
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+      "type": "string"
+    },
+    "adapter_id": {
+      "maxLength": 512,
+      "minLength": 1,
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+      "type": "string"
+    },
+    "approved_file_digests": {
+      "items": {
+        "maxLength": 71,
+        "minLength": 71,
+        "pattern": "^sha256:[0-9a-f]{64}$",
+        "type": "string"
+      },
+      "minItems": 1,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "consent_id": {
+      "maxLength": 512,
+      "minLength": 1,
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+      "type": "string"
+    },
+    "expires_at": {
+      "format": "date-time",
+      "type": "string"
+    },
+    "granted_at": {
+      "format": "date-time",
+      "type": "string"
+    },
+    "handoff_id": {
+      "maxLength": 512,
+      "minLength": 1,
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+      "type": "string"
+    },
+    "revoked": {
+      "type": "boolean"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "scope": {
+      "enum": [
+        "LOCAL_TARGET",
+        "EXTERNAL_TARGET"
+      ]
+    },
+    "source_manifest_digest": {
+      "maxLength": 71,
+      "minLength": 71,
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "target_identity": {
+      "maxLength": 512,
+      "minLength": 1,
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "consent_id",
+    "handoff_id",
+    "adapter_id",
+    "target_identity",
+    "source_manifest_digest",
+    "approved_file_digests",
+    "actor_id",
+    "granted_at",
+    "scope",
+    "revoked"
+  ],
+  "title": "P08_CONSENT_GRANT",
+  "type": "object"
+}

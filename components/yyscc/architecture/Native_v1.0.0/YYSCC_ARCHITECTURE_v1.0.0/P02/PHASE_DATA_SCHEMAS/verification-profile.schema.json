@@ -1,0 +1,123 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:yy:scc:p02:schema:verification-profile:v1",
+  "title": "verification-profile",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(?:[-+][A-Za-z0-9.-]+)?$"
+    },
+    "verification_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "verification_profile_revision": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(?:[-+][A-Za-z0-9.-]+)?$"
+    },
+    "contract_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "method": {
+      "type": "string",
+      "enum": [
+        "static",
+        "runtime",
+        "formal",
+        "cross_contract",
+        "attested_review"
+      ]
+    },
+    "required_capabilities": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
+    },
+    "required_evidence_type": {
+      "type": "string",
+      "enum": [
+        "static_assertion",
+        "test_attestation",
+        "formal_proof",
+        "cross_contract_attestation",
+        "authorized_review"
+      ]
+    },
+    "oracle": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "schema",
+            "assertion",
+            "state_transition",
+            "formal_property",
+            "review_protocol"
+          ]
+        },
+        "reference": {
+          "type": "string",
+          "minLength": 1
+        },
+        "expected": {
+          "type": "string",
+          "minLength": 1
+        },
+        "forbidden": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "kind",
+        "reference",
+        "expected"
+      ],
+      "additionalProperties": false
+    },
+    "positive_cases": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
+    },
+    "negative_cases": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0
+    },
+    "negative_case_exemption_reason": {
+      "type": "string",
+      "minLength": 1
+    },
+    "authority_ref": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "schema_version",
+    "verification_id",
+    "verification_profile_revision",
+    "contract_id",
+    "method",
+    "required_capabilities",
+    "required_evidence_type",
+    "oracle",
+    "positive_cases",
+    "negative_cases",
+    "authority_ref"
+  ]
+}

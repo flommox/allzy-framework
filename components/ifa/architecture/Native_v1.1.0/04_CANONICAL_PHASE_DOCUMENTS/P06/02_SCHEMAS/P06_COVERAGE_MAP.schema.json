@@ -1,0 +1,172 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/ifa/p06/P06_COVERAGE_MAP.schema.json",
+  "title": "P06_COVERAGE_MAP",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "project_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "source_snapshot_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "p05_package_plan_revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "coverage_edges": {
+      "type": "array",
+      "items": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "$id": "https://example.invalid/ifa/p06/coverage_edge.schema.json",
+        "title": "coverage_edge",
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "source_slice_id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+          },
+          "source_hash": {
+            "type": "string",
+            "pattern": "^sha256:[a-f0-9]{64}$"
+          },
+          "yin_spec_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "yin_clause_ref": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "yang_spec_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "yang_clause_ref": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "resolution": {
+            "enum": [
+              "YIN_TO_YANG",
+              "YIN_ONLY_APPROVED",
+              "OUT_OF_SCOPE_APPROVED",
+              "UNRESOLVED_CONTRACT_GAP"
+            ]
+          },
+          "approval_ref": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+            },
+            "minItems": 0,
+            "uniqueItems": true
+          },
+          "semantic_review_status": {
+            "enum": [
+              "PENDING",
+              "APPROVED",
+              "REJECTED"
+            ]
+          }
+        },
+        "required": [
+          "source_slice_id",
+          "source_hash",
+          "yin_spec_id",
+          "yin_clause_ref",
+          "yang_spec_id",
+          "yang_clause_ref",
+          "resolution",
+          "approval_ref",
+          "evidence_ids",
+          "semantic_review_status"
+        ]
+      },
+      "minItems": 1
+    },
+    "mandatory_source_slice_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "cross_module_review_status": {
+      "enum": [
+        "NOT_RUN",
+        "BLOCKED",
+        "NEEDS_REVIEW",
+        "PASSED"
+      ]
+    },
+    "cross_module_evidence_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "schema_version",
+    "project_id",
+    "source_snapshot_id",
+    "p05_package_plan_revision",
+    "coverage_edges",
+    "mandatory_source_slice_ids",
+    "cross_module_review_status",
+    "cross_module_evidence_refs"
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/ifa/p10/P10_AUDIT_EVIDENCE.schema.json",
+  "title": "P10_AUDIT_EVIDENCE",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "audit_id",
+    "p00_sha256",
+    "input_archives",
+    "requirements_total",
+    "decisions_total",
+    "checks_run",
+    "checks_passed",
+    "runtime_execution_status"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "audit_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "p00_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "input_archives": {
+      "type": "array",
+      "minItems": 10,
+      "maxItems": 10,
+      "items": {
+        "type": "object",
+        "required": [
+          "phase",
+          "sha256"
+        ],
+        "properties": {
+          "phase": {
+            "pattern": "^P0[0-9]$",
+            "type": "string"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "requirements_total": {
+      "const": 132
+    },
+    "decisions_total": {
+      "const": 40
+    },
+    "checks_run": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "checks_passed": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "runtime_execution_status": {
+      "const": "NOT_EXECUTED"
+    },
+    "findings_open": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

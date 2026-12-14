@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.0.0",
+  "decision_id": "example.yy04.full.route",
+  "revision": "1.0.0",
+  "scope_id": "example.yy04.full",
+  "authority_ref": "example.owner",
+  "facts": {
+    "authority_resolved": "YES",
+    "material_conflict": "NO",
+    "scope_known": "YES",
+    "existing_accepted_intent": "YES",
+    "normative_behavior_change": "YES",
+    "readily_reversible": "YES",
+    "targeted_evidence_known": "YES",
+    "bounded_recoverable": "YES",
+    "material_security_privacy_safety": "YES",
+    "shared_contract_or_cross_owner": "YES",
+    "material_data_state_or_external_effect": "YES",
+    "material_reliability_performance_concurrency": "NO",
+    "hard_recovery_or_broad_scope": "YES",
+    "material_uncertainty_or_major_architecture": "NO",
+    "dependencies_known": "YES"
+  },
+  "profile_floor": "DIRECT",
+  "profile_refs": [],
+  "route": "FULL",
+  "execution_disposition": "READY_FOR_PREFLIGHT",
+  "reasons": [
+    "HIGH: privacy/security and shared contract, revocation and potential disclosure; Full required.",
+    "Synthetic route classification; no actual authority or execution claimed."
+  ],
+  "obligations": [
+    {
+      "stage": "GENESIS",
+      "state": "SATISFIED_NEW",
+      "witnesses": [
+        {
+          "id": "example.yy04.full.genesis",
+          "revision": "1.0.0",
+          "sha256": "7f44da7f23530d63ccd655522b0dccd7e29e33326896bf575644dea9f4ed3835"
+        }
+      ],
+      "reason": "Synthetic brief contains corresponding logical outcome; not actual project acceptance."
+    },
+    {
+      "stage": "SEGMENTATION",
+      "state": "SATISFIED_NEW",
+      "witnesses": [
+        {
+          "id": "example.yy04.full.segmentation",
+          "revision": "1.0.0",
+          "sha256": "7f44da7f23530d63ccd655522b0dccd7e29e33326896bf575644dea9f4ed3835"
+        }
+      ],
+      "reason": "Synthetic brief contains corresponding logical outcome; not actual project acceptance."
+    },
+    {
+      "stage": "MODULARIZATION",
+      "state": "SATISFIED_NEW",
+      "witnesses": [
+        {
+          "id": "example.yy04.full.modularization",
+          "revision": "1.0.0",
+          "sha256": "7f44da7f23530d63ccd655522b0dccd7e29e33326896bf575644dea9f4ed3835"
+        }
+      ],
+      "reason": "Synthetic brief contains corresponding logical outcome; not actual project acceptance."
+    },
+    {
+      "stage": "SPECIFICATION",
+      "state": "SATISFIED_NEW",
+      "witnesses": [
+        {
+          "id": "example.yy04.full.specification",
+          "revision": "1.0.0",
+          "sha256": "7f44da7f23530d63ccd655522b0dccd7e29e33326896bf575644dea9f4ed3835"
+        }
+      ],
+      "reason": "Synthetic brief contains corresponding logical outcome; not actual project acceptance."
+    },
+    {
+      "stage": "EXECUTION",
+      "state": "UNRESOLVED",
+      "witnesses": [],
+      "reason": "Actual execution and acceptance NOT_RUN."
+    }
+  ]
+}

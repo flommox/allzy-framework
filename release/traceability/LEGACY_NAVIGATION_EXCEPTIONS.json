@@ -1,0 +1,22 @@
+{
+  "disposition": "corrected public entry path; original native bytes preserved",
+  "fragments": [
+    "p00",
+    "p01",
+    "p02",
+    "p03",
+    "p04",
+    "p05",
+    "p06",
+    "p07",
+    "p08",
+    "p09",
+    "p10",
+    "p11",
+    "p12"
+  ],
+  "replacement": "components/yyscc/phase-index.md",
+  "scope": "immutable native historical navigation only",
+  "source": "components/yyscc/architecture/Native_v1.0.0/YYSCC_ARCHITECTURE_v1.0.0/DOCUMENT_INDEX.md",
+  "source_sha256": "4d3804b5761497b9524dc6e39e1409a53676a0a527503c22b95444e4c6c25e0d"
+}

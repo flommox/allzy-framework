@@ -1,2 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+private_review/
 .DS_Store
-**/.DS_Store

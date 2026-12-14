@@ -1,0 +1,32 @@
+{
+  "base_architecture": "1.0.0",
+  "base_phase": "YY06",
+  "citation_identity": "Project attribution only; personal/legal authorship not authenticated",
+  "components": {
+    "Framework Memory": "1.2.0",
+    "IFA": "1.1.0",
+    "YYSCC": "1.0.0"
+  },
+  "editorial_revision": "REPOSITORY_NAVIGATION_AND_BRANDING_ONLY",
+  "excluded": [
+    "Website",
+    "Prism Library",
+    "Restricted private evidence"
+  ],
+  "license": "LicenseRef-YY-Source-Available-1.0",
+  "license_activation": "NOT_ACTIVATED",
+  "local_release_date": "2026-12-14",
+  "native_public_release": "NOT_QUALIFIED",
+  "native_runtime": "NOT_RUN",
+  "private_reporting": "HISTORICAL_CONTACT_NOT_LIVE_VERIFIED",
+  "project": "Allzy Framework",
+  "public_release": "NOT_EXECUTED",
+  "publication_action": "PROHIBITED_IN_YY09",
+  "qualification": "LOCAL_STATIC_DOCUMENTARY_PASS_PUBLIC_GRANT_NOT_ACTIVATED",
+  "repository_identity": "READ_ONLY_OBSERVED: https://github.com/flommox/allzy-framework; intended future publication target not authorized",
+  "rights": "PENDING_EXACT_MEMBER_CLEARANCE",
+  "rights_scope": "LICENSE_SCOPE.csv",
+  "source_edition": "1.0.0-yy09.1",
+  "status": "LOCAL_FINAL_RELEASE",
+  "version": "1.0.0-yy09.2"
+}

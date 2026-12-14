@@ -1,0 +1,132 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:yy:scc:p05:analyzer-capability:v1",
+  "title": "analyzer-capability",
+  "description": "P05 architecture-only supplemental schema; cross-object checks are mandatory",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "adapter_descriptor_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "adapter_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "adapter_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "kind": {
+      "const": "static_verifier"
+    },
+    "capability_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "language": {
+      "type": "string",
+      "minLength": 1
+    },
+    "language_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "grammar_revision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "input_format": {
+      "type": "string",
+      "minLength": 1
+    },
+    "verification_methods": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "ast",
+          "types",
+          "schema_parity",
+          "api_surface",
+          "cfg",
+          "dataflow",
+          "state",
+          "pattern",
+          "source_location"
+        ]
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "proof_ceiling": {
+      "type": "string",
+      "enum": [
+        "SOUND",
+        "BOUNDED_SOUND",
+        "HEURISTIC_ONLY"
+      ]
+    },
+    "required_build_digest": {
+      "type": "string",
+      "pattern": "^sha256:[a-f0-9]{64}$"
+    },
+    "trust_tier": {
+      "type": "string",
+      "enum": [
+        "unverified",
+        "locally_verified",
+        "attested"
+      ]
+    },
+    "network_required": {
+      "type": "boolean"
+    },
+    "side_effects": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "completeness_limitations": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "rule_bundle_digest": {
+      "type": "string",
+      "pattern": "^sha256:[a-f0-9]{64}$"
+    }
+  },
+  "required": [
+    "schema_version",
+    "adapter_descriptor_ref",
+    "adapter_id",
+    "adapter_version",
+    "kind",
+    "capability_id",
+    "language",
+    "language_version",
+    "grammar_revision",
+    "input_format",
+    "verification_methods",
+    "proof_ceiling",
+    "required_build_digest",
+    "trust_tier",
+    "network_required",
+    "side_effects",
+    "completeness_limitations",
+    "rule_bundle_digest"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,115 @@
+{
+  "$id": "https://example.invalid/ifa/p04/P04_RESOLVED_PROFILE.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "project_id": {
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "source_snapshot_id": {
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+      "type": "string"
+    },
+    "stage": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "target_platform_ids": {
+      "items": {
+        "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+        "type": "string"
+      },
+      "type": "array",
+      "uniqueItems": true
+    },
+    "targets": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "budget_status": {
+            "enum": [
+              "WITHIN_ESTIMATE",
+              "BLOCKED_CONTEXT_LIMIT",
+              "SIZE_UNVERIFIED"
+            ]
+          },
+          "effective_source": {
+            "enum": [
+              "GLOBAL",
+              "PROJECT",
+              "STAGE",
+              "STEP",
+              "HANDOFF"
+            ]
+          },
+          "format_profile_id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "format_revision": {
+            "minimum": 1,
+            "type": "integer"
+          },
+          "model_id": {
+            "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+            "type": "string"
+          },
+          "model_revision": {
+            "minimum": 1,
+            "type": "integer"
+          },
+          "prompt_profile_id": {
+            "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+            "type": "string"
+          },
+          "prompt_profile_revision": {
+            "minimum": 1,
+            "type": "integer"
+          },
+          "provider_id": {
+            "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+            "type": "string"
+          },
+          "provider_revision": {
+            "minimum": 1,
+            "type": "integer"
+          },
+          "template_sha256": {
+            "pattern": "^sha256:[0-9a-f]{64}$",
+            "type": "string"
+          }
+        },
+        "required": [
+          "provider_id",
+          "provider_revision",
+          "model_id",
+          "model_revision",
+          "format_profile_id",
+          "format_revision",
+          "prompt_profile_id",
+          "prompt_profile_revision",
+          "template_sha256",
+          "effective_source",
+          "budget_status"
+        ],
+        "type": "object"
+      },
+      "minItems": 1,
+      "type": "array"
+    }
+  },
+  "required": [
+    "schema_version",
+    "project_id",
+    "stage",
+    "source_snapshot_id",
+    "target_platform_ids",
+    "targets"
+  ],
+  "title": "P04_RESOLVED_PROFILE",
+  "type": "object"
+}

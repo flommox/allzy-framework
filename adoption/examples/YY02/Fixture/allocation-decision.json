@@ -1,0 +1,85 @@
+{
+  "attempt_limit": 2,
+  "attempts_used": 0,
+  "budget_limit": 100,
+  "candidates": [
+    {
+      "available": true,
+      "capability_evidence": [],
+      "capable": "NO",
+      "context_fit": true,
+      "cost_upper": 8,
+      "executor_id": "A",
+      "kind": "MODEL",
+      "latency_upper_seconds": 50,
+      "permitted": true,
+      "profile_version": "synthetic-1",
+      "reason": "Synthetic cost bound and eligibility, not real provider fact",
+      "risk_fit": true
+    },
+    {
+      "available": true,
+      "capability_evidence": [
+        {
+          "id": "example.qualification",
+          "revision": "1.0.0",
+          "sha256": "1865f9e45ffe6c9204f0a753a590eaca856f3494f0a6600ac46922f17ca210e8"
+        }
+      ],
+      "capable": "YES",
+      "context_fit": true,
+      "cost_upper": 20,
+      "executor_id": "B",
+      "kind": "MODEL",
+      "latency_upper_seconds": 50,
+      "permitted": true,
+      "profile_version": "synthetic-1",
+      "reason": "Synthetic cost bound and eligibility, not real provider fact",
+      "risk_fit": true
+    },
+    {
+      "available": true,
+      "capability_evidence": [
+        {
+          "id": "example.qualification",
+          "revision": "1.0.0",
+          "sha256": "1865f9e45ffe6c9204f0a753a590eaca856f3494f0a6600ac46922f17ca210e8"
+        }
+      ],
+      "capable": "YES",
+      "context_fit": true,
+      "cost_upper": 40,
+      "executor_id": "C",
+      "kind": "MODEL",
+      "latency_upper_seconds": 50,
+      "permitted": true,
+      "profile_version": "synthetic-1",
+      "reason": "Synthetic cost bound and eligibility, not real provider fact",
+      "risk_fit": true
+    }
+  ],
+  "context_package": {
+    "id": "example.context",
+    "revision": "1.0.0",
+    "sha256": "47a1fdcb34d4a30bbb63ea011f10f1df3510ba74a686842580bb888833ac4a7a"
+  },
+  "currency_or_unit": "synthetic-units",
+  "deadline_seconds_remaining": 100,
+  "decision": "ASSIGN",
+  "decision_id": "example.allocation",
+  "policy": {
+    "id": "example.recipient.policy",
+    "revision": "1.0.0",
+    "sha256": "b888a7cc084ceeb470c723417c997b8c5a2b355b43c383823467d117596f0a10"
+  },
+  "reason": "Lowest eligible bounded cost in synthetic fixture",
+  "risk": "LOW",
+  "schema_version": "1.0.0",
+  "selection": "B",
+  "spent_or_reserved": 0,
+  "work_unit": {
+    "id": "example.unit.title",
+    "revision": "1.0.1",
+    "sha256": "3b9856d9a7141e6ebb01fb34bb075df66b77544d055374b53e37f304fdc09f3d"
+  }
+}

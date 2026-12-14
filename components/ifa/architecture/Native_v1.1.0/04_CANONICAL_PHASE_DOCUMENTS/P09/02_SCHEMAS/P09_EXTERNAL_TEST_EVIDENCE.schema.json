@@ -1,0 +1,173 @@
+{
+  "$id": "https://example.invalid/ifa/p09/P09_EXTERNAL_TEST_EVIDENCE.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Draft architecture contract; fixtures synthetic, not product runtime evidence",
+  "properties": {
+    "artifacts": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "path": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "sha256": {
+            "pattern": "^[0-9a-f]{64}$",
+            "type": "string"
+          },
+          "size_bytes": {
+            "minimum": 0,
+            "type": "integer"
+          }
+        },
+        "required": [
+          "path",
+          "sha256",
+          "size_bytes"
+        ],
+        "type": "object"
+      },
+      "minItems": 0,
+      "type": "array"
+    },
+    "authenticity_status": {
+      "enum": [
+        "VERIFIED_PRIMARY",
+        "UNVERIFIED",
+        "UNREACHABLE"
+      ],
+      "type": "string"
+    },
+    "environment_ref": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "evidence_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "exit_code": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "finished_at": {
+      "format": "date-time",
+      "type": "string"
+    },
+    "implementation_revision": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "invocation_summary": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "package_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "producer_kind": {
+      "enum": [
+        "EXTERNAL_CI",
+        "EXTERNAL_LOCAL",
+        "EXTERNAL_AGENT",
+        "OTHER_EXTERNAL"
+      ],
+      "type": "string"
+    },
+    "project_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "provenance_class": {
+      "enum": [
+        "PROVIDED_BY_EXTERNAL_TOOL",
+        "UNVERIFIED_ASSERTION",
+        "NOT_CHECKED"
+      ],
+      "type": "string"
+    },
+    "reported_by_actor": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "result": {
+      "enum": [
+        "PASS",
+        "FAIL",
+        "NOT_RUN",
+        "INCONCLUSIVE"
+      ],
+      "type": "string"
+    },
+    "run_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "source_snapshot_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "started_at": {
+      "format": "date-time",
+      "type": "string"
+    },
+    "test_ref": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "tool_name": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "verification_scope": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 1,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "work_unit_id": {
+      "minLength": 1,
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "project_id",
+    "package_id",
+    "work_unit_id",
+    "source_snapshot_id",
+    "evidence_id",
+    "run_id",
+    "test_ref",
+    "producer_kind",
+    "tool_name",
+    "invocation_summary",
+    "environment_ref",
+    "implementation_revision",
+    "started_at",
+    "finished_at",
+    "exit_code",
+    "result",
+    "artifacts",
+    "provenance_class",
+    "authenticity_status",
+    "verification_scope",
+    "reported_by_actor"
+  ],
+  "title": "P09_EXTERNAL_TEST_EVIDENCE",
+  "type": "object"
+}

@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.0.0",
+  "decision_id": "example.yy04.direct.route",
+  "revision": "1.0.0",
+  "scope_id": "example.yy04.direct",
+  "authority_ref": "example.owner",
+  "facts": {
+    "authority_resolved": "YES",
+    "material_conflict": "NO",
+    "scope_known": "YES",
+    "existing_accepted_intent": "YES",
+    "normative_behavior_change": "NO",
+    "readily_reversible": "YES",
+    "targeted_evidence_known": "YES",
+    "bounded_recoverable": "YES",
+    "material_security_privacy_safety": "NO",
+    "shared_contract_or_cross_owner": "NO",
+    "material_data_state_or_external_effect": "NO",
+    "material_reliability_performance_concurrency": "NO",
+    "hard_recovery_or_broad_scope": "NO",
+    "material_uncertainty_or_major_architecture": "NO",
+    "dependencies_known": "YES"
+  },
+  "profile_floor": "DIRECT",
+  "profile_refs": [],
+  "route": "DIRECT",
+  "execution_disposition": "READY_FOR_PREFLIGHT",
+  "reasons": [
+    "LOW; existing accepted behavior; no normative change; known scope and reversible, targeted evidence known.",
+    "Synthetic route classification; no actual authority or execution claimed."
+  ],
+  "obligations": [
+    {
+      "stage": "GENESIS",
+      "state": "SATISFIED_REUSED",
+      "witnesses": [
+        {
+          "id": "example.yy04.direct.genesis",
+          "revision": "1.0.0",
+          "sha256": "bb4b0c4f3e0f8e79abfdd987596ae0247595734bb9f004e557a8f6a0236ec13f"
+        }
+      ],
+      "reason": "Synthetic brief contains corresponding logical outcome; not actual project acceptance."
+    },
+    {
+      "stage": "SEGMENTATION",
+      "state": "SATISFIED_REUSED",
+      "witnesses": [
+        {
+          "id": "example.yy04.direct.segmentation",
+          "revision": "1.0.0",
+          "sha256": "bb4b0c4f3e0f8e79abfdd987596ae0247595734bb9f004e557a8f6a0236ec13f"
+        }
+      ],
+      "reason": "Synthetic brief contains corresponding logical outcome; not actual project acceptance."
+    },
+    {
+      "stage": "MODULARIZATION",
+      "state": "SATISFIED_REUSED",
+      "witnesses": [
+        {
+          "id": "example.yy04.direct.modularization",
+          "revision": "1.0.0",
+          "sha256": "bb4b0c4f3e0f8e79abfdd987596ae0247595734bb9f004e557a8f6a0236ec13f"
+        }
+      ],
+      "reason": "Synthetic brief contains corresponding logical outcome; not actual project acceptance."
+    },
+    {
+      "stage": "SPECIFICATION",
+      "state": "SATISFIED_REUSED",
+      "witnesses": [
+        {
+          "id": "example.yy04.direct.specification",
+          "revision": "1.0.0",
+          "sha256": "bb4b0c4f3e0f8e79abfdd987596ae0247595734bb9f004e557a8f6a0236ec13f"
+        }
+      ],
+      "reason": "Synthetic brief contains corresponding logical outcome; not actual project acceptance."
+    },
+    {
+      "stage": "EXECUTION",
+      "state": "UNRESOLVED",
+      "witnesses": [],
+      "reason": "Actual execution and acceptance NOT_RUN."
+    }
+  ]
+}

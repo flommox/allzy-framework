@@ -1,0 +1,189 @@
+{
+  "schema_version": "1.0.0",
+  "phase_id": "P08",
+  "normative_owner_scope": "EVIDENCE",
+  "requirements": [
+    {
+      "requirement_id": "YYSCC-EVD-001",
+      "phase_owner": "P08",
+      "normative_document": "PHASE_BINDING_AND_PROVENANCE.md",
+      "normative_contract": "P08-EVD-001",
+      "test_ids": [
+        "TEST-P08-001-P01",
+        "TEST-P08-001-N01",
+        "TEST-P08-001-P02",
+        "TEST-P08-001-N02",
+        "TEST-P08-001-P03",
+        "TEST-P08-001-N03",
+        "TEST-P08-001-P04",
+        "TEST-P08-001-N04"
+      ],
+      "source_authority": "P00:registries/requirements.json",
+      "status": "ARCHITECTURE_SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "requirement_id": "YYSCC-EVD-002",
+      "phase_owner": "P08",
+      "normative_document": "PHASE_ATTESTATION_AND_TRUST.md",
+      "normative_contract": "P08-EVD-002",
+      "test_ids": [
+        "TEST-P08-002-P01",
+        "TEST-P08-002-N01",
+        "TEST-P08-002-P02",
+        "TEST-P08-002-N02",
+        "TEST-P08-002-P03",
+        "TEST-P08-002-N03",
+        "TEST-P08-002-P04",
+        "TEST-P08-002-N04"
+      ],
+      "source_authority": "P00:registries/requirements.json",
+      "status": "ARCHITECTURE_SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "requirement_id": "YYSCC-EVD-003",
+      "phase_owner": "P08",
+      "normative_document": "PHASE_INTEGRITY_AND_ANTI_TAMPER.md",
+      "normative_contract": "P08-EVD-003",
+      "test_ids": [
+        "TEST-P08-003-P01",
+        "TEST-P08-003-N01",
+        "TEST-P08-003-P02",
+        "TEST-P08-003-N02",
+        "TEST-P08-003-P03",
+        "TEST-P08-003-N03",
+        "TEST-P08-003-P04",
+        "TEST-P08-003-N04"
+      ],
+      "source_authority": "P00:registries/requirements.json",
+      "status": "ARCHITECTURE_SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "requirement_id": "YYSCC-EVD-004",
+      "phase_owner": "P08",
+      "normative_document": "PHASE_TEST_INVENTORY_DRIFT.md",
+      "normative_contract": "P08-EVD-004",
+      "test_ids": [
+        "TEST-P08-004-P01",
+        "TEST-P08-004-N01",
+        "TEST-P08-004-P02",
+        "TEST-P08-004-N02",
+        "TEST-P08-004-P03",
+        "TEST-P08-004-N03",
+        "TEST-P08-004-P04",
+        "TEST-P08-004-N04"
+      ],
+      "source_authority": "P00:registries/requirements.json",
+      "status": "ARCHITECTURE_SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "requirement_id": "YYSCC-EVD-005",
+      "phase_owner": "P08",
+      "normative_document": "PHASE_REPRODUCIBILITY.md",
+      "normative_contract": "P08-EVD-005",
+      "test_ids": [
+        "TEST-P08-005-P01",
+        "TEST-P08-005-N01",
+        "TEST-P08-005-P02",
+        "TEST-P08-005-N02",
+        "TEST-P08-005-P03",
+        "TEST-P08-005-N03",
+        "TEST-P08-005-P04",
+        "TEST-P08-005-N04"
+      ],
+      "source_authority": "P00:registries/requirements.json",
+      "status": "ARCHITECTURE_SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "requirement_id": "YYSCC-EVD-006",
+      "phase_owner": "P08",
+      "normative_document": "PHASE_FRESHNESS_REVOCATION.md",
+      "normative_contract": "P08-EVD-006",
+      "test_ids": [
+        "TEST-P08-006-P01",
+        "TEST-P08-006-N01",
+        "TEST-P08-006-P02",
+        "TEST-P08-006-N02",
+        "TEST-P08-006-P03",
+        "TEST-P08-006-N03",
+        "TEST-P08-006-P04",
+        "TEST-P08-006-N04"
+      ],
+      "source_authority": "P00:registries/requirements.json",
+      "status": "ARCHITECTURE_SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "requirement_id": "YYSCC-EVD-007",
+      "phase_owner": "P08",
+      "normative_document": "PHASE_EVENT_HISTORY.md",
+      "normative_contract": "P08-EVD-007",
+      "test_ids": [
+        "TEST-P08-007-P01",
+        "TEST-P08-007-N01",
+        "TEST-P08-007-P02",
+        "TEST-P08-007-N02",
+        "TEST-P08-007-P03",
+        "TEST-P08-007-N03",
+        "TEST-P08-007-P04",
+        "TEST-P08-007-N04"
+      ],
+      "source_authority": "P00:registries/requirements.json",
+      "status": "ARCHITECTURE_SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "requirement_id": "YYSCC-EVD-008",
+      "phase_owner": "P08",
+      "normative_document": "PHASE_ATTESTATION_AND_TRUST.md",
+      "normative_contract": "P08-EVD-008",
+      "test_ids": [
+        "TEST-P08-008-P01",
+        "TEST-P08-008-N01",
+        "TEST-P08-008-P02",
+        "TEST-P08-008-N02",
+        "TEST-P08-008-P03",
+        "TEST-P08-008-N03",
+        "TEST-P08-008-P04",
+        "TEST-P08-008-N04"
+      ],
+      "source_authority": "P00:registries/requirements.json",
+      "status": "ARCHITECTURE_SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "requirement_id": "YYSCC-EVD-009",
+      "phase_owner": "P08",
+      "normative_document": "PHASE_PRIVACY_RETENTION.md",
+      "normative_contract": "P08-EVD-009",
+      "test_ids": [
+        "TEST-P08-009-P01",
+        "TEST-P08-009-N01",
+        "TEST-P08-009-P02",
+        "TEST-P08-009-N02",
+        "TEST-P08-009-P03",
+        "TEST-P08-009-N03",
+        "TEST-P08-009-P04",
+        "TEST-P08-009-N04"
+      ],
+      "source_authority": "P00:registries/requirements.json",
+      "status": "ARCHITECTURE_SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "requirement_id": "YYSCC-EVD-010",
+      "phase_owner": "P08",
+      "normative_document": "PHASE_DETACHED_OFFLINE_VERIFIER.md",
+      "normative_contract": "P08-EVD-010",
+      "test_ids": [
+        "TEST-P08-010-P01",
+        "TEST-P08-010-N01",
+        "TEST-P08-010-P02",
+        "TEST-P08-010-N02",
+        "TEST-P08-010-P03",
+        "TEST-P08-010-N03",
+        "TEST-P08-010-P04",
+        "TEST-P08-010-N04"
+      ],
+      "source_authority": "P00:registries/requirements.json",
+      "status": "ARCHITECTURE_SPECIFIED_NOT_IMPLEMENTED"
+    }
+  ],
+  "count": 10,
+  "test_count": 80
+}

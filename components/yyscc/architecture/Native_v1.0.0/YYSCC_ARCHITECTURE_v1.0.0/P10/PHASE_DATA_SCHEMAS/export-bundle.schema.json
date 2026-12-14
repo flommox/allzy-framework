@@ -1,0 +1,222 @@
+{
+  "$id": "urn:yy:scc:p10:export-bundle:v1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Portable offline archive inventory with truthful completeness/loss indicators.",
+  "properties": {
+    "artifacts": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "is_authoritative": {
+            "type": "boolean"
+          },
+          "media_type": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "path": {
+            "pattern": "^(?!/)(?![A-Za-z]:)(?!.*(?:^|/)\\.\\.(?:/|$))(?!.*\\\\)[A-Za-z0-9_.\\-/]+$",
+            "type": "string"
+          },
+          "privacy_classification": {
+            "enum": [
+              "PUBLIC",
+              "INTERNAL",
+              "SENSITIVE",
+              "SECRET_REDACTED"
+            ],
+            "minLength": 1,
+            "type": "string"
+          },
+          "role": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "sha256": {
+            "pattern": "^sha256:[0-9a-f]{64}$",
+            "type": "string"
+          },
+          "size_bytes": {
+            "minimum": 0,
+            "type": "integer"
+          }
+        },
+        "required": [
+          "path",
+          "role",
+          "media_type",
+          "size_bytes",
+          "sha256",
+          "is_authoritative",
+          "privacy_classification"
+        ],
+        "type": "object"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
+    "baseline": {
+      "additionalProperties": false,
+      "properties": {
+        "code_digest": {
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "environment_digest": {
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "policy_digest": {
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "spec_digest": {
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "tool_digest": {
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "spec_digest",
+        "code_digest",
+        "policy_digest",
+        "tool_digest",
+        "environment_digest"
+      ],
+      "type": "object"
+    },
+    "bundle_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "completeness_state": {
+      "enum": [
+        "COMPLETE",
+        "PARTIAL",
+        "BLOCKED"
+      ],
+      "minLength": 1,
+      "type": "string"
+    },
+    "created_at": {
+      "format": "date-time",
+      "type": "string"
+    },
+    "evidence_batch_ref": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "gate_decision_ref": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "losses": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "code": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "field_path": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "reason": {
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "required": [
+          "code",
+          "field_path",
+          "reason"
+        ],
+        "type": "object"
+      },
+      "minItems": 0,
+      "type": "array"
+    },
+    "manifest_ref": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "offline_verifier_ref": {
+      "anyOf": [
+        {
+          "minLength": 1,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "privacy_policy_ref": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "redaction_status": {
+      "enum": [
+        "NONE",
+        "APPLIED",
+        "BLOCKED"
+      ],
+      "minLength": 1,
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "source_report_digest": {
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "source_report_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "trust_revalidation_required_at": {
+      "format": "date-time",
+      "type": "string"
+    },
+    "trust_valid_at": {
+      "format": "date-time",
+      "type": "string"
+    },
+    "verification_instructions": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 1,
+      "type": "array"
+    }
+  },
+  "required": [
+    "schema_version",
+    "bundle_id",
+    "created_at",
+    "source_report_id",
+    "source_report_digest",
+    "gate_decision_ref",
+    "evidence_batch_ref",
+    "baseline",
+    "manifest_ref",
+    "artifacts",
+    "losses",
+    "redaction_status",
+    "completeness_state",
+    "offline_verifier_ref",
+    "verification_instructions",
+    "trust_valid_at",
+    "trust_revalidation_required_at",
+    "privacy_policy_ref"
+  ],
+  "title": "export-bundle",
+  "type": "object"
+}

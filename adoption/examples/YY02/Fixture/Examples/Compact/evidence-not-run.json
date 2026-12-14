@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0.0",
+  "binding_id": "example.evidence.title",
+  "revision": "1.0.0",
+  "scope_id": "example.local.utility",
+  "authority_ref": "example.owner",
+  "spec_baseline": {
+    "id": "example.graph",
+    "revision": "1.0.0",
+    "sha256": "35cef699091c17a0807c39163efc78be6002282083f7dfc362754f82c28fa8c3"
+  },
+  "code_baseline": {
+    "kind": "NEW",
+    "identity": "example.baseline.new",
+    "sha256": "93cc697a93072454755e8f5ee87129a8c6d2a514d60dd2b92a54cb4ea9d12a16",
+    "reason": "Synthetic new-code baseline record, not an actual repository"
+  },
+  "policy": {
+    "id": "example.policy.local",
+    "revision": "1.0.0",
+    "sha256": "0893856cf4d9d7ad65fba3101c002f48cf535f92db2f23255f749c7319eb9fab"
+  },
+  "verification": {
+    "id": "example.verify.title",
+    "revision": "1.0.0",
+    "sha256": "5d78ad61005f2029f9161d2b82dc20de241207609fe19fe74d2c200b5e2b9fd4"
+  },
+  "verifier": {
+    "id": "example.verifier.planned",
+    "revision": "1.0.0",
+    "sha256": "5d78ad61005f2029f9161d2b82dc20de241207609fe19fe74d2c200b5e2b9fd4"
+  },
+  "trust_profile": {
+    "id": "example.policy.local",
+    "revision": "1.0.0",
+    "sha256": "0893856cf4d9d7ad65fba3101c002f48cf535f92db2f23255f749c7319eb9fab"
+  },
+  "native_status": "NOT_RUN",
+  "native_status_namespace": "example",
+  "evidence_refs": [],
+  "actual_execution": "NOT_RUN",
+  "notes": "Oracle defined; no code or test executed."
+}

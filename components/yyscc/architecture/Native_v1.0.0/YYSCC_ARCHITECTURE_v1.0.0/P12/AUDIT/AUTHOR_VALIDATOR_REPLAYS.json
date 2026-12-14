@@ -1,0 +1,89 @@
+{
+  "kind": "SUPPLEMENTAL_AUTHOR_VALIDATOR_REPLAY_NOT_INDEPENDENT",
+  "results": [
+    {
+      "phase": "P00",
+      "exit_code": 0,
+      "stdout_tail": "{\n  \"counts\": {\n    \"requirements\": 122,\n    \"requirement_groups\": {\n      \"P01\": 12,\n      \"P02\": 11,\n      \"P03\": 11,\n      \"P04\": 13,\n      \"P05\": 8,\n      \"P06\": 8,\n      \"P07\": 8,\n      \"P08\": 10,\n      \"P09\": 12,\n      \"P10\": 11,\n      \"P11\": 12,\n      \"P12\": 6\n    },\n    \"decisions\": 30,\n    \"phases\": 12,\n    \"schemas\": 8,\n    \"examples\": 12,\n    \"planned_tests\": 122,\n    \"source_entries\": 12,\n    \"normative_docs\": 11,\n    \"crosswalk_rows\": 122,\n    \"issues\": 0\n  },\n  \"errors\": []\n}\n",
+      "stderr_tail": "",
+      "elapsed_seconds": 2.93
+    },
+    {
+      "phase": "P01",
+      "exit_code": 0,
+      "stdout_tail": "{\n  \"result\": \"PASS_STATIC_P01\",\n  \"file_count\": 22,\n  \"checks\": 326,\n  \"failed_checks\": 0,\n  \"errors\": [],\n  \"requirements\": 12,\n  \"planned_tests\": 72,\n  \"positive_tests\": 36,\n  \"negative_tests\": 36,\n  \"schemas\": 2,\n  \"examples\": 3,\n  \"synthetic_rejection_checks\": 7\n}\n",
+      "stderr_tail": "",
+      "elapsed_seconds": 2.48
+    },
+    {
+      "phase": "P02",
+      "exit_code": 0,
+      "stdout_tail": "hemas_validated\": 9,\n  \"positive_example_fixtures_validated\": 9,\n  \"negative_example_fixtures_validated\": 8,\n  \"runtime_conformance_tests_executed\": 0,\n  \"external_independent_review_performed\": false,\n  \"jcs_full_coverage\": false,\n  \"audit_limitations\": [\n    \"Architecture/static fixture audit only\",\n    \"Synthetic unverified owner claims are never trusted runtime evidence\",\n    \"JCS example covers constrained simple ASCII only; full RFC8785 implementation requires separate vectors\",\n    \"Semantic completeness of arbitrary future external specifications is not proven by these fixtures\"\n  ]\n}\n",
+      "stderr_tail": "",
+      "elapsed_seconds": 2.72
+    },
+    {
+      "phase": "P03",
+      "exit_code": 0,
+      "stdout_tail": "se_id\": \"P03\",\n  \"schema_version\": \"1.0.0\",\n  \"date\": \"2026-11-13\",\n  \"status\": \"PASS\",\n  \"check_count\": 305,\n  \"errors\": [],\n  \"requirements_covered\": 11,\n  \"tests_planned\": 88,\n  \"runtime_tests_executed\": false,\n  \"external_independent_audit_performed\": false,\n  \"positive_fixtures\": 8,\n  \"negative_fixtures\": 19,\n  \"schema_count\": 8,\n  \"parent_hashes\": {\n    \"P00\": \"e4870728abd5979e7eb738ed1808da5b2ab0392a53c2b09a80f79c47542faa78\",\n    \"P01\": \"33493c0da42e1e102f93829a1a38409d3f647d14135ed7c18b52f9a9e3e889b0\",\n    \"P02\": \"6c7229d07c374c4d290e5bb7059e563585ec6c3dc693f0c30bdfe0e1d0816db0\"\n  }\n}\n",
+      "stderr_tail": "",
+      "elapsed_seconds": 2.81
+    },
+    {
+      "phase": "P04",
+      "exit_code": 0,
+      "stdout_tail": "{\n  \"phase_id\": \"P04\",\n  \"validation_status\": \"PASS\",\n  \"checks\": 315,\n  \"errors\": [],\n  \"requirements\": 13,\n  \"planned_tests\": 104,\n  \"positive_examples\": 13,\n  \"negative_examples\": 36,\n  \"json_schemas\": 9,\n  \"scope\": \"architecture_package_static_and_synthetic_fixtures_only\",\n  \"actual_checker_runtime_tests_executed\": false,\n  \"external_independent_audit_performed\": false\n}\n",
+      "stderr_tail": "",
+      "elapsed_seconds": 3.18
+    },
+    {
+      "phase": "P05",
+      "exit_code": 0,
+      "stdout_tail": "{\n  \"phase_id\": \"P05\",\n  \"validation_status\": \"PASS\",\n  \"checks\": 549,\n  \"errors\": [],\n  \"requirements\": 8,\n  \"planned_architecture_tests\": 64,\n  \"positive_fixture_count\": 16,\n  \"negative_fixture_count\": 40,\n  \"schema_count\": 10,\n  \"real_static_analyzer_executed\": false,\n  \"external_independent_audit_performed\": false,\n  \"scope\": \"architecture_docs_and_synthetic_fixtures_only\"\n}\n",
+      "stderr_tail": "",
+      "elapsed_seconds": 3.13
+    },
+    {
+      "phase": "P06",
+      "exit_code": 0,
+      "stdout_tail": "{\n  \"validation_status\": \"PASS\",\n  \"checks\": 527,\n  \"errors\": [],\n  \"requirements\": 8,\n  \"planned_architecture_tests\": 64,\n  \"schema_count\": 10,\n  \"positive_fixture_count\": 18,\n  \"negative_fixture_count\": 56,\n  \"reference_count\": 6,\n  \"actual_product_runtime_tests\": 0,\n  \"external_audit_performed\": false\n}\n",
+      "stderr_tail": "",
+      "elapsed_seconds": 3.65
+    },
+    {
+      "phase": "P07",
+      "exit_code": 0,
+      "stdout_tail": "{\n  \"phase\": \"P07\",\n  \"status\": \"DOCUMENTATION_VALIDATED\",\n  \"checks\": 485,\n  \"failures\": 0,\n  \"schemas\": 9,\n  \"positive_fixtures\": 15,\n  \"negative_fixtures\": 37,\n  \"requirements\": 8,\n  \"architecture_tests_planned\": 64,\n  \"runtime_tests_executed\": false,\n  \"external_audit_performed\": false\n}\n",
+      "stderr_tail": "",
+      "elapsed_seconds": 3.24
+    },
+    {
+      "phase": "P08",
+      "exit_code": 0,
+      "stdout_tail": "{\n  \"phase\": \"P08\",\n  \"architecture_only\": true,\n  \"static_checks\": 221,\n  \"schema_count\": 11,\n  \"positive_samples\": 20,\n  \"negative_samples\": 60,\n  \"requirements_count\": 10,\n  \"planned_tests\": 80,\n  \"runtime_acceptance_executed\": false,\n  \"actual_crypto_checks_executed\": false,\n  \"errors\": [],\n  \"ok\": true\n}\n",
+      "stderr_tail": "",
+      "elapsed_seconds": 3.45
+    },
+    {
+      "phase": "P09",
+      "exit_code": 0,
+      "stdout_tail": "{\n  \"phase\": \"P09\",\n  \"architecture_only\": true,\n  \"status\": \"PASS\",\n  \"checks\": 669,\n  \"positive_schema_examples\": 12,\n  \"negative_schema_rejections\": 24,\n  \"positive_cross_object_scenarios\": 4,\n  \"negative_semantic_rejections\": 20,\n  \"errors\": []\n}\n",
+      "stderr_tail": "",
+      "elapsed_seconds": 3.11
+    },
+    {
+      "phase": "P10",
+      "exit_code": 0,
+      "stdout_tail": "{\n  \"architecture_validation\": \"PASSED\",\n  \"phase_id\": \"P10\",\n  \"checks\": 3324,\n  \"requirements\": 11,\n  \"planned_product_tests\": 88,\n  \"schemas\": 12,\n  \"positive_schema_and_semantic_examples\": 12,\n  \"negative_schema_rejections\": 24,\n  \"negative_semantic_rejections\": 33,\n  \"external_independent_audit\": false,\n  \"product_runtime_tests_executed\": 0\n}\n",
+      "stderr_tail": "",
+      "elapsed_seconds": "measured separately"
+    },
+    {
+      "phase": "P11",
+      "exit_code": 0,
+      "stdout_tail": "{\n  \"architecture_validation\": \"PASSED\",\n  \"phase_id\": \"P11\",\n  \"checks\": 3737,\n  \"requirements\": 12,\n  \"planned_product_tests\": 96,\n  \"product_runtime_tests_executed\": 0,\n  \"json_schema_count\": 12,\n  \"positive_fixtures\": 12,\n  \"schema_negative_rejections\": 24,\n  \"semantic_negative_rejections\": 36,\n  \"external_independent_audit\": false,\n  \"errors\": []\n}\n",
+      "stderr_tail": "",
+      "elapsed_seconds": "measured separately"
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:yy:method:schema:route-decision:v1",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "decision_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(?:[-+][A-Za-z0-9.-]+)?$"
+    },
+    "scope_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "authority_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "facts": {
+      "type": "object",
+      "properties": {
+        "authority_resolved": {
+          "$ref": "urn:yy:method:schema:common:v1#/$defs/tri"
+        },
+        "material_conflict": {
+          "$ref": "urn:yy:method:schema:common:v1#/$defs/tri"
+        },
+        "scope_known": {
+          "$ref": "urn:yy:method:schema:common:v1#/$defs/tri"
+        },
+        "existing_accepted_intent": {
+          "$ref": "urn:yy:method:schema:common:v1#/$defs/tri"
+        },
+        "normative_behavior_change": {
+          "$ref": "urn:yy:method:schema:common:v1#/$defs/tri"
+        },
+        "readily_reversible": {
+          "$ref": "urn:yy:method:schema:common:v1#/$defs/tri"
+        },
+        "targeted_evidence_known": {
+          "$ref": "urn:yy:method:schema:common:v1#/$defs/tri"
+        },
+        "bounded_recoverable": {
+          "$ref": "urn:yy:method:schema:common:v1#/$defs/tri"
+        },
+        "material_security_privacy_safety": {
+          "$ref": "urn:yy:method:schema:common:v1#/$defs/tri"
+        },
+        "shared_contract_or_cross_owner": {
+          "$ref": "urn:yy:method:schema:common:v1#/$defs/tri"
+        },
+        "material_data_state_or_external_effect": {
+          "$ref": "urn:yy:method:schema:common:v1#/$defs/tri"
+        },
+        "material_reliability_performance_concurrency": {
+          "$ref": "urn:yy:method:schema:common:v1#/$defs/tri"
+        },
+        "hard_recovery_or_broad_scope": {
+          "$ref": "urn:yy:method:schema:common:v1#/$defs/tri"
+        },
+        "material_uncertainty_or_major_architecture": {
+          "$ref": "urn:yy:method:schema:common:v1#/$defs/tri"
+        },
+        "dependencies_known": {
+          "$ref": "urn:yy:method:schema:common:v1#/$defs/tri"
+        }
+      },
+      "required": [
+        "authority_resolved",
+        "material_conflict",
+        "scope_known",
+        "existing_accepted_intent",
+        "normative_behavior_change",
+        "readily_reversible",
+        "targeted_evidence_known",
+        "bounded_recoverable",
+        "material_security_privacy_safety",
+        "shared_contract_or_cross_owner",
+        "material_data_state_or_external_effect",
+        "material_reliability_performance_concurrency",
+        "hard_recovery_or_broad_scope",
+        "material_uncertainty_or_major_architecture",
+        "dependencies_known"
+      ],
+      "additionalProperties": false
+    },
+    "profile_floor": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/route"
+    },
+    "profile_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "route": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/route"
+    },
+    "execution_disposition": {
+      "enum": [
+        "READY_FOR_PREFLIGHT",
+        "AFFECTED_SCOPE_STOP"
+      ]
+    },
+    "reasons": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "obligations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "stage": {
+            "enum": [
+              "GENESIS",
+              "SEGMENTATION",
+              "MODULARIZATION",
+              "SPECIFICATION",
+              "EXECUTION"
+            ]
+          },
+          "state": {
+            "$ref": "urn:yy:method:schema:common:v1#/$defs/obligation_state"
+          },
+          "witnesses": {
+            "type": "array",
+            "items": {
+              "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+            },
+            "minItems": 0,
+            "uniqueItems": true
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "stage",
+          "state",
+          "witnesses",
+          "reason"
+        ],
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "state": {
+                  "enum": [
+                    "SATISFIED_NEW",
+                    "SATISFIED_REUSED"
+                  ]
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "witnesses": {
+                  "minItems": 1
+                }
+              }
+            }
+          }
+        ]
+      },
+      "minItems": 5,
+      "uniqueItems": true
+    },
+    "extensions": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/extensions"
+    },
+    "required_extensions": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/required_extensions"
+    }
+  },
+  "required": [
+    "schema_version",
+    "decision_id",
+    "revision",
+    "scope_id",
+    "authority_ref",
+    "facts",
+    "profile_floor",
+    "profile_refs",
+    "route",
+    "execution_disposition",
+    "reasons",
+    "obligations"
+  ],
+  "additionalProperties": false
+}

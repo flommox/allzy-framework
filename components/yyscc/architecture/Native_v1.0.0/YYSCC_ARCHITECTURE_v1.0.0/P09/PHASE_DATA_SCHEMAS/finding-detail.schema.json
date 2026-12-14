@@ -1,0 +1,247 @@
+{
+  "$id": "urn:yy:scc:p09:finding-detail:v1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "P09 diagnostic metadata; P00 Finding remains unmodified",
+  "properties": {
+    "baseline": {
+      "additionalProperties": false,
+      "properties": {
+        "code_digest": {
+          "minLength": 1,
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "environment_digest": {
+          "minLength": 1,
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "policy_digest": {
+          "minLength": 1,
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "spec_digest": {
+          "minLength": 1,
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "tool_digest": {
+          "minLength": 1,
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "spec_digest",
+        "code_digest",
+        "policy_digest",
+        "tool_digest",
+        "environment_digest"
+      ],
+      "type": "object"
+    },
+    "case_key": {
+      "minLength": 1,
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "cause_hypothesis": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "classification": {
+      "enum": [
+        "CONTRACT_FAILURE",
+        "SPEC_CONFLICT",
+        "SPEC_GAP",
+        "EVIDENCE_INVALID",
+        "SECURITY_POLICY",
+        "UNSUPPORTED_CAPABILITY",
+        "REVIEW_REQUIRED",
+        "RUNTIME_ERROR",
+        "BASELINE_DRIFT",
+        "COVERAGE_INCOMPLETE"
+      ],
+      "minLength": 1,
+      "type": "string"
+    },
+    "contract_ref": {
+      "additionalProperties": false,
+      "properties": {
+        "applicability": {
+          "enum": [
+            "IN_SCOPE",
+            "OUT_OF_SCOPE",
+            "UNRESOLVED"
+          ],
+          "minLength": 1,
+          "type": "string"
+        },
+        "contract_id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "revision": {
+          "minLength": 1,
+          "type": "string"
+        }
+      },
+      "required": [
+        "contract_id",
+        "revision",
+        "applicability"
+      ],
+      "type": "object"
+    },
+    "evidence_qualification": {
+      "enum": [
+        "QUALIFIED",
+        "REJECTED",
+        "UNKNOWN",
+        "UNVERIFIED"
+      ],
+      "minLength": 1,
+      "type": "string"
+    },
+    "finding_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "limitations": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": false
+    },
+    "locator_status": {
+      "enum": [
+        "VERIFIED",
+        "UNRESOLVED",
+        "NOT_APPLICABLE"
+      ],
+      "minLength": 1,
+      "type": "string"
+    },
+    "normalization_profile": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "normalized_symptom_key": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "observation_digest": {
+      "minLength": 1,
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "proofs": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "evidence_id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "qualification": {
+            "enum": [
+              "QUALIFIED",
+              "REJECTED",
+              "UNKNOWN",
+              "UNVERIFIED"
+            ],
+            "minLength": 1,
+            "type": "string"
+          },
+          "qualification_ref": {
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "required": [
+          "evidence_id",
+          "qualification"
+        ],
+        "type": "object"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": false
+    },
+    "root_cause_status": {
+      "enum": [
+        "VERIFIED",
+        "HYPOTHESIS",
+        "UNKNOWN"
+      ],
+      "minLength": 1,
+      "type": "string"
+    },
+    "run_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "schema_version": {
+      "enum": [
+        "1.0.0"
+      ],
+      "minLength": 1,
+      "type": "string"
+    },
+    "scope_key": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "sensitivity": {
+      "enum": [
+        "PUBLIC",
+        "PROJECT_INTERNAL",
+        "SENSITIVE",
+        "SECRET"
+      ],
+      "minLength": 1,
+      "type": "string"
+    },
+    "source_report_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "verification_target_ids": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "schema_version",
+    "finding_id",
+    "source_report_id",
+    "run_id",
+    "baseline",
+    "contract_ref",
+    "classification",
+    "evidence_qualification",
+    "proofs",
+    "root_cause_status",
+    "locator_status",
+    "case_key",
+    "observation_digest",
+    "verification_target_ids",
+    "sensitivity",
+    "limitations",
+    "normalization_profile",
+    "normalized_symptom_key",
+    "scope_key"
+  ],
+  "title": "P09 finding-detail",
+  "type": "object"
+}

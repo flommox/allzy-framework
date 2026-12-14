@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0.0",
+  "change_id": "example.change.title",
+  "revision": "1.0.0",
+  "scope_id": "example.local.utility",
+  "authority_ref": "example.owner",
+  "kind": "NORM_CHANGE",
+  "state": "DRAFT",
+  "old_baseline": {
+    "id": "example.graph",
+    "revision": "1.0.0",
+    "sha256": "35cef699091c17a0807c39163efc78be6002282083f7dfc362754f82c28fa8c3"
+  },
+  "rationale": "Illustrative proposal to change blank title behavior; not approved.",
+  "affected_refs": [
+    {
+      "id": "example.intent.title",
+      "revision": "1.0.0",
+      "sha256": "5d78ad61005f2029f9161d2b82dc20de241207609fe19fe74d2c200b5e2b9fd4"
+    },
+    {
+      "id": "example.yang.title",
+      "revision": "1.0.0",
+      "sha256": "5d78ad61005f2029f9161d2b82dc20de241207609fe19fe74d2c200b5e2b9fd4"
+    },
+    {
+      "id": "example.verify.title",
+      "revision": "1.0.0",
+      "sha256": "5d78ad61005f2029f9161d2b82dc20de241207609fe19fe74d2c200b5e2b9fd4"
+    }
+  ],
+  "retained_obligations": [
+    {
+      "id": "example.policy.local",
+      "revision": "1.0.0",
+      "sha256": "0893856cf4d9d7ad65fba3101c002f48cf535f92db2f23255f749c7319eb9fab"
+    }
+  ],
+  "new_obligations": [],
+  "revalidation_refs": [
+    {
+      "id": "example.verify.title",
+      "revision": "1.0.0",
+      "sha256": "5d78ad61005f2029f9161d2b82dc20de241207609fe19fe74d2c200b5e2b9fd4"
+    }
+  ],
+  "recovery": "No active change before approval; retain old baseline"
+}

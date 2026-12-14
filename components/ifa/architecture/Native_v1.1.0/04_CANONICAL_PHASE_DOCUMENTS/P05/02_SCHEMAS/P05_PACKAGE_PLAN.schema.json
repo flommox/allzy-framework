@@ -1,0 +1,286 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/ifa/p05/P05_PACKAGE_PLAN.schema.json",
+  "title": "P05_PACKAGE_PLAN",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "project_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "genesis_snapshot_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "modularization_revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "packages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "package_id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "module_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+            },
+            "minItems": 1
+          },
+          "primary_scope_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+            },
+            "minItems": 1
+          },
+          "supporting_scope_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+            },
+            "uniqueItems": true
+          },
+          "guard_scope_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+            },
+            "uniqueItems": true
+          },
+          "prerequisite_package_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+            },
+            "uniqueItems": true
+          },
+          "work_unit_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+            },
+            "uniqueItems": true
+          },
+          "source_slice_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+            },
+            "minItems": 1
+          },
+          "acceptance_source_refs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+            },
+            "minItems": 1
+          },
+          "handoff_output_refs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+            },
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "package_id",
+          "name",
+          "module_ids",
+          "primary_scope_ids",
+          "supporting_scope_ids",
+          "guard_scope_ids",
+          "prerequisite_package_ids",
+          "work_unit_ids",
+          "source_slice_ids",
+          "acceptance_source_refs",
+          "handoff_output_refs"
+        ]
+      },
+      "minItems": 1
+    },
+    "work_units": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "work_unit_id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+          },
+          "package_id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "owned_scope_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+            },
+            "minItems": 1
+          },
+          "prerequisite_work_unit_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+            },
+            "uniqueItems": true
+          },
+          "consumes": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+            },
+            "uniqueItems": true
+          },
+          "provides": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+            },
+            "uniqueItems": true
+          },
+          "completion_signal_refs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+            },
+            "minItems": 1
+          },
+          "required_test_refs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+            },
+            "minItems": 0
+          }
+        },
+        "required": [
+          "work_unit_id",
+          "package_id",
+          "name",
+          "owned_scope_ids",
+          "prerequisite_work_unit_ids",
+          "consumes",
+          "provides",
+          "completion_signal_refs",
+          "required_test_refs"
+        ]
+      },
+      "minItems": 0
+    },
+    "scope_decisions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "scope_id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "FULL_YIN_YANG",
+              "FULL_YIN_ONLY",
+              "COMPACT_YIN",
+              "YIN_YANG_COMPACT",
+              "DIRECT_SCOPED_PROMPT"
+            ]
+          },
+          "risk_level": {
+            "type": "string",
+            "enum": [
+              "LOW",
+              "MEDIUM",
+              "HIGH",
+              "CRITICAL"
+            ]
+          },
+          "justification": {
+            "type": "string",
+            "minLength": 1
+          },
+          "human_review_ref": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "scope_id",
+          "mode",
+          "risk_level",
+          "justification",
+          "human_review_ref"
+        ]
+      },
+      "minItems": 1
+    },
+    "open_issue_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+      },
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "schema_version",
+    "project_id",
+    "genesis_snapshot_id",
+    "modularization_revision",
+    "revision",
+    "packages",
+    "work_units",
+    "scope_decisions",
+    "open_issue_ids"
+  ]
+}

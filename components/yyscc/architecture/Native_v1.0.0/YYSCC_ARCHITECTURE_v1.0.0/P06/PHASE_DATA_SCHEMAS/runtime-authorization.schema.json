@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:yy:scc:p06:runtime-authorization:v1",
+  "title": "runtime-authorization",
+  "description": "P06 architecture-only contract; cross-object semantic validation is additionally required",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "task_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "attempt_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "policy_digest": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "runner_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "runner_capability_digest": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "isolation_policy_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "authority_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "controller_verified": {
+      "type": "boolean"
+    },
+    "capability_match": {
+      "type": "boolean"
+    },
+    "isolation_effective": {
+      "type": "boolean"
+    },
+    "effective_tier": {
+      "type": "string",
+      "enum": [
+        "trusted_local",
+        "isolated_untrusted",
+        "restricted_remote"
+      ]
+    },
+    "authorization_state": {
+      "type": "string",
+      "enum": [
+        "AUTHORIZED",
+        "BLOCKED"
+      ]
+    },
+    "preflight_digest": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "synthetic_example": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "schema_version",
+    "run_id",
+    "task_id",
+    "attempt_id",
+    "policy_digest",
+    "runner_id",
+    "runner_capability_digest",
+    "isolation_policy_ref",
+    "authority_ref",
+    "controller_verified",
+    "capability_match",
+    "isolation_effective",
+    "effective_tier",
+    "authorization_state",
+    "preflight_digest",
+    "synthetic_example"
+  ],
+  "additionalProperties": false
+}

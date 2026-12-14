@@ -1,0 +1,132 @@
+{
+  "$id": "urn:yy:scc:p10:operation-envelope:v1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Optional API transport neutral logical request.",
+  "properties": {
+    "auth_context_ref": {
+      "anyOf": [
+        {
+          "minLength": 1,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "caller_scope_ref": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "deadline": {
+      "format": "date-time",
+      "type": "string"
+    },
+    "expected_baseline": {
+      "additionalProperties": false,
+      "properties": {
+        "code_digest": {
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "environment_digest": {
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "policy_digest": {
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "spec_digest": {
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "tool_digest": {
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "spec_digest",
+        "code_digest",
+        "policy_digest",
+        "tool_digest",
+        "environment_digest"
+      ],
+      "type": "object"
+    },
+    "idempotency_key": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "input_refs": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
+    "max_response_bytes": {
+      "minimum": 1,
+      "type": "integer"
+    },
+    "network_opt_in": {
+      "type": "boolean"
+    },
+    "operation_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "operation_kind": {
+      "enum": [
+        "ValidateRequest",
+        "Verify",
+        "GetReport",
+        "RenderReport",
+        "ExportHandoff",
+        "StartRecheck",
+        "ProbeAdapter"
+      ],
+      "minLength": 1,
+      "type": "string"
+    },
+    "request_digest": {
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "transport_kind": {
+      "enum": [
+        "LOCAL",
+        "STDIO",
+        "HTTP",
+        "GRPC",
+        "IPC",
+        "MESSAGE_BUS"
+      ],
+      "minLength": 1,
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "operation_id",
+    "operation_kind",
+    "idempotency_key",
+    "request_digest",
+    "caller_scope_ref",
+    "input_refs",
+    "expected_baseline",
+    "auth_context_ref",
+    "deadline",
+    "max_response_bytes",
+    "transport_kind",
+    "network_opt_in"
+  ],
+  "title": "operation-envelope",
+  "type": "object"
+}

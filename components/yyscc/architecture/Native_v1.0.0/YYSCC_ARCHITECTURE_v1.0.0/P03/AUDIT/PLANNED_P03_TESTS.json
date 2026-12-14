@@ -1,0 +1,799 @@
+{
+  "schema_version": "1.0.0",
+  "test_count": 88,
+  "executed_runtime_tests": 0,
+  "tests": [
+    {
+      "test_id": "P03-T-001-S01",
+      "requirement_id": "YYSCC-TRC-001",
+      "type": "POSITIVE",
+      "scenario": "Yin/Yang refs resolve with consistent revisions",
+      "expected_result": "ACCEPT",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-001"
+    },
+    {
+      "test_id": "P03-T-001-S02",
+      "requirement_id": "YYSCC-TRC-001",
+      "type": "POSITIVE",
+      "scenario": "Reverse index returns identical edge IDs",
+      "expected_result": "ACCEPT",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-001"
+    },
+    {
+      "test_id": "P03-T-001-S03",
+      "requirement_id": "YYSCC-TRC-001",
+      "type": "POSITIVE",
+      "scenario": "Many-to-many Yin/Yang retains explicit scope",
+      "expected_result": "ACCEPT",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-001"
+    },
+    {
+      "test_id": "P03-T-001-S04",
+      "requirement_id": "YYSCC-TRC-001",
+      "type": "POSITIVE",
+      "scenario": "One criterion is reachable from all linked intents",
+      "expected_result": "ACCEPT",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-001"
+    },
+    {
+      "test_id": "P03-T-001-S05",
+      "requirement_id": "YYSCC-TRC-001",
+      "type": "NEGATIVE",
+      "scenario": "Yin no Yang edge",
+      "expected_result": "BLOCK_OR_DIAGNOSE",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-001"
+    },
+    {
+      "test_id": "P03-T-001-S06",
+      "requirement_id": "YYSCC-TRC-001",
+      "type": "NEGATIVE",
+      "scenario": "Dangling CodeArtifact ref",
+      "expected_result": "BLOCK_OR_DIAGNOSE",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-001"
+    },
+    {
+      "test_id": "P03-T-001-S07",
+      "requirement_id": "YYSCC-TRC-001",
+      "type": "NEGATIVE",
+      "scenario": "Reverse index points to another edge ID",
+      "expected_result": "BLOCK_OR_DIAGNOSE",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-001"
+    },
+    {
+      "test_id": "P03-T-001-S08",
+      "requirement_id": "YYSCC-TRC-001",
+      "type": "NEGATIVE",
+      "scenario": "Cross-revision target silently resolved",
+      "expected_result": "BLOCK_OR_DIAGNOSE",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-001"
+    },
+    {
+      "test_id": "P03-T-002-S01",
+      "requirement_id": "YYSCC-TRC-002",
+      "type": "POSITIVE",
+      "scenario": "500 locked criteria enumerated before running tests",
+      "expected_result": "ACCEPT",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-002"
+    },
+    {
+      "test_id": "P03-T-002-S02",
+      "requirement_id": "YYSCC-TRC-002",
+      "type": "POSITIVE",
+      "scenario": "480 qualified criteria yields exact ratio 0.96",
+      "expected_result": "ACCEPT",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-002"
+    },
+    {
+      "test_id": "P03-T-002-S03",
+      "requirement_id": "YYSCC-TRC-002",
+      "type": "POSITIVE",
+      "scenario": "One N/A stays in inventory but not A",
+      "expected_result": "ACCEPT",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-002"
+    },
+    {
+      "test_id": "P03-T-002-S04",
+      "requirement_id": "YYSCC-TRC-002",
+      "type": "POSITIVE",
+      "scenario": "Empty applicable inventory yields null ratio",
+      "expected_result": "ACCEPT",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-002"
+    },
+    {
+      "test_id": "P03-T-002-S05",
+      "requirement_id": "YYSCC-TRC-002",
+      "type": "NEGATIVE",
+      "scenario": "480/480 green tests incorrectly become 100% of 500",
+      "expected_result": "BLOCK_OR_DIAGNOSE",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-002"
+    },
+    {
+      "test_id": "P03-T-002-S06",
+      "requirement_id": "YYSCC-TRC-002",
+      "type": "NEGATIVE",
+      "scenario": "Failed inventory closure accepted",
+      "expected_result": "BLOCK_OR_DIAGNOSE",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-002"
+    },
+    {
+      "test_id": "P03-T-002-S07",
+      "requirement_id": "YYSCC-TRC-002",
+      "type": "NEGATIVE",
+      "scenario": "Empty applicable inventory reported as 100%",
+      "expected_result": "BLOCK_OR_DIAGNOSE",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-002"
+    },
+    {
+      "test_id": "P03-T-002-S08",
+      "requirement_id": "YYSCC-TRC-002",
+      "type": "NEGATIVE",
+      "scenario": "Scope silently shrinks after run start",
+      "expected_result": "BLOCK_OR_DIAGNOSE",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-002"
+    },
+    {
+      "test_id": "P03-T-003-S01",
+      "requirement_id": "YYSCC-TRC-003",
+      "type": "POSITIVE",
+      "scenario": "Two profiles attach to one criterion",
+      "expected_result": "ACCEPT",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-003"
+    },
+    {
+      "test_id": "P03-T-003-S02",
+      "requirement_id": "YYSCC-TRC-003",
+      "type": "POSITIVE",
+      "scenario": "Three executed tests count as one criterion",
+      "expected_result": "ACCEPT",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-003"
+    },
+    {
+      "test_id": "P03-T-003-S03",
+      "requirement_id": "YYSCC-TRC-003",
+      "type": "POSITIVE",
+      "scenario": "Same test supports two separate criteria with distinct assertions",
+      "expected_result": "ACCEPT",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-003"
+    },
+    {
+      "test_id": "P03-T-003-S04",
+      "requirement_id": "YYSCC-TRC-003",
+      "type": "POSITIVE",
+      "scenario": "Duplicate identical evidence does not change V",
+      "expected_result": "ACCEPT",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-003"
+    },
+    {
+      "test_id": "P03-T-003-S05",
+      "requirement_id": "YYSCC-TRC-003",
+      "type": "NEGATIVE",
+      "scenario": "Duplicate criterion ID inflates R",
+      "expected_result": "BLOCK_OR_DIAGNOSE",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-003"
+    },
+    {
+      "test_id": "P03-T-003-S06",
+      "requirement_id": "YYSCC-TRC-003",
+      "type": "NEGATIVE",
+      "scenario": "Single PASS satisfies all required methods despite missing one",
+      "expected_result": "BLOCK_OR_DIAGNOSE",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-003"
+    },
+    {
+      "test_id": "P03-T-003-S07",
+      "requirement_id": "YYSCC-TRC-003",
+      "type": "NEGATIVE",
+      "scenario": "Test re-run inflates denominator",
+      "expected_result": "BLOCK_OR_DIAGNOSE",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-003"
+    },
+    {
+      "test_id": "P03-T-003-S08",
+      "requirement_id": "YYSCC-TRC-003",
+      "type": "NEGATIVE",
+      "scenario": "Conflicting duplicate evidence silently ignored",
+      "expected_result": "BLOCK_OR_DIAGNOSE",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-003"
+    },
+    {
+      "test_id": "P03-T-004-S01",
+      "requirement_id": "YYSCC-TRC-004",
+      "type": "POSITIVE",
+      "scenario": "Declared test with no run is NOT_RUN",
+      "expected_result": "ACCEPT",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-004"
+    },
+    {
+      "test_id": "P03-T-004-S02",
+      "requirement_id": "YYSCC-TRC-004",
+      "type": "POSITIVE",
+      "scenario": "Actual run without qualified evidence is UNKNOWN",
+      "expected_result": "ACCEPT",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-004"
+    },
+    {
+      "test_id": "P03-T-004-S03",
+      "requirement_id": "YYSCC-TRC-004",
+      "type": "POSITIVE",
+      "scenario": "Qualified proof requires matching oracle",
+      "expected_result": "ACCEPT",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-004"
+    },
+    {
+      "test_id": "P03-T-004-S04",
+      "requirement_id": "YYSCC-TRC-004",
+      "type": "POSITIVE",
+      "scenario": "Alternative formal verification has own oracle without mandatory test script",
+      "expected_result": "ACCEPT",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-004"
+    },
+    {
+      "test_id": "P03-T-004-S05",
+      "requirement_id": "YYSCC-TRC-004",
+      "type": "NEGATIVE",
+      "scenario": "Test name alone counted as passed",
+      "expected_result": "BLOCK_OR_DIAGNOSE",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-004"
+    },
+    {
+      "test_id": "P03-T-004-S06",
+      "requirement_id": "YYSCC-TRC-004",
+      "type": "NEGATIVE",
+      "scenario": "Runner crash classified as contract FAIL",
+      "expected_result": "BLOCK_OR_DIAGNOSE",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-004"
+    },
+    {
+      "test_id": "P03-T-004-S07",
+      "requirement_id": "YYSCC-TRC-004",
+      "type": "NEGATIVE",
+      "scenario": "Evidence without run or revision accepted",
+      "expected_result": "BLOCK_OR_DIAGNOSE",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-004"
+    },
+    {
+      "test_id": "P03-T-004-S08",
+      "requirement_id": "YYSCC-TRC-004",
+      "type": "NEGATIVE",
+      "scenario": "Missing negative assertion waived silently",
+      "expected_result": "BLOCK_OR_DIAGNOSE",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-004"
+    },
+    {
+      "test_id": "P03-T-005-S01",
+      "requirement_id": "YYSCC-TRC-005",
+      "type": "POSITIVE",
+      "scenario": "Unreferenced helper classified pending review",
+      "expected_result": "ACCEPT",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-005"
+    },
+    {
+      "test_id": "P03-T-005-S02",
+      "requirement_id": "YYSCC-TRC-005",
+      "type": "POSITIVE",
+      "scenario": "Approved generated code classified expected extension",
+      "expected_result": "ACCEPT",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-005"
+    },
+    {
+      "test_id": "P03-T-005-S03",
+      "requirement_id": "YYSCC-TRC-005",
+      "type": "POSITIVE",
+      "scenario": "CLOSED policy flags unapproved new feature for review",
+      "expected_result": "ACCEPT",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-005"
+    },
+    {
+      "test_id": "P03-T-005-S04",
+      "requirement_id": "YYSCC-TRC-005",
+      "type": "POSITIVE",
+      "scenario": "OPEN policy preserves prohibitions",
+      "expected_result": "ACCEPT",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-005"
+    },
+    {
+      "test_id": "P03-T-005-S05",
+      "requirement_id": "YYSCC-TRC-005",
+      "type": "NEGATIVE",
+      "scenario": "Helper alone classified contract FAIL",
+      "expected_result": "BLOCK_OR_DIAGNOSE",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-005"
+    },
+    {
+      "test_id": "P03-T-005-S06",
+      "requirement_id": "YYSCC-TRC-005",
+      "type": "NEGATIVE",
+      "scenario": "Hidden ignored directory omits material artifact",
+      "expected_result": "BLOCK_OR_DIAGNOSE",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-005"
+    },
+    {
+      "test_id": "P03-T-005-S07",
+      "requirement_id": "YYSCC-TRC-005",
+      "type": "NEGATIVE",
+      "scenario": "Unbounded code discovery reports full coverage",
+      "expected_result": "BLOCK_OR_DIAGNOSE",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-005"
+    },
+    {
+      "test_id": "P03-T-005-S08",
+      "requirement_id": "YYSCC-TRC-005",
+      "type": "NEGATIVE",
+      "scenario": "Unknown feature silently accepted in closed mode",
+      "expected_result": "BLOCK_OR_DIAGNOSE",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-005"
+    },
+    {
+      "test_id": "P03-T-006-S01",
+      "requirement_id": "YYSCC-TRC-006",
+      "type": "POSITIVE",
+      "scenario": "MUST_NOT yields negative criterion in locked R",
+      "expected_result": "ACCEPT",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-006"
+    },
+    {
+      "test_id": "P03-T-006-S02",
+      "requirement_id": "YYSCC-TRC-006",
+      "type": "POSITIVE",
+      "scenario": "FORBIDS edge references exact prohibited target",
+      "expected_result": "ACCEPT",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-006"
+    },
+    {
+      "test_id": "P03-T-006-S03",
+      "requirement_id": "YYSCC-TRC-006",
+      "type": "POSITIVE",
+      "scenario": "Qualified forbidden-action test yields FAIL",
+      "expected_result": "ACCEPT",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-006"
+    },
+    {
+      "test_id": "P03-T-006-S04",
+      "requirement_id": "YYSCC-TRC-006",
+      "type": "POSITIVE",
+      "scenario": "Declared non-goal remains visible across revisions",
+      "expected_result": "ACCEPT",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-006"
+    },
+    {
+      "test_id": "P03-T-006-S05",
+      "requirement_id": "YYSCC-TRC-006",
+      "type": "NEGATIVE",
+      "scenario": "Forbidden feature considered optional by default",
+      "expected_result": "BLOCK_OR_DIAGNOSE",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-006"
+    },
+    {
+      "test_id": "P03-T-006-S06",
+      "requirement_id": "YYSCC-TRC-006",
+      "type": "NEGATIVE",
+      "scenario": "Negative oracle missing but PASS returned",
+      "expected_result": "BLOCK_OR_DIAGNOSE",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-006"
+    },
+    {
+      "test_id": "P03-T-006-S07",
+      "requirement_id": "YYSCC-TRC-006",
+      "type": "NEGATIVE",
+      "scenario": "Out-of-scope code quietly gains exemption",
+      "expected_result": "BLOCK_OR_DIAGNOSE",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-006"
+    },
+    {
+      "test_id": "P03-T-006-S08",
+      "requirement_id": "YYSCC-TRC-006",
+      "type": "NEGATIVE",
+      "scenario": "Unverified suspicious symbol claimed as runtime failure",
+      "expected_result": "BLOCK_OR_DIAGNOSE",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-006"
+    },
+    {
+      "test_id": "P03-T-007-S01",
+      "requirement_id": "YYSCC-TRC-007",
+      "type": "POSITIVE",
+      "scenario": "Literal true with trusted context is IN_SCOPE",
+      "expected_result": "ACCEPT",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-007"
+    },
+    {
+      "test_id": "P03-T-007-S02",
+      "requirement_id": "YYSCC-TRC-007",
+      "type": "POSITIVE",
+      "scenario": "Approved false predicate creates documented N/A",
+      "expected_result": "ACCEPT",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-007"
+    },
+    {
+      "test_id": "P03-T-007-S03",
+      "requirement_id": "YYSCC-TRC-007",
+      "type": "POSITIVE",
+      "scenario": "Unknown variable produces UNRESOLVED",
+      "expected_result": "ACCEPT",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-007"
+    },
+    {
+      "test_id": "P03-T-007-S04",
+      "requirement_id": "YYSCC-TRC-007",
+      "type": "POSITIVE",
+      "scenario": "NOT UNKNOWN preserves unknown",
+      "expected_result": "ACCEPT",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-007"
+    },
+    {
+      "test_id": "P03-T-007-S05",
+      "requirement_id": "YYSCC-TRC-007",
+      "type": "NEGATIVE",
+      "scenario": "Coding agent self-approves N/A",
+      "expected_result": "BLOCK_OR_DIAGNOSE",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-007"
+    },
+    {
+      "test_id": "P03-T-007-S06",
+      "requirement_id": "YYSCC-TRC-007",
+      "type": "NEGATIVE",
+      "scenario": "Context fingerprint changed but decision reused",
+      "expected_result": "BLOCK_OR_DIAGNOSE",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-007"
+    },
+    {
+      "test_id": "P03-T-007-S07",
+      "requirement_id": "YYSCC-TRC-007",
+      "type": "NEGATIVE",
+      "scenario": "Type mismatch evaluated as false",
+      "expected_result": "BLOCK_OR_DIAGNOSE",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-007"
+    },
+    {
+      "test_id": "P03-T-007-S08",
+      "requirement_id": "YYSCC-TRC-007",
+      "type": "NEGATIVE",
+      "scenario": "False predicate without owner authority excludes requirement",
+      "expected_result": "BLOCK_OR_DIAGNOSE",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-007"
+    },
+    {
+      "test_id": "P03-T-008-S01",
+      "requirement_id": "YYSCC-TRC-008",
+      "type": "POSITIVE",
+      "scenario": "Cross-module edge uses declared compatible versions",
+      "expected_result": "ACCEPT",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-008"
+    },
+    {
+      "test_id": "P03-T-008-S02",
+      "requirement_id": "YYSCC-TRC-008",
+      "type": "POSITIVE",
+      "scenario": "Module target exists in referenced snapshot",
+      "expected_result": "ACCEPT",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-008"
+    },
+    {
+      "test_id": "P03-T-008-S03",
+      "requirement_id": "YYSCC-TRC-008",
+      "type": "POSITIVE",
+      "scenario": "Multiple module edges deduplicate",
+      "expected_result": "ACCEPT",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-008"
+    },
+    {
+      "test_id": "P03-T-008-S04",
+      "requirement_id": "YYSCC-TRC-008",
+      "type": "POSITIVE",
+      "scenario": "Cycle in supersedes is detected",
+      "expected_result": "ACCEPT",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-008"
+    },
+    {
+      "test_id": "P03-T-008-S05",
+      "requirement_id": "YYSCC-TRC-008",
+      "type": "NEGATIVE",
+      "scenario": "Depends-on missing module accepted",
+      "expected_result": "BLOCK_OR_DIAGNOSE",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-008"
+    },
+    {
+      "test_id": "P03-T-008-S06",
+      "requirement_id": "YYSCC-TRC-008",
+      "type": "NEGATIVE",
+      "scenario": "Latest revision fallback without declared range",
+      "expected_result": "BLOCK_OR_DIAGNOSE",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-008"
+    },
+    {
+      "test_id": "P03-T-008-S07",
+      "requirement_id": "YYSCC-TRC-008",
+      "type": "NEGATIVE",
+      "scenario": "Cross-module reference points to stale contract",
+      "expected_result": "BLOCK_OR_DIAGNOSE",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-008"
+    },
+    {
+      "test_id": "P03-T-008-S08",
+      "requirement_id": "YYSCC-TRC-008",
+      "type": "NEGATIVE",
+      "scenario": "Unapproved migration treated as identical requirement",
+      "expected_result": "BLOCK_OR_DIAGNOSE",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-008"
+    },
+    {
+      "test_id": "P03-T-009-S01",
+      "requirement_id": "YYSCC-TRC-009",
+      "type": "POSITIVE",
+      "scenario": "Added criterion appears as ADDED and recheck-needed",
+      "expected_result": "ACCEPT",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-009"
+    },
+    {
+      "test_id": "P03-T-009-S02",
+      "requirement_id": "YYSCC-TRC-009",
+      "type": "POSITIVE",
+      "scenario": "Removed criterion retains owner-change reference",
+      "expected_result": "ACCEPT",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-009"
+    },
+    {
+      "test_id": "P03-T-009-S03",
+      "requirement_id": "YYSCC-TRC-009",
+      "type": "POSITIVE",
+      "scenario": "Modified oracle invalidates old check",
+      "expected_result": "ACCEPT",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-009"
+    },
+    {
+      "test_id": "P03-T-009-S04",
+      "requirement_id": "YYSCC-TRC-009",
+      "type": "POSITIVE",
+      "scenario": "Change propagates transitively to dependent methods",
+      "expected_result": "ACCEPT",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-009"
+    },
+    {
+      "test_id": "P03-T-009-S05",
+      "requirement_id": "YYSCC-TRC-009",
+      "type": "NEGATIVE",
+      "scenario": "Deleted MUST omitted from diff",
+      "expected_result": "BLOCK_OR_DIAGNOSE",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-009"
+    },
+    {
+      "test_id": "P03-T-009-S06",
+      "requirement_id": "YYSCC-TRC-009",
+      "type": "NEGATIVE",
+      "scenario": "Changed policy with same baseline treated as unchanged",
+      "expected_result": "BLOCK_OR_DIAGNOSE",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-009"
+    },
+    {
+      "test_id": "P03-T-009-S07",
+      "requirement_id": "YYSCC-TRC-009",
+      "type": "NEGATIVE",
+      "scenario": "Old evidence reused without P08 proof",
+      "expected_result": "BLOCK_OR_DIAGNOSE",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-009"
+    },
+    {
+      "test_id": "P03-T-009-S08",
+      "requirement_id": "YYSCC-TRC-009",
+      "type": "NEGATIVE",
+      "scenario": "Diagnostic diff called final release pass",
+      "expected_result": "BLOCK_OR_DIAGNOSE",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-009"
+    },
+    {
+      "test_id": "P03-T-010-S01",
+      "requirement_id": "YYSCC-TRC-010",
+      "type": "POSITIVE",
+      "scenario": "Verifier profile maps to expected method and capability",
+      "expected_result": "ACCEPT",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-010"
+    },
+    {
+      "test_id": "P03-T-010-S02",
+      "requirement_id": "YYSCC-TRC-010",
+      "type": "POSITIVE",
+      "scenario": "Available capability remains NOT_RUN without run",
+      "expected_result": "ACCEPT",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-010"
+    },
+    {
+      "test_id": "P03-T-010-S03",
+      "requirement_id": "YYSCC-TRC-010",
+      "type": "POSITIVE",
+      "scenario": "P08 qualified evidence required for final criterion PASS",
+      "expected_result": "ACCEPT",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-010"
+    },
+    {
+      "test_id": "P03-T-010-S04",
+      "requirement_id": "YYSCC-TRC-010",
+      "type": "POSITIVE",
+      "scenario": "Untrusted adapter produces UNKNOWN",
+      "expected_result": "ACCEPT",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-010"
+    },
+    {
+      "test_id": "P03-T-010-S05",
+      "requirement_id": "YYSCC-TRC-010",
+      "type": "NEGATIVE",
+      "scenario": "Unsupported capability yields PASS",
+      "expected_result": "BLOCK_OR_DIAGNOSE",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-010"
+    },
+    {
+      "test_id": "P03-T-010-S06",
+      "requirement_id": "YYSCC-TRC-010",
+      "type": "NEGATIVE",
+      "scenario": "Verifier type mismatches P02 profile",
+      "expected_result": "BLOCK_OR_DIAGNOSE",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-010"
+    },
+    {
+      "test_id": "P03-T-010-S07",
+      "requirement_id": "YYSCC-TRC-010",
+      "type": "NEGATIVE",
+      "scenario": "Capability attestation fabricated from description",
+      "expected_result": "BLOCK_OR_DIAGNOSE",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-010"
+    },
+    {
+      "test_id": "P03-T-010-S08",
+      "requirement_id": "YYSCC-TRC-010",
+      "type": "NEGATIVE",
+      "scenario": "Selected adapter changes but old evidence reused",
+      "expected_result": "BLOCK_OR_DIAGNOSE",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-010"
+    },
+    {
+      "test_id": "P03-T-011-S01",
+      "requirement_id": "YYSCC-TRC-011",
+      "type": "POSITIVE",
+      "scenario": "P02 normative nodes preserve authority classes",
+      "expected_result": "ACCEPT",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-011"
+    },
+    {
+      "test_id": "P03-T-011-S02",
+      "requirement_id": "YYSCC-TRC-011",
+      "type": "POSITIVE",
+      "scenario": "Code discovery produces derived findings only",
+      "expected_result": "ACCEPT",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-011"
+    },
+    {
+      "test_id": "P03-T-011-S03",
+      "requirement_id": "YYSCC-TRC-011",
+      "type": "POSITIVE",
+      "scenario": "Semantic review produces advisory without spec change",
+      "expected_result": "ACCEPT",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-011"
+    },
+    {
+      "test_id": "P03-T-011-S04",
+      "requirement_id": "YYSCC-TRC-011",
+      "type": "POSITIVE",
+      "scenario": "P02 change-request creates new baseline before new requirement",
+      "expected_result": "ACCEPT",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-011"
+    },
+    {
+      "test_id": "P03-T-011-S05",
+      "requirement_id": "YYSCC-TRC-011",
+      "type": "NEGATIVE",
+      "scenario": "Code comment creates new MUST automatically",
+      "expected_result": "BLOCK_OR_DIAGNOSE",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-011"
+    },
+    {
+      "test_id": "P03-T-011-S06",
+      "requirement_id": "YYSCC-TRC-011",
+      "type": "NEGATIVE",
+      "scenario": "LLM invents missing contract",
+      "expected_result": "BLOCK_OR_DIAGNOSE",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-011"
+    },
+    {
+      "test_id": "P03-T-011-S07",
+      "requirement_id": "YYSCC-TRC-011",
+      "type": "NEGATIVE",
+      "scenario": "Test definition updates normative scope",
+      "expected_result": "BLOCK_OR_DIAGNOSE",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-011"
+    },
+    {
+      "test_id": "P03-T-011-S08",
+      "requirement_id": "YYSCC-TRC-011",
+      "type": "NEGATIVE",
+      "scenario": "Source ref overwritten by evidence attachment",
+      "expected_result": "BLOCK_OR_DIAGNOSE",
+      "execution_status": "PLANNED_NOT_RUN",
+      "reference": "TEST-YYSCC-TRC-011"
+    }
+  ]
+}

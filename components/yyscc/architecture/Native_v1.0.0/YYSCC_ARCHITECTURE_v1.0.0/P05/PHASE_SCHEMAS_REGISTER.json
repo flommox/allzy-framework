@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0.0",
+  "phase_id": "P05",
+  "schema_count": 10,
+  "schemas": [
+    {
+      "name": "static-task",
+      "file": "PHASE_DATA_SCHEMAS/static-task.schema.json",
+      "authority": "P05_SUPPLEMENTARY_ONLY",
+      "replaces_upstream_schema": false
+    },
+    {
+      "name": "analyzer-capability",
+      "file": "PHASE_DATA_SCHEMAS/analyzer-capability.schema.json",
+      "authority": "P05_SUPPLEMENTARY_ONLY",
+      "replaces_upstream_schema": false
+    },
+    {
+      "name": "source-index",
+      "file": "PHASE_DATA_SCHEMAS/source-index.schema.json",
+      "authority": "P05_SUPPLEMENTARY_ONLY",
+      "replaces_upstream_schema": false
+    },
+    {
+      "name": "schema-parity",
+      "file": "PHASE_DATA_SCHEMAS/schema-parity.schema.json",
+      "authority": "P05_SUPPLEMENTARY_ONLY",
+      "replaces_upstream_schema": false
+    },
+    {
+      "name": "api-surface",
+      "file": "PHASE_DATA_SCHEMAS/api-surface.schema.json",
+      "authority": "P05_SUPPLEMENTARY_ONLY",
+      "replaces_upstream_schema": false
+    },
+    {
+      "name": "control-flow",
+      "file": "PHASE_DATA_SCHEMAS/control-flow.schema.json",
+      "authority": "P05_SUPPLEMENTARY_ONLY",
+      "replaces_upstream_schema": false
+    },
+    {
+      "name": "pattern-decision",
+      "file": "PHASE_DATA_SCHEMAS/pattern-decision.schema.json",
+      "authority": "P05_SUPPLEMENTARY_ONLY",
+      "replaces_upstream_schema": false
+    },
+    {
+      "name": "static-assertion",
+      "file": "PHASE_DATA_SCHEMAS/static-assertion.schema.json",
+      "authority": "P05_SUPPLEMENTARY_ONLY",
+      "replaces_upstream_schema": false
+    },
+    {
+      "name": "source-location",
+      "file": "PHASE_DATA_SCHEMAS/source-location.schema.json",
+      "authority": "P05_SUPPLEMENTARY_ONLY",
+      "replaces_upstream_schema": false
+    },
+    {
+      "name": "static-batch",
+      "file": "PHASE_DATA_SCHEMAS/static-batch.schema.json",
+      "authority": "P05_SUPPLEMENTARY_ONLY",
+      "replaces_upstream_schema": false
+    }
+  ]
+}

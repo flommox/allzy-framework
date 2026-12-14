@@ -1,0 +1,95 @@
+{
+  "$id": "urn:yy:scc:p10:adapter-probe:v1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Probe result, distinct from P00 adapter descriptor.",
+  "properties": {
+    "adapter_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "adapter_version": {
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$",
+      "type": "string"
+    },
+    "capabilities_verified": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "descriptor_digest": {
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "isolation_profile_ref": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "limitations": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 0,
+      "type": "array"
+    },
+    "network_authorized": {
+      "type": "boolean"
+    },
+    "network_required": {
+      "type": "boolean"
+    },
+    "observed_at": {
+      "format": "date-time",
+      "type": "string"
+    },
+    "probe_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "probe_status": {
+      "enum": [
+        "AVAILABLE",
+        "UNAVAILABLE",
+        "INCOMPATIBLE",
+        "TRUST_UNQUALIFIED",
+        "PROBE_FAILED"
+      ],
+      "minLength": 1,
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "trust_state": {
+      "enum": [
+        "QUALIFIED",
+        "UNKNOWN",
+        "REJECTED"
+      ],
+      "minLength": 1,
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "probe_id",
+    "adapter_id",
+    "adapter_version",
+    "descriptor_digest",
+    "probe_status",
+    "capabilities_verified",
+    "network_required",
+    "network_authorized",
+    "trust_state",
+    "isolation_profile_ref",
+    "observed_at",
+    "limitations"
+  ],
+  "title": "adapter-probe",
+  "type": "object"
+}

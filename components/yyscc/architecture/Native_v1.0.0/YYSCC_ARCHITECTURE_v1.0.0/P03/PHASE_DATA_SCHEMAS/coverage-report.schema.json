@@ -1,0 +1,227 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:yy:scc:p03:schema:coverage-report:v1",
+  "title": "coverage-report",
+  "description": "Coverage report does not authorize P04 gate PASS.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "report_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "plan_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "baseline": {
+      "type": "object",
+      "properties": {
+        "manifest_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "lock_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "inventory_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "scope_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "policy_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        }
+      },
+      "required": [
+        "manifest_id",
+        "lock_digest",
+        "inventory_digest",
+        "scope_id",
+        "policy_digest"
+      ],
+      "additionalProperties": false
+    },
+    "inventory_closure_verified": {
+      "type": "boolean"
+    },
+    "criteria": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "criterion_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "applicability": {
+            "type": "string",
+            "enum": [
+              "IN_SCOPE",
+              "OUT_OF_SCOPE",
+              "UNRESOLVED"
+            ]
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "PASS",
+              "FAIL",
+              "UNKNOWN",
+              "NOT_RUN",
+              "ERROR",
+              "NOT_APPLICABLE"
+            ]
+          },
+          "required_method_count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "tests_defined": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "tests_executed": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "qualified_evidence_refs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 0
+          },
+          "block_reasons": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 0
+          }
+        },
+        "required": [
+          "criterion_id",
+          "applicability",
+          "status",
+          "required_method_count",
+          "tests_defined",
+          "tests_executed",
+          "qualified_evidence_refs",
+          "block_reasons"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0
+    },
+    "counts": {
+      "type": "object",
+      "properties": {
+        "inventory_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "applicable_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "not_applicable_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "unresolved_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "verified_pass_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "fail_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "unknown_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "not_run_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "error_count": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "inventory_count",
+        "applicable_count",
+        "not_applicable_count",
+        "unresolved_count",
+        "verified_pass_count",
+        "fail_count",
+        "unknown_count",
+        "not_run_count",
+        "error_count"
+      ],
+      "additionalProperties": false
+    },
+    "mandatory_coverage": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1
+    },
+    "coverage_status": {
+      "type": "string",
+      "enum": [
+        "COMPLETE",
+        "INCOMPLETE",
+        "UNDECIDABLE"
+      ]
+    },
+    "eligible_for_release": {
+      "type": "boolean"
+    },
+    "block_reasons": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0
+    }
+  },
+  "required": [
+    "schema_version",
+    "report_id",
+    "run_id",
+    "plan_id",
+    "baseline",
+    "inventory_closure_verified",
+    "criteria",
+    "counts",
+    "mandatory_coverage",
+    "coverage_status",
+    "eligible_for_release",
+    "block_reasons"
+  ]
+}

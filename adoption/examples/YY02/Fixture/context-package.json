@@ -1,0 +1,163 @@
+{
+  "advisory": [],
+  "budget": {
+    "fit_verified": true,
+    "framing": 11984,
+    "limit": 50000,
+    "measurement_version": "example-exact-utf8-1",
+    "output_reserve": 2048,
+    "payload_units": 1163,
+    "tool_reserve": 1024,
+    "unit": "BYTES"
+  },
+  "code_baseline_sha256": "93cc697a93072454755e8f5ee87129a8c6d2a514d60dd2b92a54cb4ea9d12a16",
+  "context_id": "example.context",
+  "decision": "READY",
+  "gaps": [],
+  "graph_sha256": "35cef699091c17a0807c39163efc78be6002282083f7dfc362754f82c28fa8c3",
+  "inventory": {
+    "id": "example.inventory",
+    "revision": "1.0.0",
+    "sha256": "95bb0c1622c6b384d786f09c64084f9d769c912a505153d387753df4c1cab966"
+  },
+  "mandatory": [
+    {
+      "bytes": 702,
+      "current": true,
+      "delivery_authorized": true,
+      "end": 702,
+      "locator": "Examples/Compact/01_INTENT_AND_CONTRACT.md",
+      "pin": {
+        "id": "example.intent.title",
+        "revision": "1.0.0",
+        "sha256": "5d78ad61005f2029f9161d2b82dc20de241207609fe19fe74d2c200b5e2b9fd4"
+      },
+      "read_authorized": true,
+      "reason": "Required normative, responsibility or verification root/closure",
+      "role": "MANDATORY",
+      "slice_sha256": "5d78ad61005f2029f9161d2b82dc20de241207609fe19fe74d2c200b5e2b9fd4",
+      "source_class": "NORMATIVE",
+      "start": 0
+    },
+    {
+      "bytes": 461,
+      "current": true,
+      "delivery_authorized": true,
+      "end": 461,
+      "locator": "Examples/Compact/02_SCOPE_AND_POLICY.md",
+      "pin": {
+        "id": "example.policy.local",
+        "revision": "1.0.0",
+        "sha256": "0893856cf4d9d7ad65fba3101c002f48cf535f92db2f23255f749c7319eb9fab"
+      },
+      "read_authorized": true,
+      "reason": "Required normative, responsibility or verification root/closure",
+      "role": "MANDATORY",
+      "slice_sha256": "0893856cf4d9d7ad65fba3101c002f48cf535f92db2f23255f749c7319eb9fab",
+      "source_class": "NORMATIVE",
+      "start": 0
+    },
+    {
+      "bytes": 461,
+      "current": true,
+      "delivery_authorized": true,
+      "end": 461,
+      "locator": "Examples/Compact/02_SCOPE_AND_POLICY.md",
+      "pin": {
+        "id": "example.responsibility.utility",
+        "revision": "1.0.0",
+        "sha256": "0893856cf4d9d7ad65fba3101c002f48cf535f92db2f23255f749c7319eb9fab"
+      },
+      "read_authorized": true,
+      "reason": "Required normative, responsibility or verification root/closure",
+      "role": "MANDATORY",
+      "slice_sha256": "0893856cf4d9d7ad65fba3101c002f48cf535f92db2f23255f749c7319eb9fab",
+      "source_class": "NORMATIVE",
+      "start": 0
+    },
+    {
+      "bytes": 702,
+      "current": true,
+      "delivery_authorized": true,
+      "end": 702,
+      "locator": "Examples/Compact/01_INTENT_AND_CONTRACT.md",
+      "pin": {
+        "id": "example.verify.title",
+        "revision": "1.0.0",
+        "sha256": "5d78ad61005f2029f9161d2b82dc20de241207609fe19fe74d2c200b5e2b9fd4"
+      },
+      "read_authorized": true,
+      "reason": "Required normative, responsibility or verification root/closure",
+      "role": "MANDATORY",
+      "slice_sha256": "5d78ad61005f2029f9161d2b82dc20de241207609fe19fe74d2c200b5e2b9fd4",
+      "source_class": "NORMATIVE",
+      "start": 0
+    },
+    {
+      "bytes": 702,
+      "current": true,
+      "delivery_authorized": true,
+      "end": 702,
+      "locator": "Examples/Compact/01_INTENT_AND_CONTRACT.md",
+      "pin": {
+        "id": "example.yang.title",
+        "revision": "1.0.0",
+        "sha256": "5d78ad61005f2029f9161d2b82dc20de241207609fe19fe74d2c200b5e2b9fd4"
+      },
+      "read_authorized": true,
+      "reason": "Required normative, responsibility or verification root/closure",
+      "role": "MANDATORY",
+      "slice_sha256": "5d78ad61005f2029f9161d2b82dc20de241207609fe19fe74d2c200b5e2b9fd4",
+      "source_class": "NORMATIVE",
+      "start": 0
+    }
+  ],
+  "omissions": [],
+  "purpose": "title utility test",
+  "recipient": "example.local",
+  "recipient_payload_sha256": "a6c64b2932e8f118a8b2570cabf01fbfb00e18895d9d12f3982dde9ba421705d",
+  "recipient_policy": {
+    "id": "example.recipient.policy",
+    "revision": "1.0.0",
+    "sha256": "b888a7cc084ceeb470c723417c997b8c5a2b355b43c383823467d117596f0a10"
+  },
+  "revision": "1.0.0",
+  "roots": [
+    {
+      "id": "example.intent.title",
+      "revision": "1.0.0",
+      "sha256": "5d78ad61005f2029f9161d2b82dc20de241207609fe19fe74d2c200b5e2b9fd4"
+    },
+    {
+      "id": "example.policy.local",
+      "revision": "1.0.0",
+      "sha256": "0893856cf4d9d7ad65fba3101c002f48cf535f92db2f23255f749c7319eb9fab"
+    },
+    {
+      "id": "example.responsibility.utility",
+      "revision": "1.0.0",
+      "sha256": "0893856cf4d9d7ad65fba3101c002f48cf535f92db2f23255f749c7319eb9fab"
+    },
+    {
+      "id": "example.verify.title",
+      "revision": "1.0.0",
+      "sha256": "5d78ad61005f2029f9161d2b82dc20de241207609fe19fe74d2c200b5e2b9fd4"
+    },
+    {
+      "id": "example.yang.title",
+      "revision": "1.0.0",
+      "sha256": "5d78ad61005f2029f9161d2b82dc20de241207609fe19fe74d2c200b5e2b9fd4"
+    }
+  ],
+  "schema_version": "1.0.0",
+  "selection_policy": {
+    "id": "example.selection.policy",
+    "revision": "1.0.0",
+    "sha256": "d1a58133224f25b24314b0fb40e3fad20070e4623434ac149f3d1bd9f76c8af1"
+  },
+  "work_unit": {
+    "id": "example.unit.title",
+    "revision": "1.0.1",
+    "sha256": "3b9856d9a7141e6ebb01fb34bb075df66b77544d055374b53e37f304fdc09f3d"
+  }
+}

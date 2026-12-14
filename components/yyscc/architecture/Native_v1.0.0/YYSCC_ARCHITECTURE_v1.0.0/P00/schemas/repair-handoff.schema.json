@@ -1,0 +1,257 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:yy:scc:schema:repair-handoff:v1",
+  "title": "repair-handoff",
+  "description": "Vendor-neutral repair feedback; no code mutation authority",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(?:[-+][A-Za-z0-9.-]+)?$",
+      "minLength": 1
+    },
+    "handoff_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_report_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "baseline": {
+      "type": "object",
+      "properties": {
+        "spec_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "minLength": 1
+        },
+        "code_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "minLength": 1
+        },
+        "policy_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "minLength": 1
+        },
+        "tool_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "minLength": 1
+        },
+        "environment_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "spec_digest",
+        "code_digest",
+        "policy_digest",
+        "tool_digest",
+        "environment_digest"
+      ],
+      "additionalProperties": false
+    },
+    "target_role": {
+      "type": "string",
+      "enum": [
+        "implementation_agent",
+        "contract_owner",
+        "infrastructure_operator",
+        "human_reviewer"
+      ],
+      "minLength": 1
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "PREPARED",
+        "EXPORTED",
+        "ACKNOWLEDGED",
+        "SUPERSEDED"
+      ],
+      "minLength": 1
+    },
+    "issues": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "finding_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "contract_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "classification": {
+            "type": "string",
+            "enum": [
+              "CONTRACT_FAILURE",
+              "SPEC_CONFLICT",
+              "SPEC_GAP",
+              "EVIDENCE_INVALID",
+              "SECURITY_POLICY",
+              "UNSUPPORTED_CAPABILITY",
+              "REVIEW_REQUIRED",
+              "RUNTIME_ERROR",
+              "BASELINE_DRIFT",
+              "COVERAGE_INCOMPLETE"
+            ],
+            "minLength": 1
+          },
+          "severity": {
+            "type": "string",
+            "enum": [
+              "critical",
+              "high",
+              "medium",
+              "low",
+              "info"
+            ],
+            "minLength": 1
+          },
+          "expected": {
+            "type": "string",
+            "minLength": 1
+          },
+          "observed": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evidence_refs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "source_locations": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "uri": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "line_start": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "line_end": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "symbol": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "digest": {
+                  "type": "string",
+                  "pattern": "^sha256:[0-9a-f]{64}$",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "uri"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "repair_guidance": {
+            "type": "string",
+            "minLength": 1
+          },
+          "verification_after_fix": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1
+          }
+        },
+        "required": [
+          "finding_id",
+          "contract_id",
+          "classification",
+          "severity",
+          "expected",
+          "observed",
+          "evidence_refs",
+          "repair_guidance",
+          "verification_after_fix"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    },
+    "constraints": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "recheck_plan": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "diagnostic_then_full_release",
+            "owner_spec_change",
+            "infra_repair"
+          ],
+          "minLength": 1
+        },
+        "affected_contract_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "required_full_release_verification": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "kind",
+        "affected_contract_ids",
+        "required_full_release_verification"
+      ],
+      "additionalProperties": false
+    },
+    "extensions": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": true
+    }
+  },
+  "required": [
+    "schema_version",
+    "handoff_id",
+    "source_report_id",
+    "run_id",
+    "baseline",
+    "target_role",
+    "status",
+    "issues",
+    "constraints",
+    "recheck_plan"
+  ],
+  "additionalProperties": false
+}

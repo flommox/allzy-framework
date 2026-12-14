@@ -1,0 +1,73 @@
+{
+  "canonical_upstream_schema_anchors": [
+    "urn:yy:scc:schema:repair-handoff:v1",
+    "urn:yy:scc:schema:finding:v1",
+    "urn:yy:scc:schema:verification-report:v1"
+  ],
+  "phase": "P09",
+  "schema_count": 12,
+  "schema_version": "1.0.0",
+  "schemas": [
+    {
+      "id": "urn:yy:scc:p09:finding-detail:v1",
+      "path": "PHASE_DATA_SCHEMAS/finding-detail.schema.json",
+      "purpose": "P09 diagnostic metadata; P00 Finding remains unmodified"
+    },
+    {
+      "id": "urn:yy:scc:p09:recheck-plan:v1",
+      "path": "PHASE_DATA_SCHEMAS/recheck-plan.schema.json",
+      "purpose": "Diagnostic versus full release plans; P04 retains gate authority"
+    },
+    {
+      "id": "urn:yy:scc:p09:repair-envelope:v1",
+      "path": "PHASE_DATA_SCHEMAS/repair-envelope.schema.json",
+      "purpose": "P09 immutable companion of unmodified P00 RepairHandoff"
+    },
+    {
+      "id": "urn:yy:scc:p09:repair-attempt:v1",
+      "path": "PHASE_DATA_SCHEMAS/repair-attempt.schema.json",
+      "purpose": "Immutable record of one external repair episode step"
+    },
+    {
+      "id": "urn:yy:scc:p09:loop-policy:v1",
+      "path": "PHASE_DATA_SCHEMAS/loop-policy.schema.json",
+      "purpose": "Explicit authorized finite loop budgets"
+    },
+    {
+      "id": "urn:yy:scc:p09:loop-state:v1",
+      "path": "PHASE_DATA_SCHEMAS/loop-state.schema.json",
+      "purpose": "Append-only derived repair loop state (no release decision)"
+    },
+    {
+      "id": "urn:yy:scc:p09:regression-diff:v1",
+      "path": "PHASE_DATA_SCHEMAS/regression-diff.schema.json",
+      "purpose": "Complete Before/After finding comparison with snapshot alignment"
+    },
+    {
+      "id": "urn:yy:scc:p09:dispute-record:v1",
+      "path": "PHASE_DATA_SCHEMAS/dispute-record.schema.json",
+      "purpose": "Review of possible false positives/negatives without gate bypass"
+    },
+    {
+      "id": "urn:yy:scc:p09:delivery-receipt:v1",
+      "path": "PHASE_DATA_SCHEMAS/delivery-receipt.schema.json",
+      "purpose": "Transport receipt does not prove a repaired implementation"
+    },
+    {
+      "id": "urn:yy:scc:p09:agent-response:v1",
+      "path": "PHASE_DATA_SCHEMAS/agent-response.schema.json",
+      "purpose": "Untrusted external agent claims; never gate status"
+    },
+    {
+      "id": "urn:yy:scc:p09:redaction-record:v1",
+      "path": "PHASE_DATA_SCHEMAS/redaction-record.schema.json",
+      "purpose": "Records sanitation without storing original secret values"
+    },
+    {
+      "id": "urn:yy:scc:p09:triage-batch:v1",
+      "path": "PHASE_DATA_SCHEMAS/triage-batch.schema.json",
+      "purpose": "Triage readiness including hard-blocking preflight errors"
+    }
+  ],
+  "semantic_validation_required": true
+}

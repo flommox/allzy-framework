@@ -1,0 +1,16 @@
+{
+  "architecture_schema_count": 12,
+  "architecture_validation": "PASSED",
+  "independent_external_audit_performed": false,
+  "negative_schema_rejections": 24,
+  "negative_semantic_rejections": 33,
+  "p00_p09_integrity": "CHECKED_HASH_CRC_AND_MANIFEST",
+  "phase_id": "P10",
+  "planned_product_acceptance_scenarios": 88,
+  "positive_schema_and_semantic_examples": 12,
+  "product_runtime_tests_executed": 0,
+  "requirement_count": 11,
+  "schema_version": "1.0.0",
+  "scope_note": "Architecture documentation and synthetic schema/semantic fixture audit only; no checker runtime or product code verification.",
+  "static_checks": 3324
+}

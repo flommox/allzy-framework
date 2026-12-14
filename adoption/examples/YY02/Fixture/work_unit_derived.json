@@ -1,0 +1,107 @@
+{
+  "authority_ref": "example.owner",
+  "code_baseline": {
+    "identity": "example.baseline.new",
+    "kind": "NEW",
+    "reason": "Synthetic new-code baseline record, not an actual repository",
+    "sha256": "93cc697a93072454755e8f5ee87129a8c6d2a514d60dd2b92a54cb4ea9d12a16"
+  },
+  "expected_output": "Synthetic implementation candidate and actual oracle results, if performed",
+  "external_resource_scope": [],
+  "graph_sha256": "35cef699091c17a0807c39163efc78be6002282083f7dfc362754f82c28fa8c3",
+  "non_goals": [
+    "No persistence, no network, no unrelated changes"
+  ],
+  "normative_refs": [
+    {
+      "id": "example.intent.title",
+      "revision": "1.0.0",
+      "sha256": "5d78ad61005f2029f9161d2b82dc20de241207609fe19fe74d2c200b5e2b9fd4"
+    },
+    {
+      "id": "example.yang.title",
+      "revision": "1.0.0",
+      "sha256": "5d78ad61005f2029f9161d2b82dc20de241207609fe19fe74d2c200b5e2b9fd4"
+    },
+    {
+      "id": "example.policy.local",
+      "revision": "1.0.0",
+      "sha256": "0893856cf4d9d7ad65fba3101c002f48cf535f92db2f23255f749c7319eb9fab"
+    }
+  ],
+  "permission_policy_refs": [
+    {
+      "id": "example.policy.local",
+      "revision": "1.0.0",
+      "sha256": "0893856cf4d9d7ad65fba3101c002f48cf535f92db2f23255f749c7319eb9fab"
+    }
+  ],
+  "permitted_actions": [
+    "READ",
+    "WRITE"
+  ],
+  "prerequisites": [],
+  "read_scope": [
+    {
+      "kind": "FILE",
+      "locator": "Examples/Compact/01_INTENT_AND_CONTRACT.md",
+      "reason": "Synthetic mandatory source"
+    },
+    {
+      "kind": "FILE",
+      "locator": "Examples/Compact/02_SCOPE_AND_POLICY.md",
+      "reason": "Synthetic mandatory source"
+    },
+    {
+      "kind": "FILE",
+      "locator": "Examples/Compact/03_BASELINE.md",
+      "reason": "Synthetic mandatory source"
+    },
+    {
+      "kind": "FILE",
+      "locator": "Examples/Compact/04_INVENTORY.md",
+      "reason": "Synthetic mandatory source"
+    },
+    {
+      "kind": "FILE",
+      "locator": "Examples/Routes/compact.json",
+      "reason": "Synthetic mandatory source"
+    },
+    {
+      "kind": "FILE",
+      "locator": "Examples/Compact/graph.json",
+      "reason": "Synthetic mandatory source"
+    }
+  ],
+  "recovery": "Discard only isolated candidate changes, retain original source baseline.",
+  "responsibilities": [
+    {
+      "id": "example.responsibility.utility",
+      "revision": "1.0.0",
+      "sha256": "0893856cf4d9d7ad65fba3101c002f48cf535f92db2f23255f749c7319eb9fab"
+    }
+  ],
+  "revision": "1.0.1",
+  "route_decision": {
+    "id": "example.route.compact",
+    "revision": "1.0.0",
+    "sha256": "1d6cf898246fd8346f77fea56b3b74c7a821c7ac9825365a1ebd91c5ef6652c0"
+  },
+  "schema_version": "1.0.0",
+  "scope_id": "example.local.utility",
+  "unit_id": "example.unit.title",
+  "verification_refs": [
+    {
+      "id": "example.verify.title",
+      "revision": "1.0.0",
+      "sha256": "5d78ad61005f2029f9161d2b82dc20de241207609fe19fe74d2c200b5e2b9fd4"
+    }
+  ],
+  "write_scope": [
+    {
+      "kind": "FILE",
+      "locator": "src/title.example",
+      "reason": "Illustrative allowed code target"
+    }
+  ]
+}

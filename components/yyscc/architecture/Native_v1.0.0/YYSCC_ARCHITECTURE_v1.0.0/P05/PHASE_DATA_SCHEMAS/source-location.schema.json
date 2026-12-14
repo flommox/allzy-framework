@@ -1,0 +1,182 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:yy:scc:p05:source-location:v1",
+  "title": "source-location",
+  "description": "P05 architecture-only supplemental schema; cross-object checks are mandatory",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "baseline": {
+      "type": "object",
+      "properties": {
+        "spec_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "code_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "policy_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "tool_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "environment_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        }
+      },
+      "required": [
+        "spec_digest",
+        "code_digest",
+        "policy_digest",
+        "tool_digest",
+        "environment_digest"
+      ],
+      "additionalProperties": false
+    },
+    "contract_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "contract_revision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "criterion_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "verification_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scope_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_index_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "finding_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "uri": {
+      "type": "string",
+      "minLength": 1
+    },
+    "blob_digest": {
+      "type": "string",
+      "pattern": "^sha256:[a-f0-9]{64}$"
+    },
+    "line_start": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "line_end": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "column_start": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "column_end": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "symbol_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "location_status": {
+      "type": "string",
+      "enum": [
+        "VERIFIED",
+        "UNRESOLVED"
+      ]
+    },
+    "source_map_ref": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "snapshot_code_digest": {
+      "type": "string",
+      "pattern": "^sha256:[a-f0-9]{64}$"
+    },
+    "symbol_resolution": {
+      "type": "string",
+      "enum": [
+        "VERIFIED",
+        "UNKNOWN"
+      ]
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "schema_version",
+    "run_id",
+    "baseline",
+    "contract_id",
+    "contract_revision",
+    "criterion_id",
+    "verification_id",
+    "scope_id",
+    "source_index_ref",
+    "finding_id",
+    "uri",
+    "blob_digest",
+    "location_status",
+    "source_map_ref",
+    "snapshot_code_digest",
+    "symbol_resolution",
+    "limitations"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "location_status": {
+            "const": "VERIFIED"
+          }
+        },
+        "required": [
+          "location_status"
+        ]
+      },
+      "then": {
+        "required": [
+          "line_start",
+          "line_end",
+          "column_start",
+          "column_end"
+        ]
+      }
+    }
+  ]
+}

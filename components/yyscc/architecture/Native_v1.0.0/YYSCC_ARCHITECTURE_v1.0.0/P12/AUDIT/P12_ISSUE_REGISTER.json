@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0.0",
+  "issues": [
+    {
+      "id": "P12-DEC-CLI-001",
+      "severity": "P1_BEFORE_RESOLUTION",
+      "source": "P00 06_ADAPTERS_REPORTS_REPAIR.md vs P10 PHASE_CLI_PROTOCOL.md",
+      "resolution": "P12_CLI_EXITCODE_RESOLUTION.md",
+      "state": "CLOSED_BY_P12_SCOPE_INTERPRETATION"
+    },
+    {
+      "id": "LEGACY-MANIFEST-P02-P07",
+      "severity": "P2",
+      "source": "P02–P07 manifests",
+      "resolution": "P12_DEPENDENCY_INTEGRITY.md",
+      "state": "KNOWN_ACCEPTED_HISTORICAL_FORMAT"
+    },
+    {
+      "id": "EXTERNAL-ASSESSOR",
+      "severity": "P2_LIMITATION",
+      "source": "P00 FIN-004",
+      "resolution": "P12_AUDIT_AUTHORITY_SCOPE.md",
+      "state": "DISCLOSED_NOT_PERFORMED"
+    },
+    {
+      "id": "PRODUCT-NOT-IMPLEMENTED",
+      "severity": "P2_LIMITATION",
+      "source": "P00-phase-boundaries",
+      "resolution": "P12_FREEZE_RISKS_LIMITATIONS.md",
+      "state": "OUT_OF_ARCHITECTURE_FREEZE_SCOPE"
+    }
+  ],
+  "unresolved_documentary_p0_p1": 0
+}

@@ -1,0 +1,1504 @@
+{
+  "title": "Integrated Framework Application — Clean Documentation Distribution",
+  "edition": "v1.1.0",
+  "source_freeze": "IFA_ARCHITECTURE_DOCUMENTATION_FROZEN_v1.1.0_2026-11-14.zip",
+  "freeze_scope": "Architecture documentation only, not a software/runtime release or public license approval",
+  "includes": "Current normative docs, corrected P10 v1.1 docs, unique data schemas, acceptance catalogs, reusable task templates, current registers and final audit",
+  "excludes": [
+    "Nested/source archives",
+    "Historical licensed templates",
+    "Superseded P10 v1.0 owner contracts",
+    "Synthetic fixtures/examples",
+    "Validator scripts",
+    "Old intermediate audit results",
+    "Unreviewed drafts"
+  ],
+  "requirements": 132,
+  "decisions": 40,
+  "phase_file_counts": {
+    "P00": 17,
+    "P01": 15,
+    "P02": 18,
+    "P03": 17,
+    "P04": 26,
+    "P05": 28,
+    "P06": 29,
+    "P07": 35,
+    "P08": 35,
+    "P09": 39,
+    "P10": 6
+  },
+  "file_count_without_manifest_or_checksums": 294,
+  "files": [
+    {
+      "path": "01_ARCHITECTURE/01_CONSOLIDATED_ARCHITECTURE.md",
+      "sha256": "2932562a5ce656b9f3b46bdde295e46c6d3b95145a03c8f6bd7ebfd94f3d5e15",
+      "bytes": 11593
+    },
+    {
+      "path": "01_ARCHITECTURE/02_WORKFLOW_AND_HANDOFFS.md",
+      "sha256": "9fb57ac66e1778cbc631bf21778d8a74a860daed84436af6e00de9244ec99f32",
+      "bytes": 8943
+    },
+    {
+      "path": "01_ARCHITECTURE/03_SECURITY_AND_EVIDENCE.md",
+      "sha256": "e8d32395b39e52843bea8de7f8812c8b3d7d284cc81d9111fed46256e22ffabe",
+      "bytes": 7108
+    },
+    {
+      "path": "01_FREEZE/ARCHITECTURE_FREEZE.md",
+      "sha256": "91d1f23753ad26a235e0c5ae7953922745526e8ff608885d8f17c58db41e9356",
+      "bytes": 2477
+    },
+    {
+      "path": "02_REGISTERS/ALL_132_REQUIREMENTS_TRACEABILITY.md",
+      "sha256": "78919882adea4fa1f446478e14164a97937c59a1ac5e0c312f4f3f91c3f215e6",
+      "bytes": 112079
+    },
+    {
+      "path": "02_REGISTERS/ALL_132_REQUIREMENTS_WITH_DIRECT_NORMATIVE_ANCHORS.json",
+      "sha256": "5c22eca72d2b766889bf6b7a363c7eb4a330775801fbeb9118dadb04b2001f72",
+      "bytes": 131586
+    },
+    {
+      "path": "02_REGISTERS/ALL_40_DECISIONS.json",
+      "sha256": "e35efbe1d6c4b2ba79f081861193cfbf52347fc7a7206065bf735524b1ec00c9",
+      "bytes": 11963
+    },
+    {
+      "path": "02_REGISTERS/ALL_40_DECISIONS.md",
+      "sha256": "1c8b5e79df2529a68de9f1e8aca3814ed8c71900ed800cee064e9248aef9a3de",
+      "bytes": 8734
+    },
+    {
+      "path": "02_REGISTERS/DISCOVERY_DECISION_TRACE.md",
+      "sha256": "26cd32be72b67df4eb1d1a369894c2a8c93421d36a073d8c4e53b76bede52b02",
+      "bytes": 3766
+    },
+    {
+      "path": "02_REGISTERS/P10_17_FINDINGS_RESOLUTION.json",
+      "sha256": "6c8221549f69262befb14534ff926c3b7c8e57f22d9ab08cfcf51459840999fd",
+      "bytes": 9636
+    },
+    {
+      "path": "02_REGISTERS/P10_17_FINDINGS_RESOLUTION.md",
+      "sha256": "f35585704ca7718be9a8a20d17b85453ca68e797ae8ee94de205aab2c7a71015",
+      "bytes": 9654
+    },
+    {
+      "path": "03_CORRECTIONS/01_FREEZE_POLICY_SCOPED_v1.1.0.md",
+      "sha256": "20ff38b4793f25785457acdd1fb1b754bda795f91e8eea714dd568bc58ba6f95",
+      "bytes": 4171
+    },
+    {
+      "path": "03_CORRECTIONS/02_INTERFACE_MAPPINGS_NORMATIVE.md",
+      "sha256": "b44f201643444fc12e4dacf9bf2ef444e8853e0b28d6163ad1f87fbb06fc2cdd",
+      "bytes": 2488
+    },
+    {
+      "path": "03_CORRECTIONS/03_RIGHTS_AND_LEGACY_SOURCE_ISOLATION.md",
+      "sha256": "e3ad2cc7ad7911feb4baa39a6b65bd200de561df7fd7747875f437daa71ac97c",
+      "bytes": 1748
+    },
+    {
+      "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/01_AUTHORITY_AND_THREAT_MODEL.md",
+      "sha256": "9430df1f42b634af636ce991bcbb3c649e59dfdf1626b09fe6a4cc3fdea22b7f",
+      "bytes": 5020
+    },
+    {
+      "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/02_ARCHIVE_PARSER_PATH_QUOTAS.md",
+      "sha256": "0f6c31b8f1a78489f9a234a8f4b61560e639094eeba9f00353195e1402eb457d",
+      "bytes": 4584
+    },
+    {
+      "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/03_PRIVACY_SECRETS_CONSENT.md",
+      "sha256": "60e2191afc073a692377bcbb9b4a94084357325f8bb5dca278a596c5d9cf57c0",
+      "bytes": 4147
+    },
+    {
+      "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/04_PROMPT_MODEL_INJECTION.md",
+      "sha256": "1150f0a5e7ae51a37a15665f122baea961da01244b8183de5b01ee5151d3f67c",
+      "bytes": 3727
+    },
+    {
+      "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/05_STALE_REVISION_CONCURRENCY.md",
+      "sha256": "8147c00bf346460b788f72f43e69455ebecd806b0bb27da1b1c1e9e34c515ab5",
+      "bytes": 3611
+    },
+    {
+      "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/06_OFFLINE_ADAPTER_FAILURES.md",
+      "sha256": "7475b79e3f9dcc872b7be8428a011aae773b43f321a799ff15c2f21d13530399",
+      "bytes": 3612
+    },
+    {
+      "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/07_MIGRATION_BACKUP_RESTORE.md",
+      "sha256": "0289891f5b81d0ca64ceecf9a476510c081eb881d27c5e2f0d41d414b9786bc4",
+      "bytes": 3534
+    },
+    {
+      "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/08_UI_A11Y_ERROR_RECOVERY.md",
+      "sha256": "d1f10decb0d5b2a1e4adc45585e1b8ed3d47a75c799187cc3e96153ea48e0435",
+      "bytes": 3825
+    },
+    {
+      "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/09_REQUIREMENTS_SOURCE_COVERAGE.md",
+      "sha256": "751a74e38d7374cda6039cdb55e830142871075dfd77d386e4032c25d4e255dd",
+      "bytes": 3962
+    },
+    {
+      "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/10_SCHEMA_INTERFACE_RECONCILIATION.md",
+      "sha256": "5862541e24355df0b3a2ef0a3724c17ca460374c7c66e492a5a181dc7665d85e",
+      "bytes": 4132
+    },
+    {
+      "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/11_NEGATIVE_QA_EVIDENCE_PROTOCOL.md",
+      "sha256": "ede9b1070a7709ffbbc047cac57e1ff611f39e33259ee395146b7fbee06370ae",
+      "bytes": 4074
+    },
+    {
+      "path": "03_CORRECTIONS/P10_DIRECT_OWNER_REQUIREMENTS/01_CONTRACTS/12_FINALITY_FREEZE_RELEASE_POLICY.md",
+      "sha256": "f317505f317cb3af8061dd75add951ddd24c91c13c416e7abf7ce8b5dad3148c",
+      "bytes": 4676
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P00/01_FOUNDATION/01_P00_AUTHORITY_AND_BOUNDARIES.md",
+      "sha256": "3e136f7b2cef92443ac80dc982884510ed9b61f923910f97aaa317acba8f724c",
+      "bytes": 7019
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P00/01_FOUNDATION/02_PRODUCT_SCOPE_AND_DECISIONS.md",
+      "sha256": "e69d14e718ed27fa26db890bfe270659bdafc34cdfd824600b880739e0ac3462",
+      "bytes": 6924
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P00/01_FOUNDATION/03_PIPELINE_AND_LIFECYCLE.md",
+      "sha256": "0001d94b10c0e009ada20650a46c899f794a5e1fcbea0d1fe02e1f5a9ea642e4",
+      "bytes": 7372
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P00/02_CONTRACTS/04_PROVIDER_MODEL_AND_PROMPT_PROFILES.md",
+      "sha256": "cad5f9bfaae8942172939282490eb85018a4ad7422c442c942c1975792782170",
+      "bytes": 7351
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P00/02_CONTRACTS/05_HANDOFF_AND_PACKAGE_FORMATS.md",
+      "sha256": "0f93744600569cf090ff5ccddcf2eabac4fc74a77000290f8e52ae43863c9466",
+      "bytes": 7216
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P00/02_CONTRACTS/06_GENESIS_SEGMENTATION_MODULARIZATION.md",
+      "sha256": "0ba7ec58f9cb4b7b2970590ccdb08678375b689fc8c39a0bffd85ca0b8aeac66",
+      "bytes": 6437
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P00/02_CONTRACTS/07_YIN_YANG_AND_GATE_A.md",
+      "sha256": "45499218e5dd058ca2b84a93209b292ee970f9563426f2ae2eafefbd313105b0",
+      "bytes": 5657
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P00/02_CONTRACTS/08_IMPLEMENTATION_DOCUMENTS_AND_GATE_B.md",
+      "sha256": "0a2aa1f5b2f1ac327e522d4ef28ef6d2e8ad028881a471cd770dd6b7252a7c0a",
+      "bytes": 5434
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P00/02_CONTRACTS/09_CODE_RETURN_AND_GATE_C.md",
+      "sha256": "e716bfa11c03f606f997d06d420bfc67b7fd12edfffbabea13f6c81710ddec6e",
+      "bytes": 5395
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P00/02_CONTRACTS/10_DATA_AND_STATE_MODEL.md",
+      "sha256": "00a34450703ebb1761433076ac30d6d1f5bb9e78c580925d2ef226bbe9a0d693",
+      "bytes": 8139
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P00/02_CONTRACTS/11_VALIDATION_SECURITY_AND_EVIDENCE.md",
+      "sha256": "4a30f8ae4848907f3c61134cda9f04465d46df6a1d0d95eeef5203c3d9e9f3b9",
+      "bytes": 6833
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P00/02_CONTRACTS/12_EXTERNAL_ADAPTERS_BATCH_AND_OFFLINE.md",
+      "sha256": "442cd396f9c04d2dbb5722045312d20ed52cbdbfd96cc1ab668426ab9ec67197",
+      "bytes": 5292
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P00/02_CONTRACTS/13_UI_UX_ONBOARDING.md",
+      "sha256": "111d6003fd74039743f1eb06b82f3ccf86d663c5d61ae54402354776963fd432",
+      "bytes": 6154
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P00/03_GOVERNANCE/14_PHASE_P01_P10_CONTRACTS.md",
+      "sha256": "a588cc6338ab1b3f4dd871c924cdb5584679473481eb449df8eee5b4ab0d7f9e",
+      "bytes": 9130
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P00/03_GOVERNANCE/15_ACCEPTANCE_TEST_CATALOG.md",
+      "sha256": "2ad9ef61b38c9a41da91f0fab3ec3df35ccbe97e645e5be8baa2bcd839714fd3",
+      "bytes": 10695
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P00/03_GOVERNANCE/18_DISCOVERY_TRACEABILITY.md",
+      "sha256": "7137ba434971ed2313b3008a6d69640366a51738c79fcb5c34efd68bf89dc938",
+      "bytes": 4637
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P00/03_GOVERNANCE/19_REFERENCE_END_TO_END_RUN.md",
+      "sha256": "2aa12d480947b78d777ca2ec1f6a4c136fe115213ae0d10ae513ba5adbd5e4e8",
+      "bytes": 5607
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P01/01_PRODUCT_MASTER/01_PRODUCT_IDENTITY.md",
+      "sha256": "dc5021ecc031f9bd035c736860146653a4285f609133bbadaf4c1c0caf60d298",
+      "bytes": 5494
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P01/01_PRODUCT_MASTER/02_STAKEHOLDERS_AND_JOURNEYS.md",
+      "sha256": "79f0d4db4aa3241541b05cabb7b858aecaffd2b5640df2b734a201bb59bb8e4f",
+      "bytes": 6719
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P01/01_PRODUCT_MASTER/03_CAPABILITY_REGISTER.md",
+      "sha256": "0fc59143e33ec155f1e731c52c108b37c26cbf22edfb6e9cdf6f2018e4944e21",
+      "bytes": 5069
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P01/01_PRODUCT_MASTER/04_SCOPE_IN_OUT.md",
+      "sha256": "a568c71fd09a9724b6e7fe5eedb64442aa6f283ede85387b2d3f453ac4dfa74e",
+      "bytes": 5498
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P01/01_PRODUCT_MASTER/05_REQUIREMENTS_AND_RISKS.md",
+      "sha256": "f9be349ff294b78b62d37053221d4d3ea11f24e9c58d60d62824fd0a71251443",
+      "bytes": 5729
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P01/01_PRODUCT_MASTER/06_FRAMEWORK_METHOD_VS_APP.md",
+      "sha256": "8301e006e385c60542c3091fc7a6f69b6369e62de433331db3b5899070de28fe",
+      "bytes": 5412
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P01/01_PRODUCT_MASTER/07_FEATURE_OWNERSHIP.md",
+      "sha256": "f33ee6939b4c8c27cdae6ccd36d2e4c558c952276bd5823caa421815b986c5ca",
+      "bytes": 5234
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P01/01_PRODUCT_MASTER/08_MINIMAL_AND_FULL_WORKFLOWS.md",
+      "sha256": "6fb5c9103e0ba72471c3c3c4de028bdb0270644d50ff9a4a783e0bb7e3925899",
+      "bytes": 6438
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P01/01_PRODUCT_MASTER/09_DATA_AND_TOOL_RESPONSIBILITY.md",
+      "sha256": "5381ff5c7effa63067b9739a890f1cf7641806f1eac0f776f12364e00eb78e78",
+      "bytes": 4736
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P01/01_PRODUCT_MASTER/10_LIFECYCLE_FUNDAMENTALS.md",
+      "sha256": "95555c7cec95c8e241edfe12a98e8519ea49ffcf80a8b1b2bb9b991559c074ef",
+      "bytes": 5288
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P01/01_PRODUCT_MASTER/11_CONFLICTS_AND_CHANGE_POLICY.md",
+      "sha256": "ef8da578a0a9df6dd7422ca9d83c67abe6fddbf6910d7f33597e24f7bb767f73",
+      "bytes": 5181
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P01/01_PRODUCT_MASTER/12_PRODUCT_DOD.md",
+      "sha256": "bbed3d233d0b29b5ba7babacd8973cdaa973bc0eabd74ded9a1878163ba91afe",
+      "bytes": 4895
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P01/02_GOVERNANCE/01_P01_SOURCE_AUTHORITY.md",
+      "sha256": "42bd702ab120bbe455052982c9ffec418f1cc22b65800994ffaca1744a301ec1",
+      "bytes": 2836
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P01/02_GOVERNANCE/02_P01_PHASE_INTERFACES.md",
+      "sha256": "8c745e986f9a4bb7483d34bf74bc0db812365d53986c52bac32f168d231ce58c",
+      "bytes": 4294
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P01/02_GOVERNANCE/03_P01_TEST_STRATEGY.md",
+      "sha256": "78d65a1eb64f3b59125e290be4b7758adaedfa25e80241ee792137dcb21fb276",
+      "bytes": 3191
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P02/01_ONBOARDING_UX/01_PROJECT_START.md",
+      "sha256": "39adc4110ffe0fd882ccaebdc264edc5b2e6e99f2a7c0612a7bc2b6e3e64a7c0",
+      "bytes": 6228
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P02/01_ONBOARDING_UX/02_TARGET_PLATFORMS.md",
+      "sha256": "a719de3745a5377334fbf28bcb89bb10dcf8e8004188f5b67106fe527d41e836",
+      "bytes": 4488
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P02/01_ONBOARDING_UX/03_MODEL_DEFAULTS.md",
+      "sha256": "7b2ffa7d6a499f55cb44b681f9c7356fd6f4b0b1dfc905eead4e60ed2df1b759",
+      "bytes": 4614
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P02/01_ONBOARDING_UX/04_PROMPT_LIBRARY_SELECTION.md",
+      "sha256": "6ff0af18b56f729bb2a72559468b6af803ec07e2774b2a3558f31fd92ab9a1d7",
+      "bytes": 3909
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P02/01_ONBOARDING_UX/05_GENESIS_PROMPT_PREVIEW.md",
+      "sha256": "dfea6e22e00f14cd2a26ed1099f699704effff1bd35ceb7426cc58321281cde9",
+      "bytes": 4338
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P02/01_ONBOARDING_UX/06_IMPORT_REVIEW.md",
+      "sha256": "10d9af1704b98c4ee28cfa57b86ab4f74b5cb5fb29094017a1b41487846fb89b",
+      "bytes": 4509
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P02/01_ONBOARDING_UX/07_PIPELINE_TIMELINE.md",
+      "sha256": "411189b936ac70a41227e782f5ed83d9828adfe1570d896e1adb20b10399923a",
+      "bytes": 4948
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P02/01_ONBOARDING_UX/08_MODULE_PACKAGE_CATALOG.md",
+      "sha256": "ae800d6f7315e51735bb4c2b25a82bfe8fddfd93026019bef3ffa4a2b702519d",
+      "bytes": 4517
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P02/01_ONBOARDING_UX/09_HANDOFF_COPY_VIEWS.md",
+      "sha256": "6df912fa343645fa554a018059377ed8b0898b910fbd1f12bcfab4a6a2eff418",
+      "bytes": 4863
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P02/01_ONBOARDING_UX/10_VALIDATION_REPORTS.md",
+      "sha256": "327cb8581df12f6c3bc02d21e9a4bff966cc2867a8109bec698915a3d6ab6c88",
+      "bytes": 4533
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P02/01_ONBOARDING_UX/11_ALL_STATES_RECOVERY.md",
+      "sha256": "b90a02b85745f9a3d87967bb402fa9f3c485503e77a8f273b7ed305aa22dd0fd",
+      "bytes": 4832
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P02/01_ONBOARDING_UX/12_ACCESSIBILITY_AND_UX_TESTS.md",
+      "sha256": "1fb8dc37f7b0fd527e4864d4233def9cbbb776b1acf40420c813c4ea6f053e83",
+      "bytes": 5464
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P02/02_GOVERNANCE/01_UX_AUTHORITY_AND_INTERFACES.md",
+      "sha256": "a01db63cf56868b7964384076b8ceac8c0248af4c6e497180667eed676713320",
+      "bytes": 3666
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P02/02_GOVERNANCE/02_FLOW_AND_SCREEN_MATRIX.md",
+      "sha256": "6660859d10e79713648767c87a4459d75773fb075fab76ecdc92bf7573bcf45d",
+      "bytes": 3888
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P02/02_GOVERNANCE/03_SCREEN_COMPONENT_CATALOG.md",
+      "sha256": "4cc3d17d17a863d37451d057ff01997874260b63a9205a9796b9cb031e395090",
+      "bytes": 3834
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P02/02_GOVERNANCE/04_ACCEPTANCE_AND_EVIDENCE.md",
+      "sha256": "0babc5d9d205ab68813a56d02005d6f2954978578b80ab6816668ceb28bdca42",
+      "bytes": 2332
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P02/02_GOVERNANCE/05_PHASE_BOUNDARIES_AND_NEXT.md",
+      "sha256": "8b0be8b47b11358fab0a0630a1f679988faa959db53f6762a66be7f3e15b798b",
+      "bytes": 2527
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P02/02_GOVERNANCE/06_WORKED_UI_JOURNEYS.md",
+      "sha256": "19a883455da9dfb430fdfe89dfcb3575bb08177dfdf7544a2409c46c1b3824d6",
+      "bytes": 3552
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/01_ARCHITECTURE/01_SCOPE_OWNER_AND_STORAGE.md",
+      "sha256": "20d7871db28730063524aeae21152367b0604815fd6ea014372144a77953878b",
+      "bytes": 4285
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/01_ARCHITECTURE/02_ENTITY_CATALOG.md",
+      "sha256": "cb69e771fd6316131d5e67e55d1edb4fd9e22d12a0a3c23cd770d57a65480920",
+      "bytes": 6013
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/02_CONTRACTS/03_IDENTIFIERS_REVISIONS.md",
+      "sha256": "e28c5029b5ddc391eccf766acf283b50474535b294915cfcdf37fbbee455ec09",
+      "bytes": 5278
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/02_CONTRACTS/04_LEDGER_AND_FK.md",
+      "sha256": "309470b3cb56dc07bb41e9eb549e79e4f6f63eda77d0d353fc95083e88804c14",
+      "bytes": 4080
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/02_CONTRACTS/05_GRAPH_IMPACT.md",
+      "sha256": "9183c490a878907bfbc3e6ae312d2ffaa39280237f97956dce980161b75cc8fc",
+      "bytes": 4012
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/02_CONTRACTS/06_STATUS_AND_GATES.md",
+      "sha256": "c588491b9107540e7bbacc35eae9603b803e11df382f03ba948c6d7875c2f988",
+      "bytes": 4216
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/02_CONTRACTS/07_EVENT_JOURNAL_AND_TRANSACTIONS.md",
+      "sha256": "3b38f03b587ac977fe66a41920a54eea6ac63233b85e4866ada865c9ea0f6790",
+      "bytes": 4309
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/02_CONTRACTS/08_CONCURRENCY_AND_MIGRATIONS.md",
+      "sha256": "34f3d9e2a2088e105d2ca794b509f0bf9475565f2df87a549f000c4d9fbd0e1c",
+      "bytes": 3725
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/02_CONTRACTS/09_RETURN_ATTRIBUTION.md",
+      "sha256": "52c409e8a1834e30cf76dce4122216ada53167069dfc1a794da942463136c8c8",
+      "bytes": 3021
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/02_CONTRACTS/10_EVIDENCE_AND_APPROVALS.md",
+      "sha256": "712452e3143a5403ad62c162433387fa94fbd9beb4a663aa1901d3d421636fdf",
+      "bytes": 2838
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/02_CONTRACTS/11_PROFILE_PRIVACY_AND_EXPORT.md",
+      "sha256": "a9565fb36fd6aaeb980275108a9a54f480b7c21b59aec9dc49704c0e1576db45",
+      "bytes": 3005
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/03_SCHEMAS/P03_MIGRATIONS.json",
+      "sha256": "79d4913a81f48485e3e0bbf418138db4f7a61508f7b5ac13dacbc983e26dc2c8",
+      "bytes": 407
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/03_SCHEMAS/P03_PROJECT_LEDGER.schema.json",
+      "sha256": "83c87547afa7335840068be5535b7ab56e839c3c6d71ecec987d175341f32879",
+      "bytes": 48214
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/03_SCHEMAS/P03_RELATIONS.json",
+      "sha256": "a3da03b5e5b7c6d66ef768a1e2fbfd7b4b061c7b04c94873a443fb1643b4fc5f",
+      "bytes": 4092
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/03_SCHEMAS/P03_STATE_MACHINES.json",
+      "sha256": "5985a4a2d3918edb8feb15b811b875c03bbbceb0c8a6a5d0b8bf61bff0f763d2",
+      "bytes": 4470
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/05_GOVERNANCE/12_PHASE_INTERFACES.md",
+      "sha256": "6d6d23825c593595e142177183b956ed070171d6f823db231b19cc38236cbf70",
+      "bytes": 2728
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P03/05_GOVERNANCE/13_ACCEPTANCE.md",
+      "sha256": "5edfe0e07989cf37c7ff0e081df40bd4fdd9fb329f78f9d9dacba5dbbda07c6b",
+      "bytes": 2219
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/01_ARCHITECTURE/01_COMPONENT_BOUNDARIES.md",
+      "sha256": "f9ac200a99bead7c5b5c0daf898e3cf2370ecb1bceafde6a8019fdf4564e99c7",
+      "bytes": 3116
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/01_ARCHITECTURE/02_COMPOSITION_ALGORITHM.md",
+      "sha256": "95e651394747e10f24986729a751811524486d283c9dd369693a24a1d6481546",
+      "bytes": 7297
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/02_CONTRACTS/01_PROVIDER_REGISTRY.md",
+      "sha256": "8ab32c017ae04754e0126ae6b15967995a56e23e6c6ceaac7f9758f17577b5a7",
+      "bytes": 2439
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/02_CONTRACTS/02_MODEL_PROFILE.md",
+      "sha256": "21461442b86579d390f32526db0195675dc5d5c0845cfc55d7d5a6534aea6341",
+      "bytes": 2182
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/02_CONTRACTS/03_DEFAULT_RESOLUTION.md",
+      "sha256": "ac53eebf5689a930f06897661cf529b08a22de83e79c5e5f2ac73bfbe8652a16",
+      "bytes": 2513
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/02_CONTRACTS/04_TEMPLATE_REGISTRY.md",
+      "sha256": "8da9742ed8a3c4b0faa45ac72120058b9cf93561e41ec5d868df9fde11e6b8d8",
+      "bytes": 2540
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/02_CONTRACTS/05_FORMAT_CLAUDE_XML.md",
+      "sha256": "19e42dcb3d33946fadee7bbc382dbb73bf20901c74b8934a4378955afb39bd32",
+      "bytes": 2369
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/02_CONTRACTS/06_CUSTOM_FORMATS.md",
+      "sha256": "f9a611ce37fd89759e00da8699466bcc00b90b992f63d86f3699ea68ef392f51",
+      "bytes": 2350
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/02_CONTRACTS/07_INPUT_OUTPUT_CONFORMANCE.md",
+      "sha256": "4c2b9571f3eb77f20cdbbbf59cbde328f0a50c47b5fc118d1e2b94a06cb8a044",
+      "bytes": 2547
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/02_CONTRACTS/08_CONTEXT_BUDGETS.md",
+      "sha256": "52283b49bb482c38998c42fa320dce03fd51c9d0fd0657bec45b0a1e31882faf",
+      "bytes": 2161
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/02_CONTRACTS/09_LANGUAGE_AND_PLATFORMS.md",
+      "sha256": "59fd0129eec46c96ee91c7d5cab7e6aae134c707bf37a301171c888be0c07cfb",
+      "bytes": 2175
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/02_CONTRACTS/10_LIBRARY_IMPORT_VERSIONING.md",
+      "sha256": "409011214efeb3c900b048840aa9ea9cc9c8072e16eb906021d73c75a49c062d",
+      "bytes": 2296
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/02_CONTRACTS/11_INJECTION_AND_TRUST.md",
+      "sha256": "dd811d98448c4d98aebd1033c37243898d3eedb67c834cfd46e652a3a176a77e",
+      "bytes": 2342
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/02_CONTRACTS/12_MIGRATIONS_AND_ACCEPTANCE.md",
+      "sha256": "400c2e3492f7d86f52229f3c010dda665dc65267cfb1c2daf6ad63cdb9a5b724",
+      "bytes": 2636
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/03_SCHEMAS/P04_FORMAT_PROFILE.schema.json",
+      "sha256": "c720da3f0174d006e70dc63e07e1b6e4c64956c1226b3820521331dae915afb0",
+      "bytes": 1213
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/03_SCHEMAS/P04_LIBRARY_BUNDLE.schema.json",
+      "sha256": "cbbbdf2e7d1aa3b0561d486140d5f57f5fc98d75025b740436d0bac1b8072bf3",
+      "bytes": 1691
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/03_SCHEMAS/P04_MODEL_PROFILE.schema.json",
+      "sha256": "1a87a2365acc17734245d8d19788e4dfe879416dcd33fac18b5107c20d3295f1",
+      "bytes": 1451
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/03_SCHEMAS/P04_PROMPT_TEMPLATE.schema.json",
+      "sha256": "99823c0c3f60633458ccf7a971a27db64ee8173ec02baa73214a3ff3d36d16f7",
+      "bytes": 1823
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/03_SCHEMAS/P04_PROVIDER_PROFILE.schema.json",
+      "sha256": "c393164cca1899fb70359b82ab792453244d8629d34a2349c2a6a84449fcb40a",
+      "bytes": 1160
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/03_SCHEMAS/P04_RENDERED_HANDOFF.schema.json",
+      "sha256": "2ba0e880134f563558f8a42e00efa28245acb94f68db72ed084c838f75661273",
+      "bytes": 2983
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/03_SCHEMAS/P04_RESOLVED_PROFILE.schema.json",
+      "sha256": "7ce0c3bfac0a6a0abe6f155cbc0507cbe57d38f97c03c3230a47adf44fa0362d",
+      "bytes": 2910
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/04_EXAMPLES/HANDOFF_INDEX_EXAMPLE.md",
+      "sha256": "fd4929b65451486736b7a7f8c3fa44b699789cfdee64234444c747ca23bf955e",
+      "bytes": 881
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/04_EXAMPLES/README.md",
+      "sha256": "3fa56d223558541de8c915a6a407576cded9c42e37d94b4e302064885dcf06c1",
+      "bytes": 499
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/04_EXAMPLES/golden_universal.md",
+      "sha256": "7ae23929d4c9913649b6f2ada6ed3a7c6a0d287aa0b2bf96b64077ad459d1087",
+      "bytes": 298
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/06_GOVERNANCE/01_PHASE_INTERFACES.md",
+      "sha256": "90454f19aa203921d020044af52d371702fec83d78550028e34873c3d79ecde2",
+      "bytes": 2242
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P04/06_GOVERNANCE/02_ACCEPTANCE.md",
+      "sha256": "932a29bd96ebe51f19d5bb57d1a99b51fbfaf89b3ecf691e16ea4cdc8403de9f",
+      "bytes": 1979
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/01_CONTRACTS/01_GENESIS_FULL_COMPACT.md",
+      "sha256": "d63e0aabb27417510715847faf3cab8972eb04e38fa6923dee03581f03484464",
+      "bytes": 4559
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/01_CONTRACTS/02_GENESIS_START_HANDOFF.md",
+      "sha256": "7d5eb034add25df96b4c43595e198e6b9b7b9f0698ea267e8e4aa20faf67c894",
+      "bytes": 3591
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/01_CONTRACTS/03_EXTERNAL_GENESIS_RESULT.md",
+      "sha256": "6ca06d36889e12c8a4baebdbd47fa8030e01f70fb929509976f815e975c7fa58",
+      "bytes": 3231
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/01_CONTRACTS/04_SAFE_GENESIS_IMPORT.md",
+      "sha256": "9cfbd83012620825b88d67a7373585a43d621caf09d3497a14930fd35af5d88e",
+      "bytes": 3126
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/01_CONTRACTS/05_GENESIS_SOURCE_REVIEW.md",
+      "sha256": "e2d62d714d82d661a2a5e457f3bb3f3901fcf580e7c474b13f9a46e7fa49e2a8",
+      "bytes": 3088
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/01_CONTRACTS/06_SEGMENTATION_HANDOFF.md",
+      "sha256": "b57edfe60cd83dad536b85029a983633c245fab64ec2bd079b557243d0d2b450",
+      "bytes": 2856
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/01_CONTRACTS/07_BLOCK_TRACEABILITY.md",
+      "sha256": "d4b91b851d8a12971de6ece3386e26639a356f09124aad3aae8568d4c931b041",
+      "bytes": 2836
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/01_CONTRACTS/08_MODULARIZATION_HANDOFF.md",
+      "sha256": "938813c1fa2ca9f6b88d0296c2bbf0055e5d6716e79d9d8ad8bdc8408f55948f",
+      "bytes": 2991
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/01_CONTRACTS/09_MODULE_OWNERSHIP.md",
+      "sha256": "b28eea42089895d0d07d75c0207d3a832f5c13196e9eb719e92337844f992444",
+      "bytes": 2945
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/01_CONTRACTS/10_DEPENDENCY_GRAPH.md",
+      "sha256": "6315fda3f0854c22943f5298dc2fbf53465f1c320c41b50826174aa8635fe73b",
+      "bytes": 2676
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/01_CONTRACTS/11_PACKAGE_PLANNING_HANDOFF.md",
+      "sha256": "b3f075c16d76502bef200e96717862c261d0cbaf81f5f0f1fa5e25f92ab81a66",
+      "bytes": 3936
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/01_CONTRACTS/12_PLAN_APPROVAL.md",
+      "sha256": "992f8aa4486895901c87f76ccae001b0f0bbe0c01d5be58b621d4e7554215443",
+      "bytes": 3992
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/02_SCHEMAS/P05_GENESIS_IMPORT_RECORD.schema.json",
+      "sha256": "f3b51abb79a8bfb5245396fcc45974d59d7ed1213b5949ef33ab92d974ed3819",
+      "bytes": 4268
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/02_SCHEMAS/P05_HANDOFF_TASK.schema.json",
+      "sha256": "b780954c8aec477e703330e1c8e099cfd2bc53e85b412894f31125e6c72b530b",
+      "bytes": 2852
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/02_SCHEMAS/P05_MODULARIZATION_PLAN.schema.json",
+      "sha256": "7e99ed407e9303772af050e91191c2649469454c2a9220a0395ab3a6e631f7ea",
+      "bytes": 8271
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/02_SCHEMAS/P05_PACKAGE_PLAN.schema.json",
+      "sha256": "f11b8fe67f6ba8ba6b95c85133f5ed36276d17c64889019f12e4e6bbe8308409",
+      "bytes": 7653
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/02_SCHEMAS/P05_REVIEW_REPORT.schema.json",
+      "sha256": "29be445e8f2d0d4bf6b549020169017ba53cc2c018e46e1161c01dbdceaf72cf",
+      "bytes": 3460
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/02_SCHEMAS/P05_SEGMENTATION_PLAN.schema.json",
+      "sha256": "6bd31a7c058686a8495d95d116314862aae8d2654915423ce5952fa43c9ff9dc",
+      "bytes": 4222
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/02_SCHEMAS/P05_TRACE_EDGE.schema.json",
+      "sha256": "33178e98f07210c3740641a62f2d969f14082a8e2a611a895e3498498273f53d",
+      "bytes": 1573
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/05_GOVERNANCE/01_INTERFACES_AND_OWNERSHIP.md",
+      "sha256": "c043532b0ff42f6a6602eb38e80402300bade261130e934e522456084b1d91d9",
+      "bytes": 2747
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/05_GOVERNANCE/02_WORKED_EXAMPLE.md",
+      "sha256": "407bd64607ece9e019018585aedd4f5afb24cced283d56b8f6eb24333caf39a4",
+      "bytes": 2321
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/05_GOVERNANCE/03_ACCEPTANCE_AND_NEGATIVES.md",
+      "sha256": "44342c8d4f1bf3c7b7fcba0487c6b50f7a8ca31b34d0d34394094f355df43d6e",
+      "bytes": 2166
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/05_GOVERNANCE/05_TASK_TEMPLATE_POLICY.md",
+      "sha256": "dabfb3fb9eb2bf843261b6aeab0d0e1c3c2de728348fa22e46ab67e66428e27e",
+      "bytes": 1330
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/05_GOVERNANCE/07_REQUIREMENT_TRACE_SUMMARY.md",
+      "sha256": "f71962116b2429edea84330437e9f265b22e673e4f98a15e7f2fd72d89420c98",
+      "bytes": 2470
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/05_GOVERNANCE/08_FAILURE_RECOVERY_MATRIX.md",
+      "sha256": "40682bf1fcfff50da4deb898fc8bb4c80d3908ec6134334ab302bc6c71ebb75b",
+      "bytes": 3267
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/05_TASK_TEMPLATES/MODULARIZATION_TASK.template.md",
+      "sha256": "7d7824282c568d23f1ad686c33bbdb27267da686066fa3176a8cf2cebd644f30",
+      "bytes": 1337
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/05_TASK_TEMPLATES/PACKAGE_PLANNING_TASK.template.md",
+      "sha256": "90b36874d3474f9737e981db6328f7456a56dfff7047c1eafcbdefb640e3233b",
+      "bytes": 1464
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P05/05_TASK_TEMPLATES/SEGMENTATION_TASK.template.md",
+      "sha256": "488bedf2f3e29d1a9b438064547be8dbff2925242f73138b55876d75fe7a9a2b",
+      "bytes": 1368
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/01_CONTRACTS/01_AUTHORITY_AND_SCOPE.md",
+      "sha256": "71a1acdb0bc71742016018269cd41afec0f7087be211c3cd8ab66368233f7666",
+      "bytes": 3271
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/01_CONTRACTS/02_INPUT_SNAPSHOT_AND_TEMPLATE_GATES.md",
+      "sha256": "b0559b588fc6c0edac9d81a7442403908b4fb71862db1beb0f6eb477d4009d32",
+      "bytes": 3575
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/01_CONTRACTS/03_SPECIFICATION_TASK_HANDOFF.md",
+      "sha256": "aa557938a1af1a5aaee6a73ceca8a86501fdd11433930cc12a5c830015f1f323",
+      "bytes": 3576
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/01_CONTRACTS/04_YIN_CONTRACT.md",
+      "sha256": "cdd42146df27e4b89495191b965fbfbece0375e19864da9716aebbd9f671ca60",
+      "bytes": 3269
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/01_CONTRACTS/05_YANG_CONTRACT.md",
+      "sha256": "4eab351e5ea2996cce911fd1f019e1a8d0b1df5dd1e5161e9b306f647d4728cd",
+      "bytes": 2926
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/01_CONTRACTS/06_PAIRING_IDS_AND_DOCUMENT_INDEX.md",
+      "sha256": "2232054d2bdd6998eb8bd84de5ffc479d29ca44cb93b2582760238445c74d2d8",
+      "bytes": 3062
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/01_CONTRACTS/07_LANGUAGE_FORMAT_AND_RISK_POLICY.md",
+      "sha256": "cd81cdb14aa1b14bc935b2d5204fb76b1b77a2b4a6be502118c17220c85fab2c",
+      "bytes": 3018
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/01_CONTRACTS/08_COVERAGE_TRACEABILITY.md",
+      "sha256": "f100340e8b74d6bfb932bf68ee7dd6e637997dda0afc34f5353fd7f91d9fbb09",
+      "bytes": 3522
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/01_CONTRACTS/09_CROSS_MODULE_AND_FUNCTIONAL_CORE.md",
+      "sha256": "55a625052d9da992537bf1cca61dbbe3fabf426e26d621ef155a7dc5d0c7115f",
+      "bytes": 3490
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/01_CONTRACTS/10_RETURN_IMPORT_AND_VALIDATOR.md",
+      "sha256": "de7f93a253032899339b77f7a7bdbfae4ddd9e39ed33258ddb2d5ccce35603f0",
+      "bytes": 3850
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/01_CONTRACTS/11_GATE_A_REPORT_AND_EVIDENCE.md",
+      "sha256": "ea31af20b7c69c1b57f4df53a8d4e6b5b96a97dc9936a6eb2c51f66c42c076cf",
+      "bytes": 3137
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/01_CONTRACTS/12_REPAIR_APPROVAL_FREEZE_AND_P07_HANDOFF.md",
+      "sha256": "2ce39a310d1866706bcc2ef432ad00b78c2dbcaf021154370d1e02ad998b2e9b",
+      "bytes": 3317
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/02_SCHEMAS/P06_APPROVAL_RECORD.schema.json",
+      "sha256": "3c5b4f0034280e57c1acdef9f181f8c137d8c46080e1e5a3abae72635062e93d",
+      "bytes": 2321
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/02_SCHEMAS/P06_COVERAGE_MAP.schema.json",
+      "sha256": "f54919f850da6316fd52813d8063262d9a9022a88b4dd55b42991f36b3dd4387",
+      "bytes": 4436
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/02_SCHEMAS/P06_GATE_A_REPORT.schema.json",
+      "sha256": "4f31f1c35c1e98eb7479aa4b401d98697c3b233fe0629c539b2d6dab92e8aef5",
+      "bytes": 5228
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/02_SCHEMAS/P06_REPAIR_REQUEST.schema.json",
+      "sha256": "9dc534e9e8b6486524e6eb2003aa15b844fc6ec642dbeec46e5152e7950a3d44",
+      "bytes": 4022
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/02_SCHEMAS/P06_SPEC_DOCUMENT_INDEX.schema.json",
+      "sha256": "9d8216da3781988e7595ea493599bcda4baf3666a6a0dbdd6c0965eef0ceca18",
+      "bytes": 5363
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/02_SCHEMAS/P06_SPEC_RETURN.schema.json",
+      "sha256": "0b94e64e8af6f7ae9ea8a28cdfdde2cf63090d0a03b712554d647fb50da0da0d",
+      "bytes": 2397
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/02_SCHEMAS/P06_SPEC_TASK.schema.json",
+      "sha256": "1636f60f2eb4102e169dc1ddbce9c0402a441b609487280b638760f04c07f1f1",
+      "bytes": 7361
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/05_GOVERNANCE/01_SOURCE_AUTHORITY_AND_PHASE_INTERFACES.md",
+      "sha256": "abd71e87cfbf86138a00c89cb30db9e566058181d4ba0f26935078d1c3d3881a",
+      "bytes": 3456
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/05_GOVERNANCE/02_GATE_A_CHECK_REGISTRY.md",
+      "sha256": "2cece78909b4e87fe86a7b56b0b14d62afb3ce6ef506e0d3208c0d70c18f34de",
+      "bytes": 4120
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/05_GOVERNANCE/03_WORKED_EXAMPLE.md",
+      "sha256": "7db41aa95e69e2e2f6b4a4910db81d192a3be69ba063baa437d7ac57200d7f06",
+      "bytes": 2711
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/05_GOVERNANCE/04_THREAT_FAILURE_RECOVERY.md",
+      "sha256": "1052fa5b4cfffa13a5104f8958ba7f0e6d481cb76073148fe40673579d5a5118",
+      "bytes": 2893
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/05_GOVERNANCE/05_P07_HANDOFF_AND_NEXT.md",
+      "sha256": "cc65367e5ecfc64c16d6b917ab6c756b06158b3b568b02fa69c281480faa8b17",
+      "bytes": 2035
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/05_GOVERNANCE/06_REQUIREMENTS_AND_TEST_MAPPING.md",
+      "sha256": "f1770f00234f780a14fec0c2c10b050ed82f0cc3ca4832f0e95cbb98526756db",
+      "bytes": 2613
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/05_TASK_TEMPLATES/COMBINED_SPECIFICATION_TASK.md",
+      "sha256": "0d01224e5b92876157eccc62de2b9b9436f321dc3ec91a3d4527f464d5a1b94c",
+      "bytes": 1720
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/05_TASK_TEMPLATES/SPECIFICATION_REPAIR_TASK.md",
+      "sha256": "a8b525d43c9aab0fa920513f7bc23dbf674293d6ea5fc3f123163e8ef0e9f179",
+      "bytes": 1667
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/05_TASK_TEMPLATES/YANG_CREATION_TASK.md",
+      "sha256": "8d4d66172937a4db06367e061436f483e19d93816554ae68f1a6d07a649939bd",
+      "bytes": 2107
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P06/05_TASK_TEMPLATES/YIN_CREATION_TASK.md",
+      "sha256": "697776ad1a8b48e67cfcae3746f10352e50abd0c336d090aec12dcd61e944175",
+      "bytes": 2238
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/01_CONTRACTS/01_AUTHORITY_SOURCE_BOUNDARY.md",
+      "sha256": "fa74edd6cc0438dd32cefb2befb2b9b6f1a30758afeef424d3120ee3f8c2babf",
+      "bytes": 3960
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/01_CONTRACTS/02_APPROVED_INPUT_SNAPSHOT.md",
+      "sha256": "52983cd7df9d21452bc79b4dd4a27efa9ed61c80dd0f3d185f0ccde28e29724b",
+      "bytes": 3975
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/01_CONTRACTS/03_DOCS_TASK_HANDOFF_AND_TRANSPORT.md",
+      "sha256": "cad4289e6eb8c8d1b0018486169f8428e9e223830422f9fb7dbab1dec3b03801",
+      "bytes": 3876
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/01_CONTRACTS/04_AGENTS_DOCUMENT_CONTRACT.md",
+      "sha256": "3c59b39b3a2a22e27c09bdc7a8f96595729e73aa67ff0cb882476be3b976280d",
+      "bytes": 4005
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/01_CONTRACTS/05_CONTEXT_DOCUMENT_CONTRACT.md",
+      "sha256": "3ac5c11b42820a062f3542c12006d857fd4677a6f8b048e560126ae5bc5ec9ce",
+      "bytes": 3736
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/01_CONTRACTS/06_ACCEPTANCE_DOCUMENT_CONTRACT.md",
+      "sha256": "ac65beabfbcebb0c04d10ef8acd24d1d36bf307fdf9b7f8b7ab7f4b0e5a067ad",
+      "bytes": 3634
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/01_CONTRACTS/07_WORK_UNIT_COVERAGE_AND_OWNERSHIP.md",
+      "sha256": "25b8fd7d3718383970e910674f1b41afb2cb6e491a2acdc482c8b9f596725fef",
+      "bytes": 3696
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/01_CONTRACTS/08_MODEL_VARIANTS_AND_HANDOFF_INDEX.md",
+      "sha256": "0c974db9fbf1d36d3bb7ffa41c5b8705ec185a24283ee74978834e8f69711e74",
+      "bytes": 3341
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/01_CONTRACTS/09_SAFE_RETURN_IMPORT_AND_BUNDLE_PARSER.md",
+      "sha256": "9f7cf194d60d6a962a6d3b40f29b90d615e71d577ca706ccbfac74c4e64c5830",
+      "bytes": 3735
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/01_CONTRACTS/10_GATE_B_CHECK_REGISTRY_AND_DECISION.md",
+      "sha256": "7078647e335b8672d12c55d5faacfc47e26045b7b2b8184996c4f15ad51c8d88",
+      "bytes": 4242
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/01_CONTRACTS/11_REPAIR_REVIEW_APPROVAL_AND_STALENESS.md",
+      "sha256": "1d636bd62b1938fdf0e7d472846ec61f75788936169b1748d98fed0c4e261d22",
+      "bytes": 3657
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/01_CONTRACTS/12_P08_P09_HANDOFF_AND_PHASE_CLOSURE.md",
+      "sha256": "637f110a9776e878779eae9e0f193011a0776e1be1507bea14a14b0a5dc732dd",
+      "bytes": 3415
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/02_SCHEMAS/P07_CODING_HANDOFF_INDEX.schema.json",
+      "sha256": "8993df90123f91608e95bdcf91dc669cb1e11f3003b28dfda99f5136aa68fd02",
+      "bytes": 2513
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/02_SCHEMAS/P07_DOCSET_INDEX.schema.json",
+      "sha256": "68f527b1b36843cf23fa7e69e17c42740f9d426b1e26a6cea3bf98720e99f613",
+      "bytes": 2983
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/02_SCHEMAS/P07_DOCS_RETURN.schema.json",
+      "sha256": "cad0836441f4f7923be1c2e4eca8863e71909732c13a4b766404b27a17e83eb5",
+      "bytes": 2281
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/02_SCHEMAS/P07_DOCS_TASK.schema.json",
+      "sha256": "174cf1a5ee48514834136394805d073e5c161d63110a9854a4a4acba03bb66f1",
+      "bytes": 5269
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/02_SCHEMAS/P07_DOC_COVERAGE_MAP.schema.json",
+      "sha256": "f5a8404864c4a013ec6f8f7faada8a2d51146521b672f92e14e379141e2fbc4c",
+      "bytes": 5337
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/02_SCHEMAS/P07_GATE_B_APPROVAL.schema.json",
+      "sha256": "d07f86689a489992c5dfbea38911cc70ce9ebf446ba47bddb25c0b3637888e15",
+      "bytes": 2388
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/02_SCHEMAS/P07_GATE_B_REPORT.schema.json",
+      "sha256": "2701ef9f8ec7850a783fd1f7dd9d550c263029d59342174d99e7509265f9a478",
+      "bytes": 4108
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/02_SCHEMAS/P07_HANDOFF_INDEX.schema.json",
+      "sha256": "5d0a02c8a93c191b16b0f110414b9913a929b5d872c95d918164b2e9e49f4e22",
+      "bytes": 2251
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/02_SCHEMAS/P07_REPAIR_REQUEST.schema.json",
+      "sha256": "878ade4a8f914c91af2b7ab45e487a704077c6e943d61c1ba491e93260bfa6a0",
+      "bytes": 2742
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/03_FIXTURES/README.md",
+      "sha256": "d13456066d28087e87e794a39144b628d05388c04e53be5aec9aa1572a13dab8",
+      "bytes": 579
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/03_FIXTURES/SYNTHETIC_RETURN/ACCEPTANCE.md",
+      "sha256": "63905466decb09a04307d901895a6c3b909d9f23b7e2dc67edc5e8b9113b15cb",
+      "bytes": 771
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/03_FIXTURES/SYNTHETIC_RETURN/AGENTS.md",
+      "sha256": "585b7854423226402c3f94abba4905bd41de6a2660a40fe4b0fe7974d68462da",
+      "bytes": 809
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/03_FIXTURES/SYNTHETIC_RETURN/CONTEXT.md",
+      "sha256": "53c15d158069c619709e272948c5802a3710c4a76e1b57eed04e4e44a6a5465d",
+      "bytes": 677
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/05_GOVERNANCE/01_SOURCE_AUTHORITY_AND_INTERFACE_MAP.md",
+      "sha256": "9b1d0e7c21ecbc2961756ba409ea5675c8748099e31221bb4a1afe8c0e22cef6",
+      "bytes": 1459
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/05_GOVERNANCE/02_GATE_B_DETAILED_CHECKLIST.md",
+      "sha256": "da3379bdb6c5a5c03e0095be941351a88137dbe802d0ff24498d60a6a9245d81",
+      "bytes": 5163
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/05_GOVERNANCE/03_SYNTHETIC_WALKTHROUGH.md",
+      "sha256": "4ed1e533483a3502f671bdcf402468691c92043ece2a7040a44e3fbdc0190acc",
+      "bytes": 1542
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/05_GOVERNANCE/04_THREAT_FAILURE_RECOVERY.md",
+      "sha256": "4b461d92a882152522dbf284e145c98936c73252f925324bb794818836c0270b",
+      "bytes": 1854
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/05_GOVERNANCE/05_NEXT_PHASE_HANDOFF.md",
+      "sha256": "c8ee6085b4da4b01acc2c34552fc2d5b8c1bc7e2f946cb7ea7df863c569e7a29",
+      "bytes": 1168
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/05_GOVERNANCE/06_REQUIREMENT_AND_TEST_COVERAGE.md",
+      "sha256": "e57cc277ab71c61337f0c9f1902ff77e8a1f5d1b3d68c8071cb235d3b0114025",
+      "bytes": 893
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/05_TASK_TEMPLATES/CREATE_IMPLEMENTATION_DOCS.template.md",
+      "sha256": "2f8b93b46044e499330c5538b4979c2b65b6f6e734f6e4c47825d278a71f6330",
+      "bytes": 1849
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/05_TASK_TEMPLATES/HANDOFF_INDEX.template.md",
+      "sha256": "ab31648ff0b156c3f0611fe3acc0907b630343837bbf4c2a5be06789d3a26c79",
+      "bytes": 820
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/05_TASK_TEMPLATES/REPAIR_IMPLEMENTATION_DOCS.template.md",
+      "sha256": "d7cb7b02cb89f1e4fc6f566638b67b0a95eead2fc87674344bcdd0dfb823936e",
+      "bytes": 1057
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P07/05_TASK_TEMPLATES/SINGLE_WORK_UNIT_EXECUTION.template.md",
+      "sha256": "6ea9eceaa31e7629bcb9a834509b28d25bfeae4a9e10cc5e5142c834a7438bd7",
+      "bytes": 842
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/01_CONTRACT_BOUNDARY_AND_OWNER_AUTHORITY.md",
+      "sha256": "6041e6e33b6ef4a4feda11f33bb13f1ad3cae3e9039e4f5b734daa755010c48c",
+      "bytes": 3620
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/02_ENVELOPE_IDENTITY_AND_SOURCE_BINDING.md",
+      "sha256": "9d41a184a338d2290ec55434bdc6007a7d2349764e5734df01e7d75003a32b65",
+      "bytes": 3774
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/03_COPY_FILE_ZIP_MANUAL_TRANSPORT.md",
+      "sha256": "3fa4df0e406593808d4bbec8030b95ef639dd3706d2008b7e2021fe624bbe83e",
+      "bytes": 2984
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/04_ADAPTER_CAPABILITIES_AND_TRUST.md",
+      "sha256": "33108321c77049a24de36f529ea3a337532d73c23581cabe9a2a4ea5fcaeeb22",
+      "bytes": 3223
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/05_CONSENT_EXPORT_RIGHTS_AND_PRIVACY.md",
+      "sha256": "0954aaaefeb35491e2c437b17721ed6e4911db1f53cd914e26a56206f9824bd2",
+      "bytes": 3162
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/06_BATCH_PLANNING_AND_PARTITION.md",
+      "sha256": "c1a155975e77316eef0c55fa1b43d76c5bca85ed0b845a0b66d67d99e25ab0ce",
+      "bytes": 2926
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/07_FRAGMENT_MANIFEST_REASSEMBLY.md",
+      "sha256": "b155f2a6b2ed7a67ba6680d5ea28448c9988875a8bdd5bae1a272ea7282f587a",
+      "bytes": 2533
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/08_RETURN_IMPORT_AND_ATTRIBUTION.md",
+      "sha256": "97bf75b3e978277edc6aa23d22db65bb92a6930803153596c977ddef7c1d7e19",
+      "bytes": 3111
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/09_REPAIR_HANDOFF_AND_DIAGNOSTICS.md",
+      "sha256": "13dd63002e7983cc2d79b2b5b7fcd076cd3f9a413843aa0b8e789f0d00655143",
+      "bytes": 2217
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/10_DELIVERY_RECEIPTS_FAILURE_RECOVERY.md",
+      "sha256": "56ba1919c18adc723cf04b50577972cef0ed8bfb2340b2f9c6cb5fe50aa99e1a",
+      "bytes": 2602
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/11_BATCH_AND_ADAPTER_UI_ACCESSIBILITY.md",
+      "sha256": "b4929b2f00c8712b1d1005fda5037e341e32840ea0a79faf4179a2ea01e2750c",
+      "bytes": 2758
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/01_CONTRACTS/12_P09_P10_HANDOFF_ACCEPTANCE.md",
+      "sha256": "84cd16a737d1b1338aa0ef3afac35a61cbca35f91b643398c8c837d731ddfc0e",
+      "bytes": 2939
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/02_SCHEMAS/P08_ATTRIBUTION_DECISION.schema.json",
+      "sha256": "4eba6cdc04464f00d071f3b8377cac06176dd5d3edc22c523b32591cba0fad02",
+      "bytes": 1990
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/02_SCHEMAS/P08_BATCH_PLAN.schema.json",
+      "sha256": "31ead8102d70856d327bec3ea53d0f0adbb0e6a4b087d067049fbfd3a3a57ed0",
+      "bytes": 3498
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/02_SCHEMAS/P08_CONSENT_GRANT.schema.json",
+      "sha256": "a5c9fcacdac580d96fd47409a83bc24356e65aa0bfefecb8e782900a6d6d9bc1",
+      "bytes": 1971
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/02_SCHEMAS/P08_DELIVERY_RECEIPT.schema.json",
+      "sha256": "627b28fbd1eee9ba04b3d843ab48ea7d84e91d2651023cbfbeab61d148478b9f",
+      "bytes": 2127
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/02_SCHEMAS/P08_FRAGMENT_SET.schema.json",
+      "sha256": "523ba81db12fdf22d895ec940411a771914d5525608fbd36b164851b17533166",
+      "bytes": 3404
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/02_SCHEMAS/P08_HANDOFF_ENVELOPE.schema.json",
+      "sha256": "e8cae439fa810cf193384ed97a565ddae5fa0d640637fd3f244828f893697e8c",
+      "bytes": 5675
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/02_SCHEMAS/P08_REPAIR_HANDOFF.schema.json",
+      "sha256": "22dc5c77b0cfe978915375a7c2c4c98cebc892c5c1606b26202f345cd8b83b75",
+      "bytes": 3765
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/02_SCHEMAS/P08_RETURN_CANDIDATE.schema.json",
+      "sha256": "789e5b7cfb97ed31a148c1292777a117daec24b3f754fa1c3d8f51737710fe10",
+      "bytes": 3223
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/02_SCHEMAS/P08_TOOL_PROFILE.schema.json",
+      "sha256": "6c7fb459cd1554b8bd5e14cea5e722f5bb1e53ea14e0b6e1db38f98b1cf44ac3",
+      "bytes": 1900
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/02_SCHEMAS/P08_TRANSPORT_MANIFEST.schema.json",
+      "sha256": "329e824f672f95d25170244e430389c5bb277e954742bc2821b16f745824bcb6",
+      "bytes": 2044
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/03_FIXTURES/README.md",
+      "sha256": "b0a01dbafb4596872d91369c87f85c5b244b85d86433ae95509f5f66ccda7322",
+      "bytes": 467
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/03_FIXTURES/SYNTHETIC_TRANSPORT/prompts/generic.md",
+      "sha256": "b6e3dd2b3452c460d050854453a7e650489812a2bd39a9507a015d7c7ea4a2a6",
+      "bytes": 66
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/05_GOVERNANCE/01_AUTHORITY_AND_DEPENDENCY_LOCK.md",
+      "sha256": "d394f7695741c60f4310bff888f25faa9dbacb790ef4d741a902b553ba496e7e",
+      "bytes": 1122
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/05_GOVERNANCE/02_REQUIREMENT_AND_DECISION_COVERAGE.md",
+      "sha256": "4a92a9d26f5255eff2a990ca15e071594bb3facb1242061fa79a6f76df7260e6",
+      "bytes": 1045
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/05_GOVERNANCE/03_THREAT_FAILURE_MATRIX.md",
+      "sha256": "7c3a2e95d2300d6a15cc633fc9197b36e79eee8b1d9b5cb35d60f85f8cf5f808",
+      "bytes": 1673
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/05_GOVERNANCE/04_REFERENCE_RUN.md",
+      "sha256": "569f74296b2225c4959a86178cf50733672cb695ed1318036cd28f12ad2d5d13",
+      "bytes": 1819
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/05_GOVERNANCE/05_P09_P10_HANDOFF.md",
+      "sha256": "81040e8b24f8792672c90faf06d79cc72a8226481bc28ca6ffe850a74a7256db",
+      "bytes": 1230
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/05_GOVERNANCE/06_IMPLEMENTATION_CHECKLIST.md",
+      "sha256": "7da5bc2614b8e583e3543580c5fc3215c4e361ac5a198410e7e838bde82d5a5c",
+      "bytes": 1427
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/05_GOVERNANCE/07_CROSS_PHASE_COMPATIBILITY.md",
+      "sha256": "7f7cac9292b615d6f008a460f0ce547575762273d687259e9c06679ad8f1c50d",
+      "bytes": 4010
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/06_TASK_TEMPLATES/BATCH_INDEX.template.md",
+      "sha256": "b24155b217e906e1a468ecbb186be6041730c7cc263e7394ad2289688cd1eb86",
+      "bytes": 453
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/06_TASK_TEMPLATES/EXPORT_HANDOFF.template.md",
+      "sha256": "95ea11a7828011dbf1e7436f4594dfa409bf2c6a9c47a049e5c0cb5d413fd68d",
+      "bytes": 714
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/06_TASK_TEMPLATES/REPAIR_HANDOFF.template.md",
+      "sha256": "dc5b7cd29f43978bf7925cbda6c308685fba7bd2fbe4faa862e1167674c5ff47",
+      "bytes": 458
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P08/06_TASK_TEMPLATES/RETURN_README.template.md",
+      "sha256": "df74714cef29014b6da52c1d12d23efd0a9f86fb3b4e3e1f18802625704176e8",
+      "bytes": 363
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/01_CONTRACTS/01_AUTHORITY_BOUNDARY.md",
+      "sha256": "90601b93e33b79a538a3a65e24cd6f01da676f5bece051aef53de62adedbacad",
+      "bytes": 3954
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/01_CONTRACTS/02_CODING_HANDOFF.md",
+      "sha256": "62fa2de744d3b46e8f9e8a74e18a9b0c18122b4913379c6f95f1444d7086bd23",
+      "bytes": 3158
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/01_CONTRACTS/03_RETURN_IMPORT.md",
+      "sha256": "aa1e5b2e506bd828e7d09cca5c6f27b983df081670a7b6240421f7e28cf86ae8",
+      "bytes": 3204
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/01_CONTRACTS/04_EVIDENCE_PROVENANCE.md",
+      "sha256": "f812c65fbd24e93d73b4619405cee461e54f77a72c103dfb39b113d293fafb89",
+      "bytes": 3458
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/01_CONTRACTS/05_STATIC_CONFORMANCE.md",
+      "sha256": "83f8cb5ef916211b7ca744bbcd2675dded8e03dcf0b9da21495b7f7ff2ae6e0f",
+      "bytes": 2935
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/01_CONTRACTS/06_TRACE_TEST_MATRIX.md",
+      "sha256": "5aad50040fa947601824e90e1dedb072a91ecbe1629f0cc203850e9dff5a6d85",
+      "bytes": 2983
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/01_CONTRACTS/07_GATE_C_DECISION.md",
+      "sha256": "7aae4d186f2bc46667a2d0587becc37d7b41ebc6a5b768dabdfc92c52f3308b2",
+      "bytes": 3739
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/01_CONTRACTS/08_UNIT_ACCEPTANCE.md",
+      "sha256": "92e623fc3f82dbcff690a88bcd031f90f7bf7f941fd0a94bccf94ae2eb8e83f5",
+      "bytes": 2521
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/01_CONTRACTS/09_PACKAGE_CLOSURE.md",
+      "sha256": "9a7d1fcdf891bd1a7dd39c4a15acd7af3d658db99c3c4804b6f488f9b07a1817",
+      "bytes": 2649
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/01_CONTRACTS/10_PROJECT_RELEASE_SEPARATION.md",
+      "sha256": "72272d8973407d30d1ab9852ed73e6af66b19fa75a9b99f34dbde33d99ccead0",
+      "bytes": 2443
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/01_CONTRACTS/11_REPAIR_CHANGE_REVISION.md",
+      "sha256": "83cd8f866f7a3171f186c39872f2604fc9adc5379f3f02af0b159f89a439505e",
+      "bytes": 2780
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/01_CONTRACTS/12_UI_REPORTING_P10.md",
+      "sha256": "10cd46ac64146fd6cdb3caa2901921644091396df37819028d4334a265a47f4f",
+      "bytes": 2928
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/02_SCHEMAS/P09_CHANGED_FILE_MANIFEST.schema.json",
+      "sha256": "a6ad423eca20dd85baaeb2a2d1490ff7ce51ca56ae58a120de10e54eeabfeda5",
+      "bytes": 2617
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/02_SCHEMAS/P09_CHANGE_REQUEST.schema.json",
+      "sha256": "2a12040163ef5e25c580deb2c235c7535d6d8d12424e1e05899dc778df7c3295",
+      "bytes": 2272
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/02_SCHEMAS/P09_CODE_RETURN.schema.json",
+      "sha256": "76a2699b2440798d3898064c453bf1b51c8263f99fe683c28174789b2e5af083",
+      "bytes": 3155
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/02_SCHEMAS/P09_CODING_WORK_ORDER.schema.json",
+      "sha256": "1f1fad5844f5c460a838ddd151be274c7c5cd83bc5449d85f8c97f70cb9abe24",
+      "bytes": 2841
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/02_SCHEMAS/P09_EXTERNAL_TEST_EVIDENCE.schema.json",
+      "sha256": "ed514e4419658f81b31b22639308754f22307dbec167c024158adc7bb38fba62",
+      "bytes": 3506
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/02_SCHEMAS/P09_GATE_C_REPORT.schema.json",
+      "sha256": "9f408b3e8eca3213e0d7fa144d284795a922347232e8af0425848f556c4cd729",
+      "bytes": 4845
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/02_SCHEMAS/P09_PACKAGE_CLOSURE.schema.json",
+      "sha256": "fb5eae6faa77610462e81c09ccf32b2def087024981a9d11c667870e86d2a4a3",
+      "bytes": 3773
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/02_SCHEMAS/P09_PROJECT_INTEGRATION_REPORT.schema.json",
+      "sha256": "8b33b11e574d2d1f0afe3749d8cb870bbf2ebe5195d98188eba8a060a1422a7a",
+      "bytes": 3785
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/02_SCHEMAS/P09_REPAIR_HANDOFF.schema.json",
+      "sha256": "83a8f2b5f21f2a010e018abab150c123d5647c89f01d8706efcc581d45b41a46",
+      "bytes": 2510
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/02_SCHEMAS/P09_SEMANTIC_REVIEW.schema.json",
+      "sha256": "d5fd96295654b0e0d89497d24559d71ffc1042396f59f3ad0120cf4864ec246e",
+      "bytes": 2018
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/02_SCHEMAS/P09_TRACEABILITY_MAP.schema.json",
+      "sha256": "496449d44c072202116ea305872fd67a4bc31e94b49a35c8cf22984eb618ee15",
+      "bytes": 3772
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/02_SCHEMAS/P09_WORK_UNIT_APPROVAL.schema.json",
+      "sha256": "638a486a700210f9d06132462eda9c0c8dece78aa8a286a7834bf4030baaba00",
+      "bytes": 2734
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/03_FIXTURES/README.md",
+      "sha256": "d2c5c539a4c9c1bae0254287b33b6983f5f47177434eec783bc6b868fc1d778c",
+      "bytes": 696
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/05_GOVERNANCE/01_AUTHORITY_DEPENDENCY_LOCK.md",
+      "sha256": "1f08d9eddf51c5624120ca346f4a2e8db65e7854537f7f749b05a768c614f5f2",
+      "bytes": 2062
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/05_GOVERNANCE/02_REQUIREMENTS_CROSS_MAP.md",
+      "sha256": "0133de7bb4601ff2ceb8c92d45c6d89a175ea1202780e5bc06080e2cfd399e2e",
+      "bytes": 1638
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/05_GOVERNANCE/03_GATE_C_DECISION_TABLE.md",
+      "sha256": "bff2ef0d3a171c20c15bae3af643ae440d2fc30e0ccb6b69b194d197faf00cc9",
+      "bytes": 2592
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/05_GOVERNANCE/04_REFERENCE_RUN.md",
+      "sha256": "c9897ccc6f5ab76641d2b44ee6c21e843565a2259828298058c2ffb22db2b05e",
+      "bytes": 2834
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/05_GOVERNANCE/05_SECURITY_FAILURE_RECOVERY.md",
+      "sha256": "0a66f15e5cff872efab1d507f520c3f01751c9c8d02182f7c2e6c4f992bf7d10",
+      "bytes": 2082
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/05_GOVERNANCE/06_P10_HANDOFF.md",
+      "sha256": "24681abf6fddf237746b4ce8c7894707857cf5d6da1e35f5932d18d0c4b62cf7",
+      "bytes": 1561
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/05_GOVERNANCE/07_IMPLEMENTATION_CHECKLIST.md",
+      "sha256": "9abe66b4287ac9795919b2ae19dc26f886f3b93847be6f9bcf9c180a44db0a39",
+      "bytes": 1261
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/05_GOVERNANCE/08_COMPATIBILITY_MAPPING.md",
+      "sha256": "68a6989a8a22693067ee7e8e7a735260759f6a69cb0f8828e1c94450d2170dad",
+      "bytes": 2807
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/06_TASK_TEMPLATES/CHANGE_REQUEST.template.md",
+      "sha256": "f3aab90bff488c59d02ab81adc18f260d480e67ed76ffb1c77bd73120b0cc744",
+      "bytes": 669
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/06_TASK_TEMPLATES/CODING_HANDOFF.template.md",
+      "sha256": "524eaa3d86c008cdcda2b06e60aa236fda5bc778969bdaea1d8c9baa6f44d033",
+      "bytes": 1329
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/06_TASK_TEMPLATES/PACKAGE_CLOSEOUT.template.md",
+      "sha256": "2981433a2eab34ed6cd9ded1868125340558c8a8de941cfdb58fc32d73235b4e",
+      "bytes": 631
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/06_TASK_TEMPLATES/REPAIR_HANDOFF.template.md",
+      "sha256": "0a3aa18445fffd147b53ab0d06883c5d7e6d0319f07607e2bef2c981a817d40b",
+      "bytes": 625
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/06_TASK_TEMPLATES/RETURN_README.template.md",
+      "sha256": "9804408fc19931a7e12cc1eca5bdbbe0edc4e96f79facb67d799167e2e0399a6",
+      "bytes": 841
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P09/06_TASK_TEMPLATES/REVIEW_REQUEST.template.md",
+      "sha256": "98c15597ddf733188be159d5cb697e97a4d82b215eb35a346feb42903d3b796c",
+      "bytes": 534
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P10/02_SCHEMAS/P10_AUDIT_EVIDENCE.schema.json",
+      "sha256": "588f6c049bcae9c126d587a14e930d24fdf848079775dcaf71cc84a72ff9502d",
+      "bytes": 1689
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P10/02_SCHEMAS/P10_FINDING.schema.json",
+      "sha256": "3147cf09582833d0f854a3ac77de1a044b3ad78c23ba84b45a955e4dd0aabfb2",
+      "bytes": 1267
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P10/02_SCHEMAS/P10_FREEZE_DECISION.schema.json",
+      "sha256": "ca096535f0eb10bb97767f1bf9a13afb2125bbf28d170a8d0736e67162312a5d",
+      "bytes": 1931
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P10/02_SCHEMAS/P10_IMPORT_POLICY.schema.json",
+      "sha256": "964b18262bb02aea1a66c1e22613ffb867024b1eb96ef94f90d71e0b87613ccb",
+      "bytes": 1252
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P10/02_SCHEMAS/P10_IMPORT_REPORT.schema.json",
+      "sha256": "9d99fb2f7e4208386285c7b55b3a7d35f2c560776b6ec2a3505d62b36121ded6",
+      "bytes": 2487
+    },
+    {
+      "path": "04_CANONICAL_PHASE_DOCUMENTS/P10/03_FIXTURES/README.md",
+      "sha256": "d79f832b628672a4b7dd374c37a3d3ef4c2330ef41f7ced83d22a831caca65c1",
+      "bytes": 535
+    },
+    {
+      "path": "05_AUDIT/FINAL_CROSS_AUDIT.md",
+      "sha256": "048f96658f95b5559b28bf1e33e837a373b00830804881c5031b02709fe14550",
+      "bytes": 7590
+    },
+    {
+      "path": "05_AUDIT/REMEDIATION_DELTA.md",
+      "sha256": "6b796dd7f80b2045040374d76a6d2d1894d771361be9ddb91a095ed089711354",
+      "bytes": 1635
+    },
+    {
+      "path": "README.md",
+      "sha256": "0fe85ac1c6defc2a298b257d9514b390888aac72379a63c34bca45a282432f32",
+      "bytes": 3636
+    }
+  ]
+}

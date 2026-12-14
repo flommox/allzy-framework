@@ -1,0 +1,159 @@
+{
+  "$id": "https://example.invalid/ifa/p09/P09_TRACEABILITY_MAP.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Draft architecture contract; fixtures synthetic, not product runtime evidence",
+  "properties": {
+    "approved_docset_digest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "approved_spec_digest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "implementation_revision": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "map_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "package_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "project_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "rows": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "acceptance_ids": {
+            "items": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "minItems": 1,
+            "type": "array",
+            "uniqueItems": true
+          },
+          "code_refs": {
+            "items": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "minItems": 0,
+            "type": "array",
+            "uniqueItems": true
+          },
+          "coverage_status": {
+            "enum": [
+              "COVERED",
+              "MISSING",
+              "CLAIMED",
+              "NOT_APPLICABLE"
+            ],
+            "type": "string"
+          },
+          "evidence_ids": {
+            "items": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "minItems": 0,
+            "type": "array",
+            "uniqueItems": true
+          },
+          "reason": {
+            "minLength": 0,
+            "type": "string"
+          },
+          "review_refs": {
+            "items": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "minItems": 0,
+            "type": "array",
+            "uniqueItems": true
+          },
+          "source_spec_digest": {
+            "pattern": "^[0-9a-f]{64}$",
+            "type": "string"
+          },
+          "test_refs": {
+            "items": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "minItems": 0,
+            "type": "array",
+            "uniqueItems": true
+          },
+          "work_unit_id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "yang_obligation_id": {
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "required": [
+          "yang_obligation_id",
+          "source_spec_digest",
+          "work_unit_id",
+          "code_refs",
+          "acceptance_ids",
+          "test_refs",
+          "evidence_ids",
+          "coverage_status",
+          "review_refs",
+          "reason"
+        ],
+        "type": "object"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "source_snapshot_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "unresolved_obligation_ids": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "work_unit_id": {
+      "minLength": 1,
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "project_id",
+    "package_id",
+    "work_unit_id",
+    "source_snapshot_id",
+    "approved_spec_digest",
+    "approved_docset_digest",
+    "implementation_revision",
+    "rows",
+    "unresolved_obligation_ids",
+    "map_sha256"
+  ],
+  "title": "P09_TRACEABILITY_MAP",
+  "type": "object"
+}

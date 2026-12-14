@@ -1,0 +1,2 @@
+# Manual example handoff (synthetic)
+Goal: implement bounded parser change. Current source and code pins: obtain from authorized live manifest; absent in this example. Actual steps: none. Tests: NOT_RUN. Next: verify current sources and permissions, prepare sufficient context, run authorized implementation and actual checks. Pending: all criteria. No durable Memory promotion or host activation claim.

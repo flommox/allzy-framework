@@ -1,0 +1,359 @@
+{
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "binding",
+    "relation_id",
+    "producer",
+    "consumer",
+    "comparison",
+    "source_refs"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "binding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "run_id",
+        "baseline_digest",
+        "scope_id",
+        "spec_digest",
+        "code_digest",
+        "policy_digest"
+      ],
+      "properties": {
+        "run_id": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 180,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9:._/-]*$"
+        },
+        "baseline_digest": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "scope_id": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 180,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9:._/-]*$"
+        },
+        "spec_digest": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "code_digest": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "policy_digest": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      }
+    },
+    "relation_id": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 180,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9:._/-]*$"
+    },
+    "producer": {
+      "type": "object",
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "additionalProperties": false,
+      "required": [
+        "module_id",
+        "contract_id",
+        "version",
+        "operation_id",
+        "transport",
+        "request_schema_digest",
+        "response_schema_digest",
+        "error_set",
+        "auth_scope",
+        "idempotency",
+        "ordering",
+        "timeout_ms",
+        "compatibility_profile"
+      ],
+      "properties": {
+        "module_id": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 180,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9:._/-]*$"
+        },
+        "contract_id": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 180,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9:._/-]*$"
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "operation_id": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 180,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9:._/-]*$"
+        },
+        "transport": {
+          "type": "string",
+          "minLength": 1
+        },
+        "request_schema_digest": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "response_schema_digest": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "error_set": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 3,
+            "maxLength": 180,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9:._/-]*$"
+          }
+        },
+        "auth_scope": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 3,
+            "maxLength": 180,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9:._/-]*$"
+          }
+        },
+        "idempotency": {
+          "enum": [
+            "REQUIRED",
+            "OPTIONAL",
+            "FORBIDDEN"
+          ]
+        },
+        "ordering": {
+          "enum": [
+            "ORDERED",
+            "UNORDERED"
+          ]
+        },
+        "timeout_ms": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "compatibility_profile": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 180,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9:._/-]*$"
+        }
+      }
+    },
+    "consumer": {
+      "type": "object",
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "additionalProperties": false,
+      "required": [
+        "module_id",
+        "contract_id",
+        "version",
+        "operation_id",
+        "transport",
+        "request_schema_digest",
+        "response_schema_digest",
+        "error_set",
+        "auth_scope",
+        "idempotency",
+        "ordering",
+        "timeout_ms",
+        "compatibility_profile"
+      ],
+      "properties": {
+        "module_id": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 180,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9:._/-]*$"
+        },
+        "contract_id": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 180,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9:._/-]*$"
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "operation_id": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 180,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9:._/-]*$"
+        },
+        "transport": {
+          "type": "string",
+          "minLength": 1
+        },
+        "request_schema_digest": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "response_schema_digest": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "error_set": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 3,
+            "maxLength": 180,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9:._/-]*$"
+          }
+        },
+        "auth_scope": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 3,
+            "maxLength": 180,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9:._/-]*$"
+          }
+        },
+        "idempotency": {
+          "enum": [
+            "REQUIRED",
+            "OPTIONAL",
+            "FORBIDDEN"
+          ]
+        },
+        "ordering": {
+          "enum": [
+            "ORDERED",
+            "UNORDERED"
+          ]
+        },
+        "timeout_ms": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "compatibility_profile": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 180,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9:._/-]*$"
+        }
+      }
+    },
+    "comparison": {
+      "type": "object",
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "additionalProperties": false,
+      "required": [
+        "method",
+        "status",
+        "witness_refs",
+        "checked_dimensions"
+      ],
+      "properties": {
+        "method": {
+          "enum": [
+            "SCHEMA_SUBTYPING",
+            "DECLARED_COMPATIBILITY",
+            "PROTOCOL_SIMULATION"
+          ]
+        },
+        "status": {
+          "enum": [
+            "COMPATIBLE_CANDIDATE",
+            "INCOMPATIBLE",
+            "UNKNOWN"
+          ]
+        },
+        "witness_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 3,
+            "maxLength": 180,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9:._/-]*$"
+          }
+        },
+        "checked_dimensions": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "REQUEST",
+              "RESPONSE",
+              "ERRORS",
+              "AUTH",
+              "IDEMPOTENCY",
+              "ORDERING",
+              "TIMEOUT",
+              "VERSION",
+              "TRANSPORT"
+            ]
+          }
+        }
+      }
+    },
+    "source_refs": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "source_id",
+          "source_digest",
+          "locator"
+        ],
+        "properties": {
+          "source_id": {
+            "type": "string",
+            "minLength": 3,
+            "maxLength": 180,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9:._/-]*$"
+          },
+          "source_digest": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "locator": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 1500
+          },
+          "authority": {
+            "enum": [
+              "NORMATIVE",
+              "INFORMATIVE",
+              "EXAMPLE",
+              "HISTORICAL",
+              "EXCLUDED"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "$id": "https://example.invalid/yyscc/p07/cross-interface-pair.schema.json"
+}

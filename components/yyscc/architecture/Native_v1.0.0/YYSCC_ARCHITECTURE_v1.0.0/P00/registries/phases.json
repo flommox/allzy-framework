@@ -1,0 +1,191 @@
+{
+  "schema_version": "1.0.0",
+  "p00_status": "BASELINE_FROZEN",
+  "phases": [
+    {
+      "phase_id": "P01",
+      "slug": "PRODUCT_MASTER",
+      "title": "Product Master & Framework Boundaries",
+      "owner_scope": "Kanonischer Scope, Rollen, Prozessabgrenzung, Consumer-/Core-Grenzen",
+      "hard_dependencies": [],
+      "final_filename": "YYSCC_P01_PRODUCT_MASTER_ARCHITECTURE_FINAL_v1.0.0.zip",
+      "requirements_category": "PRODUCT_MASTER",
+      "execution_kind": "architecture_documentation",
+      "status": "NOT_STARTED"
+    },
+    {
+      "phase_id": "P02",
+      "slug": "CONTRACT_MODEL",
+      "title": "Specification & Contract Model",
+      "owner_scope": "Spec-Manifest, normativer Contract, Schema-Typen, Revisionen und Baseline",
+      "hard_dependencies": [
+        "P01"
+      ],
+      "final_filename": "YYSCC_P02_CONTRACT_MODEL_ARCHITECTURE_FINAL_v1.0.0.zip",
+      "requirements_category": "CONTRACT_MODEL",
+      "execution_kind": "architecture_documentation",
+      "status": "NOT_STARTED"
+    },
+    {
+      "phase_id": "P03",
+      "slug": "TRACEABILITY",
+      "title": "Traceability & Coverage Engine",
+      "owner_scope": "Referenzgraph, Vollständigkeitsnachweis, Anwendbarkeit und ungeklärte Features",
+      "hard_dependencies": [
+        "P02"
+      ],
+      "final_filename": "YYSCC_P03_TRACEABILITY_ARCHITECTURE_FINAL_v1.0.0.zip",
+      "requirements_category": "TRACEABILITY",
+      "execution_kind": "architecture_documentation",
+      "status": "NOT_STARTED"
+    },
+    {
+      "phase_id": "P04",
+      "slug": "GATE_ENGINE",
+      "title": "Conformance Engine & Decision Policies",
+      "owner_scope": "Pipeline, Engine, Gate-Algorithmen, Zustände, Policys, Fehlerbehandlung",
+      "hard_dependencies": [
+        "P02",
+        "P03"
+      ],
+      "final_filename": "YYSCC_P04_GATE_ENGINE_ARCHITECTURE_FINAL_v1.0.0.zip",
+      "requirements_category": "GATE_ENGINE",
+      "execution_kind": "architecture_documentation",
+      "status": "NOT_STARTED"
+    },
+    {
+      "phase_id": "P05",
+      "slug": "STATIC",
+      "title": "Static Analysis & Contract Verification",
+      "owner_scope": "AST/Schema/API/State/Invariant/Pattern-Adapter und statische Nachweise",
+      "hard_dependencies": [
+        "P02",
+        "P03",
+        "P04"
+      ],
+      "final_filename": "YYSCC_P05_STATIC_ARCHITECTURE_FINAL_v1.0.0.zip",
+      "requirements_category": "STATIC",
+      "execution_kind": "architecture_documentation",
+      "status": "NOT_STARTED"
+    },
+    {
+      "phase_id": "P06",
+      "slug": "RUNTIME",
+      "title": "Runtime Verification & Isolated Testing",
+      "owner_scope": "Test-Cases, isolierte Runner, dynamische Evidenz und negative Tests",
+      "hard_dependencies": [
+        "P02",
+        "P03",
+        "P04"
+      ],
+      "final_filename": "YYSCC_P06_RUNTIME_ARCHITECTURE_FINAL_v1.0.0.zip",
+      "requirements_category": "RUNTIME",
+      "execution_kind": "architecture_documentation",
+      "status": "NOT_STARTED"
+    },
+    {
+      "phase_id": "P07",
+      "slug": "SEMANTIC_CROSS",
+      "title": "Semantic & Cross-Contract Consistency",
+      "owner_scope": "Spec-Konflikt, KI-Review-Grenzen, modulübergreifende Invarianten",
+      "hard_dependencies": [
+        "P02",
+        "P03",
+        "P04"
+      ],
+      "final_filename": "YYSCC_P07_SEMANTIC_CROSS_ARCHITECTURE_FINAL_v1.0.0.zip",
+      "requirements_category": "SEMANTIC_CROSS",
+      "execution_kind": "architecture_documentation",
+      "status": "NOT_STARTED"
+    },
+    {
+      "phase_id": "P08",
+      "slug": "EVIDENCE",
+      "title": "Evidence Integrity & Reproducibility",
+      "owner_scope": "Artefaktintegrität, Provenienz, gegen Manipulation geschützte Evidenz",
+      "hard_dependencies": [
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07"
+      ],
+      "final_filename": "YYSCC_P08_EVIDENCE_ARCHITECTURE_FINAL_v1.0.0.zip",
+      "requirements_category": "EVIDENCE",
+      "execution_kind": "architecture_documentation",
+      "status": "NOT_STARTED"
+    },
+    {
+      "phase_id": "P09",
+      "slug": "REPAIR",
+      "title": "Agent Feedback & Repair Loop",
+      "owner_scope": "Finding-Triage, Repair-Payload, Recheck, Loop Guard, Regression",
+      "hard_dependencies": [
+        "P04",
+        "P05",
+        "P06",
+        "P07",
+        "P08"
+      ],
+      "final_filename": "YYSCC_P09_REPAIR_ARCHITECTURE_FINAL_v1.0.0.zip",
+      "requirements_category": "REPAIR",
+      "execution_kind": "architecture_documentation",
+      "status": "NOT_STARTED"
+    },
+    {
+      "phase_id": "P10",
+      "slug": "INTEGRATIONS",
+      "title": "Exports, CLI, CI/CD & Extension Interfaces",
+      "owner_scope": "öffentliche Ports, Reports, Exitcodes, Adapters/CI/CLI",
+      "hard_dependencies": [
+        "P04",
+        "P08",
+        "P09"
+      ],
+      "final_filename": "YYSCC_P10_INTEGRATIONS_ARCHITECTURE_FINAL_v1.0.0.zip",
+      "requirements_category": "INTEGRATIONS",
+      "execution_kind": "architecture_documentation",
+      "status": "NOT_STARTED"
+    },
+    {
+      "phase_id": "P11",
+      "slug": "SECURITY",
+      "title": "Security, Reliability & Operational Behavior",
+      "owner_scope": "Bedrohungsmodell, Isolation, Races, Privacy, Lifecycle, Recovery",
+      "hard_dependencies": [
+        "P05",
+        "P06",
+        "P08",
+        "P09",
+        "P10"
+      ],
+      "final_filename": "YYSCC_P11_SECURITY_ARCHITECTURE_FINAL_v1.0.0.zip",
+      "requirements_category": "SECURITY",
+      "execution_kind": "architecture_documentation",
+      "status": "NOT_STARTED"
+    },
+    {
+      "phase_id": "P12",
+      "slug": "FINAL_AUDIT",
+      "title": "Final Cross-Audit & Architecture Freeze",
+      "owner_scope": "vollständige Gesamtarchitektur und unabhängiger Phasen-Cross-Audit",
+      "hard_dependencies": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07",
+        "P08",
+        "P09",
+        "P10",
+        "P11"
+      ],
+      "final_filename": "YYSCC_P12_FINAL_AUDIT_ARCHITECTURE_FINAL_v1.0.0.zip",
+      "requirements_category": "FINAL_AUDIT",
+      "execution_kind": "architecture_documentation",
+      "status": "NOT_STARTED"
+    }
+  ]
+}

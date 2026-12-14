@@ -1,0 +1,184 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:yy:scc:p03:schema:inventory-closure:v1",
+  "title": "inventory-closure",
+  "description": "All sources and excluded sources must be reconciled with P02 source_manifest and hashes.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "closure_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "baseline": {
+      "type": "object",
+      "properties": {
+        "manifest_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "lock_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "inventory_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "scope_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "policy_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        }
+      },
+      "required": [
+        "manifest_id",
+        "lock_digest",
+        "inventory_digest",
+        "scope_id",
+        "policy_digest"
+      ],
+      "additionalProperties": false
+    },
+    "inventory_mode": {
+      "type": "string",
+      "enum": [
+        "CLOSED",
+        "OPEN"
+      ]
+    },
+    "source_set_digest": {
+      "type": "string",
+      "pattern": "^sha256:[a-f0-9]{64}$"
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "source_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "revision": {
+            "type": "string",
+            "minLength": 1
+          },
+          "digest": {
+            "type": "string",
+            "pattern": "^sha256:[a-f0-9]{64}$"
+          },
+          "classification": {
+            "type": "string",
+            "enum": [
+              "NORMATIVE",
+              "INFORMATIVE",
+              "EXAMPLE",
+              "HISTORICAL",
+              "EXCLUDED"
+            ]
+          }
+        },
+        "required": [
+          "source_id",
+          "revision",
+          "digest",
+          "classification"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    },
+    "criterion_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
+    },
+    "owner_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "authority_record_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "closure_state": {
+      "type": "string",
+      "enum": [
+        "VERIFIED",
+        "DECLARED_UNVERIFIED",
+        "REJECTED"
+      ]
+    },
+    "excluded_sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "source_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "revision": {
+            "type": "string",
+            "minLength": 1
+          },
+          "digest": {
+            "type": "string",
+            "pattern": "^sha256:[a-f0-9]{64}$"
+          },
+          "classification": {
+            "type": "string",
+            "enum": [
+              "NORMATIVE",
+              "INFORMATIVE",
+              "EXAMPLE",
+              "HISTORICAL",
+              "EXCLUDED"
+            ]
+          }
+        },
+        "required": [
+          "source_id",
+          "revision",
+          "digest",
+          "classification"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0
+    },
+    "unresolved_sources": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0
+    }
+  },
+  "required": [
+    "schema_version",
+    "closure_id",
+    "baseline",
+    "inventory_mode",
+    "source_set_digest",
+    "sources",
+    "criterion_ids",
+    "owner_ref",
+    "authority_record_ref",
+    "closure_state",
+    "excluded_sources",
+    "unresolved_sources"
+  ]
+}

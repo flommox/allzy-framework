@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "phase_id": "P12",
+  "status": "DOCUMENTARY_ARCHITECTURE_FREEZE_V1_0_0",
+  "scope": "ARCHITECTURE_DOCUMENTATION_ONLY",
+  "original_archives_sha_verified": 12,
+  "original_archives_embedded_in_P11": 11,
+  "independent_static_checks_passed": 5089,
+  "independent_static_checks_failed": 0,
+  "independent_json_schemas_meta_checked": 111,
+  "independent_positive_schema_examples_valid": 103,
+  "requirements_traced": 122,
+  "original_requirement_test_scenarios_planned": 904,
+  "p12_test_scenarios_planned": 48,
+  "product_runtime_tests_executed": 0,
+  "organizationally_external_assessor_performed": false,
+  "real_host_sandbox_or_cryptographic_tests_executed": false,
+  "normative_clarification": "P12-DEC-CLI-001",
+  "unresolved_documentary_p0_p1": 0,
+  "evidence_files": [
+    "AUDIT/INDEPENDENT_STATIC_RESULT.json",
+    "AUDIT/P12_REQUIREMENT_TRACE.json",
+    "AUDIT/P12_PLANNED_TESTS.json",
+    "AUDIT/ORIGINAL_ARCHIVE_HASHES.json",
+    "AUDIT/P12_ISSUE_REGISTER.json",
+    "AUDIT/AUTHOR_VALIDATOR_REPLAYS.json",
+    "P12_CLI_EXITCODE_RESOLUTION.md"
+  ]
+}

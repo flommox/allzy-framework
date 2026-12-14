@@ -1,0 +1,97 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:yy:scc:p03:schema:applicability-decision:v1",
+  "title": "applicability-decision",
+  "description": "",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "decision": {
+      "type": "object",
+      "properties": {
+        "decision_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "criterion_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "expression_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "expression_revision": {
+          "type": "string",
+          "minLength": 1
+        },
+        "context_fingerprint": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "baseline_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "scope_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "decision": {
+          "type": "string",
+          "enum": [
+            "IN_SCOPE",
+            "OUT_OF_SCOPE",
+            "UNRESOLVED"
+          ]
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        },
+        "owner_ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "owner_approved": {
+          "type": "boolean"
+        },
+        "approval_evidence_ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "trust_state": {
+          "type": "string",
+          "enum": [
+            "VERIFIED",
+            "UNVERIFIED",
+            "REJECTED"
+          ]
+        }
+      },
+      "required": [
+        "decision_id",
+        "criterion_id",
+        "expression_id",
+        "expression_revision",
+        "context_fingerprint",
+        "baseline_digest",
+        "scope_id",
+        "decision",
+        "reason",
+        "owner_ref",
+        "owner_approved",
+        "trust_state"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schema_version",
+    "decision"
+  ]
+}

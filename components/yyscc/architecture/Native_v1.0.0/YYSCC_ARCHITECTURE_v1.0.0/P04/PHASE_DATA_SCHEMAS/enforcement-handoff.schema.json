@@ -1,0 +1,107 @@
+{
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "gate_decision_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "baseline": {
+      "type": "object",
+      "properties": {
+        "spec_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "code_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "policy_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "tool_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "environment_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        }
+      },
+      "required": [
+        "spec_digest",
+        "code_digest",
+        "policy_digest",
+        "tool_digest",
+        "environment_digest"
+      ],
+      "additionalProperties": false
+    },
+    "gate_status": {
+      "type": "string",
+      "enum": [
+        "PASS",
+        "BLOCKED"
+      ]
+    },
+    "controller_action": {
+      "type": "string",
+      "enum": [
+        "ALLOW",
+        "BLOCK"
+      ]
+    },
+    "eligible_for_release": {
+      "type": "boolean"
+    },
+    "external_enforcement_required": {
+      "type": "boolean"
+    },
+    "block_reasons": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "CONTRACT_FAILURE",
+          "SPEC_CONFLICT",
+          "SPEC_GAP",
+          "COVERAGE_INCOMPLETE",
+          "EVIDENCE_INVALID",
+          "RUNTIME_ERROR",
+          "UNSUPPORTED_CAPABILITY",
+          "POLICY_MISMATCH",
+          "BASELINE_DRIFT",
+          "SECURITY_POLICY",
+          "CANCELLED",
+          "NO_APPLICABLE_CHECKS"
+        ]
+      },
+      "minItems": 0
+    }
+  },
+  "required": [
+    "schema_version",
+    "run_id",
+    "gate_decision_ref",
+    "baseline",
+    "gate_status",
+    "controller_action",
+    "eligible_for_release",
+    "external_enforcement_required",
+    "block_reasons"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:yy:scc:p04:enforcement-handoff:v1",
+  "title": "enforcement-handoff",
+  "description": "P04 architecture contract; cross-object invariants validated semantically"
+}

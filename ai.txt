@@ -1,143 +1,27 @@
-# ai.txt — Allzy Framework
-# Machine-readable AI crawler and training policy
-# Version: 1.2 | Date: 2026-06-14
-# Corresponds to: LICENSE.md Version 1.0 (Effective 2026-06-14)
-
-# -------------------------------------------------------------------
-# SUMMARY
-# Human reading: allowed and encouraged.
-# Search engine indexing for discovery: allowed.
-# User-initiated AI retrieval for explanation or study: allowed.
-# AI model training, dataset ingestion, or scraping: NOT permitted.
-# Product/platform RAG, embedding, system prompt use: NOT permitted.
-# -------------------------------------------------------------------
-
-
-## LEGAL BASIS
-
-This file constitutes a machine-readable reservation of rights for
-text and data mining (TDM) under Article 4(3) of Directive (EU)
-2019/790 (the "DSM Directive") and its national implementations,
-including § 44b of the German Copyright Act (Urheberrechtsgesetz,
-UrhG).
-
-By this notice, Flommox expressly reserves the rights described in
-Article 4(1) of Directive (EU) 2019/790 and § 44b UrhG with respect
-to all materials in this repository and any associated website. The
-TDM exception for AI training, model development, and dataset
-construction therefore does not apply to these materials without
-prior written authorization.
-
-This reservation operates alongside, and does not replace, the
-contractual terms in LICENSE.md. See "RELATIONSHIP TO LICENSE" below.
-
-
-## PERMITTED USES
-
-- Humans may read, reference, and cite this content for research,
-  evaluation, or learning purposes, with attribution.
-
-- Search engines may index this repository and associated website
-  content for the purpose of discovery and linking, subject to any
-  platform-level restrictions in robots.txt.
-
-- User-initiated AI retrieval is permitted where an end user
-  directs an AI system to retrieve, explain, summarize, or answer
-  questions about the framework for their own study, evaluation,
-  or reference — provided this retrieval is initiated on demand
-  by a human user and does not involve ingesting the framework
-  content into a persistent model, index, or product system.
-
-
-## PROHIBITED USES
-
-The following are explicitly NOT permitted without prior written
-authorization:
-
-- Training, fine-tuning, aligning, or otherwise developing any
-  AI or machine learning model using any part of this repository —
-  including documentation, prompt logic, architectural patterns,
-  specifications, naming conventions, or source files.
-
-- Including this content in datasets, corpora, or data pipelines
-  intended for AI model development, evaluation, or benchmarking,
-  whether commercial or otherwise.
-
-- Automated scraping of this content for the purpose of model
-  pre-training, instruction tuning, RLHF data collection, or
-  embedding generation.
-
-- Ingesting this content into retrieval-augmented generation (RAG)
-  systems operating as part of a product or platform, including
-  embedding databases, vector stores, and system prompt stores.
-
-- Integrating this content into an AI assistant's system prompt,
-  agent instructions, or persistent model behavior — whether in a
-  commercial, organizational, or developer-tool context.
-
-- Replicating, adapting, or reverse-engineering the framework's
-  prompt logic, agent architecture, or design system into competing
-  products or systems.
-
-- Redistributing this content in modified form to circumvent
-  these restrictions.
-
-
-## DISTINCTION: INDEXING vs. TRAINING vs. USER-INITIATED RETRIEVAL
-
-Search engine crawlers that index content for the purpose of
-returning it in search results (e.g., Googlebot) are permitted.
-
-AI crawlers that collect content for model training, dataset
-construction, or systematic embedding are not permitted,
-regardless of the organization operating them.
-
-User-initiated retrieval — where a person explicitly asks an
-AI system about this framework for learning or evaluation — is
-permitted. Automated, background, or product-integrated ingestion
-is not permitted, even if framed as serving user needs.
-
-
-## TECHNICAL ENFORCEMENT (robots.txt)
-
-This policy is technically reflected in /robots.txt:
-
-- Search-indexing crawlers (e.g. Googlebot, Bingbot, Applebot,
-  DuckDuckBot) and on-demand/user-initiated AI retrieval crawlers
-  (e.g. ChatGPT-User, OAI-SearchBot, Claude-User, Claude-SearchBot,
-  PerplexityBot, Perplexity-User) are allowed.
-
-- AI training and dataset-construction crawlers (e.g. GPTBot,
-  ClaudeBot, anthropic-ai, Google-Extended, Applebot-Extended,
-  Meta-ExternalAgent, Amazonbot, Bytespider, CCBot, and other known
-  data-harvesting bots) are disallowed.
-
-robots.txt is a voluntary technical signal honored by compliant
-crawlers. It does not limit, and is not a substitute for, the rights
-reserved in this file and in LICENSE.md. A crawler ignoring
-robots.txt does not gain any authorization that this file and
-LICENSE.md do not grant.
-
-
-## ATTRIBUTION
-
-Public references to this framework — in articles, research, or
-tooling — should credit "Allzy Framework" and link to the official
-repository or website.
-
-
-## CONTACT
-
-For licensing inquiries, authorized use requests, or questions
-about this policy, contact:
-
-contact@allzy.de
-
-
-## RELATIONSHIP TO LICENSE
-
-This file states the maintainers' intent and rights reservation for
-AI crawlers and automated systems, including the TDM reservation
-described in "LEGAL BASIS" above. It does not replace or supersede
-the license terms in LICENSE.md or the technical signals in
-robots.txt. In the event of any conflict, LICENSE.md governs.
+# Allzy Framework AI use notice — local final edition, 2026-12-14
+# Project-specific machine-readable key/value declaration; not a universal enforcement standard.
+# The exact authorized license manifest and applicable mandatory law control.
+User-Agent: *
+Scope: rights-cleared covered material only
+Permission-Status: conditional-on-activated-grant
+Inference: allow
+Reading: allow
+Search: allow
+Retrieval: allow
+RAG: allow
+Retrieval-Only-Embeddings: allow
+Agent-Use: allow
+Training: disallow
+Fine-Tuning: disallow
+Alignment-Training: disallow
+Distillation: disallow
+Training-Dataset-Construction: disallow
+TDM-Reservation: 1
+License: LicenseRef-YY-Source-Available-1.0
+License-File: LICENSE.md
+Policy-File: tdm-policy.json
+Prior-Valid-Grants: preserved
+Statutory-Exceptions: preserved
+Activation: pending-exact-member-authorization
+# Mandatory statutory exceptions remain intact. Prior valid grants are not revoked.
+# No public rights grant is activated by this notice. No access control is implied.

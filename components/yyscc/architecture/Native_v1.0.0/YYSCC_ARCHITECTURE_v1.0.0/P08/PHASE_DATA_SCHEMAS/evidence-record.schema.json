@@ -1,0 +1,380 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "evidence_id": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 200,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$"
+    },
+    "binding": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "run_id": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 200,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$"
+        },
+        "scope_id": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 200,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$"
+        },
+        "baseline": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "spec_digest": {
+              "type": "string",
+              "pattern": "^sha256:[0-9a-f]{64}$"
+            },
+            "code_digest": {
+              "type": "string",
+              "pattern": "^sha256:[0-9a-f]{64}$"
+            },
+            "policy_digest": {
+              "type": "string",
+              "pattern": "^sha256:[0-9a-f]{64}$"
+            },
+            "tool_digest": {
+              "type": "string",
+              "pattern": "^sha256:[0-9a-f]{64}$"
+            },
+            "environment_digest": {
+              "type": "string",
+              "pattern": "^sha256:[0-9a-f]{64}$"
+            }
+          },
+          "required": [
+            "spec_digest",
+            "code_digest",
+            "policy_digest",
+            "tool_digest",
+            "environment_digest"
+          ]
+        },
+        "lock_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "test_inventory_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "required_contract_inventory_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        }
+      },
+      "required": [
+        "run_id",
+        "scope_id",
+        "baseline",
+        "lock_digest",
+        "test_inventory_digest",
+        "required_contract_inventory_digest"
+      ]
+    },
+    "source_phase": {
+      "type": "string",
+      "enum": [
+        "P05",
+        "P06",
+        "P07",
+        "EXTERNAL_ADAPTER"
+      ]
+    },
+    "method": {
+      "type": "string",
+      "enum": [
+        "static",
+        "runtime",
+        "formal",
+        "cross_contract",
+        "attested_review"
+      ]
+    },
+    "claim_result": {
+      "type": "string",
+      "enum": [
+        "PASS",
+        "FAIL",
+        "UNKNOWN",
+        "ERROR"
+      ]
+    },
+    "contract_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 3,
+        "maxLength": 200,
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "verification_id": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 200,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$"
+    },
+    "artifact": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "artifact_id": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 200,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$"
+        },
+        "digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "media_type": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "classification": {
+          "type": "string",
+          "enum": [
+            "PUBLIC",
+            "PROJECT_INTERNAL",
+            "CONFIDENTIAL",
+            "SECRET_REF_ONLY"
+          ]
+        },
+        "storage": {
+          "type": "string",
+          "enum": [
+            "LOCAL",
+            "EXTERNAL_REF",
+            "BUNDLE"
+          ]
+        },
+        "locator": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 2048
+        },
+        "size_bytes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "available": {
+          "type": "boolean"
+        },
+        "retention_class": {
+          "type": "string",
+          "enum": [
+            "EPHEMERAL",
+            "PROJECT_CONTROLLED",
+            "AUDIT_RETAINED",
+            "EXTERNAL_POLICY"
+          ]
+        },
+        "encryption": {
+          "type": "string",
+          "enum": [
+            "NONE",
+            "AT_REST_DECLARED",
+            "ENCRYPTED"
+          ]
+        }
+      },
+      "required": [
+        "artifact_id",
+        "digest",
+        "media_type",
+        "classification",
+        "storage",
+        "locator",
+        "size_bytes",
+        "available",
+        "retention_class",
+        "encryption"
+      ]
+    },
+    "producer_attestation": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "attestation_id": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 200,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$"
+        },
+        "issuer_id": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 200,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$"
+        },
+        "key_id": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 200,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$"
+        },
+        "method": {
+          "type": "string",
+          "enum": [
+            "DIGITAL_SIGNATURE",
+            "TRUSTED_LOCAL_COLLECTOR",
+            "EXTERNAL_ATTESTATION"
+          ]
+        },
+        "signature_algorithm": {
+          "type": "string",
+          "enum": [
+            "ED25519",
+            "ECDSA_P256_SHA256",
+            "NONE_LOCAL"
+          ]
+        },
+        "signature_ref": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 2048
+        },
+        "subject_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "statement_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "nonce": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "role": {
+          "type": "string",
+          "enum": [
+            "ANALYZER",
+            "TEST_RUNNER",
+            "FORMAL_VERIFIER",
+            "CROSS_CONTRACT",
+            "ADVISORY_REVIEW"
+          ]
+        },
+        "trust_profile_ref": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 200,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$"
+        }
+      },
+      "required": [
+        "attestation_id",
+        "issuer_id",
+        "key_id",
+        "method",
+        "signature_algorithm",
+        "signature_ref",
+        "subject_digest",
+        "statement_digest",
+        "nonce",
+        "created_at",
+        "role",
+        "trust_profile_ref"
+      ]
+    },
+    "observation_time": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 4096
+      },
+      "minItems": 0
+    },
+    "claim_kind": {
+      "type": "string",
+      "enum": [
+        "ANALYZER_CANDIDATE",
+        "TEST_CANDIDATE",
+        "FORMAL_PROOF_CANDIDATE",
+        "CROSS_CONTRACT_CANDIDATE",
+        "ADVISORY_ONLY"
+      ]
+    },
+    "oracle_ref": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "maxLength": 2048
+    },
+    "test_definition_digest": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "environment_provenance_digest": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "source_record_ref": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 200,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$"
+    }
+  },
+  "required": [
+    "schema_version",
+    "evidence_id",
+    "binding",
+    "source_phase",
+    "method",
+    "claim_result",
+    "contract_ids",
+    "verification_id",
+    "artifact",
+    "producer_attestation",
+    "observation_time",
+    "limitations",
+    "claim_kind",
+    "oracle_ref",
+    "test_definition_digest",
+    "environment_provenance_digest",
+    "source_record_ref"
+  ],
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:yy:scc:p08:evidence-record:v1",
+  "title": "evidence-record",
+  "description": "YYSCC P08 architecture-only contract; cross-object semantics require independent verification"
+}

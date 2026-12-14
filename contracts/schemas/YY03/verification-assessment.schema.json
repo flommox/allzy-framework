@@ -1,0 +1,218 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:yy:verification:1.0.0:verification-assessment",
+  "title": "verification-assessment",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(?:[-+][A-Za-z0-9.-]+)?$"
+    },
+    "plan": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+    },
+    "authority_snapshot": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+    },
+    "policy": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+    },
+    "spec_baseline": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+    },
+    "code_baseline": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+    },
+    "target_scope": {
+      "enum": [
+        "DOCUMENT",
+        "CONTRACT",
+        "CODE",
+        "HOST",
+        "INTEGRATION",
+        "RELEASE"
+      ]
+    },
+    "inventory_closed": {
+      "type": "boolean"
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "criterion": {
+            "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+          },
+          "observation": {
+            "anyOf": [
+              {
+                "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "status": {
+            "enum": [
+              "PASS",
+              "FAIL",
+              "NOT_RUN",
+              "INCONCLUSIVE",
+              "NOT_APPLICABLE",
+              "STALE"
+            ]
+          },
+          "required": {
+            "type": "boolean"
+          },
+          "blocking_reasons": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 0,
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "criterion",
+          "observation",
+          "status",
+          "required",
+          "blocking_reasons"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "deferred_criteria": {
+      "type": "array",
+      "items": {
+        "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "native_blockers": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "verification_status": {
+      "enum": [
+        "PASS",
+        "FAIL",
+        "NOT_RUN",
+        "INCONCLUSIVE",
+        "NOT_APPLICABLE",
+        "STALE"
+      ]
+    },
+    "approval_status": {
+      "enum": [
+        "NOT_SUBMITTED",
+        "PENDING",
+        "APPROVED",
+        "REJECTED",
+        "REVOKED"
+      ]
+    },
+    "approval_ref": {
+      "anyOf": [
+        {
+          "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "integration_status": {
+      "enum": [
+        "NOT_IN_SCOPE",
+        "NOT_INTEGRATED",
+        "STAGED",
+        "INTEGRATED",
+        "CONFLICT",
+        "RECOVERY_REQUIRED"
+      ]
+    },
+    "integration_receipt": {
+      "anyOf": [
+        {
+          "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "release_status": {
+      "enum": [
+        "NOT_IN_SCOPE",
+        "NOT_ASSESSED",
+        "BLOCKED",
+        "ELIGIBLE",
+        "ACCEPTED"
+      ]
+    },
+    "release_decision": {
+      "anyOf": [
+        {
+          "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "schema_version",
+    "id",
+    "revision",
+    "plan",
+    "authority_snapshot",
+    "policy",
+    "spec_baseline",
+    "code_baseline",
+    "target_scope",
+    "inventory_closed",
+    "entries",
+    "deferred_criteria",
+    "native_blockers",
+    "verification_status",
+    "approval_status",
+    "approval_ref",
+    "integration_status",
+    "integration_receipt",
+    "release_status",
+    "release_decision",
+    "limitations"
+  ],
+  "additionalProperties": false
+}

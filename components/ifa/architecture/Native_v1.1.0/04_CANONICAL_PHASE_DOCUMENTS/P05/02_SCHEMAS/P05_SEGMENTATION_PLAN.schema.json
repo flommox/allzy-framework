@@ -1,0 +1,173 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/ifa/p05/P05_SEGMENTATION_PLAN.schema.json",
+  "title": "P05_SEGMENTATION_PLAN",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "project_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "genesis_snapshot_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "blocks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "block_id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+          },
+          "block_type": {
+            "type": "string",
+            "enum": [
+              "TOPIC",
+              "CATEGORY",
+              "CROSS_CUTTING",
+              "OTHER"
+            ]
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_slice_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+            },
+            "minItems": 1
+          },
+          "source_status": {
+            "type": "string",
+            "enum": [
+              "CONFIRMED_SOURCE",
+              "DERIVED_STRUCTURE",
+              "OPEN_QUESTION",
+              "UNSUPPORTED"
+            ]
+          },
+          "parent_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "boundary_notes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 0
+          },
+          "proposal_flags": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 0
+          }
+        },
+        "required": [
+          "block_id",
+          "block_type",
+          "name",
+          "source_slice_ids",
+          "source_status",
+          "parent_id",
+          "boundary_notes",
+          "proposal_flags"
+        ]
+      },
+      "minItems": 1
+    },
+    "source_coverage": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "slice_id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+          },
+          "resolution": {
+            "type": "string",
+            "enum": [
+              "MAPPED",
+              "OPEN_DECISION",
+              "OUT_OF_SCOPE_APPROVED"
+            ]
+          },
+          "target_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+            },
+            "uniqueItems": true
+          },
+          "approval_ref": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "slice_id",
+          "resolution",
+          "target_ids",
+          "approval_ref"
+        ]
+      },
+      "minItems": 1
+    },
+    "open_issue_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+      },
+      "uniqueItems": true
+    },
+    "source_ref_hash": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    }
+  },
+  "required": [
+    "schema_version",
+    "project_id",
+    "genesis_snapshot_id",
+    "revision",
+    "blocks",
+    "source_coverage",
+    "open_issue_ids",
+    "source_ref_hash"
+  ]
+}

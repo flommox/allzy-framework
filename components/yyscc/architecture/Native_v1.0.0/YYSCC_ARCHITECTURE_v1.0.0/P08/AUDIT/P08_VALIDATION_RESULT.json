@@ -1,0 +1,14 @@
+{
+  "phase": "P08",
+  "architecture_only": true,
+  "static_checks": 221,
+  "schema_count": 11,
+  "positive_samples": 20,
+  "negative_samples": 60,
+  "requirements_count": 10,
+  "planned_tests": 80,
+  "runtime_acceptance_executed": false,
+  "actual_crypto_checks_executed": false,
+  "errors": [],
+  "ok": true
+}

@@ -1,0 +1,91 @@
+{
+  "$id": "https://example.org/yyscc/p11/1.0.0/retention-action.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Synthetic architecture exchange schema. Not a production security qualification.",
+  "properties": {
+    "action": {
+      "enum": [
+        "KEEP",
+        "EXPORT",
+        "DELETE"
+      ],
+      "type": "string"
+    },
+    "backup_pending": {
+      "type": "boolean"
+    },
+    "baseline_digest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "data_class": {
+      "enum": [
+        "PUBLIC",
+        "PROJECT_INTERNAL",
+        "CONFIDENTIAL",
+        "SECRET_REF_ONLY"
+      ],
+      "type": "string"
+    },
+    "policy_digest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "public_destination": {
+      "type": "boolean"
+    },
+    "purge_verified": {
+      "type": "boolean"
+    },
+    "raw_secret_bytes": {
+      "type": "boolean"
+    },
+    "record_id": {
+      "maxLength": 128,
+      "minLength": 3,
+      "type": "string"
+    },
+    "retention_days": {
+      "minimum": 0,
+      "type": "integer"
+    },
+    "run_id": {
+      "maxLength": 128,
+      "minLength": 3,
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "state": {
+      "enum": [
+        "APPROVED",
+        "BLOCKED",
+        "PENDING_EXTERNAL_DELETE"
+      ],
+      "type": "string"
+    },
+    "target_consent_verified": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "schema_version",
+    "record_id",
+    "run_id",
+    "baseline_digest",
+    "policy_digest",
+    "action",
+    "retention_days",
+    "data_class",
+    "public_destination",
+    "raw_secret_bytes",
+    "target_consent_verified",
+    "backup_pending",
+    "purge_verified",
+    "state"
+  ],
+  "title": "YYSCC P11 retention-action architecture exchange",
+  "type": "object"
+}

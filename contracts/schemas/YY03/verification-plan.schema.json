@@ -1,0 +1,225 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:yy:verification:1.0.0:verification-plan",
+  "title": "verification-plan",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(?:[-+][A-Za-z0-9.-]+)?$"
+    },
+    "authority_snapshot": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+    },
+    "work_unit": {
+      "anyOf": [
+        {
+          "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "policy": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+    },
+    "spec_baseline": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+    },
+    "code_baseline": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+    },
+    "target_scope": {
+      "enum": [
+        "DOCUMENT",
+        "CONTRACT",
+        "CODE",
+        "HOST",
+        "INTEGRATION",
+        "RELEASE"
+      ]
+    },
+    "inventory_closed": {
+      "type": "boolean"
+    },
+    "inventory_evidence": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+    },
+    "criteria": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "criterion": {
+            "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+          },
+          "obligations": {
+            "type": "array",
+            "items": {
+              "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "responsibilities": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "V01",
+                "V02",
+                "V03",
+                "V04",
+                "V05",
+                "V06",
+                "V07",
+                "V08",
+                "V09",
+                "V10"
+              ]
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "required": {
+            "type": "boolean"
+          },
+          "kind": {
+            "enum": [
+              "DOCUMENTARY",
+              "SEMANTIC",
+              "DETERMINISTIC",
+              "FUNCTIONAL",
+              "RUNTIME"
+            ]
+          },
+          "target_scope": {
+            "enum": [
+              "DOCUMENT",
+              "CONTRACT",
+              "CODE",
+              "HOST",
+              "INTEGRATION",
+              "RELEASE"
+            ]
+          },
+          "oracle_ref": {
+            "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+          },
+          "applicability_policy": {
+            "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+          },
+          "required_evidence_types": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "review_policy": {
+            "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+          },
+          "native_profile": {
+            "anyOf": [
+              {
+                "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "criterion",
+          "obligations",
+          "responsibilities",
+          "required",
+          "kind",
+          "target_scope",
+          "oracle_ref",
+          "applicability_policy",
+          "required_evidence_types",
+          "review_policy",
+          "native_profile"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "deferred_criteria": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "criterion": {
+            "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          },
+          "future_scope": {
+            "enum": [
+              "DOCUMENT",
+              "CONTRACT",
+              "CODE",
+              "HOST",
+              "INTEGRATION",
+              "RELEASE"
+            ]
+          }
+        },
+        "required": [
+          "criterion",
+          "reason",
+          "future_scope"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "empty_scope_decision": {
+      "anyOf": [
+        {
+          "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "approval_policy": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+    }
+  },
+  "required": [
+    "schema_version",
+    "id",
+    "revision",
+    "authority_snapshot",
+    "work_unit",
+    "policy",
+    "spec_baseline",
+    "code_baseline",
+    "target_scope",
+    "inventory_closed",
+    "inventory_evidence",
+    "criteria",
+    "deferred_criteria",
+    "empty_scope_decision",
+    "approval_policy"
+  ],
+  "additionalProperties": false
+}

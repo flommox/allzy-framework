@@ -1,0 +1,174 @@
+{
+  "$id": "urn:yy:execution:1.0.1:memory-decision",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "action": {
+      "enum": [
+        "CAPTURE",
+        "REVIEW",
+        "CONFIRM",
+        "RECALL",
+        "RETRACT",
+        "DELETE",
+        "EXPORT",
+        "IMPORT",
+        "CONSOLIDATE",
+        "REVALIDATE"
+      ]
+    },
+    "actual_evidence_refs": {
+      "items": {
+        "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "data_class": {
+      "enum": [
+        "PUBLIC",
+        "INTERNAL",
+        "PRIVATE",
+        "SECRET",
+        "UNKNOWN"
+      ]
+    },
+    "decision": {
+      "enum": [
+        "ALLOW",
+        "DENY",
+        "REVIEW_REQUIRED"
+      ]
+    },
+    "egress_ref": {
+      "anyOf": [
+        {
+          "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "id": {
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+      "type": "string"
+    },
+    "native_integration_status": {
+      "anyOf": [
+        {
+          "enum": [
+            "UNAVAILABLE",
+            "DOCUMENTED_INSTRUCTION",
+            "CONFIGURED",
+            "HOST_TRIGGER_SUPPORTED",
+            "EVENT_OBSERVED",
+            "MANUAL_HANDOFF"
+          ]
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "native_session_status": {
+      "anyOf": [
+        {
+          "enum": [
+            "NOT_TESTED",
+            "NO_RECALL",
+            "TRIGGERED_NOT_USED",
+            "USED_CORRECTLY",
+            "USED_INCORRECTLY",
+            "DENIED_AS_EXPECTED",
+            "FAILED"
+          ]
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "policy": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+    },
+    "purpose": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "reason": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "recipient": {
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+      "type": "string"
+    },
+    "record_class": {
+      "enum": [
+        "TASK_STATE",
+        "CANDIDATE",
+        "CONFIRMED",
+        "HYPOTHESIS",
+        "HISTORICAL",
+        "STALE",
+        "REJECTED",
+        "RETRACTED",
+        "EXPIRED",
+        "DELETED"
+      ]
+    },
+    "review_ref": {
+      "anyOf": [
+        {
+          "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "revision": {
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(?:[-+][A-Za-z0-9.-]+)?$",
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "scope": {
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+      "type": "string"
+    },
+    "source_refs": {
+      "items": {
+        "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "schema_version",
+    "id",
+    "revision",
+    "scope",
+    "recipient",
+    "purpose",
+    "policy",
+    "action",
+    "source_refs",
+    "record_class",
+    "data_class",
+    "review_ref",
+    "egress_ref",
+    "decision",
+    "reason",
+    "actual_evidence_refs",
+    "native_integration_status",
+    "native_session_status"
+  ],
+  "title": "memory-decision",
+  "type": "object"
+}

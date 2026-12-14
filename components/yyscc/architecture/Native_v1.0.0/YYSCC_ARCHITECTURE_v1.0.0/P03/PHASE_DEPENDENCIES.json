@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0.0",
+  "phase_id": "P03",
+  "owner_scope": "TRACEABILITY",
+  "status": "ARCHITECTURE_FINAL_FROZEN",
+  "hard_dependencies": [
+    {
+      "phase_id": "P00",
+      "filename": "YYSCC_P00_ARCHITECTURE_BASELINE_FINAL_FROZEN_v1.0.0_2026-11-13.zip",
+      "sha256": "e4870728abd5979e7eb738ed1808da5b2ab0392a53c2b09a80f79c47542faa78",
+      "kind": "direct_baseline"
+    },
+    {
+      "phase_id": "P01",
+      "filename": "YYSCC_P01_PRODUCT_MASTER_ARCHITECTURE_FINAL_v1.0.0.zip",
+      "sha256": "33493c0da42e1e102f93829a1a38409d3f647d14135ed7c18b52f9a9e3e889b0",
+      "kind": "transitive_hard"
+    },
+    {
+      "phase_id": "P02",
+      "filename": "YYSCC_P02_CONTRACT_MODEL_ARCHITECTURE_FINAL_v1.0.0.zip",
+      "sha256": "6c7229d07c374c4d290e5bb7059e563585ec6c3dc693f0c30bdfe0e1d0816db0",
+      "kind": "direct_hard"
+    }
+  ],
+  "consumed_source_scope": [
+    "P00 registries/requirements.json",
+    "P00 04_CONTRACT_AND_TRACE.md",
+    "P00 05_VERIFICATION_AND_GATE.md",
+    "P00 08_PHASES_AND_HANDOFF.md",
+    "P01 PHASE_BOUNDARIES.md",
+    "P02 PHASE_DATA_SCHEMAS/*",
+    "P02 source examples and normative agreements"
+  ],
+  "next_phase": "P04",
+  "next_final_filename": "YYSCC_P04_GATE_ENGINE_ARCHITECTURE_FINAL_v1.0.0.zip",
+  "no_runtime_claim": true
+}

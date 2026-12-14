@@ -1,0 +1,100 @@
+{
+  "$id": "https://example.org/yyscc/p11/1.0.0/resume-decision.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Synthetic architecture exchange schema. Not a production security qualification.",
+  "properties": {
+    "action": {
+      "enum": [
+        "REPLAY_EXISTING",
+        "NEW_ATTEMPT",
+        "BLOCK"
+      ],
+      "type": "string"
+    },
+    "attempt_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "authoritative_gate_commit_count": {
+      "minimum": 0,
+      "type": "integer"
+    },
+    "baseline_digest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "checkpoint_integrity_verified": {
+      "type": "boolean"
+    },
+    "gate_reissued": {
+      "type": "boolean"
+    },
+    "idempotency_key": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "original_request_digest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "p04_terminal_ref": {
+      "anyOf": [
+        {
+          "minLength": 1,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "policy_digest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "record_id": {
+      "maxLength": 128,
+      "minLength": 3,
+      "type": "string"
+    },
+    "requested_request_digest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "run_id": {
+      "maxLength": 128,
+      "minLength": 3,
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "state": {
+      "enum": [
+        "READY",
+        "BLOCKED"
+      ],
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "record_id",
+    "run_id",
+    "baseline_digest",
+    "policy_digest",
+    "attempt_id",
+    "idempotency_key",
+    "original_request_digest",
+    "requested_request_digest",
+    "checkpoint_integrity_verified",
+    "authoritative_gate_commit_count",
+    "action",
+    "gate_reissued",
+    "p04_terminal_ref",
+    "state"
+  ],
+  "title": "YYSCC P11 resume-decision architecture exchange",
+  "type": "object"
+}

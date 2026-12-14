@@ -1,0 +1,19 @@
+id,topic,targets,disposition,runtime
+YY-R01,Independent method and open use,core/principles/universal-core.md,RETAINED_DOCUMENTARY,NOT_RUN
+YY-R02,Adaptive lifecycle,methodology/adaptive-workflows/adaptive-lifecycle.md,RETAINED_DOCUMENTARY,NOT_RUN
+YY-R03,Stable responsibility decomposition,methodology/segmentation-and-modularization/responsibility-and-work-units.md,RETAINED_DOCUMENTARY,NOT_RUN
+YY-R04,Architecture-neutral Yin/Yang,contracts/yin-and-yang/yin-yang-contracts.md,RETAINED_DOCUMENTARY,NOT_RUN
+YY-R05,Metadata and dependency semantics,contracts/metadata-graph/metadata-and-dependency-graph.md,RETAINED_DOCUMENTARY,NOT_RUN
+YY-R06,Context compiler and derived instructions,methodology/execution/context-compiler.md;methodology/execution/instructions-and-skills.md,RETAINED_DOCUMENTARY,NOT_RUN
+YY-R07,Dynamic work units and model allocation,methodology/execution/work-units-and-allocation.md,RETAINED_DOCUMENTARY,NOT_RUN
+YY-R08,Parallel execution and persistent continuation,methodology/execution/parallel-and-integration.md,RETAINED_DOCUMENTARY,NOT_RUN
+YY-R09,Memory authority and privacy,components/framework-memory/integration/authority-and-lifecycle.md;components/framework-memory/integration/stage-compatibility-amendment.md,RETAINED_DOCUMENTARY,NOT_RUN
+YY-R10,Verification taxonomy and acceptance,verification/requirements-and-architecture/responsibility-architecture.md;verification/evidence-and-acceptance/evidence-and-status.md;verification/implementation-and-integration/yy02-execution-verification-bridge.md,RETAINED_DOCUMENTARY,NOT_RUN
+YY-R11,IFA integrity and optional integration,components/ifa/integration/native-workflow-and-gates.md,RETAINED_DOCUMENTARY,NOT_RUN
+YY-R12,YYSCC integrity and conformance,components/yyscc/integration/native-conformance-bridge.md;components/yyscc/integration/exit-repair-security.md,RETAINED_DOCUMENTARY,NOT_RUN
+YY-R13,Open licensing and adoption,core/governance/governance.md;core/licensing/rights-and-license-policy.md;adoption/adoption-architecture.md,YY07_LICENSE_POLICY_SUPERSEDES_PROSPECTIVE_TERMS,NOT_RUN
+YY-R14,Website isolation and source recovery,release/source-registry/recovered-generic-rules.md,GENERIC_RULES_RETAINED_WEBSITE_EXCLUDED,NOT_RUN
+YY-R15,Prism reference governance,,SEPARATE_PRISM_EXCLUDED,NOT_RUN
+YY-R16,Independent KB integrity,overview/README.md,PRIVATE_FREEZE_RETAINED_PUBLIC_CANDIDATE,NOT_RUN
+YY-R17,Independent final freeze and central handoff,,PRIVATE_FREEZE_AND_CENTRAL_HANDOFF_RETAINED_OUTSIDE_EDITION,NOT_RUN
+YY-R18,Continuous engineering and measurement,methodology/maintenance/continuous-engineering.md;methodology/execution/measurement.md,RETAINED_DOCUMENTARY,NOT_RUN

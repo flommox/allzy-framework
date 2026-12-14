@@ -1,0 +1,196 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/ifa/p06/P06_SPEC_DOCUMENT_INDEX.schema.json",
+  "title": "P06_SPEC_DOCUMENT_INDEX",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "project_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "handoff_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "attempt_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "source_snapshot_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "p05_package_plan_revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "documents": {
+      "type": "array",
+      "items": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "$id": "https://example.invalid/ifa/p06/spec_document.schema.json",
+        "title": "spec_document",
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "spec_id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+          },
+          "project_id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+          },
+          "document_kind": {
+            "enum": [
+              "YIN",
+              "YANG",
+              "YIN_YANG_COMBINED",
+              "DIRECT_TASK"
+            ]
+          },
+          "mode": {
+            "enum": [
+              "FULL_YIN_YANG",
+              "FULL_YIN_ONLY",
+              "COMPACT_YIN",
+              "YIN_YANG_COMPACT",
+              "DIRECT_SCOPED_PROMPT"
+            ]
+          },
+          "module_id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+          },
+          "submodule_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "scope_id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+          },
+          "source_snapshot_id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+          },
+          "spec_revision": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "relative_path": {
+            "type": "string",
+            "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$))(?!.*\\\\)[a-zA-Z0-9_.-]+(?:/[a-zA-Z0-9_.-]+)*$",
+            "maxLength": 350
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^sha256:[a-f0-9]{64}$"
+          },
+          "template_id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+          },
+          "template_sha256": {
+            "type": "string",
+            "pattern": "^sha256:[a-f0-9]{64}$"
+          },
+          "language": {
+            "type": "string",
+            "minLength": 1
+          },
+          "paired_spec_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "generated_from_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "requirement_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "semantic_review_ref": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "spec_id",
+          "project_id",
+          "document_kind",
+          "mode",
+          "module_id",
+          "submodule_id",
+          "scope_id",
+          "source_snapshot_id",
+          "spec_revision",
+          "relative_path",
+          "sha256",
+          "template_id",
+          "template_sha256",
+          "language",
+          "paired_spec_id",
+          "generated_from_ids",
+          "requirement_ids",
+          "semantic_review_ref"
+        ]
+      },
+      "minItems": 1
+    },
+    "declared_partial_return": {
+      "type": "boolean"
+    },
+    "source_manifest_digest": {
+      "type": "string",
+      "pattern": "^sha256:[a-f0-9]{64}$"
+    }
+  },
+  "required": [
+    "schema_version",
+    "project_id",
+    "handoff_id",
+    "attempt_id",
+    "source_snapshot_id",
+    "p05_package_plan_revision",
+    "documents",
+    "declared_partial_return",
+    "source_manifest_digest"
+  ]
+}

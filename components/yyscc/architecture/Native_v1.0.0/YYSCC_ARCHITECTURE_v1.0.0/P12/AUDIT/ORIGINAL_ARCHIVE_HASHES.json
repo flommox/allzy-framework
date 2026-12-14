@@ -1,0 +1,98 @@
+[
+  {
+    "phase": 0,
+    "filename": "YYSCC_P00_ARCHITECTURE_BASELINE_FINAL_FROZEN_v1.0.0_2026-11-13.zip",
+    "sha256": "e4870728abd5979e7eb738ed1808da5b2ab0392a53c2b09a80f79c47542faa78",
+    "files": 44,
+    "size": 109349,
+    "nested": 0
+  },
+  {
+    "phase": 1,
+    "filename": "YYSCC_P01_PRODUCT_MASTER_ARCHITECTURE_FINAL_v1.0.0.zip",
+    "sha256": "33493c0da42e1e102f93829a1a38409d3f647d14135ed7c18b52f9a9e3e889b0",
+    "files": 22,
+    "size": 165070,
+    "nested": 1
+  },
+  {
+    "phase": 2,
+    "filename": "YYSCC_P02_CONTRACT_MODEL_ARCHITECTURE_FINAL_v1.0.0.zip",
+    "sha256": "6c7229d07c374c4d290e5bb7059e563585ec6c3dc693f0c30bdfe0e1d0816db0",
+    "files": 51,
+    "size": 350790,
+    "nested": 2
+  },
+  {
+    "phase": 3,
+    "filename": "YYSCC_P03_TRACEABILITY_ARCHITECTURE_FINAL_v1.0.0.zip",
+    "sha256": "9b448f732eb716fef0e8feb4f629f1958c8112f763fffac8f3702aa9b351fc03",
+    "files": 61,
+    "size": 699676,
+    "nested": 3
+  },
+  {
+    "phase": 4,
+    "filename": "YYSCC_P04_GATE_ENGINE_ARCHITECTURE_FINAL_v1.0.0.zip",
+    "sha256": "8f7b1bf0a997791de92b0c9882b9eda86d0478f28a6609f5905aef90e40b6a3f",
+    "files": 86,
+    "size": 1404167,
+    "nested": 4
+  },
+  {
+    "phase": 5,
+    "filename": "YYSCC_P05_STATIC_ARCHITECTURE_FINAL_v1.0.0.zip",
+    "sha256": "8948d02af8d2717a57070b10c129741b3670524d2676a6356c829fa52a14e9ca",
+    "files": 98,
+    "size": 2814369,
+    "nested": 5
+  },
+  {
+    "phase": 6,
+    "filename": "YYSCC_P06_RUNTIME_ARCHITECTURE_FINAL_v1.0.0.zip",
+    "sha256": "943c591c75a6322ee72f3b52683bc326f6abff49b0a3ea28e121967cf5954217",
+    "files": 118,
+    "size": 5650098,
+    "nested": 6
+  },
+  {
+    "phase": 7,
+    "filename": "YYSCC_P07_SEMANTIC_CROSS_ARCHITECTURE_FINAL_v1.0.0.zip",
+    "sha256": "c42659f784d5e12f53887e9c5d6de47be8cf1044098f82aa098bd0192b2d29ed",
+    "files": 96,
+    "size": 11232589,
+    "nested": 7
+  },
+  {
+    "phase": 8,
+    "filename": "YYSCC_P08_EVIDENCE_ARCHITECTURE_FINAL_v1.0.0.zip",
+    "sha256": "efaa18b417dbd3297e3a62c575fbf2466a31f909f8f596a8d5689eabbe6c0dd8",
+    "files": 129,
+    "size": 22526964,
+    "nested": 8
+  },
+  {
+    "phase": 9,
+    "filename": "YYSCC_P09_REPAIR_ARCHITECTURE_FINAL_v1.0.0.zip",
+    "sha256": "5ae1bacfa663a52c035099b08d22e23fb4b08b556b98d1a4685c015fdc92712c",
+    "files": 114,
+    "size": 45030580,
+    "nested": 9
+  },
+  {
+    "phase": 10,
+    "filename": "YYSCC_P10_INTEGRATIONS_ARCHITECTURE_FINAL_v1.0.0.zip",
+    "sha256": "7286e6441c57870966e32c524b6c82898bb932a5b243c2c98984a17c01f2473d",
+    "files": 123,
+    "size": 90108075,
+    "nested": 10
+  },
+  {
+    "phase": 11,
+    "filename": "YYSCC_P11_SECURITY_ARCHITECTURE_FINAL_v1.0.0.zip",
+    "sha256": "b4c5c403e71be43532250e5820b726d56f657b4c36c1c5e24668a97d52912e20",
+    "files": 128,
+    "size": 180204372,
+    "nested": 11
+  }
+]

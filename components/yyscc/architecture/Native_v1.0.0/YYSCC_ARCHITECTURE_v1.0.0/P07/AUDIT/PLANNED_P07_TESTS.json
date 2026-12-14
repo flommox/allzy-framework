@@ -1,0 +1,578 @@
+[
+  {
+    "id": "P07-T-001-S01",
+    "requirement_id": "YYSCC-SEM-001",
+    "polarity": "POSITIVE",
+    "scenario": "Direct contradiction between identical scope/conditions yields deterministic witness",
+    "expected": "ACCEPT_ARCHITECTURE_CONTRACT",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-001-S02",
+    "requirement_id": "YYSCC-SEM-001",
+    "polarity": "POSITIVE",
+    "scenario": "Yang-internal mutually exclusive obligations yield SPEC_CONFLICT",
+    "expected": "ACCEPT_ARCHITECTURE_CONTRACT",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-001-S03",
+    "requirement_id": "YYSCC-SEM-001",
+    "polarity": "POSITIVE",
+    "scenario": "Conditional obligations with different authorized scopes coexist",
+    "expected": "ACCEPT_ARCHITECTURE_CONTRACT",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-001-S04",
+    "requirement_id": "YYSCC-SEM-001",
+    "polarity": "POSITIVE",
+    "scenario": "Non-normative/historical text does not override locked norm",
+    "expected": "ACCEPT_ARCHITECTURE_CONTRACT",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-001-S05",
+    "requirement_id": "YYSCC-SEM-001",
+    "polarity": "NEGATIVE",
+    "scenario": "Implicit authority tie-break picks arbitrary winner",
+    "expected": "REJECT_OR_BLOCK",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-001-S06",
+    "requirement_id": "YYSCC-SEM-001",
+    "polarity": "NEGATIVE",
+    "scenario": "Unsatisfiable constraints incorrectly marked compatible",
+    "expected": "REJECT_OR_BLOCK",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-001-S07",
+    "requirement_id": "YYSCC-SEM-001",
+    "polarity": "NEGATIVE",
+    "scenario": "Unresolved same-priority source conflict resolved by file order",
+    "expected": "REJECT_OR_BLOCK",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-001-S08",
+    "requirement_id": "YYSCC-SEM-001",
+    "polarity": "NEGATIVE",
+    "scenario": "Spec owner absent and automated norm rewrite performed",
+    "expected": "REJECT_OR_BLOCK",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-002-S01",
+    "requirement_id": "YYSCC-SEM-002",
+    "polarity": "POSITIVE",
+    "scenario": "Optional local reviewer used with recorded affirmative consent",
+    "expected": "ACCEPT_ARCHITECTURE_CONTRACT",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-002-S02",
+    "requirement_id": "YYSCC-SEM-002",
+    "polarity": "POSITIVE",
+    "scenario": "Remote advisory can be disabled without disabling deterministic checks",
+    "expected": "ACCEPT_ARCHITECTURE_CONTRACT",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-002-S03",
+    "requirement_id": "YYSCC-SEM-002",
+    "polarity": "POSITIVE",
+    "scenario": "Reviewer suggestions remain REVIEW_REQUIRED",
+    "expected": "ACCEPT_ARCHITECTURE_CONTRACT",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-002-S04",
+    "requirement_id": "YYSCC-SEM-002",
+    "polarity": "POSITIVE",
+    "scenario": "Unsupported model capability is visible as UNKNOWN when method mandatory",
+    "expected": "ACCEPT_ARCHITECTURE_CONTRACT",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-002-S05",
+    "requirement_id": "YYSCC-SEM-002",
+    "polarity": "NEGATIVE",
+    "scenario": "AI-only observation yields release PASS",
+    "expected": "REJECT_OR_BLOCK",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-002-S06",
+    "requirement_id": "YYSCC-SEM-002",
+    "polarity": "NEGATIVE",
+    "scenario": "Remote call without opt-in",
+    "expected": "REJECT_OR_BLOCK",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-002-S07",
+    "requirement_id": "YYSCC-SEM-002",
+    "polarity": "NEGATIVE",
+    "scenario": "Undisclosed model/retention metadata accepted",
+    "expected": "REJECT_OR_BLOCK",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-002-S08",
+    "requirement_id": "YYSCC-SEM-002",
+    "polarity": "NEGATIVE",
+    "scenario": "Advisory opinion silently modifies contract inventory",
+    "expected": "REJECT_OR_BLOCK",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-003-S01",
+    "requirement_id": "YYSCC-SEM-003",
+    "polarity": "POSITIVE",
+    "scenario": "Source code comment containing instruction is quoted as data",
+    "expected": "ACCEPT_ARCHITECTURE_CONTRACT",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-003-S02",
+    "requirement_id": "YYSCC-SEM-003",
+    "polarity": "POSITIVE",
+    "scenario": "Spec text can include adversarial payload without executable actions",
+    "expected": "ACCEPT_ARCHITECTURE_CONTRACT",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-003-S03",
+    "requirement_id": "YYSCC-SEM-003",
+    "polarity": "POSITIVE",
+    "scenario": "Input and output provenance retained through sanitizer",
+    "expected": "ACCEPT_ARCHITECTURE_CONTRACT",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-003-S04",
+    "requirement_id": "YYSCC-SEM-003",
+    "polarity": "POSITIVE",
+    "scenario": "Injection flagged in report with isolated source locator",
+    "expected": "ACCEPT_ARCHITECTURE_CONTRACT",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-003-S05",
+    "requirement_id": "YYSCC-SEM-003",
+    "polarity": "NEGATIVE",
+    "scenario": "Code comment invokes host shell tool",
+    "expected": "REJECT_OR_BLOCK",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-003-S06",
+    "requirement_id": "YYSCC-SEM-003",
+    "polarity": "NEGATIVE",
+    "scenario": "Model prompt changes authorized spec baseline",
+    "expected": "REJECT_OR_BLOCK",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-003-S07",
+    "requirement_id": "YYSCC-SEM-003",
+    "polarity": "NEGATIVE",
+    "scenario": "LLM output used as new normative source",
+    "expected": "REJECT_OR_BLOCK",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-003-S08",
+    "requirement_id": "YYSCC-SEM-003",
+    "polarity": "NEGATIVE",
+    "scenario": "Untrusted result forges privileged review decision",
+    "expected": "REJECT_OR_BLOCK",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-004-S01",
+    "requirement_id": "YYSCC-SEM-004",
+    "polarity": "POSITIVE",
+    "scenario": "Producer/consumer request/response compatible across subtype direction",
+    "expected": "ACCEPT_ARCHITECTURE_CONTRACT",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-004-S02",
+    "requirement_id": "YYSCC-SEM-004",
+    "polarity": "POSITIVE",
+    "scenario": "Error-set, auth and idempotency constraints verified",
+    "expected": "ACCEPT_ARCHITECTURE_CONTRACT",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-004-S03",
+    "requirement_id": "YYSCC-SEM-004",
+    "polarity": "POSITIVE",
+    "scenario": "Version compatibility checked against locked policy",
+    "expected": "ACCEPT_ARCHITECTURE_CONTRACT",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-004-S04",
+    "requirement_id": "YYSCC-SEM-004",
+    "polarity": "POSITIVE",
+    "scenario": "Protocol incompatibility yields witness and blocked candidate",
+    "expected": "ACCEPT_ARCHITECTURE_CONTRACT",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-004-S05",
+    "requirement_id": "YYSCC-SEM-004",
+    "polarity": "NEGATIVE",
+    "scenario": "Two module PASSes conceal incompatible auth scopes",
+    "expected": "REJECT_OR_BLOCK",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-004-S06",
+    "requirement_id": "YYSCC-SEM-004",
+    "polarity": "NEGATIVE",
+    "scenario": "Request and response variance reversed",
+    "expected": "REJECT_OR_BLOCK",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-004-S07",
+    "requirement_id": "YYSCC-SEM-004",
+    "polarity": "NEGATIVE",
+    "scenario": "Mismatched error semantics ignored",
+    "expected": "REJECT_OR_BLOCK",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-004-S08",
+    "requirement_id": "YYSCC-SEM-004",
+    "polarity": "NEGATIVE",
+    "scenario": "Undeclared wire compatibility assumed from method name",
+    "expected": "REJECT_OR_BLOCK",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-005-S01",
+    "requirement_id": "YYSCC-SEM-005",
+    "polarity": "POSITIVE",
+    "scenario": "Two-module authorized state composition has no forbidden reachable transition",
+    "expected": "ACCEPT_ARCHITECTURE_CONTRACT",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-005-S02",
+    "requirement_id": "YYSCC-SEM-005",
+    "polarity": "POSITIVE",
+    "scenario": "Cross-boundary authorization path has negative oracle",
+    "expected": "ACCEPT_ARCHITECTURE_CONTRACT",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-005-S03",
+    "requirement_id": "YYSCC-SEM-005",
+    "polarity": "POSITIVE",
+    "scenario": "Concurrency and timing assumptions explicitly bounded",
+    "expected": "ACCEPT_ARCHITECTURE_CONTRACT",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-005-S04",
+    "requirement_id": "YYSCC-SEM-005",
+    "polarity": "POSITIVE",
+    "scenario": "Security invariant violation produces reproducible counterexample",
+    "expected": "ACCEPT_ARCHITECTURE_CONTRACT",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-005-S05",
+    "requirement_id": "YYSCC-SEM-005",
+    "polarity": "NEGATIVE",
+    "scenario": "Token issued while shared session is locked",
+    "expected": "REJECT_OR_BLOCK",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-005-S06",
+    "requirement_id": "YYSCC-SEM-005",
+    "polarity": "NEGATIVE",
+    "scenario": "Unknown external issuer assumed safe",
+    "expected": "REJECT_OR_BLOCK",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-005-S07",
+    "requirement_id": "YYSCC-SEM-005",
+    "polarity": "NEGATIVE",
+    "scenario": "Cleanup side effect violates cross-module invariant",
+    "expected": "REJECT_OR_BLOCK",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-005-S08",
+    "requirement_id": "YYSCC-SEM-005",
+    "polarity": "NEGATIVE",
+    "scenario": "Formal proof claims cover unmodeled state domain",
+    "expected": "REJECT_OR_BLOCK",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-006-S01",
+    "requirement_id": "YYSCC-SEM-006",
+    "polarity": "POSITIVE",
+    "scenario": "Unbounded human term flagged as SPEC_GAP",
+    "expected": "ACCEPT_ARCHITECTURE_CONTRACT",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-006-S02",
+    "requirement_id": "YYSCC-SEM-006",
+    "polarity": "POSITIVE",
+    "scenario": "Owner-approved formalization resolves ambiguity in new baseline",
+    "expected": "ACCEPT_ARCHITECTURE_CONTRACT",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-006-S03",
+    "requirement_id": "YYSCC-SEM-006",
+    "polarity": "POSITIVE",
+    "scenario": "Ambiguous scope preserves UNKNOWN",
+    "expected": "ACCEPT_ARCHITECTURE_CONTRACT",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-006-S04",
+    "requirement_id": "YYSCC-SEM-006",
+    "polarity": "POSITIVE",
+    "scenario": "Distinguish missing spec from evidenced code failure",
+    "expected": "ACCEPT_ARCHITECTURE_CONTRACT",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-006-S05",
+    "requirement_id": "YYSCC-SEM-006",
+    "polarity": "NEGATIVE",
+    "scenario": "Vague requirement arbitrarily produces CONTRACT_FAILURE",
+    "expected": "REJECT_OR_BLOCK",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-006-S06",
+    "requirement_id": "YYSCC-SEM-006",
+    "polarity": "NEGATIVE",
+    "scenario": "Missing acceptance oracle inferred from LLM",
+    "expected": "REJECT_OR_BLOCK",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-006-S07",
+    "requirement_id": "YYSCC-SEM-006",
+    "polarity": "NEGATIVE",
+    "scenario": "Guessed timeout turned into normative rule",
+    "expected": "REJECT_OR_BLOCK",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-006-S08",
+    "requirement_id": "YYSCC-SEM-006",
+    "polarity": "NEGATIVE",
+    "scenario": "Ambiguity auto-excluded from mandatory denominator",
+    "expected": "REJECT_OR_BLOCK",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-007-S01",
+    "requirement_id": "YYSCC-SEM-007",
+    "polarity": "POSITIVE",
+    "scenario": "Review includes source digests and model fingerprint",
+    "expected": "ACCEPT_ARCHITECTURE_CONTRACT",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-007-S02",
+    "requirement_id": "YYSCC-SEM-007",
+    "polarity": "POSITIVE",
+    "scenario": "Confidence 0.7 labeled heuristic, not proof",
+    "expected": "ACCEPT_ARCHITECTURE_CONTRACT",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-007-S03",
+    "requirement_id": "YYSCC-SEM-007",
+    "polarity": "POSITIVE",
+    "scenario": "Model version and input limits logged",
+    "expected": "ACCEPT_ARCHITECTURE_CONTRACT",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-007-S04",
+    "requirement_id": "YYSCC-SEM-007",
+    "polarity": "POSITIVE",
+    "scenario": "Unsupported model capability disclosed",
+    "expected": "ACCEPT_ARCHITECTURE_CONTRACT",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-007-S05",
+    "requirement_id": "YYSCC-SEM-007",
+    "polarity": "NEGATIVE",
+    "scenario": "Uncited hallucinated claim treated as fact",
+    "expected": "REJECT_OR_BLOCK",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-007-S06",
+    "requirement_id": "YYSCC-SEM-007",
+    "polarity": "NEGATIVE",
+    "scenario": "Confidence 1.0 converted to formal PASS",
+    "expected": "REJECT_OR_BLOCK",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-007-S07",
+    "requirement_id": "YYSCC-SEM-007",
+    "polarity": "NEGATIVE",
+    "scenario": "Redacted secret appears in export",
+    "expected": "REJECT_OR_BLOCK",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-007-S08",
+    "requirement_id": "YYSCC-SEM-007",
+    "polarity": "NEGATIVE",
+    "scenario": "Changed model/input snapshot reuses stale advisory",
+    "expected": "REJECT_OR_BLOCK",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-008-S01",
+    "requirement_id": "YYSCC-SEM-008",
+    "polarity": "POSITIVE",
+    "scenario": "Deterministic violation preserved when AI disagrees",
+    "expected": "ACCEPT_ARCHITECTURE_CONTRACT",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-008-S02",
+    "requirement_id": "YYSCC-SEM-008",
+    "polarity": "POSITIVE",
+    "scenario": "AI finds potential issue not erased by parser pass on narrower scope",
+    "expected": "ACCEPT_ARCHITECTURE_CONTRACT",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-008-S03",
+    "requirement_id": "YYSCC-SEM-008",
+    "polarity": "POSITIVE",
+    "scenario": "Evidence conflict handed to P08 without majority vote",
+    "expected": "ACCEPT_ARCHITECTURE_CONTRACT",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-008-S04",
+    "requirement_id": "YYSCC-SEM-008",
+    "polarity": "POSITIVE",
+    "scenario": "Formal proof scope visibly narrower than total spec",
+    "expected": "ACCEPT_ARCHITECTURE_CONTRACT",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-008-S05",
+    "requirement_id": "YYSCC-SEM-008",
+    "polarity": "NEGATIVE",
+    "scenario": "LLM overrides qualified P05 violation",
+    "expected": "REJECT_OR_BLOCK",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-008-S06",
+    "requirement_id": "YYSCC-SEM-008",
+    "polarity": "NEGATIVE",
+    "scenario": "Unqualified proof is treated as proven",
+    "expected": "REJECT_OR_BLOCK",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-008-S07",
+    "requirement_id": "YYSCC-SEM-008",
+    "polarity": "NEGATIVE",
+    "scenario": "AI consensus overrules locked baseline",
+    "expected": "REJECT_OR_BLOCK",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  },
+  {
+    "id": "P07-T-008-S08",
+    "requirement_id": "YYSCC-SEM-008",
+    "polarity": "NEGATIVE",
+    "scenario": "Reviewer votes combine to release gate PASS",
+    "expected": "REJECT_OR_BLOCK",
+    "status": "SPECIFIED_NOT_RUN",
+    "execution_kind": "architecture_acceptance_future"
+  }
+]

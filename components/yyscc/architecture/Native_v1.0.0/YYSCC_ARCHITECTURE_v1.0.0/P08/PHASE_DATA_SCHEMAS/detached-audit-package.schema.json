@@ -1,0 +1,805 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "package_id": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 200,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$"
+    },
+    "binding": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "run_id": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 200,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$"
+        },
+        "scope_id": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 200,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$"
+        },
+        "baseline": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "spec_digest": {
+              "type": "string",
+              "pattern": "^sha256:[0-9a-f]{64}$"
+            },
+            "code_digest": {
+              "type": "string",
+              "pattern": "^sha256:[0-9a-f]{64}$"
+            },
+            "policy_digest": {
+              "type": "string",
+              "pattern": "^sha256:[0-9a-f]{64}$"
+            },
+            "tool_digest": {
+              "type": "string",
+              "pattern": "^sha256:[0-9a-f]{64}$"
+            },
+            "environment_digest": {
+              "type": "string",
+              "pattern": "^sha256:[0-9a-f]{64}$"
+            }
+          },
+          "required": [
+            "spec_digest",
+            "code_digest",
+            "policy_digest",
+            "tool_digest",
+            "environment_digest"
+          ]
+        },
+        "lock_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "test_inventory_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "required_contract_inventory_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        }
+      },
+      "required": [
+        "run_id",
+        "scope_id",
+        "baseline",
+        "lock_digest",
+        "test_inventory_digest",
+        "required_contract_inventory_digest"
+      ]
+    },
+    "report_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "artifact_id": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 200,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$"
+        },
+        "digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "media_type": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "classification": {
+          "type": "string",
+          "enum": [
+            "PUBLIC",
+            "PROJECT_INTERNAL",
+            "CONFIDENTIAL",
+            "SECRET_REF_ONLY"
+          ]
+        },
+        "storage": {
+          "type": "string",
+          "enum": [
+            "LOCAL",
+            "EXTERNAL_REF",
+            "BUNDLE"
+          ]
+        },
+        "locator": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 2048
+        },
+        "size_bytes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "available": {
+          "type": "boolean"
+        },
+        "retention_class": {
+          "type": "string",
+          "enum": [
+            "EPHEMERAL",
+            "PROJECT_CONTROLLED",
+            "AUDIT_RETAINED",
+            "EXTERNAL_POLICY"
+          ]
+        },
+        "encryption": {
+          "type": "string",
+          "enum": [
+            "NONE",
+            "AT_REST_DECLARED",
+            "ENCRYPTED"
+          ]
+        }
+      },
+      "required": [
+        "artifact_id",
+        "digest",
+        "media_type",
+        "classification",
+        "storage",
+        "locator",
+        "size_bytes",
+        "available",
+        "retention_class",
+        "encryption"
+      ]
+    },
+    "manifest_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "artifact_id": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 200,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$"
+        },
+        "digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "media_type": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "classification": {
+          "type": "string",
+          "enum": [
+            "PUBLIC",
+            "PROJECT_INTERNAL",
+            "CONFIDENTIAL",
+            "SECRET_REF_ONLY"
+          ]
+        },
+        "storage": {
+          "type": "string",
+          "enum": [
+            "LOCAL",
+            "EXTERNAL_REF",
+            "BUNDLE"
+          ]
+        },
+        "locator": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 2048
+        },
+        "size_bytes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "available": {
+          "type": "boolean"
+        },
+        "retention_class": {
+          "type": "string",
+          "enum": [
+            "EPHEMERAL",
+            "PROJECT_CONTROLLED",
+            "AUDIT_RETAINED",
+            "EXTERNAL_POLICY"
+          ]
+        },
+        "encryption": {
+          "type": "string",
+          "enum": [
+            "NONE",
+            "AT_REST_DECLARED",
+            "ENCRYPTED"
+          ]
+        }
+      },
+      "required": [
+        "artifact_id",
+        "digest",
+        "media_type",
+        "classification",
+        "storage",
+        "locator",
+        "size_bytes",
+        "available",
+        "retention_class",
+        "encryption"
+      ]
+    },
+    "qualifications_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "artifact_id": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 200,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$"
+        },
+        "digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "media_type": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "classification": {
+          "type": "string",
+          "enum": [
+            "PUBLIC",
+            "PROJECT_INTERNAL",
+            "CONFIDENTIAL",
+            "SECRET_REF_ONLY"
+          ]
+        },
+        "storage": {
+          "type": "string",
+          "enum": [
+            "LOCAL",
+            "EXTERNAL_REF",
+            "BUNDLE"
+          ]
+        },
+        "locator": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 2048
+        },
+        "size_bytes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "available": {
+          "type": "boolean"
+        },
+        "retention_class": {
+          "type": "string",
+          "enum": [
+            "EPHEMERAL",
+            "PROJECT_CONTROLLED",
+            "AUDIT_RETAINED",
+            "EXTERNAL_POLICY"
+          ]
+        },
+        "encryption": {
+          "type": "string",
+          "enum": [
+            "NONE",
+            "AT_REST_DECLARED",
+            "ENCRYPTED"
+          ]
+        }
+      },
+      "required": [
+        "artifact_id",
+        "digest",
+        "media_type",
+        "classification",
+        "storage",
+        "locator",
+        "size_bytes",
+        "available",
+        "retention_class",
+        "encryption"
+      ]
+    },
+    "trust_policy_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "artifact_id": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 200,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$"
+        },
+        "digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "media_type": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "classification": {
+          "type": "string",
+          "enum": [
+            "PUBLIC",
+            "PROJECT_INTERNAL",
+            "CONFIDENTIAL",
+            "SECRET_REF_ONLY"
+          ]
+        },
+        "storage": {
+          "type": "string",
+          "enum": [
+            "LOCAL",
+            "EXTERNAL_REF",
+            "BUNDLE"
+          ]
+        },
+        "locator": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 2048
+        },
+        "size_bytes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "available": {
+          "type": "boolean"
+        },
+        "retention_class": {
+          "type": "string",
+          "enum": [
+            "EPHEMERAL",
+            "PROJECT_CONTROLLED",
+            "AUDIT_RETAINED",
+            "EXTERNAL_POLICY"
+          ]
+        },
+        "encryption": {
+          "type": "string",
+          "enum": [
+            "NONE",
+            "AT_REST_DECLARED",
+            "ENCRYPTED"
+          ]
+        }
+      },
+      "required": [
+        "artifact_id",
+        "digest",
+        "media_type",
+        "classification",
+        "storage",
+        "locator",
+        "size_bytes",
+        "available",
+        "retention_class",
+        "encryption"
+      ]
+    },
+    "trust_snapshot_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "artifact_id": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 200,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$"
+        },
+        "digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "media_type": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "classification": {
+          "type": "string",
+          "enum": [
+            "PUBLIC",
+            "PROJECT_INTERNAL",
+            "CONFIDENTIAL",
+            "SECRET_REF_ONLY"
+          ]
+        },
+        "storage": {
+          "type": "string",
+          "enum": [
+            "LOCAL",
+            "EXTERNAL_REF",
+            "BUNDLE"
+          ]
+        },
+        "locator": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 2048
+        },
+        "size_bytes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "available": {
+          "type": "boolean"
+        },
+        "retention_class": {
+          "type": "string",
+          "enum": [
+            "EPHEMERAL",
+            "PROJECT_CONTROLLED",
+            "AUDIT_RETAINED",
+            "EXTERNAL_POLICY"
+          ]
+        },
+        "encryption": {
+          "type": "string",
+          "enum": [
+            "NONE",
+            "AT_REST_DECLARED",
+            "ENCRYPTED"
+          ]
+        }
+      },
+      "required": [
+        "artifact_id",
+        "digest",
+        "media_type",
+        "classification",
+        "storage",
+        "locator",
+        "size_bytes",
+        "available",
+        "retention_class",
+        "encryption"
+      ]
+    },
+    "repro_bundle_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "artifact_id": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 200,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$"
+        },
+        "digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "media_type": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "classification": {
+          "type": "string",
+          "enum": [
+            "PUBLIC",
+            "PROJECT_INTERNAL",
+            "CONFIDENTIAL",
+            "SECRET_REF_ONLY"
+          ]
+        },
+        "storage": {
+          "type": "string",
+          "enum": [
+            "LOCAL",
+            "EXTERNAL_REF",
+            "BUNDLE"
+          ]
+        },
+        "locator": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 2048
+        },
+        "size_bytes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "available": {
+          "type": "boolean"
+        },
+        "retention_class": {
+          "type": "string",
+          "enum": [
+            "EPHEMERAL",
+            "PROJECT_CONTROLLED",
+            "AUDIT_RETAINED",
+            "EXTERNAL_POLICY"
+          ]
+        },
+        "encryption": {
+          "type": "string",
+          "enum": [
+            "NONE",
+            "AT_REST_DECLARED",
+            "ENCRYPTED"
+          ]
+        }
+      },
+      "required": [
+        "artifact_id",
+        "digest",
+        "media_type",
+        "classification",
+        "storage",
+        "locator",
+        "size_bytes",
+        "available",
+        "retention_class",
+        "encryption"
+      ]
+    },
+    "run_history_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "artifact_id": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 200,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$"
+        },
+        "digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "media_type": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "classification": {
+          "type": "string",
+          "enum": [
+            "PUBLIC",
+            "PROJECT_INTERNAL",
+            "CONFIDENTIAL",
+            "SECRET_REF_ONLY"
+          ]
+        },
+        "storage": {
+          "type": "string",
+          "enum": [
+            "LOCAL",
+            "EXTERNAL_REF",
+            "BUNDLE"
+          ]
+        },
+        "locator": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 2048
+        },
+        "size_bytes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "available": {
+          "type": "boolean"
+        },
+        "retention_class": {
+          "type": "string",
+          "enum": [
+            "EPHEMERAL",
+            "PROJECT_CONTROLLED",
+            "AUDIT_RETAINED",
+            "EXTERNAL_POLICY"
+          ]
+        },
+        "encryption": {
+          "type": "string",
+          "enum": [
+            "NONE",
+            "AT_REST_DECLARED",
+            "ENCRYPTED"
+          ]
+        }
+      },
+      "required": [
+        "artifact_id",
+        "digest",
+        "media_type",
+        "classification",
+        "storage",
+        "locator",
+        "size_bytes",
+        "available",
+        "retention_class",
+        "encryption"
+      ]
+    },
+    "artifact_inventory": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "artifact_id": {
+            "type": "string",
+            "minLength": 3,
+            "maxLength": 200,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$"
+          },
+          "digest": {
+            "type": "string",
+            "pattern": "^sha256:[0-9a-f]{64}$"
+          },
+          "media_type": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 4096
+          },
+          "classification": {
+            "type": "string",
+            "enum": [
+              "PUBLIC",
+              "PROJECT_INTERNAL",
+              "CONFIDENTIAL",
+              "SECRET_REF_ONLY"
+            ]
+          },
+          "storage": {
+            "type": "string",
+            "enum": [
+              "LOCAL",
+              "EXTERNAL_REF",
+              "BUNDLE"
+            ]
+          },
+          "locator": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "maxLength": 2048
+          },
+          "size_bytes": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "available": {
+            "type": "boolean"
+          },
+          "retention_class": {
+            "type": "string",
+            "enum": [
+              "EPHEMERAL",
+              "PROJECT_CONTROLLED",
+              "AUDIT_RETAINED",
+              "EXTERNAL_POLICY"
+            ]
+          },
+          "encryption": {
+            "type": "string",
+            "enum": [
+              "NONE",
+              "AT_REST_DECLARED",
+              "ENCRYPTED"
+            ]
+          }
+        },
+        "required": [
+          "artifact_id",
+          "digest",
+          "media_type",
+          "classification",
+          "storage",
+          "locator",
+          "size_bytes",
+          "available",
+          "retention_class",
+          "encryption"
+        ]
+      },
+      "minItems": 1
+    },
+    "offline_validator_version": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 4096
+    },
+    "offline_validation_result": {
+      "type": "string",
+      "enum": [
+        "VERIFIED_AT_SNAPSHOT",
+        "INCOMPLETE",
+        "INVALID",
+        "UNKNOWN"
+      ]
+    },
+    "snapshot_valid_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "revalidation_required_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "time_assurance": {
+      "type": "string",
+      "enum": [
+        "TRUSTED",
+        "UNTRUSTED",
+        "UNKNOWN"
+      ]
+    },
+    "does_not_certify_future_revocation": {
+      "const": true
+    },
+    "gate_authority": {
+      "const": "P04_ONLY"
+    },
+    "export_policy_ref": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 200,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$"
+    }
+  },
+  "required": [
+    "schema_version",
+    "package_id",
+    "binding",
+    "report_ref",
+    "manifest_ref",
+    "qualifications_ref",
+    "trust_policy_ref",
+    "trust_snapshot_ref",
+    "repro_bundle_ref",
+    "run_history_ref",
+    "artifact_inventory",
+    "offline_validator_version",
+    "offline_validation_result",
+    "snapshot_valid_at",
+    "revalidation_required_at",
+    "time_assurance",
+    "does_not_certify_future_revocation",
+    "gate_authority",
+    "export_policy_ref"
+  ],
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:yy:scc:p08:detached-audit-package:v1",
+  "title": "detached-audit-package",
+  "description": "YYSCC P08 architecture-only contract; cross-object semantics require independent verification"
+}

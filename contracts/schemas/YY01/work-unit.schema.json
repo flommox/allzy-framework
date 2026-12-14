@@ -1,0 +1,263 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:yy:method:schema:work-unit:v1",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "unit_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(?:[-+][A-Za-z0-9.-]+)?$"
+    },
+    "scope_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "authority_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "responsibilities": {
+      "type": "array",
+      "items": {
+        "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "route_decision": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+    },
+    "graph_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "code_baseline": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "enum": [
+            "EXISTING",
+            "NEW",
+            "NO_CODE"
+          ]
+        },
+        "identity": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "kind",
+        "identity",
+        "sha256",
+        "reason"
+      ],
+      "additionalProperties": false
+    },
+    "normative_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "verification_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "read_scope": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "kind": {
+            "enum": [
+              "FILE",
+              "DIRECTORY",
+              "SYMBOL",
+              "RESOURCE",
+              "OTHER"
+            ]
+          },
+          "locator": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "kind",
+          "locator",
+          "reason"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "write_scope": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "kind": {
+            "enum": [
+              "FILE",
+              "DIRECTORY",
+              "SYMBOL",
+              "RESOURCE",
+              "OTHER"
+            ]
+          },
+          "locator": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "kind",
+          "locator",
+          "reason"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "external_resource_scope": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "kind": {
+            "enum": [
+              "FILE",
+              "DIRECTORY",
+              "SYMBOL",
+              "RESOURCE",
+              "OTHER"
+            ]
+          },
+          "locator": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "kind",
+          "locator",
+          "reason"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "non_goals": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "prerequisites": {
+      "type": "array",
+      "items": {
+        "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "recovery": {
+      "type": "string",
+      "minLength": 1
+    },
+    "expected_output": {
+      "type": "string",
+      "minLength": 1
+    },
+    "extensions": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/extensions"
+    },
+    "required_extensions": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/required_extensions"
+    },
+    "permission_policy_refs": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+      }
+    },
+    "permitted_actions": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "READ",
+          "WRITE",
+          "RUN_LOCAL_TOOL",
+          "EXTERNAL_EGRESS",
+          "DEPLOY",
+          "MUTATE_EXTERNAL_RESOURCE"
+        ]
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "unit_id",
+    "revision",
+    "scope_id",
+    "authority_ref",
+    "responsibilities",
+    "route_decision",
+    "graph_sha256",
+    "code_baseline",
+    "normative_refs",
+    "verification_refs",
+    "read_scope",
+    "write_scope",
+    "external_resource_scope",
+    "non_goals",
+    "prerequisites",
+    "recovery",
+    "expected_output",
+    "permission_policy_refs",
+    "permitted_actions"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,6 @@
+{
+  "fixture_input": "09_Adoption/Examples/Compact/PROJECTION_INPUT.json",
+  "sha256": "5d806653d2a14798c48152fc4308fd3a65d7650f8d636d46a5c1f450ecacba99",
+  "renderer": "Evidence/render_example_instructions.py",
+  "qualification": "SYNTHETIC_REFERENCE_ONLY"
+}

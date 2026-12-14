@@ -1,0 +1,27 @@
+# Allzy Framework AI use notice — local final edition, 2026-12-14
+# Project-specific machine-readable key/value declaration; not a universal enforcement standard.
+# The exact authorized license manifest and applicable mandatory law control.
+User-Agent: *
+Scope: rights-cleared covered material only
+Permission-Status: conditional-on-activated-grant
+Inference: allow
+Reading: allow
+Search: allow
+Retrieval: allow
+RAG: allow
+Retrieval-Only-Embeddings: allow
+Agent-Use: allow
+Training: disallow
+Fine-Tuning: disallow
+Alignment-Training: disallow
+Distillation: disallow
+Training-Dataset-Construction: disallow
+TDM-Reservation: 1
+License: LicenseRef-YY-Source-Available-1.0
+License-File: LICENSE.md
+Policy-File: tdm-policy.json
+Prior-Valid-Grants: preserved
+Statutory-Exceptions: preserved
+Activation: pending-exact-member-authorization
+# Mandatory statutory exceptions remain intact. Prior valid grants are not revoked.
+# No public rights grant is activated by this notice. No access control is implied.

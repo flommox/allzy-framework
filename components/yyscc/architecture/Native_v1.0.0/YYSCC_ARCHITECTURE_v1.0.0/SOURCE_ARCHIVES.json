@@ -1,0 +1,110 @@
+{
+  "release_version": "1.0.0",
+  "source_archives": {
+    "P00": {
+      "source_final_zip": "YYSCC_P00_ARCHITECTURE_BASELINE_FINAL_FROZEN_v1.0.0_2026-11-13.zip",
+      "source_zip_sha256": "e4870728abd5979e7eb738ed1808da5b2ab0392a53c2b09a80f79c47542faa78",
+      "total_source_zip_entries": 44,
+      "published_document_count": 25,
+      "published_markdown_count": 12,
+      "published_schema_count": 8
+    },
+    "P01": {
+      "source_final_zip": "YYSCC_P01_PRODUCT_MASTER_ARCHITECTURE_FINAL_v1.0.0.zip",
+      "source_zip_sha256": "33493c0da42e1e102f93829a1a38409d3f647d14135ed7c18b52f9a9e3e889b0",
+      "total_source_zip_entries": 22,
+      "published_document_count": 15,
+      "published_markdown_count": 9,
+      "published_schema_count": 2
+    },
+    "P02": {
+      "source_final_zip": "YYSCC_P02_CONTRACT_MODEL_ARCHITECTURE_FINAL_v1.0.0.zip",
+      "source_zip_sha256": "6c7229d07c374c4d290e5bb7059e563585ec6c3dc693f0c30bdfe0e1d0816db0",
+      "total_source_zip_entries": 51,
+      "published_document_count": 24,
+      "published_markdown_count": 11,
+      "published_schema_count": 9
+    },
+    "P03": {
+      "source_final_zip": "YYSCC_P03_TRACEABILITY_ARCHITECTURE_FINAL_v1.0.0.zip",
+      "source_zip_sha256": "9b448f732eb716fef0e8feb4f629f1958c8112f763fffac8f3702aa9b351fc03",
+      "total_source_zip_entries": 61,
+      "published_document_count": 26,
+      "published_markdown_count": 14,
+      "published_schema_count": 8
+    },
+    "P04": {
+      "source_final_zip": "YYSCC_P04_GATE_ENGINE_ARCHITECTURE_FINAL_v1.0.0.zip",
+      "source_zip_sha256": "8f7b1bf0a997791de92b0c9882b9eda86d0478f28a6609f5905aef90e40b6a3f",
+      "total_source_zip_entries": 86,
+      "published_document_count": 28,
+      "published_markdown_count": 15,
+      "published_schema_count": 9
+    },
+    "P05": {
+      "source_final_zip": "YYSCC_P05_STATIC_ARCHITECTURE_FINAL_v1.0.0.zip",
+      "source_zip_sha256": "8948d02af8d2717a57070b10c129741b3670524d2676a6356c829fa52a14e9ca",
+      "total_source_zip_entries": 98,
+      "published_document_count": 32,
+      "published_markdown_count": 17,
+      "published_schema_count": 10
+    },
+    "P06": {
+      "source_final_zip": "YYSCC_P06_RUNTIME_ARCHITECTURE_FINAL_v1.0.0.zip",
+      "source_zip_sha256": "943c591c75a6322ee72f3b52683bc326f6abff49b0a3ea28e121967cf5954217",
+      "total_source_zip_entries": 118,
+      "published_document_count": 32,
+      "published_markdown_count": 17,
+      "published_schema_count": 10
+    },
+    "P07": {
+      "source_final_zip": "YYSCC_P07_SEMANTIC_CROSS_ARCHITECTURE_FINAL_v1.0.0.zip",
+      "source_zip_sha256": "c42659f784d5e12f53887e9c5d6de47be8cf1044098f82aa098bd0192b2d29ed",
+      "total_source_zip_entries": 96,
+      "published_document_count": 31,
+      "published_markdown_count": 17,
+      "published_schema_count": 9
+    },
+    "P08": {
+      "source_final_zip": "YYSCC_P08_EVIDENCE_ARCHITECTURE_FINAL_v1.0.0.zip",
+      "source_zip_sha256": "efaa18b417dbd3297e3a62c575fbf2466a31f909f8f596a8d5689eabbe6c0dd8",
+      "total_source_zip_entries": 129,
+      "published_document_count": 35,
+      "published_markdown_count": 19,
+      "published_schema_count": 11
+    },
+    "P09": {
+      "source_final_zip": "YYSCC_P09_REPAIR_ARCHITECTURE_FINAL_v1.0.0.zip",
+      "source_zip_sha256": "5ae1bacfa663a52c035099b08d22e23fb4b08b556b98d1a4685c015fdc92712c",
+      "total_source_zip_entries": 114,
+      "published_document_count": 36,
+      "published_markdown_count": 19,
+      "published_schema_count": 12
+    },
+    "P10": {
+      "source_final_zip": "YYSCC_P10_INTEGRATIONS_ARCHITECTURE_FINAL_v1.0.0.zip",
+      "source_zip_sha256": "7286e6441c57870966e32c524b6c82898bb932a5b243c2c98984a17c01f2473d",
+      "total_source_zip_entries": 123,
+      "published_document_count": 37,
+      "published_markdown_count": 21,
+      "published_schema_count": 12
+    },
+    "P11": {
+      "source_final_zip": "YYSCC_P11_SECURITY_ARCHITECTURE_FINAL_v1.0.0.zip",
+      "source_zip_sha256": "b4c5c403e71be43532250e5820b726d56f657b4c36c1c5e24668a97d52912e20",
+      "total_source_zip_entries": 128,
+      "published_document_count": 41,
+      "published_markdown_count": 24,
+      "published_schema_count": 12
+    },
+    "P12": {
+      "source_final_zip": "YYSCC_P12_FINAL_AUDIT_ARCHITECTURE_FINAL_v1.0.0.zip",
+      "source_zip_sha256": "71f57ca89637559545fa069de616c0d25ed02f57b12c4a7ec0dedba59aabb5c0",
+      "total_source_zip_entries": 41,
+      "published_document_count": 28,
+      "published_markdown_count": 13,
+      "published_schema_count": 4
+    }
+  },
+  "note": "The original frozen ZIP packages are intentionally not embedded in this clean publication export."
+}

@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/ifa/p07/P07_GATE_B_APPROVAL.schema.json",
+  "title": "P07_GATE_B_APPROVAL",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "approval_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "project_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "package_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "actor_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "actor_role": {
+      "enum": [
+        "OWNER",
+        "AUTHORIZED_REVIEWER"
+      ]
+    },
+    "gate_b_report_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "gate_b_report_digest": {
+      "type": "string",
+      "pattern": "^sha256:[a-f0-9]{64}$"
+    },
+    "p06_approval_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "source_snapshot_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "p05_package_plan_revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "approved_docset_digest": {
+      "type": "string",
+      "pattern": "^sha256:[a-f0-9]{64}$"
+    },
+    "freshness": {
+      "const": "CURRENT"
+    },
+    "verification_status": {
+      "const": "PASSED"
+    },
+    "status": {
+      "enum": [
+        "APPROVED",
+        "REJECTED",
+        "REVOKED"
+      ]
+    },
+    "semantic_evidence_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+      },
+      "uniqueItems": true
+    },
+    "approved_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "required": [
+    "schema_version",
+    "approval_id",
+    "project_id",
+    "package_id",
+    "actor_id",
+    "actor_role",
+    "gate_b_report_id",
+    "gate_b_report_digest",
+    "p06_approval_id",
+    "source_snapshot_id",
+    "p05_package_plan_revision",
+    "approved_docset_digest",
+    "freshness",
+    "verification_status",
+    "status",
+    "semantic_evidence_refs",
+    "approved_at"
+  ]
+}

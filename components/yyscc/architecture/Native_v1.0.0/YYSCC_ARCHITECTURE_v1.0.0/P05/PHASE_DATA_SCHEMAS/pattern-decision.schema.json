@@ -1,0 +1,147 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:yy:scc:p05:pattern-decision:v1",
+  "title": "pattern-decision",
+  "description": "P05 architecture-only supplemental schema; cross-object checks are mandatory",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "baseline": {
+      "type": "object",
+      "properties": {
+        "spec_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "code_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "policy_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "tool_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "environment_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        }
+      },
+      "required": [
+        "spec_digest",
+        "code_digest",
+        "policy_digest",
+        "tool_digest",
+        "environment_digest"
+      ],
+      "additionalProperties": false
+    },
+    "contract_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "contract_revision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "criterion_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "verification_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scope_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "task_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "pattern_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "normative": {
+      "type": "boolean"
+    },
+    "modality": {
+      "type": "string",
+      "enum": [
+        "MUST",
+        "MUST_NOT",
+        "SHOULD",
+        "MAY"
+      ]
+    },
+    "authority_ref": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "invariant_ref": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "decision": {
+      "type": "string",
+      "enum": [
+        "SKIPPED_NON_NORMATIVE",
+        "PROVEN",
+        "CONTRADICTED",
+        "INCONCLUSIVE"
+      ]
+    },
+    "soundness": {
+      "type": "string",
+      "enum": [
+        "SOUND",
+        "OPEN",
+        "HEURISTIC"
+      ]
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "schema_version",
+    "run_id",
+    "baseline",
+    "contract_id",
+    "contract_revision",
+    "criterion_id",
+    "verification_id",
+    "scope_id",
+    "task_id",
+    "pattern_id",
+    "normative",
+    "modality",
+    "authority_ref",
+    "invariant_ref",
+    "decision",
+    "soundness",
+    "limitations"
+  ],
+  "additionalProperties": false
+}

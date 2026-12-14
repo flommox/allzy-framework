@@ -1,0 +1,84 @@
+{
+  "$id": "https://example.org/yyscc/p11/1.0.0/sandbox-lease.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Synthetic architecture exchange schema. Not a production security qualification.",
+  "properties": {
+    "baseline_digest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "child_kill_supported": {
+      "type": "boolean"
+    },
+    "host_credentials_mounted": {
+      "type": "boolean"
+    },
+    "host_probe_verified": {
+      "type": "boolean"
+    },
+    "input_digest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "network_mode": {
+      "enum": [
+        "DENY_ALL",
+        "TARGETED_ALLOW"
+      ],
+      "type": "string"
+    },
+    "policy_digest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "privileged": {
+      "type": "boolean"
+    },
+    "read_only_inputs": {
+      "type": "boolean"
+    },
+    "record_id": {
+      "maxLength": 128,
+      "minLength": 3,
+      "type": "string"
+    },
+    "run_id": {
+      "maxLength": 128,
+      "minLength": 3,
+      "type": "string"
+    },
+    "sandbox_digest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "state": {
+      "enum": [
+        "PROVISIONED",
+        "REJECTED"
+      ],
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "record_id",
+    "run_id",
+    "baseline_digest",
+    "policy_digest",
+    "network_mode",
+    "read_only_inputs",
+    "host_credentials_mounted",
+    "privileged",
+    "host_probe_verified",
+    "child_kill_supported",
+    "state",
+    "sandbox_digest",
+    "input_digest"
+  ],
+  "title": "YYSCC P11 sandbox-lease architecture exchange",
+  "type": "object"
+}

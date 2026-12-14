@@ -1,0 +1,105 @@
+{
+  "$id": "urn:yy:scc:p10:sarif-mapping:v1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Mapping plan, not the external SARIF 2.1.0 JSON output schema.",
+  "properties": {
+    "advisory_classification_preserved": {
+      "type": "boolean"
+    },
+    "companion_manifest_ref": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "gate_decision_authority": {
+      "const": "P04"
+    },
+    "location_policy": {
+      "enum": [
+        "WORKSPACE_RELATIVE",
+        "OMIT_UNRESOLVED"
+      ],
+      "minLength": 1,
+      "type": "string"
+    },
+    "losses": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "code": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "field_path": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "reason": {
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "required": [
+          "code",
+          "field_path",
+          "reason"
+        ],
+        "type": "object"
+      },
+      "minItems": 0,
+      "type": "array"
+    },
+    "mapping_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "result_ids": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "rule_ids": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "sarif_version": {
+      "const": "2.1.0"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "source_report_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "source_sha256": {
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "mapping_id",
+    "source_report_id",
+    "source_sha256",
+    "sarif_version",
+    "rule_ids",
+    "result_ids",
+    "location_policy",
+    "advisory_classification_preserved",
+    "losses",
+    "companion_manifest_ref",
+    "gate_decision_authority"
+  ],
+  "title": "sarif-mapping",
+  "type": "object"
+}

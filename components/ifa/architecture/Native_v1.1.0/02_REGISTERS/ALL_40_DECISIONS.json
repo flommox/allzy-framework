@@ -1,0 +1,405 @@
+[
+  {
+    "id": "D001",
+    "statement": "Standalone open-source and product/provider neutral",
+    "classification": "DECIDED",
+    "owner_phase": "P01",
+    "normative_document": "01_FOUNDATION/01_P00_AUTHORITY_AND_BOUNDARIES.md",
+    "source_ids": [
+      "CHAT-DISCOVERY"
+    ]
+  },
+  {
+    "id": "D002",
+    "statement": "App performs no KI inference or autonomous agent execution",
+    "classification": "DECIDED",
+    "owner_phase": "P01",
+    "normative_document": "01_FOUNDATION/01_P00_AUTHORITY_AND_BOUNDARIES.md",
+    "source_ids": [
+      "CHAT-DISCOVERY"
+    ]
+  },
+  {
+    "id": "D003",
+    "statement": "App does not execute untrusted implementation or build/test code",
+    "classification": "DECIDED",
+    "owner_phase": "P01",
+    "normative_document": "02_CONTRACTS/09_CODE_RETURN_AND_GATE_C.md",
+    "source_ids": [
+      "CHAT-DISCOVERY"
+    ]
+  },
+  {
+    "id": "D004",
+    "statement": "Deterministic packing, import, validation and progress tracking allowed",
+    "classification": "DECIDED",
+    "owner_phase": "P01",
+    "normative_document": "01_FOUNDATION/02_PRODUCT_SCOPE_AND_DECISIONS.md",
+    "source_ids": [
+      "CHAT-DISCOVERY"
+    ]
+  },
+  {
+    "id": "D005",
+    "statement": "Genesis created externally; App only prepares Genesis start prompt",
+    "classification": "DECIDED",
+    "owner_phase": "P05",
+    "normative_document": "02_CONTRACTS/06_GENESIS_SEGMENTATION_MODULARIZATION.md",
+    "source_ids": [
+      "CHAT-DISCOVERY"
+    ]
+  },
+  {
+    "id": "D006",
+    "statement": "Method order Genesis Segmentation Modularization Specification Execution",
+    "classification": "DECIDED",
+    "owner_phase": "P05",
+    "normative_document": "01_FOUNDATION/03_PIPELINE_AND_LIFECYCLE.md",
+    "source_ids": [
+      "CHAT-DISCOVERY",
+      "F-ARCHITECTURE"
+    ]
+  },
+  {
+    "id": "D007",
+    "statement": "Segmented blocks and module plan authored externally; no invented scopes",
+    "classification": "DECIDED",
+    "owner_phase": "P05",
+    "normative_document": "02_CONTRACTS/06_GENESIS_SEGMENTATION_MODULARIZATION.md",
+    "source_ids": [
+      "CHAT-DISCOVERY"
+    ]
+  },
+  {
+    "id": "D008",
+    "statement": "Yin/Yang authored externally and Gate A reviewed against Genesis",
+    "classification": "DECIDED",
+    "owner_phase": "P06",
+    "normative_document": "02_CONTRACTS/07_YIN_YANG_AND_GATE_A.md",
+    "source_ids": [
+      "CHAT-DISCOVERY"
+    ]
+  },
+  {
+    "id": "D009",
+    "statement": "Three implementation docs produced externally from approved sources",
+    "classification": "DECIDED",
+    "owner_phase": "P07",
+    "normative_document": "02_CONTRACTS/08_IMPLEMENTATION_DOCUMENTS_AND_GATE_B.md",
+    "source_ids": [
+      "CHAT-DISCOVERY"
+    ]
+  },
+  {
+    "id": "D010",
+    "statement": "Canonical implementation doc trio AGENTS CONTEXT ACCEPTANCE",
+    "classification": "DECIDED",
+    "owner_phase": "P07",
+    "normative_document": "02_CONTRACTS/08_IMPLEMENTATION_DOCUMENTS_AND_GATE_B.md",
+    "source_ids": [
+      "CHAT-DISCOVERY"
+    ]
+  },
+  {
+    "id": "D011",
+    "statement": "Implementation docs checked in independent Gate B",
+    "classification": "DECIDED",
+    "owner_phase": "P07",
+    "normative_document": "02_CONTRACTS/08_IMPLEMENTATION_DOCUMENTS_AND_GATE_B.md",
+    "source_ids": [
+      "CHAT-DISCOVERY"
+    ]
+  },
+  {
+    "id": "D012",
+    "statement": "One Work Unit per implementation invocation",
+    "classification": "DECIDED",
+    "owner_phase": "P07",
+    "normative_document": "02_CONTRACTS/08_IMPLEMENTATION_DOCUMENTS_AND_GATE_B.md",
+    "source_ids": [
+      "CHAT-DISCOVERY",
+      "E-THREE-DOC-PATTERN"
+    ]
+  },
+  {
+    "id": "D013",
+    "statement": "External agents create code; Gate C uses source and evidence",
+    "classification": "DECIDED",
+    "owner_phase": "P09",
+    "normative_document": "02_CONTRACTS/09_CODE_RETURN_AND_GATE_C.md",
+    "source_ids": [
+      "CHAT-DISCOVERY"
+    ]
+  },
+  {
+    "id": "D014",
+    "statement": "No false release/pass without actual evidence",
+    "classification": "DECIDED",
+    "owner_phase": "P09",
+    "normative_document": "02_CONTRACTS/11_VALIDATION_SECURITY_AND_EVIDENCE.md",
+    "source_ids": [
+      "CHAT-DISCOVERY"
+    ]
+  },
+  {
+    "id": "D015",
+    "statement": "Manual copy ZIP file return is first-class and complete",
+    "classification": "DECIDED",
+    "owner_phase": "P08",
+    "normative_document": "02_CONTRACTS/05_HANDOFF_AND_PACKAGE_FORMATS.md",
+    "source_ids": [
+      "CHAT-DISCOVERY"
+    ]
+  },
+  {
+    "id": "D016",
+    "statement": "Optional neutral tool adapters without required vendor integration",
+    "classification": "DECIDED",
+    "owner_phase": "P08",
+    "normative_document": "02_CONTRACTS/12_EXTERNAL_ADAPTERS_BATCH_AND_OFFLINE.md",
+    "source_ids": [
+      "CHAT-DISCOVERY"
+    ]
+  },
+  {
+    "id": "D017",
+    "statement": "Batch fragment handling with manifest per item",
+    "classification": "DECIDED",
+    "owner_phase": "P08",
+    "normative_document": "02_CONTRACTS/12_EXTERNAL_ADAPTERS_BATCH_AND_OFFLINE.md",
+    "source_ids": [
+      "CHAT-DISCOVERY"
+    ]
+  },
+  {
+    "id": "D018",
+    "statement": "Custom providers and local models configurable",
+    "classification": "DECIDED",
+    "owner_phase": "P04",
+    "normative_document": "02_CONTRACTS/04_PROVIDER_MODEL_AND_PROMPT_PROFILES.md",
+    "source_ids": [
+      "CHAT-DISCOVERY"
+    ]
+  },
+  {
+    "id": "D019",
+    "statement": "Global and per-project/phase/step/handoff model defaults",
+    "classification": "DECIDED",
+    "owner_phase": "P04",
+    "normative_document": "02_CONTRACTS/04_PROVIDER_MODEL_AND_PROMPT_PROFILES.md",
+    "source_ids": [
+      "CHAT-DISCOVERY"
+    ]
+  },
+  {
+    "id": "D020",
+    "statement": "Target project platforms are multi-select incl desktop+web no mobile",
+    "classification": "DECIDED",
+    "owner_phase": "P02",
+    "normative_document": "02_CONTRACTS/13_UI_UX_ONBOARDING.md",
+    "source_ids": [
+      "CHAT-DISCOVERY"
+    ]
+  },
+  {
+    "id": "D021",
+    "statement": "Creation model may differ from one or more implementation target models",
+    "classification": "DECIDED",
+    "owner_phase": "P04",
+    "normative_document": "02_CONTRACTS/04_PROVIDER_MODEL_AND_PROMPT_PROFILES.md",
+    "source_ids": [
+      "CHAT-DISCOVERY"
+    ]
+  },
+  {
+    "id": "D022",
+    "statement": "Canonical documents model neutral, prompts formatted by target",
+    "classification": "DECIDED",
+    "owner_phase": "P04",
+    "normative_document": "02_CONTRACTS/04_PROVIDER_MODEL_AND_PROMPT_PROFILES.md",
+    "source_ids": [
+      "CHAT-DISCOVERY"
+    ]
+  },
+  {
+    "id": "D023",
+    "statement": "Optional XML wrapper for chosen model profile, no implicit requirement",
+    "classification": "DECIDED",
+    "owner_phase": "P04",
+    "normative_document": "02_CONTRACTS/04_PROVIDER_MODEL_AND_PROMPT_PROFILES.md",
+    "source_ids": [
+      "CHAT-DISCOVERY"
+    ]
+  },
+  {
+    "id": "D024",
+    "statement": "Prompt library is generic and user-extensible",
+    "classification": "DECIDED",
+    "owner_phase": "P04",
+    "normative_document": "02_CONTRACTS/04_PROVIDER_MODEL_AND_PROMPT_PROFILES.md",
+    "source_ids": [
+      "CHAT-DISCOVERY"
+    ]
+  },
+  {
+    "id": "D025",
+    "statement": "Project onboarding and step-by-step checklist are core UI",
+    "classification": "DECIDED",
+    "owner_phase": "P02",
+    "normative_document": "02_CONTRACTS/13_UI_UX_ONBOARDING.md",
+    "source_ids": [
+      "CHAT-DISCOVERY"
+    ]
+  },
+  {
+    "id": "D026",
+    "statement": "Manual checked is progress not technical verification",
+    "classification": "DERIVED_FROM_DECISIONS_AND_FRAMEWORK",
+    "owner_phase": "P03",
+    "normative_document": "01_FOUNDATION/03_PIPELINE_AND_LIFECYCLE.md",
+    "source_ids": [
+      "CHAT-DISCOVERY"
+    ]
+  },
+  {
+    "id": "D027",
+    "statement": "Source/version/hash traceability and stale propagation",
+    "classification": "DECIDED",
+    "owner_phase": "P03",
+    "normative_document": "02_CONTRACTS/10_DATA_AND_STATE_MODEL.md",
+    "source_ids": [
+      "CHAT-DISCOVERY"
+    ]
+  },
+  {
+    "id": "D028",
+    "statement": "Repair handoff contains precise deficits and original constraints",
+    "classification": "DERIVED_FROM_DECISIONS_AND_FRAMEWORK",
+    "owner_phase": "P08",
+    "normative_document": "02_CONTRACTS/05_HANDOFF_AND_PACKAGE_FORMATS.md",
+    "source_ids": [
+      "CHAT-DISCOVERY"
+    ]
+  },
+  {
+    "id": "D029",
+    "statement": "Package acceptance distinct from project integration release",
+    "classification": "DECIDED",
+    "owner_phase": "P09",
+    "normative_document": "02_CONTRACTS/09_CODE_RETURN_AND_GATE_C.md",
+    "source_ids": [
+      "CHAT-DISCOVERY"
+    ]
+  },
+  {
+    "id": "D030",
+    "statement": "No full IDE/genesis editor/second state or memory engine",
+    "classification": "DECIDED",
+    "owner_phase": "P01",
+    "normative_document": "01_FOUNDATION/02_PRODUCT_SCOPE_AND_DECISIONS.md",
+    "source_ids": [
+      "CHAT-DISCOVERY"
+    ]
+  },
+  {
+    "id": "D031",
+    "statement": "No Cloud/provider account/secret mandatory for manual flow",
+    "classification": "DECIDED",
+    "owner_phase": "P10",
+    "normative_document": "02_CONTRACTS/11_VALIDATION_SECURITY_AND_EVIDENCE.md",
+    "source_ids": [
+      "CHAT-DISCOVERY"
+    ]
+  },
+  {
+    "id": "D032",
+    "statement": "No product/brand/Commercial references in public Framework architecture",
+    "classification": "DECIDED",
+    "owner_phase": "P01",
+    "normative_document": "01_FOUNDATION/01_P00_AUTHORITY_AND_BOUNDARIES.md",
+    "source_ids": [
+      "CHAT-DISCOVERY"
+    ]
+  },
+  {
+    "id": "D033",
+    "statement": "P01 through P10 follow 11-phase roadmap including P00",
+    "classification": "DECIDED",
+    "owner_phase": "P10",
+    "normative_document": "03_GOVERNANCE/14_PHASE_P01_P10_CONTRACTS.md",
+    "source_ids": [
+      "CHAT-DISCOVERY"
+    ]
+  },
+  {
+    "id": "D034",
+    "statement": "Three separate Gates A/B/C + external integration evidence",
+    "classification": "DECIDED",
+    "owner_phase": "P10",
+    "normative_document": "03_GOVERNANCE/15_ACCEPTANCE_TEST_CATALOG.md",
+    "source_ids": [
+      "CHAT-DISCOVERY"
+    ]
+  },
+  {
+    "id": "D035",
+    "statement": "Phase source incomplete blocks rather than fabricates",
+    "classification": "DERIVED_FROM_DECISIONS_AND_FRAMEWORK",
+    "owner_phase": "P10",
+    "normative_document": "01_FOUNDATION/01_P00_AUTHORITY_AND_BOUNDARIES.md",
+    "source_ids": [
+      "CHAT-DISCOVERY"
+    ]
+  },
+  {
+    "id": "D036",
+    "statement": "User can choose different tools and models at later handoffs",
+    "classification": "DECIDED",
+    "owner_phase": "P08",
+    "normative_document": "02_CONTRACTS/12_EXTERNAL_ADAPTERS_BATCH_AND_OFFLINE.md",
+    "source_ids": [
+      "CHAT-DISCOVERY"
+    ]
+  },
+  {
+    "id": "D037",
+    "statement": "Project preferences cannot mutate authoritative approved docs",
+    "classification": "DERIVED_FROM_DECISIONS_AND_FRAMEWORK",
+    "owner_phase": "P03",
+    "normative_document": "02_CONTRACTS/10_DATA_AND_STATE_MODEL.md",
+    "source_ids": [
+      "CHAT-DISCOVERY"
+    ]
+  },
+  {
+    "id": "D038",
+    "statement": "Template content must actually be available, not only URL",
+    "classification": "DERIVED_FROM_DECISIONS_AND_FRAMEWORK",
+    "owner_phase": "P06",
+    "normative_document": "02_CONTRACTS/07_YIN_YANG_AND_GATE_A.md",
+    "source_ids": [
+      "CHAT-DISCOVERY",
+      "F-YIN-YANG"
+    ]
+  },
+  {
+    "id": "D039",
+    "statement": "Externals own semantic work and validations have bounded claims",
+    "classification": "DERIVED_FROM_DECISIONS_AND_FRAMEWORK",
+    "owner_phase": "P10",
+    "normative_document": "02_CONTRACTS/11_VALIDATION_SECURITY_AND_EVIDENCE.md",
+    "source_ids": [
+      "CHAT-DISCOVERY"
+    ]
+  },
+  {
+    "id": "D040",
+    "statement": "P00 normative source baseline, later phases cannot silently alter",
+    "classification": "DERIVED_FROM_DECISIONS_AND_FRAMEWORK",
+    "owner_phase": "P10",
+    "normative_document": "00_ENTRY/START_HIER.md",
+    "source_ids": [
+      "CHAT-DISCOVERY"
+    ]
+  }
+]

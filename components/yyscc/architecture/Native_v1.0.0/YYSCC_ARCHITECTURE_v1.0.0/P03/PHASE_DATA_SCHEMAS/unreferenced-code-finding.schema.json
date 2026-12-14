@@ -1,0 +1,143 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:yy:scc:p03:schema:unreferenced-code-finding:v1",
+  "title": "unreferenced-code-finding",
+  "description": "",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "finding_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "baseline": {
+      "type": "object",
+      "properties": {
+        "manifest_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "lock_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "inventory_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "scope_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "policy_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        }
+      },
+      "required": [
+        "manifest_id",
+        "lock_digest",
+        "inventory_digest",
+        "scope_id",
+        "policy_digest"
+      ],
+      "additionalProperties": false
+    },
+    "code_ref": {
+      "type": "object",
+      "properties": {
+        "uri": {
+          "type": "string",
+          "minLength": 1
+        },
+        "revision": {
+          "type": "string",
+          "minLength": 1
+        },
+        "digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        }
+      },
+      "required": [
+        "uri",
+        "revision",
+        "digest"
+      ],
+      "additionalProperties": false
+    },
+    "scope_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "inventory_policy": {
+      "type": "string",
+      "enum": [
+        "CLOSED",
+        "OPEN"
+      ]
+    },
+    "classification": {
+      "type": "string",
+      "enum": [
+        "REFERENCED",
+        "EXPECTED_EXTENSION",
+        "PENDING_REVIEW",
+        "PROHIBITED_FEATURE"
+      ]
+    },
+    "gate_impact": {
+      "type": "string",
+      "enum": [
+        "ADVISORY",
+        "BLOCKED",
+        "PENDING_REVIEW"
+      ]
+    },
+    "reason": {
+      "type": "string",
+      "minLength": 1
+    },
+    "contract_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "verified_evidence_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0
+    },
+    "owner_decision_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "finding_state": {
+      "type": "string",
+      "enum": [
+        "SYNTHETIC_UNVERIFIED",
+        "OBSERVED",
+        "VALIDATED"
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "finding_id",
+    "baseline",
+    "code_ref",
+    "scope_id",
+    "inventory_policy",
+    "classification",
+    "gate_impact",
+    "reason",
+    "verified_evidence_refs",
+    "finding_state"
+  ]
+}

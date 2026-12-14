@@ -1,0 +1,204 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "snapshot_id": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 200,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$"
+    },
+    "policy_ref": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 200,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$"
+    },
+    "policy_digest": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "as_of": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "captured_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "not_after": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "time_authority": {
+      "type": "string",
+      "enum": [
+        "TRUSTED_CLOCK",
+        "SIGNED_CHECKPOINT",
+        "UNTRUSTED_LOCAL_CLOCK"
+      ]
+    },
+    "root_fingerprints": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^sha256:[0-9a-f]{64}$"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "revoked_key_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 3,
+        "maxLength": 200,
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$"
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "revoked_evidence_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 3,
+        "maxLength": 200,
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$"
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "revocation_complete": {
+      "type": "boolean"
+    },
+    "provenance_artifact": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "artifact_id": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 200,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$"
+        },
+        "digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "media_type": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "classification": {
+          "type": "string",
+          "enum": [
+            "PUBLIC",
+            "PROJECT_INTERNAL",
+            "CONFIDENTIAL",
+            "SECRET_REF_ONLY"
+          ]
+        },
+        "storage": {
+          "type": "string",
+          "enum": [
+            "LOCAL",
+            "EXTERNAL_REF",
+            "BUNDLE"
+          ]
+        },
+        "locator": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 2048
+        },
+        "size_bytes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "available": {
+          "type": "boolean"
+        },
+        "retention_class": {
+          "type": "string",
+          "enum": [
+            "EPHEMERAL",
+            "PROJECT_CONTROLLED",
+            "AUDIT_RETAINED",
+            "EXTERNAL_POLICY"
+          ]
+        },
+        "encryption": {
+          "type": "string",
+          "enum": [
+            "NONE",
+            "AT_REST_DECLARED",
+            "ENCRYPTED"
+          ]
+        }
+      },
+      "required": [
+        "artifact_id",
+        "digest",
+        "media_type",
+        "classification",
+        "storage",
+        "locator",
+        "size_bytes",
+        "available",
+        "retention_class",
+        "encryption"
+      ]
+    },
+    "trusted_issuer_ref": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 200,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$"
+    },
+    "signature_status": {
+      "type": "string",
+      "enum": [
+        "VERIFIED",
+        "UNVERIFIED",
+        "INVALID"
+      ]
+    },
+    "offline_use": {
+      "type": "string",
+      "enum": [
+        "ALLOWED_UNTIL_EXPIRY",
+        "REQUIRES_ONLINE_REFRESH",
+        "NOT_AUTHORIZED"
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "snapshot_id",
+    "policy_ref",
+    "policy_digest",
+    "as_of",
+    "captured_at",
+    "not_after",
+    "time_authority",
+    "root_fingerprints",
+    "revoked_key_ids",
+    "revoked_evidence_ids",
+    "revocation_complete",
+    "provenance_artifact",
+    "trusted_issuer_ref",
+    "signature_status",
+    "offline_use"
+  ],
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:yy:scc:p08:freshness-revocation-snapshot:v1",
+  "title": "freshness-revocation-snapshot",
+  "description": "YYSCC P08 architecture-only contract; cross-object semantics require independent verification"
+}

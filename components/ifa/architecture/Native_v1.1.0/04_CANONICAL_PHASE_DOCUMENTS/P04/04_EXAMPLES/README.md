@@ -1,0 +1,2 @@
+# Rein synthetische, nicht ausführende P04-Beispiele
+Die fiktiven Profile, Prompts und Dateinamen demonstrieren Datentypen, Escaping und Traceability. `golden_claude_style.xml` ist eine XML-artige Hülle, **kein** belegter offizieller Providerprompt und kein nutzbarer vollständiger Yin/Yang-Auftrag. `template.txt` ist ein fiktiver Test-Byteinhalt. Die realen Stage-Contracts kommen später aus P05–P09. Keine KI wurde ausgeführt, keine Geschäftslogik erzeugt, keine Implementation geprüft.

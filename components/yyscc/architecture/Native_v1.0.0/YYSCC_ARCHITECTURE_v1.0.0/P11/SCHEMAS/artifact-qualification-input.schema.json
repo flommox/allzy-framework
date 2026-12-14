@@ -1,0 +1,84 @@
+{
+  "$id": "https://example.org/yyscc/p11/1.0.0/artifact-qualification-input.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Synthetic architecture exchange schema. Not a production security qualification.",
+  "properties": {
+    "adapter_digest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "artifact_digest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "baseline_digest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "binary_version_matched": {
+      "type": "boolean"
+    },
+    "claim_state": {
+      "enum": [
+        "QUALIFIED",
+        "UNQUALIFIED"
+      ],
+      "type": "string"
+    },
+    "issuer_policy_trusted": {
+      "type": "boolean"
+    },
+    "p08_qualification_ref": {
+      "anyOf": [
+        {
+          "minLength": 1,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "policy_digest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "record_id": {
+      "maxLength": 128,
+      "minLength": 3,
+      "type": "string"
+    },
+    "run_id": {
+      "maxLength": 128,
+      "minLength": 3,
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "signer_crypto_verified": {
+      "type": "boolean"
+    },
+    "transport_authenticated": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "schema_version",
+    "record_id",
+    "run_id",
+    "baseline_digest",
+    "policy_digest",
+    "artifact_digest",
+    "adapter_digest",
+    "signer_crypto_verified",
+    "issuer_policy_trusted",
+    "binary_version_matched",
+    "p08_qualification_ref",
+    "claim_state",
+    "transport_authenticated"
+  ],
+  "title": "YYSCC P11 artifact-qualification-input architecture exchange",
+  "type": "object"
+}

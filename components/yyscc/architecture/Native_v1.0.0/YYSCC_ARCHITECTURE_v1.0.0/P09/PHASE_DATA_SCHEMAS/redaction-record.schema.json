@@ -1,0 +1,102 @@
+{
+  "$id": "urn:yy:scc:p09:redaction-record:v1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Records sanitation without storing original secret values",
+  "properties": {
+    "approved_payload_digest": {
+      "minLength": 1,
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "classification": {
+      "enum": [
+        "PUBLIC",
+        "PROJECT_INTERNAL",
+        "SENSITIVE",
+        "SECRET"
+      ],
+      "minLength": 1,
+      "type": "string"
+    },
+    "field_paths_redacted": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "handoff_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "performed_at": {
+      "format": "date-time",
+      "minLength": 1,
+      "type": "string"
+    },
+    "policy_ref": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "reason_codes": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "recipient_role": {
+      "enum": [
+        "implementation_agent",
+        "contract_owner",
+        "infrastructure_operator",
+        "human_reviewer"
+      ],
+      "minLength": 1,
+      "type": "string"
+    },
+    "redaction_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "review_required": {
+      "type": "boolean"
+    },
+    "schema_version": {
+      "enum": [
+        "1.0.0"
+      ],
+      "minLength": 1,
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "SAFE_TO_EXPORT",
+        "BLOCKED_EXPORT",
+        "LOCAL_REVIEW_REQUIRED"
+      ],
+      "minLength": 1,
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "redaction_id",
+    "handoff_id",
+    "policy_ref",
+    "recipient_role",
+    "status",
+    "classification",
+    "field_paths_redacted",
+    "reason_codes",
+    "review_required",
+    "performed_at"
+  ],
+  "title": "P09 redaction-record",
+  "type": "object"
+}

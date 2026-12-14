@@ -1,0 +1,29 @@
+{
+  "classification": "INTERNAL",
+  "currentness": "UNKNOWN",
+  "deletion_evidence": [],
+  "deletion_state": "NOT_REQUESTED",
+  "entry_id": "example.memory.candidate",
+  "lifecycle": "CANDIDATE",
+  "promotes_project_truth": false,
+  "retention_policy": {
+    "id": "example.recipient.policy",
+    "revision": "1.0.0",
+    "sha256": "b888a7cc084ceeb470c723417c997b8c5a2b355b43c383823467d117596f0a10"
+  },
+  "review_ref": null,
+  "revision": "1.0.0",
+  "role": "DURABLE_CONTEXT",
+  "schema_version": "1.0.0",
+  "scope_id": "example.local.utility",
+  "source_pins": [
+    {
+      "id": "example.intent.title",
+      "revision": "1.0.0",
+      "sha256": "5d78ad61005f2029f9161d2b82dc20de241207609fe19fe74d2c200b5e2b9fd4"
+    }
+  ],
+  "statement_digest": "0d43a654e75abb8174a1a897beb3b599e39d7b379902b135c1105a69f21e2475",
+  "validity": "UNKNOWN",
+  "visibility": "RESTRICTED"
+}

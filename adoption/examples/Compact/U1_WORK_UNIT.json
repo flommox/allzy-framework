@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.0.0",
+  "unit_id": "example.yy04.compact.u1",
+  "revision": "1.0.0",
+  "scope_id": "example.yy04.compact",
+  "authority_ref": "example.owner",
+  "responsibilities": [
+    {
+      "id": "example.yy04.compact.modularization",
+      "revision": "1.0.0",
+      "sha256": "c81de4f5366cca28333adcd87cfb0c744bb3fbe2de651ec2093fb81b0835e988"
+    }
+  ],
+  "route_decision": {
+    "id": "example.yy04.compact.route",
+    "revision": "1.0.0",
+    "sha256": "9fc7f31352c766d77252bb2a1c290392a64f2c70d1f4bee1b7873254be86e67c"
+  },
+  "graph_sha256": "ae619a5d688003ca216372ad04ff04f1f81fa9c46b9a0252ee3306ab8b16d554",
+  "code_baseline": {
+    "kind": "NEW",
+    "identity": "example.yy04.compact.baseline",
+    "sha256": "c942169166641717277a919be6ac4c24bac4d598f7288b5d53a70fa1e8dfe54e",
+    "reason": "Synthetic baseline record, not actual repository; existing/new fixture described in brief"
+  },
+  "normative_refs": [
+    {
+      "id": "example.yy04.compact.genesis",
+      "revision": "1.0.0",
+      "sha256": "c81de4f5366cca28333adcd87cfb0c744bb3fbe2de651ec2093fb81b0835e988"
+    },
+    {
+      "id": "example.yy04.compact.specification",
+      "revision": "1.0.0",
+      "sha256": "c81de4f5366cca28333adcd87cfb0c744bb3fbe2de651ec2093fb81b0835e988"
+    },
+    {
+      "id": "example.yy04.compact.policy",
+      "revision": "1.0.0",
+      "sha256": "c81de4f5366cca28333adcd87cfb0c744bb3fbe2de651ec2093fb81b0835e988"
+    }
+  ],
+  "verification_refs": [
+    {
+      "id": "example.yy04.compact.verification",
+      "revision": "1.0.0",
+      "sha256": "c81de4f5366cca28333adcd87cfb0c744bb3fbe2de651ec2093fb81b0835e988"
+    }
+  ],
+  "read_scope": [
+    {
+      "kind": "FILE",
+      "locator": "09_Adoption/Examples/Compact/BRIEF.md",
+      "reason": "Current fixture contract"
+    },
+    {
+      "kind": "FILE",
+      "locator": "09_Adoption/Examples/Compact/BASELINE.txt",
+      "reason": "Current fixture baseline"
+    }
+  ],
+  "write_scope": [
+    {
+      "kind": "FILE",
+      "locator": "src/title.example",
+      "reason": "Illustrative candidate scope only"
+    }
+  ],
+  "external_resource_scope": [],
+  "non_goals": [
+    "No external effects, production data, unrelated changes, deployment or privilege escalation"
+  ],
+  "prerequisites": [],
+  "recovery": "Discard isolated candidate; preserve prior unrelated behavior.",
+  "expected_output": "Illustrative isolated candidate or review record; no actual work performed",
+  "permission_policy_refs": [
+    {
+      "id": "example.yy04.compact.policy",
+      "revision": "1.0.0",
+      "sha256": "c81de4f5366cca28333adcd87cfb0c744bb3fbe2de651ec2093fb81b0835e988"
+    }
+  ],
+  "permitted_actions": [
+    "READ",
+    "WRITE"
+  ]
+}

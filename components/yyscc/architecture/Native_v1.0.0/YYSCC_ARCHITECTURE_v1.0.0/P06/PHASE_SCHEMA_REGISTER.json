@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0.0",
+  "phase_id": "P06",
+  "schemas": [
+    {
+      "name": "runner-capability",
+      "path": "PHASE_DATA_SCHEMAS/runner-capability.schema.json",
+      "description": "Ein deklarierter Capability-Claim ist weder Controller-Autorisierung noch eine reale Sicherheitsgarantie.",
+      "architecture_only": true
+    },
+    {
+      "name": "isolation-policy",
+      "path": "PHASE_DATA_SCHEMAS/isolation-policy.schema.json",
+      "description": "Host/Gast, Egress, Isolationstier, Privilegien, Limits, Cleanup und Autorität vollständig.",
+      "architecture_only": true
+    },
+    {
+      "name": "runtime-test-definition",
+      "path": "PHASE_DATA_SCHEMAS/runtime-test-definition.schema.json",
+      "description": "Contract/Criterion/Verification/Oracle sind genau versioniert; generated tests bleiben zunächst Proposal.",
+      "architecture_only": true
+    },
+    {
+      "name": "runtime-test-plan",
+      "path": "PHASE_DATA_SCHEMAS/runtime-test-plan.schema.json",
+      "description": "Pflichtinventar gegen eingeplante Tests, positiv/negativ, Konfliktgruppen und DAG.",
+      "architecture_only": true
+    },
+    {
+      "name": "runtime-authorization",
+      "path": "PHASE_DATA_SCHEMAS/runtime-authorization.schema.json",
+      "description": "Keine Ausführung ohne tatsächlich verifizierte Vorbedingungen.",
+      "architecture_only": true
+    },
+    {
+      "name": "runtime-environment",
+      "path": "PHASE_DATA_SCHEMAS/runtime-environment.schema.json",
+      "description": "OS/Arch/Runner/Build/Dependency/Inputs/Seed/Clock/Locale/Variationsgrenzen.",
+      "architecture_only": true
+    },
+    {
+      "name": "runtime-execution-record",
+      "path": "PHASE_DATA_SCHEMAS/runtime-execution-record.schema.json",
+      "description": "Exit/Signal/Output/Resources/Error und Cleanup vom Oracle getrennt.",
+      "architecture_only": true
+    },
+    {
+      "name": "runtime-side-effect-ledger",
+      "path": "PHASE_DATA_SCHEMAS/runtime-side-effect-ledger.schema.json",
+      "description": "Nur isolierte Ressourcen und Hostbestätigung.",
+      "architecture_only": true
+    },
+    {
+      "name": "runtime-test-result",
+      "path": "PHASE_DATA_SCHEMAS/runtime-test-result.schema.json",
+      "description": "Fünf Candidate-Zustände, kein P04 Release.",
+      "architecture_only": true
+    },
+    {
+      "name": "runtime-evidence-batch",
+      "path": "PHASE_DATA_SCHEMAS/runtime-evidence-batch.schema.json",
+      "description": "Vollständig referenzierte Ergebnisse; `integrity_stage=PENDING_P08`, `gate_decision_claim=NONE`.",
+      "architecture_only": true
+    }
+  ]
+}

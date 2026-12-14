@@ -1,0 +1,91 @@
+{
+  "$id": "https://example.org/yyscc/p11/1.0.0/migration-evaluation.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Synthetic architecture exchange schema. Not a production security qualification.",
+  "properties": {
+    "baseline_digest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "compatibility": {
+      "enum": [
+        "READ_ONLY_COMPATIBLE",
+        "MIGRATION_REQUIRED",
+        "REVERIFY_REQUIRED",
+        "INCOMPATIBLE",
+        "UNSUPPORTED"
+      ],
+      "type": "string"
+    },
+    "evidence_requalified": {
+      "type": "boolean"
+    },
+    "from_major": {
+      "minimum": 1,
+      "type": "integer"
+    },
+    "legacy_evidence_pass_reused": {
+      "type": "boolean"
+    },
+    "migration_plan_ref": {
+      "anyOf": [
+        {
+          "minLength": 1,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "original_preserved": {
+      "type": "boolean"
+    },
+    "policy_digest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "record_id": {
+      "maxLength": 128,
+      "minLength": 3,
+      "type": "string"
+    },
+    "run_id": {
+      "maxLength": 128,
+      "minLength": 3,
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "status": {
+      "enum": [
+        "READY",
+        "BLOCKED"
+      ],
+      "type": "string"
+    },
+    "to_major": {
+      "minimum": 1,
+      "type": "integer"
+    }
+  },
+  "required": [
+    "schema_version",
+    "record_id",
+    "run_id",
+    "baseline_digest",
+    "policy_digest",
+    "from_major",
+    "to_major",
+    "compatibility",
+    "migration_plan_ref",
+    "original_preserved",
+    "evidence_requalified",
+    "legacy_evidence_pass_reused",
+    "status"
+  ],
+  "title": "YYSCC P11 migration-evaluation architecture exchange",
+  "type": "object"
+}

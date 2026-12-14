@@ -1,101 +1,123 @@
 <div align="center">
 
-# Allzy Framework
+<h1 align="center">Allzy Framework</h1>
 
-**Specification-first framework for reducing AI guessing through structured docs, prompts, templates, examples, and deterministic context workflows.**
+<p align="center"><strong>Specification-first engineering for humans and AI agents — from intent to verified change.</strong></p>
 
-<p>
-  <code>Specification-first</code>
+<p align="center">
   <code>Yin/Yang Contracts</code>
-  <code>Metadata Graph</code>
-  <code>Triage Workflow</code>
   <code>Deterministic Context</code>
+  <code>Adaptive Workflows</code>
+  <code>Evidence-based Acceptance</code>
 </p>
 
-**[Documentation](docs/)** • **[Prompts](prompts/)** • **[Templates](templates/)** • **[Examples](examples/)** • **[NotebookLM](#notebooklm)** • **[Prism Library](https://github.com/flommox/allzy-prism-library)**
+<p align="center">
+  <strong><a href="./overview/README.md">Overview</a></strong> •
+  <strong><a href="./QUICKSTART.md">Quickstart</a></strong> •
+  <strong><a href="./methodology/README.md">Methodology</a></strong> •
+  <strong><a href="./contracts/README.md">Contracts</a></strong> •
+  <strong><a href="./adoption/README.md">Adoption</a></strong>
+</p>
 
-**[Philosophy](docs/01_Philosophy.md)** • **[Architecture](docs/02_Architecture.md)** • **[Yin/Yang](docs/03_Yin_Yang_Contracts.md)** • **[Metadata Graph](docs/04_Deterministic_Metadata_Graph.md)** • **[Triage](docs/05_Triage_and_Maintenance.md)**
+<p align="center">
+  <strong><a href="./components/README.md">Components</a></strong> •
+  <strong><a href="./verification/README.md">Verification</a></strong> •
+  <strong><a href="./adoption/templates/README.md">Templates</a></strong> •
+  <strong><a href="./adoption/examples/README.md">Examples</a></strong>
+</p>
+
+<p align="center">
+  <strong><a href="https://notebook.google.com/notebook/dccff5d3-9ef2-417a-82b8-bbfa0e8f2a68">NotebookLM</a></strong> •
+  <strong><a href="https://github.com/flommox/allzy-prism-library">Prism Library</a></strong>
+</p>
 
 </div>
 
----
+<hr />
 
-Allzy Framework is a specification-first framework for turning raw ideas into structured, AI-ready documentation, prompts, templates, examples, and deterministic context workflows.
-
-It is designed to help projects move from vague intent to clear, reviewable, reusable artifacts.
+Allzy Framework is an independent, specification-first engineering methodology for turning an idea or a requested change into clear intent, testable technical obligations, scoped execution and verifiable results. It reduces guesswork through explicit authority, exact source identities, deterministic dependency selection and risk-appropriate verification. It works with ordinary project files and tools; no particular AI model, host, language, framework application or paid service is required.
 
 ## Start Here
 
-1. Read [`docs/README.md`](docs/README.md) to understand the framework concepts.
-2. Read [`prompts/README.md`](prompts/README.md) to choose an operational prompt workflow.
-3. Read [`templates/README.md`](templates/README.md) to use reusable artifact structures.
-4. Read [`examples/README.md`](examples/README.md) to inspect source-backed examples and demo payloads.
-5. Open the [NotebookLM source notebook](#notebooklm) for an interactive way to explore the framework material.
+| If you want to… | Start with |
+|---|---|
+| Understand the framework and its terminology | [Overview](overview/README.md) · [Glossary](GLOSSARY.md) |
+| Apply it to a new or existing project | [Quickstart](QUICKSTART.md) · [Choose an adoption package](adoption/packages/README.md) |
+| Give a scoped task to an AI agent | [Agent instructions](AGENTS.md) · [Operational prompts](adoption/prompts/README.md) |
+| Define a feature or change contract | [Yin/Yang](contracts/yin-and-yang/yin-yang-contracts.md) · [Templates](adoption/templates/README.md) |
+| Review results or integrate parallel work | [Verification](verification/README.md) · [Execution](methodology/execution/README.md) |
+| Explore advanced optional components | [Framework Memory, IFA and YYSCC](components/README.md) |
+
+## How It Works
+
+Yin captures intent, outcomes and boundaries. Yang captures the obligations that realize them. They are complementary logical views, not two mandatory files. The context/dependency graph identifies the applicable sources; scoped work units bind the actual task to those sources. Evidence and acceptance are explicit and separate from execution.
+
+```mermaid
+flowchart LR
+    A[Intent / Yin] --> B[Technical contract / Yang]
+    B --> C[Context and scope]
+    C --> D[Authorized execution]
+    D --> E[Evidence and verification]
+    E --> F[Acceptance and maintenance]
+    F -->|Governed change| A
+```
+
+This is a conceptual view, not a mandatory sequential execution order. Logical outcomes may be reused from already accepted sources. The applicable [adaptive lifecycle](methodology/adaptive-workflows/adaptive-lifecycle.md) governs readiness, dependencies and route selection.
+
+### Choose the smallest sufficient route
+
+| Route | Typical fit | Starter |
+|---|---|---|
+| Direct | Resolved, reversible, low-risk work that does not change normative behavior | [Direct](adoption/packages/Direct/README.md) |
+| Compact | Bounded new or changed behavior with known dependencies and a clear oracle | [Compact](adoption/packages/Compact/README.md) |
+| Full | Material uncertainty, shared contracts, security, migration or difficult recovery | [Full](adoption/packages/Full/README.md) |
+
+Human, AI-assisted and agentic execution share the same obligations. A stronger selected native profile may raise the minimum route; a larger route cannot cure missing authorization.
 
 ## Repository Structure
 
-| Path | What it contains | Start with |
+| Area | Purpose | Start with |
 |---|---|---|
-| [`docs/`](docs/) | Framework documentation, core concepts, terminology, and the consolidated V5 specification | [`docs/README.md`](docs/README.md) |
-| [`prompts/`](prompts/) | Operational prompts for Genesis, Triage, Workspace, Retrieval, Specification, and Review workflows | [`prompts/README.md`](prompts/README.md) |
-| [`templates/`](templates/) | Reusable templates for structured AI-ready artifacts | [`templates/README.md`](templates/README.md) |
-| [`examples/`](examples/) | Source-backed examples, sandbox payloads, and local demo artifacts | [`examples/README.md`](examples/README.md) |
+| [`overview/`](overview/) | Concepts, architecture map and adoption paths | [Overview](overview/README.md) |
+| [`core/`](core/) | Universal principles, governance and rights | [Core](core/README.md) |
+| [`methodology/`](methodology/) | Lifecycle, context engineering, work allocation and maintenance | [Methodology](methodology/README.md) |
+| [`contracts/`](contracts/) | Yin/Yang, metadata graph, exchange contracts and schemas | [Contracts](contracts/README.md) |
+| [`components/`](components/) | Optional native Framework Memory, IFA and YYSCC specifications | [Components](components/README.md) |
+| [`verification/`](verification/) | Evidence, responsibility, integration and acceptance | [Verification](verification/README.md) |
+| [`adoption/`](adoption/) | Prompts, templates, starter packages, examples, skills and adapters | [Adoption](adoption/README.md) |
+| [`release/`](release/) | Authority, compatibility, traceability and release integrity | [Release](release/README.md) |
+| [`tools/`](tools/) | Offline documentary verification | [Verification tools](tools/README.md) |
 
-`LICENSE.md` and `ai.txt` are included at the repository root.
+## Optional Components
 
-## How to Use This Repository
+| Component | Native version | Purpose |
+|---|---|---|
+| [Framework Memory](components/framework-memory/README.md) | 1.2.0 | Governed capture, retrieval, reconciliation and durable project context |
+| [IFA](components/ifa/README.md) | 1.1.0 | Native specification-to-implementation workflow and gates |
+| [YYSCC](components/yyscc/README.md) | 1.0.0 | Native specification/code conformance and evidence contracts |
 
-Use the documentation in [`docs/`](docs/) to understand the framework.
+The native documents are included as versioned architecture references. They are not installed runtime components or certified software. Their original stricter obligations remain applicable when their native profiles are selected.
 
-Use the prompts in [`prompts/`](prompts/) when you want to run a specific framework workflow.
+## What This Repository Is — and Is Not
 
-Use the templates in [`templates/`](templates/) when you need a reusable output structure.
-
-Use the examples in [`examples/`](examples/) when you want to see how the framework material can look in practice.
-
-Use the [NotebookLM source notebook](#notebooklm) when you want an interactive way to ask questions about the framework documentation, templates, prompts, and examples.
-
-## What This Repository Provides
-
-Allzy Framework focuses on:
-
-- structured framework documentation
-- operational AI workflow prompts
-- reusable artifact templates
-- source-backed examples
-- deterministic context and retrieval concepts
-- clearer handoffs between humans, AI systems, and implementation agents
-
-## Not Included
-
-This repository does not contain a production application, hosted website build, SaaS backend, or live AI service.
-
-It provides framework documentation, operational prompts, reusable templates, and source-backed examples.
-
-## Website
-
-A public Allzy Framework website is planned for a later release.
-
-Until then, this repository is the primary public source for the framework documentation and related materials.
-
-## NotebookLM
-
-An interactive Allzy Framework source notebook is available in Google NotebookLM.
-
-The notebook contains selected public framework documentation, templates, universal prompts, project metadata, and examples. It can be used to explore the framework, ask questions about the material, and understand how the documentation, prompts, templates, and examples relate to each other.
-
-NotebookLM is a Google service. Access requires signing in with a Google Account. By opening the notebook and signing in, you use NotebookLM under Google’s own terms, privacy policy, and data processing rules.
-
-Allzy does not control Google NotebookLM, Google accounts, Google login, or Google’s handling of data inside NotebookLM.
-
-Only continue if you agree to use Google NotebookLM under Google’s applicable terms and privacy policies.
-
-Open the notebook: https://notebooklm.google.com/notebook/17e2b207-2750-44bc-a987-8f78cf7b6123
+- A complete local documentary edition of the selected independent architecture, including operational adoption material and precise contracts.
+- Not a production application, hosted service, website build, AI training dataset or claim of native runtime conformance.
+- Navigation pages, examples and generated prompts help apply the specifications; they do not amend normative requirements.
 
 ## Related Resources
 
-Looking for current platform profiles, model-specific prompt references, or additional prompt resources?
+[Prism Library](https://github.com/flommox/allzy-prism-library) is a separate companion reference for models, harnesses, providers and platforms. It is not required by Allzy Framework. The website is separate from this edition.
 
-See: https://github.com/flommox/allzy-prism-library
+### NotebookLM
 
-Note: The Prism Library is still in progress. It currently focuses on major model/provider ecosystems and will expand over time with additional models, platforms, and prompt profiles.
+Explore the [Allzy Framework Notebook](https://notebook.google.com/notebook/dccff5d3-9ef2-417a-82b8-bbfa0e8f2a68) in NotebookLM. Ask questions about the framework, learn its methodology, compare workflows, and find relevant prompts, templates and adoption resources.
+
+NotebookLM is an optional AI-powered companion. The repository remains the authoritative source for framework specifications and contracts.
+
+## Release, License and AI Use
+
+**Local documentary edition:** `1.0.0-yy09.2` · architecture `1.0.0` · 2026-12-14. See [release notes](release/local-release.md), [changelog](CHANGELOG.md) and [verification tools](tools/README.md). Native runtime and remote CI are **NOT_RUN**. This archive is not an activated public grant.
+
+The prepared [source-available license](LICENSE.md) permits human and agentic application, including commercial use and retrieval, once authorized for the exact covered release; training rights are reserved. It is not an OSI open-source license. [AI policy](ai.txt) · [Native distribution boundary](core/licensing/native-distribution-boundary.md) · [Publication procedure](release/publication-gate.md).
+
+[Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Citation](CITATION.cff) · [Machine-readable navigation](llms.txt).

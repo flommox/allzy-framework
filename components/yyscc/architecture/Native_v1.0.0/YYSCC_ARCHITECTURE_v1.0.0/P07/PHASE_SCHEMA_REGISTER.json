@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0.0",
+  "phase_id": "P07",
+  "schemas": [
+    {
+      "name": "semantic-review-request",
+      "path": "PHASE_DATA_SCHEMAS/semantic-review-request.schema.json",
+      "json_schema_draft": "2020-12",
+      "architecture_only": true
+    },
+    {
+      "name": "normalized-claim",
+      "path": "PHASE_DATA_SCHEMAS/normalized-claim.schema.json",
+      "json_schema_draft": "2020-12",
+      "architecture_only": true
+    },
+    {
+      "name": "conflict-finding",
+      "path": "PHASE_DATA_SCHEMAS/conflict-finding.schema.json",
+      "json_schema_draft": "2020-12",
+      "architecture_only": true
+    },
+    {
+      "name": "cross-interface-pair",
+      "path": "PHASE_DATA_SCHEMAS/cross-interface-pair.schema.json",
+      "json_schema_draft": "2020-12",
+      "architecture_only": true
+    },
+    {
+      "name": "cross-state-invariant",
+      "path": "PHASE_DATA_SCHEMAS/cross-state-invariant.schema.json",
+      "json_schema_draft": "2020-12",
+      "architecture_only": true
+    },
+    {
+      "name": "semantic-adapter",
+      "path": "PHASE_DATA_SCHEMAS/semantic-adapter.schema.json",
+      "json_schema_draft": "2020-12",
+      "architecture_only": true
+    },
+    {
+      "name": "advisory-review",
+      "path": "PHASE_DATA_SCHEMAS/advisory-review.schema.json",
+      "json_schema_draft": "2020-12",
+      "architecture_only": true
+    },
+    {
+      "name": "semantic-assessment",
+      "path": "PHASE_DATA_SCHEMAS/semantic-assessment.schema.json",
+      "json_schema_draft": "2020-12",
+      "architecture_only": true
+    },
+    {
+      "name": "semantic-batch",
+      "path": "PHASE_DATA_SCHEMAS/semantic-batch.schema.json",
+      "json_schema_draft": "2020-12",
+      "architecture_only": true
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "$id": "urn:yy:scc:p10:foreign-evidence-import:v1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Foreign evidence imports must qualify through P08.",
+  "properties": {
+    "binding": {
+      "additionalProperties": false,
+      "properties": {
+        "code_digest": {
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "environment_digest": {
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "policy_digest": {
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "spec_digest": {
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "tool_digest": {
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "spec_digest",
+        "code_digest",
+        "policy_digest",
+        "tool_digest",
+        "environment_digest"
+      ],
+      "type": "object"
+    },
+    "import_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "imported_at": {
+      "format": "date-time",
+      "type": "string"
+    },
+    "issuer_ref": {
+      "anyOf": [
+        {
+          "minLength": 1,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "p08_qualification_ref": {
+      "anyOf": [
+        {
+          "minLength": 1,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "reason_codes": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 0,
+      "type": "array"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "source_artifact_digest": {
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "source_format": {
+      "enum": [
+        "json",
+        "sarif",
+        "junit",
+        "attestation"
+      ],
+      "minLength": 1,
+      "type": "string"
+    },
+    "source_ref": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "state": {
+      "enum": [
+        "RECEIVED",
+        "PARSED",
+        "BOUND",
+        "QUALIFICATION_PENDING",
+        "QUALIFIED",
+        "REJECTED",
+        "UNKNOWN"
+      ],
+      "minLength": 1,
+      "type": "string"
+    },
+    "trust_policy_ref": {
+      "anyOf": [
+        {
+          "minLength": 1,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "unverified_claim_is_gate": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "schema_version",
+    "import_id",
+    "source_format",
+    "source_artifact_digest",
+    "source_ref",
+    "state",
+    "binding",
+    "issuer_ref",
+    "trust_policy_ref",
+    "p08_qualification_ref",
+    "reason_codes",
+    "unverified_claim_is_gate",
+    "imported_at"
+  ],
+  "title": "foreign-evidence-import",
+  "type": "object"
+}

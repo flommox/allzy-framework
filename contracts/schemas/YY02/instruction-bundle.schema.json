@@ -1,0 +1,208 @@
+{
+  "$id": "urn:yy:execution:1.0.1:instruction-bundle",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "profile": {
+            "const": "IFA_NATIVE"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "author_role": {
+            "const": "EXTERNAL_AI_AGENT"
+          },
+          "files": {
+            "items": false,
+            "maxItems": 3,
+            "minItems": 3,
+            "prefixItems": [
+              {
+                "properties": {
+                  "path": {
+                    "const": "AGENTS.md"
+                  },
+                  "role": {
+                    "const": "TASK"
+                  }
+                }
+              },
+              {
+                "properties": {
+                  "path": {
+                    "const": "CONTEXT.md"
+                  },
+                  "role": {
+                    "const": "CONTEXT"
+                  }
+                }
+              },
+              {
+                "properties": {
+                  "path": {
+                    "const": "ACCEPTANCE.md"
+                  },
+                  "role": {
+                    "const": "ACCEPTANCE"
+                  }
+                }
+              }
+            ]
+          },
+          "native_gate_refs": {
+            "minItems": 2
+          }
+        }
+      }
+    }
+  ],
+  "properties": {
+    "author_role": {
+      "enum": [
+        "HUMAN",
+        "EXTERNAL_EXECUTOR",
+        "EXTERNAL_AUTHORING_TOOL",
+        "EXTERNAL_AI_AGENT"
+      ]
+    },
+    "authority_snapshot": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+    },
+    "code_baseline": {
+      "additionalProperties": false,
+      "properties": {
+        "identity": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "EXISTING",
+            "NEW",
+            "NO_CODE"
+          ]
+        },
+        "reason": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "identity",
+        "sha256",
+        "reason"
+      ],
+      "type": "object"
+    },
+    "context": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+    },
+    "files": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "bytes": {
+            "minimum": 0,
+            "type": "integer"
+          },
+          "path": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "role": {
+            "enum": [
+              "GLOBAL",
+              "TASK",
+              "CONTEXT",
+              "ACCEPTANCE",
+              "SKILL"
+            ]
+          },
+          "sha256": {
+            "pattern": "^[0-9a-f]{64}$",
+            "type": "string"
+          }
+        },
+        "required": [
+          "path",
+          "sha256",
+          "bytes",
+          "role"
+        ],
+        "type": "object"
+      },
+      "minItems": 1,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "id": {
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+      "type": "string"
+    },
+    "native_gate_refs": {
+      "items": {
+        "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "policy": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+    },
+    "profile": {
+      "enum": [
+        "BASE",
+        "IFA_NATIVE"
+      ]
+    },
+    "render_version": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "revision": {
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(?:[-+][A-Za-z0-9.-]+)?$",
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "state": {
+      "enum": [
+        "CANDIDATE",
+        "VERIFIED_PROJECTION",
+        "STALE"
+      ]
+    },
+    "unit": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+    }
+  },
+  "required": [
+    "schema_version",
+    "id",
+    "revision",
+    "unit",
+    "authority_snapshot",
+    "code_baseline",
+    "context",
+    "policy",
+    "render_version",
+    "files",
+    "profile",
+    "author_role",
+    "native_gate_refs",
+    "state"
+  ],
+  "title": "instruction-bundle",
+  "type": "object"
+}

@@ -1,0 +1,69 @@
+{
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "policy_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "policy_revision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "policy_digest": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "gate_profile": {
+      "type": "string",
+      "enum": [
+        "strict",
+        "custom"
+      ]
+    },
+    "require_evidence_for_all_mandatory": {
+      "type": "boolean"
+    },
+    "allow_waivers": {
+      "type": "boolean"
+    },
+    "require_owner_approved_applicability": {
+      "type": "boolean"
+    },
+    "semantic_review_can_authorize_pass": {
+      "type": "boolean"
+    },
+    "policy_authority_verified": {
+      "type": "boolean"
+    },
+    "change_during_run": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "schema_version",
+    "run_id",
+    "policy_id",
+    "policy_revision",
+    "policy_digest",
+    "gate_profile",
+    "require_evidence_for_all_mandatory",
+    "allow_waivers",
+    "require_owner_approved_applicability",
+    "semantic_review_can_authorize_pass",
+    "policy_authority_verified",
+    "change_during_run"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:yy:scc:p04:decision-policy:v1",
+  "title": "decision-policy",
+  "description": "P04 architecture contract; cross-object invariants validated semantically"
+}

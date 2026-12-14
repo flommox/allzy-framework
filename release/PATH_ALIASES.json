@@ -1,0 +1,16 @@
+{
+  "00_START_HERE.md": "overview/README.md",
+  "01_Core/": "core/",
+  "02_Methodology/": "methodology/",
+  "03_Contracts/": "contracts/",
+  "04_Framework_Memory/": "components/framework-memory/",
+  "05_Verification/": "verification/",
+  "06_IFA/": "components/ifa/",
+  "07_YYSCC/": "components/yyscc/",
+  "08_Adoption/": "adoption/",
+  "08_Prism_Library/": "EXCLUDED_SEPARATE_LIBRARY",
+  "09_Adoption/": "adoption/",
+  "09_Release_and_Integrity/": "release/",
+  "10_Release_and_Integrity/": "release/",
+  "14_Framework/": "repository root (historic mount prefix)"
+}

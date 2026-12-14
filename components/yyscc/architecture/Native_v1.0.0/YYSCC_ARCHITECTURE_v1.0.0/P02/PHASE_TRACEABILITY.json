@@ -1,0 +1,318 @@
+{
+  "schema_version": "1.0.0",
+  "phase_id": "P02",
+  "baseline_sha256": "e4870728abd5979e7eb738ed1808da5b2ab0392a53c2b09a80f79c47542faa78",
+  "upstream_p01_sha256": "33493c0da42e1e102f93829a1a38409d3f647d14135ed7c18b52f9a9e3e889b0",
+  "requirement_count": 11,
+  "requirements": [
+    {
+      "requirement_id": "YYSCC-SPC-001",
+      "source_owner_phase": "P00",
+      "phase_owner": "P02",
+      "modality": "MUST",
+      "normative_locations": [
+        "PHASE_CONTRACTS.md#p02-bc-001",
+        "PHASE_BASELINE_LOCK_AND_CHANGE.md",
+        "PHASE_DATA_SCHEMAS/baseline-lock.schema.json"
+      ],
+      "positive_architecture_tests": [
+        "P02-T-001-S01",
+        "P02-T-001-S02",
+        "P02-T-001-S03",
+        "P02-T-001-S04"
+      ],
+      "negative_architecture_tests": [
+        "P02-T-001-S05",
+        "P02-T-001-S06",
+        "P02-T-001-S07",
+        "P02-T-001-S08"
+      ],
+      "schema_negative_fixtures": [
+        "baseline-wrong-lock-digest"
+      ],
+      "implementation_status": "NOT_IMPLEMENTED",
+      "architecture_status": "SPECIFIED"
+    },
+    {
+      "requirement_id": "YYSCC-SPC-002",
+      "source_owner_phase": "P00",
+      "phase_owner": "P02",
+      "modality": "MUST",
+      "normative_locations": [
+        "PHASE_CONTRACTS.md#p02-bc-002",
+        "PHASE_IDENTITY_AND_YIN_YANG_MAPPING.md",
+        "PHASE_DATA_SCHEMAS/contract-registry.schema.json"
+      ],
+      "positive_architecture_tests": [
+        "P02-T-002-S01",
+        "P02-T-002-S02",
+        "P02-T-002-S03",
+        "P02-T-002-S04"
+      ],
+      "negative_architecture_tests": [
+        "P02-T-002-S05",
+        "P02-T-002-S06",
+        "P02-T-002-S07",
+        "P02-T-002-S08"
+      ],
+      "schema_negative_fixtures": [
+        "registry-duplicate-contract"
+      ],
+      "implementation_status": "NOT_IMPLEMENTED",
+      "architecture_status": "SPECIFIED"
+    },
+    {
+      "requirement_id": "YYSCC-SPC-003",
+      "source_owner_phase": "P00",
+      "phase_owner": "P02",
+      "modality": "MUST",
+      "normative_locations": [
+        "PHASE_CONTRACTS.md#p02-bc-003",
+        "PHASE_IDENTITY_AND_YIN_YANG_MAPPING.md",
+        "PHASE_DATA_SCHEMAS/yin-intent.schema.json"
+      ],
+      "positive_architecture_tests": [
+        "P02-T-003-S01",
+        "P02-T-003-S02",
+        "P02-T-003-S03",
+        "P02-T-003-S04"
+      ],
+      "negative_architecture_tests": [
+        "P02-T-003-S05",
+        "P02-T-003-S06",
+        "P02-T-003-S07",
+        "P02-T-003-S08"
+      ],
+      "schema_negative_fixtures": [
+        "yin-without-yang",
+        "manifest-no-yang"
+      ],
+      "implementation_status": "NOT_IMPLEMENTED",
+      "architecture_status": "SPECIFIED"
+    },
+    {
+      "requirement_id": "YYSCC-SPC-004",
+      "source_owner_phase": "P00",
+      "phase_owner": "P02",
+      "modality": "MUST",
+      "normative_locations": [
+        "PHASE_CONTRACTS.md#p02-bc-004",
+        "PHASE_APPLICABILITY_AND_FORMALIZATION.md",
+        "PHASE_DATA_SCHEMAS/yang-obligation.schema.json"
+      ],
+      "positive_architecture_tests": [
+        "P02-T-004-S01",
+        "P02-T-004-S02",
+        "P02-T-004-S03",
+        "P02-T-004-S04"
+      ],
+      "negative_architecture_tests": [
+        "P02-T-004-S05",
+        "P02-T-004-S06",
+        "P02-T-004-S07",
+        "P02-T-004-S08"
+      ],
+      "schema_negative_fixtures": [
+        "yang-empty-facets"
+      ],
+      "implementation_status": "NOT_IMPLEMENTED",
+      "architecture_status": "SPECIFIED"
+    },
+    {
+      "requirement_id": "YYSCC-SPC-005",
+      "source_owner_phase": "P00",
+      "phase_owner": "P02",
+      "modality": "MUST",
+      "normative_locations": [
+        "PHASE_CONTRACTS.md#p02-bc-005",
+        "PHASE_APPLICABILITY_AND_FORMALIZATION.md",
+        "PHASE_DATA_SCHEMAS/applicability-expression.schema.json"
+      ],
+      "positive_architecture_tests": [
+        "P02-T-005-S01",
+        "P02-T-005-S02",
+        "P02-T-005-S03",
+        "P02-T-005-S04"
+      ],
+      "negative_architecture_tests": [
+        "P02-T-005-S05",
+        "P02-T-005-S06",
+        "P02-T-005-S07",
+        "P02-T-005-S08"
+      ],
+      "schema_negative_fixtures": [
+        "applicability-executable-code"
+      ],
+      "implementation_status": "NOT_IMPLEMENTED",
+      "architecture_status": "SPECIFIED"
+    },
+    {
+      "requirement_id": "YYSCC-SPC-006",
+      "source_owner_phase": "P00",
+      "phase_owner": "P02",
+      "modality": "MUST",
+      "normative_locations": [
+        "PHASE_CONTRACTS.md#p02-bc-006",
+        "PHASE_APPLICABILITY_AND_FORMALIZATION.md",
+        "PHASE_DATA_SCHEMAS/yang-obligation.schema.json"
+      ],
+      "positive_architecture_tests": [
+        "P02-T-006-S01",
+        "P02-T-006-S02",
+        "P02-T-006-S03",
+        "P02-T-006-S04"
+      ],
+      "negative_architecture_tests": [
+        "P02-T-006-S05",
+        "P02-T-006-S06",
+        "P02-T-006-S07",
+        "P02-T-006-S08"
+      ],
+      "schema_negative_fixtures": [
+        "yang-empty-facets"
+      ],
+      "implementation_status": "NOT_IMPLEMENTED",
+      "architecture_status": "SPECIFIED"
+    },
+    {
+      "requirement_id": "YYSCC-SPC-007",
+      "source_owner_phase": "P00",
+      "phase_owner": "P02",
+      "modality": "MUST",
+      "normative_locations": [
+        "PHASE_CONTRACTS.md#p02-bc-007",
+        "PHASE_BASELINE_LOCK_AND_CHANGE.md",
+        "PHASE_DATA_SCHEMAS/spec-manifest.schema.json"
+      ],
+      "positive_architecture_tests": [
+        "P02-T-007-S01",
+        "P02-T-007-S02",
+        "P02-T-007-S03",
+        "P02-T-007-S04"
+      ],
+      "negative_architecture_tests": [
+        "P02-T-007-S05",
+        "P02-T-007-S06",
+        "P02-T-007-S07",
+        "P02-T-007-S08"
+      ],
+      "schema_negative_fixtures": [
+        "baseline-wrong-lock-digest"
+      ],
+      "implementation_status": "NOT_IMPLEMENTED",
+      "architecture_status": "SPECIFIED"
+    },
+    {
+      "requirement_id": "YYSCC-SPC-008",
+      "source_owner_phase": "P00",
+      "phase_owner": "P02",
+      "modality": "MUST",
+      "normative_locations": [
+        "PHASE_CONTRACTS.md#p02-bc-008",
+        "PHASE_BASELINE_LOCK_AND_CHANGE.md",
+        "PHASE_DATA_SCHEMAS/baseline-lock.schema.json"
+      ],
+      "positive_architecture_tests": [
+        "P02-T-008-S01",
+        "P02-T-008-S02",
+        "P02-T-008-S03",
+        "P02-T-008-S04"
+      ],
+      "negative_architecture_tests": [
+        "P02-T-008-S05",
+        "P02-T-008-S06",
+        "P02-T-008-S07",
+        "P02-T-008-S08"
+      ],
+      "schema_negative_fixtures": [
+        "baseline-wrong-lock-digest"
+      ],
+      "implementation_status": "NOT_IMPLEMENTED",
+      "architecture_status": "SPECIFIED"
+    },
+    {
+      "requirement_id": "YYSCC-SPC-009",
+      "source_owner_phase": "P00",
+      "phase_owner": "P02",
+      "modality": "MUST",
+      "normative_locations": [
+        "PHASE_CONTRACTS.md#p02-bc-009",
+        "PHASE_BASELINE_LOCK_AND_CHANGE.md",
+        "PHASE_DATA_SCHEMAS/change-request.schema.json"
+      ],
+      "positive_architecture_tests": [
+        "P02-T-009-S01",
+        "P02-T-009-S02",
+        "P02-T-009-S03",
+        "P02-T-009-S04"
+      ],
+      "negative_architecture_tests": [
+        "P02-T-009-S05",
+        "P02-T-009-S06",
+        "P02-T-009-S07",
+        "P02-T-009-S08"
+      ],
+      "schema_negative_fixtures": [
+        "change-published-no-decision"
+      ],
+      "implementation_status": "NOT_IMPLEMENTED",
+      "architecture_status": "SPECIFIED"
+    },
+    {
+      "requirement_id": "YYSCC-SPC-010",
+      "source_owner_phase": "P00",
+      "phase_owner": "P02",
+      "modality": "MUST",
+      "normative_locations": [
+        "PHASE_CONTRACTS.md#p02-bc-010",
+        "PHASE_APPLICABILITY_AND_FORMALIZATION.md",
+        "PHASE_DATA_SCHEMAS/verification-profile.schema.json"
+      ],
+      "positive_architecture_tests": [
+        "P02-T-010-S01",
+        "P02-T-010-S02",
+        "P02-T-010-S03",
+        "P02-T-010-S04"
+      ],
+      "negative_architecture_tests": [
+        "P02-T-010-S05",
+        "P02-T-010-S06",
+        "P02-T-010-S07",
+        "P02-T-010-S08"
+      ],
+      "schema_negative_fixtures": [
+        "verification-unknown-method"
+      ],
+      "implementation_status": "NOT_IMPLEMENTED",
+      "architecture_status": "SPECIFIED"
+    },
+    {
+      "requirement_id": "YYSCC-SPC-011",
+      "source_owner_phase": "P00",
+      "phase_owner": "P02",
+      "modality": "MUST",
+      "normative_locations": [
+        "PHASE_CONTRACTS.md#p02-bc-011",
+        "PHASE_IDENTITY_AND_YIN_YANG_MAPPING.md",
+        "PHASE_DATA_SCHEMAS/yang-obligation.schema.json"
+      ],
+      "positive_architecture_tests": [
+        "P02-T-011-S01",
+        "P02-T-011-S02",
+        "P02-T-011-S03",
+        "P02-T-011-S04"
+      ],
+      "negative_architecture_tests": [
+        "P02-T-011-S05",
+        "P02-T-011-S06",
+        "P02-T-011-S07",
+        "P02-T-011-S08"
+      ],
+      "schema_negative_fixtures": [
+        "yang-empty-facets"
+      ],
+      "implementation_status": "NOT_IMPLEMENTED",
+      "architecture_status": "SPECIFIED"
+    }
+  ]
+}

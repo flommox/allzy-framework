@@ -1,0 +1,242 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:yy:scc:p06:runtime-execution-record:v1",
+  "title": "runtime-execution-record",
+  "description": "P06 architecture-only contract; cross-object semantic validation is additionally required",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "task_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "attempt_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "test_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "contract_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "contract_revision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "criterion_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "verification_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scope_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "baseline": {
+      "type": "object",
+      "properties": {
+        "spec_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "code_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "policy_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "tool_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "environment_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        }
+      },
+      "required": [
+        "spec_digest",
+        "code_digest",
+        "policy_digest",
+        "tool_digest",
+        "environment_digest"
+      ],
+      "additionalProperties": false
+    },
+    "runner_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "environment_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "authorization_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "isolation_policy_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "execution_state": {
+      "type": "string",
+      "enum": [
+        "COMPLETED",
+        "ABORTED",
+        "NOT_STARTED"
+      ]
+    },
+    "exit_code": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "signal": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "observations_digest": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "observations_truncated": {
+      "type": "boolean"
+    },
+    "measured_resources": {
+      "type": "object",
+      "properties": {
+        "wall_clock_ms": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "cpu_time_ms": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "peak_memory_bytes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "io_bytes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "network_bytes": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "wall_clock_ms",
+        "cpu_time_ms",
+        "peak_memory_bytes",
+        "io_bytes",
+        "network_bytes"
+      ],
+      "additionalProperties": false
+    },
+    "error": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "type": "string",
+              "enum": [
+                "TIMEOUT",
+                "OOM",
+                "CPU_LIMIT",
+                "IO_LIMIT",
+                "OUTPUT_LIMIT",
+                "PROCESS_LIMIT",
+                "NETWORK_LIMIT",
+                "RUNNER_DISCONNECT",
+                "SANDBOX_POLICY",
+                "CLEANUP_FAILED",
+                "INPUT_INVALID",
+                "ORACLE_UNAVAILABLE",
+                "RUNNER_INTERNAL"
+              ]
+            },
+            "details": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "kind",
+            "details"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "guest_output_untrusted": {
+      "type": "boolean"
+    },
+    "host_observation_attested": {
+      "type": "boolean"
+    },
+    "cleanup_state": {
+      "type": "string",
+      "enum": [
+        "CLEAN",
+        "DIRTY",
+        "UNKNOWN"
+      ]
+    },
+    "synthetic_example": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "schema_version",
+    "run_id",
+    "task_id",
+    "attempt_id",
+    "test_id",
+    "contract_id",
+    "contract_revision",
+    "criterion_id",
+    "verification_id",
+    "scope_id",
+    "baseline",
+    "runner_id",
+    "environment_id",
+    "authorization_ref",
+    "isolation_policy_ref",
+    "execution_state",
+    "exit_code",
+    "signal",
+    "observations_digest",
+    "observations_truncated",
+    "measured_resources",
+    "error",
+    "guest_output_untrusted",
+    "host_observation_attested",
+    "cleanup_state",
+    "synthetic_example"
+  ],
+  "additionalProperties": false
+}

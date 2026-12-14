@@ -1,0 +1,18 @@
+{
+  "validation_status": "PASS",
+  "checks": 527,
+  "errors": [],
+  "requirements": 8,
+  "planned_architecture_tests": 64,
+  "schema_count": 10,
+  "positive_fixture_count": 18,
+  "negative_fixture_count": 56,
+  "reference_count": 6,
+  "actual_product_runtime_tests": 0,
+  "external_audit_performed": false,
+  "status_scope": "INTERNAL_ARCHITECTURE_STATIC_VALIDATION_ONLY",
+  "tamper_test": "PASS",
+  "evidence_status": "SYNTHETIC_EXAMPLES_ONLY",
+  "real_runtime_tests_executed": 0,
+  "archive_extract_revalidation": "REQUIRES_POST_PACKAGE_VERIFICATION_SEE_RELEASE_RECEIPT"
+}

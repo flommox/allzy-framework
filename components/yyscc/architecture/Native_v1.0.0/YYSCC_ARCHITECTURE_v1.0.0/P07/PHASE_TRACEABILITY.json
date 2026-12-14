@@ -1,0 +1,222 @@
+{
+  "schema_version": "1.0.0",
+  "phase_id": "P07",
+  "p00_sha256": "e4870728abd5979e7eb738ed1808da5b2ab0392a53c2b09a80f79c47542faa78",
+  "p01_sha256": "33493c0da42e1e102f93829a1a38409d3f647d14135ed7c18b52f9a9e3e889b0",
+  "p02_sha256": "6c7229d07c374c4d290e5bb7059e563585ec6c3dc693f0c30bdfe0e1d0816db0",
+  "p03_sha256": "9b448f732eb716fef0e8feb4f629f1958c8112f763fffac8f3702aa9b351fc03",
+  "p04_sha256": "8f7b1bf0a997791de92b0c9882b9eda86d0478f28a6609f5905aef90e40b6a3f",
+  "p05_sha256": "8948d02af8d2717a57070b10c129741b3670524d2676a6356c829fa52a14e9ca",
+  "p06_sha256": "943c591c75a6322ee72f3b52683bc326f6abff49b0a3ea28e121967cf5954217",
+  "requirement_count": 8,
+  "requirements": [
+    {
+      "requirement_id": "YYSCC-SEM-001",
+      "source": "P00 registries/requirements.json",
+      "phase_owner": "P07",
+      "modality": "MUST",
+      "norm_id": "P07-SEM-001",
+      "normative_locations": [
+        "PHASE_CONTRACTS.md#p07-sem-001",
+        "PHASE_SPEC_CONFLICTS.md",
+        "PHASE_DATA_SCHEMAS/conflict-finding.schema.json"
+      ],
+      "positive_architecture_tests": [
+        "P07-T-001-S01",
+        "P07-T-001-S02",
+        "P07-T-001-S03",
+        "P07-T-001-S04"
+      ],
+      "negative_architecture_tests": [
+        "P07-T-001-S05",
+        "P07-T-001-S06",
+        "P07-T-001-S07",
+        "P07-T-001-S08"
+      ],
+      "architecture_status": "SPECIFIED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "requirement_id": "YYSCC-SEM-002",
+      "source": "P00 registries/requirements.json",
+      "phase_owner": "P07",
+      "modality": "MUST",
+      "norm_id": "P07-SEM-002",
+      "normative_locations": [
+        "PHASE_CONTRACTS.md#p07-sem-002",
+        "PHASE_ADVISORY_AND_PRIVACY.md",
+        "PHASE_DATA_SCHEMAS/semantic-adapter.schema.json"
+      ],
+      "positive_architecture_tests": [
+        "P07-T-002-S01",
+        "P07-T-002-S02",
+        "P07-T-002-S03",
+        "P07-T-002-S04"
+      ],
+      "negative_architecture_tests": [
+        "P07-T-002-S05",
+        "P07-T-002-S06",
+        "P07-T-002-S07",
+        "P07-T-002-S08"
+      ],
+      "architecture_status": "SPECIFIED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "requirement_id": "YYSCC-SEM-003",
+      "source": "P00 registries/requirements.json",
+      "phase_owner": "P07",
+      "modality": "MUST",
+      "norm_id": "P07-SEM-003",
+      "normative_locations": [
+        "PHASE_CONTRACTS.md#p07-sem-003",
+        "PHASE_UNTRUSTED_INPUT.md",
+        "PHASE_DATA_SCHEMAS/advisory-review.schema.json"
+      ],
+      "positive_architecture_tests": [
+        "P07-T-003-S01",
+        "P07-T-003-S02",
+        "P07-T-003-S03",
+        "P07-T-003-S04"
+      ],
+      "negative_architecture_tests": [
+        "P07-T-003-S05",
+        "P07-T-003-S06",
+        "P07-T-003-S07",
+        "P07-T-003-S08"
+      ],
+      "architecture_status": "SPECIFIED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "requirement_id": "YYSCC-SEM-004",
+      "source": "P00 registries/requirements.json",
+      "phase_owner": "P07",
+      "modality": "MUST",
+      "norm_id": "P07-SEM-004",
+      "normative_locations": [
+        "PHASE_CONTRACTS.md#p07-sem-004",
+        "PHASE_INTERFACE_PARITY.md",
+        "PHASE_DATA_SCHEMAS/cross-interface-pair.schema.json"
+      ],
+      "positive_architecture_tests": [
+        "P07-T-004-S01",
+        "P07-T-004-S02",
+        "P07-T-004-S03",
+        "P07-T-004-S04"
+      ],
+      "negative_architecture_tests": [
+        "P07-T-004-S05",
+        "P07-T-004-S06",
+        "P07-T-004-S07",
+        "P07-T-004-S08"
+      ],
+      "architecture_status": "SPECIFIED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "requirement_id": "YYSCC-SEM-005",
+      "source": "P00 registries/requirements.json",
+      "phase_owner": "P07",
+      "modality": "MUST",
+      "norm_id": "P07-SEM-005",
+      "normative_locations": [
+        "PHASE_CONTRACTS.md#p07-sem-005",
+        "PHASE_CROSS_STATE_SECURITY.md",
+        "PHASE_DATA_SCHEMAS/cross-state-invariant.schema.json"
+      ],
+      "positive_architecture_tests": [
+        "P07-T-005-S01",
+        "P07-T-005-S02",
+        "P07-T-005-S03",
+        "P07-T-005-S04"
+      ],
+      "negative_architecture_tests": [
+        "P07-T-005-S05",
+        "P07-T-005-S06",
+        "P07-T-005-S07",
+        "P07-T-005-S08"
+      ],
+      "architecture_status": "SPECIFIED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "requirement_id": "YYSCC-SEM-006",
+      "source": "P00 registries/requirements.json",
+      "phase_owner": "P07",
+      "modality": "MUST",
+      "norm_id": "P07-SEM-006",
+      "normative_locations": [
+        "PHASE_CONTRACTS.md#p07-sem-006",
+        "PHASE_AMBIGUITY.md",
+        "PHASE_DATA_SCHEMAS/normalized-claim.schema.json"
+      ],
+      "positive_architecture_tests": [
+        "P07-T-006-S01",
+        "P07-T-006-S02",
+        "P07-T-006-S03",
+        "P07-T-006-S04"
+      ],
+      "negative_architecture_tests": [
+        "P07-T-006-S05",
+        "P07-T-006-S06",
+        "P07-T-006-S07",
+        "P07-T-006-S08"
+      ],
+      "architecture_status": "SPECIFIED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "requirement_id": "YYSCC-SEM-007",
+      "source": "P00 registries/requirements.json",
+      "phase_owner": "P07",
+      "modality": "MUST",
+      "norm_id": "P07-SEM-007",
+      "normative_locations": [
+        "PHASE_CONTRACTS.md#p07-sem-007",
+        "PHASE_ADVISORY_AND_PRIVACY.md",
+        "PHASE_DATA_SCHEMAS/advisory-review.schema.json"
+      ],
+      "positive_architecture_tests": [
+        "P07-T-007-S01",
+        "P07-T-007-S02",
+        "P07-T-007-S03",
+        "P07-T-007-S04"
+      ],
+      "negative_architecture_tests": [
+        "P07-T-007-S05",
+        "P07-T-007-S06",
+        "P07-T-007-S07",
+        "P07-T-007-S08"
+      ],
+      "architecture_status": "SPECIFIED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "requirement_id": "YYSCC-SEM-008",
+      "source": "P00 registries/requirements.json",
+      "phase_owner": "P07",
+      "modality": "MUST",
+      "norm_id": "P07-SEM-008",
+      "normative_locations": [
+        "PHASE_CONTRACTS.md#p07-sem-008",
+        "PHASE_PROOF_PRIORITY.md",
+        "PHASE_DATA_SCHEMAS/semantic-assessment.schema.json"
+      ],
+      "positive_architecture_tests": [
+        "P07-T-008-S01",
+        "P07-T-008-S02",
+        "P07-T-008-S03",
+        "P07-T-008-S04"
+      ],
+      "negative_architecture_tests": [
+        "P07-T-008-S05",
+        "P07-T-008-S06",
+        "P07-T-008-S07",
+        "P07-T-008-S08"
+      ],
+      "architecture_status": "SPECIFIED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    }
+  ]
+}

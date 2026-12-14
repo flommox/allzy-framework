@@ -1,0 +1,18 @@
+# Publication rights and licensing — YY07 successor policy
+
+**Scope:** supersedes the prospective CC BY 4.0 / Apache-2.0 selection in YY04 L01–L05 for the new independent public edition only, following the owner's 14 December 2026 instruction. It does not change any native technical obligation, historical grant, third-party terms or private source rights.
+
+- L01: Proposed custom [source-available license](../../LICENSE.md) for rights-cleared owned documentation, templates, schemas, examples and software. Commercial and noncommercial use, modification, redistribution with attribution, human and agentic application and retrieval-only RAG are permitted by the proposed grant; training and model-development mining are reserved. Do not advertise as OSI open source. Preserve existing third-party terms. `LicenseRef-YY-Source-Available-1.0` is a local identifier, not an SPDX-listed license.
+- L02: Existing historical restricted license, Memory license-pending notice and native open-source design aspirations are historical, not operative new grants. Previous valid grants are not revoked. Preserve original native files exactly. A manifest-bound batch decision may activate the proposed license for all exact members covered by the same authenticated rights basis. No individual approval ceremony is required for each file; exceptions must be explicit.
+- L03: Public activation requires exact origin/author, verified rights basis, applicable terms, authority, attribution, third-party dependencies, privacy check, reviewer, timestamp, audience and release approval bound to the exact postimage manifest. Missing/conflicting evidence fails closed. Source provenance does not establish title. Keep private evidence and records outside the repository. No archive or rights registry is a permission grant. See [release gate](../../release/README.md).
+- L04: Contributions require permission to contribute under the proposed terms, provenance and notices; see [contribution policy](../../CONTRIBUTING.md). No compulsory assignment. No mandatory account, telemetry or tool.
+- L05: Upon activation use `LicenseRef-YY-Source-Available-1.0` only for cleared exact members, keep third-party license notices, and publish the exact approved manifest. Candidate states are not public grants. No placeholder copyright owner may be presented as verified.
+
+The reservation is expressed in [ai.txt](../../ai.txt) and [tdm-policy.json](../../tdm-policy.json). These machine-readable notices do not guarantee crawler compliance or legal enforceability. Mandatory statutory exceptions remain intact. Legal references: [§ 44b UrhG](https://www.gesetze-im-internet.de/urhg/__44b.html), [§ 60d UrhG](https://www.gesetze-im-internet.de/urhg/__60d.html), [Directive (EU) 2019/790](https://eur-lex.europa.eu/eli/dir/2019/790/oj).
+
+
+See [TDM deployment and limitations](tdm-deployment.md).
+
+Read the [native distribution boundary](native-distribution-boundary.md) and [exact release authorization procedure](../../release/publication-gate.md). Permission to distribute a documentary reference does not clear a native component release gate.
+
+Where a rights conflict is detected, use a cleared replacement, exclude the restricted material or use an authorized restricted reference; retain original evidence privately. Changes to bytes require re-evaluation of the initial release grant. Separate copyright/database rights, patents, trademarks, privacy, provider terms and actual access authorization. Contributors retain rights not explicitly licensed and need not disclose raw sensitive prompts. No account or compulsory telemetry is required to exercise valid granted rights.

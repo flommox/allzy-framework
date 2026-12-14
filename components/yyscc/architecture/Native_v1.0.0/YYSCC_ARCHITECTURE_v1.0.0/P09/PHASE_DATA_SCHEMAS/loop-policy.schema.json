@@ -1,0 +1,73 @@
+{
+  "$id": "urn:yy:scc:p09:loop-policy:v1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Explicit authorized finite loop budgets",
+  "properties": {
+    "authorized_by": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "fail_closed_on_missing_evidence": {
+      "type": "boolean"
+    },
+    "max_attempts": {
+      "minimum": 1,
+      "type": "integer"
+    },
+    "max_elapsed_seconds": {
+      "minimum": 1,
+      "type": "integer"
+    },
+    "max_no_progress_attempts": {
+      "minimum": 1,
+      "type": "integer"
+    },
+    "max_recheck_cost_units": {
+      "minimum": 1,
+      "type": "integer"
+    },
+    "max_regressions_per_episode": {
+      "minimum": 0,
+      "type": "integer"
+    },
+    "max_same_case_repetitions": {
+      "minimum": 1,
+      "type": "integer"
+    },
+    "policy_digest": {
+      "minLength": 1,
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "policy_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "policy_version": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "schema_version": {
+      "enum": [
+        "1.0.0"
+      ],
+      "minLength": 1,
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "policy_id",
+    "policy_digest",
+    "authorized_by",
+    "max_attempts",
+    "max_same_case_repetitions",
+    "max_no_progress_attempts",
+    "max_regressions_per_episode",
+    "fail_closed_on_missing_evidence",
+    "policy_version"
+  ],
+  "title": "P09 loop-policy",
+  "type": "object"
+}

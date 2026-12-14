@@ -1,0 +1,141 @@
+{
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "baseline": {
+      "type": "object",
+      "properties": {
+        "spec_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "code_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "policy_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "tool_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "environment_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        }
+      },
+      "required": [
+        "spec_digest",
+        "code_digest",
+        "policy_digest",
+        "tool_digest",
+        "environment_digest"
+      ],
+      "additionalProperties": false
+    },
+    "inventory_closure": {
+      "type": "string",
+      "enum": [
+        "CLOSED",
+        "OPEN",
+        "UNRESOLVED"
+      ]
+    },
+    "checks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "check_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "PASS",
+              "FAIL",
+              "UNKNOWN"
+            ]
+          },
+          "blocking": {
+            "type": "boolean"
+          },
+          "source_ref": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reason_code": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "check_id",
+          "status",
+          "blocking",
+          "source_ref",
+          "reason_code"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "READY",
+        "BLOCKED"
+      ]
+    },
+    "block_reasons": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "CONTRACT_FAILURE",
+          "SPEC_CONFLICT",
+          "SPEC_GAP",
+          "COVERAGE_INCOMPLETE",
+          "EVIDENCE_INVALID",
+          "RUNTIME_ERROR",
+          "UNSUPPORTED_CAPABILITY",
+          "POLICY_MISMATCH",
+          "BASELINE_DRIFT",
+          "SECURITY_POLICY",
+          "CANCELLED",
+          "NO_APPLICABLE_CHECKS"
+        ]
+      },
+      "minItems": 0
+    },
+    "source_inventory_digest": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    }
+  },
+  "required": [
+    "schema_version",
+    "run_id",
+    "baseline",
+    "inventory_closure",
+    "checks",
+    "status",
+    "block_reasons",
+    "source_inventory_digest"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:yy:scc:p04:preflight-assessment:v1",
+  "title": "preflight-assessment",
+  "description": "P04 architecture contract; cross-object invariants validated semantically"
+}

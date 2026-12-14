@@ -1,0 +1,134 @@
+{
+  "$id": "urn:yy:scc:p10:junit-mapping:v1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "JUnit projection metadata; NOT a replacement for P04 verification.",
+  "properties": {
+    "companion_manifest_ref": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "counts": {
+      "additionalProperties": false,
+      "properties": {
+        "errors": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "failures": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "skipped": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "tests": {
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "tests",
+        "failures",
+        "errors",
+        "skipped"
+      ],
+      "type": "object"
+    },
+    "entities_disabled": {
+      "type": "boolean"
+    },
+    "gate_decision_authority": {
+      "const": "P04"
+    },
+    "losses": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "code": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "field_path": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "reason": {
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "required": [
+          "code",
+          "field_path",
+          "reason"
+        ],
+        "type": "object"
+      },
+      "minItems": 0,
+      "type": "array"
+    },
+    "mapping_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "missing_evidence_outcome": {
+      "enum": [
+        "ERROR",
+        "SKIPPED"
+      ],
+      "minLength": 1,
+      "type": "string"
+    },
+    "missing_oracle_outcome": {
+      "enum": [
+        "ERROR",
+        "SKIPPED"
+      ],
+      "minLength": 1,
+      "type": "string"
+    },
+    "profile_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "source_report_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "source_sha256": {
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "test_ids": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "schema_version",
+    "mapping_id",
+    "source_report_id",
+    "source_sha256",
+    "profile_id",
+    "test_ids",
+    "counts",
+    "missing_oracle_outcome",
+    "missing_evidence_outcome",
+    "entities_disabled",
+    "losses",
+    "companion_manifest_ref",
+    "gate_decision_authority"
+  ],
+  "title": "junit-mapping",
+  "type": "object"
+}

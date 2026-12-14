@@ -1,0 +1,70 @@
+{
+  "$id": "https://example.org/yyscc/p11/1.0.0/headless-access.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Synthetic architecture exchange schema. Not a production security qualification.",
+  "properties": {
+    "account_required": {
+      "type": "boolean"
+    },
+    "baseline_digest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "cli_available": {
+      "type": "boolean"
+    },
+    "errors_visible_without_color": {
+      "type": "boolean"
+    },
+    "gui_required": {
+      "type": "boolean"
+    },
+    "machine_codes_stable": {
+      "type": "boolean"
+    },
+    "network_required": {
+      "type": "boolean"
+    },
+    "policy_digest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "record_id": {
+      "maxLength": 128,
+      "minLength": 3,
+      "type": "string"
+    },
+    "run_id": {
+      "maxLength": 128,
+      "minLength": 3,
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "status": {
+      "enum": [
+        "SUPPORTED",
+        "UNSUPPORTED"
+      ],
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "record_id",
+    "run_id",
+    "baseline_digest",
+    "policy_digest",
+    "cli_available",
+    "gui_required",
+    "account_required",
+    "network_required",
+    "machine_codes_stable",
+    "errors_visible_without_color",
+    "status"
+  ],
+  "title": "YYSCC P11 headless-access architecture exchange",
+  "type": "object"
+}

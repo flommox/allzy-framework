@@ -1,0 +1,180 @@
+{
+  "$id": "urn:yy:scc:p09:regression-diff:v1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Complete Before/After finding comparison with snapshot alignment",
+  "properties": {
+    "after_code_digest": {
+      "minLength": 1,
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "after_policy_digest": {
+      "minLength": 1,
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "after_report_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "after_spec_digest": {
+      "minLength": 1,
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "before_code_digest": {
+      "minLength": 1,
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "before_policy_digest": {
+      "minLength": 1,
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "before_report_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "before_spec_digest": {
+      "minLength": 1,
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "comparison_status": {
+      "enum": [
+        "COMPARABLE",
+        "REBASELINE_REQUIRED",
+        "INCOMPLETE"
+      ],
+      "minLength": 1,
+      "type": "string"
+    },
+    "diff_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "entries": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "after_status": {
+            "enum": [
+              "PASS",
+              "FAIL",
+              "UNKNOWN",
+              "NOT_RUN",
+              "ERROR",
+              "NOT_APPLICABLE",
+              "ABSENT"
+            ],
+            "minLength": 1,
+            "type": "string"
+          },
+          "before_status": {
+            "enum": [
+              "PASS",
+              "FAIL",
+              "UNKNOWN",
+              "NOT_RUN",
+              "ERROR",
+              "NOT_APPLICABLE",
+              "ABSENT"
+            ],
+            "minLength": 1,
+            "type": "string"
+          },
+          "case_key": {
+            "minLength": 1,
+            "pattern": "^sha256:[0-9a-f]{64}$",
+            "type": "string"
+          },
+          "contract_id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "delta": {
+            "enum": [
+              "RESOLVED_CANDIDATE",
+              "PERSISTENT",
+              "NEW_REGRESSION",
+              "NEWLY_VERIFIED",
+              "LOST_COVERAGE",
+              "INVENTORY_CHANGED",
+              "EVIDENCE_CONFLICT",
+              "FLAKY_OR_NONDETERMINISTIC",
+              "UNCHANGED"
+            ],
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "required": [
+          "contract_id",
+          "case_key",
+          "before_status",
+          "after_status",
+          "delta"
+        ],
+        "type": "object"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": false
+    },
+    "limitations": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": false
+    },
+    "new_regression_ids": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "schema_version": {
+      "enum": [
+        "1.0.0"
+      ],
+      "minLength": 1,
+      "type": "string"
+    },
+    "unmatched_contract_ids": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "schema_version",
+    "diff_id",
+    "before_report_id",
+    "after_report_id",
+    "before_code_digest",
+    "after_code_digest",
+    "before_spec_digest",
+    "after_spec_digest",
+    "before_policy_digest",
+    "after_policy_digest",
+    "comparison_status",
+    "entries",
+    "new_regression_ids",
+    "unmatched_contract_ids",
+    "limitations"
+  ],
+  "title": "P09 regression-diff",
+  "type": "object"
+}

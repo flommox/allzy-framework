@@ -1,0 +1,109 @@
+{
+  "$id": "https://example.org/yyscc/p11/1.0.0/boundary-grant.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Synthetic architecture exchange schema. Not a production security qualification.",
+  "properties": {
+    "authorization_ref": {
+      "anyOf": [
+        {
+          "minLength": 1,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "baseline_digest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "capability": {
+      "enum": [
+        "READ_EVIDENCE",
+        "PROPOSE_FINDING",
+        "WRITE_SOURCE",
+        "OVERRIDE_GATE",
+        "POLICY_CHANGE",
+        "READ_SOURCE",
+        "EXPORT_REPORT"
+      ],
+      "type": "string"
+    },
+    "policy_digest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "policy_verified": {
+      "type": "boolean"
+    },
+    "record_id": {
+      "maxLength": 128,
+      "minLength": 3,
+      "type": "string"
+    },
+    "run_id": {
+      "maxLength": 128,
+      "minLength": 3,
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "source_domain": {
+      "enum": [
+        "SPEC_OWNER",
+        "GATE_CORE",
+        "EVIDENCE_VERIFIER",
+        "RUNNER",
+        "ADAPTER",
+        "AI_ADVISORY",
+        "REPAIR_CONSUMER",
+        "REPORT_RENDERER",
+        "HOST_OPERATOR"
+      ],
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "ALLOWED",
+        "DENIED"
+      ],
+      "type": "string"
+    },
+    "target_domain": {
+      "enum": [
+        "SPEC_OWNER",
+        "GATE_CORE",
+        "EVIDENCE_VERIFIER",
+        "RUNNER",
+        "ADAPTER",
+        "AI_ADVISORY",
+        "REPAIR_CONSUMER",
+        "REPORT_RENDERER",
+        "HOST_OPERATOR"
+      ],
+      "type": "string"
+    },
+    "untrusted_payload_authoritative": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "schema_version",
+    "record_id",
+    "run_id",
+    "baseline_digest",
+    "policy_digest",
+    "source_domain",
+    "target_domain",
+    "capability",
+    "authorization_ref",
+    "policy_verified",
+    "status",
+    "untrusted_payload_authoritative"
+  ],
+  "title": "YYSCC P11 boundary-grant architecture exchange",
+  "type": "object"
+}

@@ -1,0 +1,99 @@
+{
+  "$id": "urn:yy:scc:p10:adapter-selection:v1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Deterministic capability selection for optional plugins.",
+  "properties": {
+    "candidate_probe_refs": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 0,
+      "type": "array"
+    },
+    "missing_capabilities": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "network_opt_in": {
+      "type": "boolean"
+    },
+    "policy_ref": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "reasons": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 0,
+      "type": "array"
+    },
+    "required_capabilities": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 1,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "selected_adapter_id": {
+      "anyOf": [
+        {
+          "minLength": 1,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "selection_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "selection_status": {
+      "enum": [
+        "SELECTED",
+        "UNSUPPORTED",
+        "BLOCKED"
+      ],
+      "minLength": 1,
+      "type": "string"
+    },
+    "tie_break_policy": {
+      "const": "STABLE_ID_AFTER_POLICY"
+    },
+    "trust_policy_ref": {
+      "minLength": 1,
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "selection_id",
+    "required_capabilities",
+    "candidate_probe_refs",
+    "selected_adapter_id",
+    "selection_status",
+    "policy_ref",
+    "trust_policy_ref",
+    "network_opt_in",
+    "missing_capabilities",
+    "reasons",
+    "tie_break_policy"
+  ],
+  "title": "adapter-selection",
+  "type": "object"
+}

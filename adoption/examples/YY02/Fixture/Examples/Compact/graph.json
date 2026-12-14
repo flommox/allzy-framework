@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "graph_id": "example.graph",
+  "revision": "1.0.0",
+  "namespace": "example",
+  "identifier_policy": "CASE_SENSITIVE_EXACT",
+  "scope_id": "example.local.utility",
+  "authority_ref": "example.owner",
+  "inventory_mode": "CLOSED",
+  "inventory_ref": {
+    "id": "example.inventory",
+    "revision": "1.0.0",
+    "sha256": "95bb0c1622c6b384d786f09c64084f9d769c912a505153d387753df4c1cab966"
+  },
+  "nodes": [
+    {
+      "pin": {
+        "id": "example.responsibility.utility",
+        "revision": "1.0.0",
+        "sha256": "0893856cf4d9d7ad65fba3101c002f48cf535f92db2f23255f749c7319eb9fab"
+      },
+      "kind": "RESPONSIBILITY",
+      "class": "NORMATIVE",
+      "active": true,
+      "authority_ref": "example.owner",
+      "scope_id": "example.local.utility",
+      "locator": "Examples/Compact/02_SCOPE_AND_POLICY.md",
+      "anchor": "scope",
+      "title": "example.responsibility.utility"
+    },
+    {
+      "pin": {
+        "id": "example.intent.title",
+        "revision": "1.0.0",
+        "sha256": "5d78ad61005f2029f9161d2b82dc20de241207609fe19fe74d2c200b5e2b9fd4"
+      },
+      "kind": "INTENT",
+      "class": "NORMATIVE",
+      "active": true,
+      "authority_ref": "example.owner",
+      "scope_id": "example.local.utility",
+      "locator": "Examples/Compact/01_INTENT_AND_CONTRACT.md",
+      "anchor": "example.intent.title",
+      "title": "example.intent.title"
+    },
+    {
+      "pin": {
+        "id": "example.yang.title",
+        "revision": "1.0.0",
+        "sha256": "5d78ad61005f2029f9161d2b82dc20de241207609fe19fe74d2c200b5e2b9fd4"
+      },
+      "kind": "OBLIGATION",
+      "class": "NORMATIVE",
+      "active": true,
+      "authority_ref": "example.owner",
+      "scope_id": "example.local.utility",
+      "locator": "Examples/Compact/01_INTENT_AND_CONTRACT.md",
+      "anchor": "example.yang.title",
+      "title": "example.yang.title"
+    },
+    {
+      "pin": {
+        "id": "example.verify.title",
+        "revision": "1.0.0",
+        "sha256": "5d78ad61005f2029f9161d2b82dc20de241207609fe19fe74d2c200b5e2b9fd4"
+      },
+      "kind": "VERIFICATION",
+      "class": "NORMATIVE",
+      "active": true,
+      "authority_ref": "example.owner",
+      "scope_id": "example.local.utility",
+      "locator": "Examples/Compact/01_INTENT_AND_CONTRACT.md",
+      "anchor": "example.verify.title",
+      "title": "example.verify.title"
+    },
+    {
+      "pin": {
+        "id": "example.policy.local",
+        "revision": "1.0.0",
+        "sha256": "0893856cf4d9d7ad65fba3101c002f48cf535f92db2f23255f749c7319eb9fab"
+      },
+      "kind": "POLICY",
+      "class": "NORMATIVE",
+      "active": true,
+      "authority_ref": "example.owner",
+      "scope_id": "example.local.utility",
+      "locator": "Examples/Compact/02_SCOPE_AND_POLICY.md",
+      "anchor": "policy",
+      "title": "example.policy.local"
+    }
+  ],
+  "edges": [
+    {
+      "from": {
+        "id": "example.intent.title",
+        "revision": "1.0.0",
+        "sha256": "5d78ad61005f2029f9161d2b82dc20de241207609fe19fe74d2c200b5e2b9fd4"
+      },
+      "to": {
+        "id": "example.responsibility.utility",
+        "revision": "1.0.0",
+        "sha256": "0893856cf4d9d7ad65fba3101c002f48cf535f92db2f23255f749c7319eb9fab"
+      },
+      "relation": "depends_on",
+      "authority_ref": "example.owner",
+      "reason": "Intent scoped to responsible unit",
+      "dependency_kind": "OTHER"
+    },
+    {
+      "from": {
+        "id": "example.responsibility.utility",
+        "revision": "1.0.0",
+        "sha256": "0893856cf4d9d7ad65fba3101c002f48cf535f92db2f23255f749c7319eb9fab"
+      },
+      "to": {
+        "id": "example.policy.local",
+        "revision": "1.0.0",
+        "sha256": "0893856cf4d9d7ad65fba3101c002f48cf535f92db2f23255f749c7319eb9fab"
+      },
+      "relation": "governed_by",
+      "authority_ref": "example.owner",
+      "reason": "Global safety constraints"
+    },
+    {
+      "from": {
+        "id": "example.intent.title",
+        "revision": "1.0.0",
+        "sha256": "5d78ad61005f2029f9161d2b82dc20de241207609fe19fe74d2c200b5e2b9fd4"
+      },
+      "to": {
+        "id": "example.yang.title",
+        "revision": "1.0.0",
+        "sha256": "5d78ad61005f2029f9161d2b82dc20de241207609fe19fe74d2c200b5e2b9fd4"
+      },
+      "relation": "yin_to_yang",
+      "authority_ref": "example.owner",
+      "reason": "Title rule realizes intent"
+    },
+    {
+      "from": {
+        "id": "example.yang.title",
+        "revision": "1.0.0",
+        "sha256": "5d78ad61005f2029f9161d2b82dc20de241207609fe19fe74d2c200b5e2b9fd4"
+      },
+      "to": {
+        "id": "example.verify.title",
+        "revision": "1.0.0",
+        "sha256": "5d78ad61005f2029f9161d2b82dc20de241207609fe19fe74d2c200b5e2b9fd4"
+      },
+      "relation": "verified_by",
+      "authority_ref": "example.owner",
+      "reason": "Explicit positive and negative oracle"
+    },
+    {
+      "from": {
+        "id": "example.yang.title",
+        "revision": "1.0.0",
+        "sha256": "5d78ad61005f2029f9161d2b82dc20de241207609fe19fe74d2c200b5e2b9fd4"
+      },
+      "to": {
+        "id": "example.policy.local",
+        "revision": "1.0.0",
+        "sha256": "0893856cf4d9d7ad65fba3101c002f48cf535f92db2f23255f749c7319eb9fab"
+      },
+      "relation": "governed_by",
+      "authority_ref": "example.owner",
+      "reason": "No external effects"
+    }
+  ],
+  "dependency_groups": [],
+  "aliases": []
+}

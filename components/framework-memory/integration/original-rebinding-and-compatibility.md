@@ -1,0 +1,11 @@
+# Exact original rebinding and component boundary
+
+Memory v1.2.0 clean export has 47 files. Each is byte-identical to `PUBLIC_FRAMEWORK_DOCS/` in full original freeze archive; the full manifest is rechecked. All 47 are restored in `Original_v1.2.0/` with their original relative paths. This is a private working architecture package, not a public release or license grant. Original German bytes remain intact. Four previously omitted documents restored:
+- `docs/memory/12_ACCEPTANCE_AND_NEGATIVE_TESTS.md`
+- `docs/memory/26_VERIFICATION_PROTOCOLS_AND_NEGATIVE_TESTS.md`
+- `docs/memory/29_EVIDENCE_PROFILES_AND_TEST_STATUS.md`
+- `templates/memory/HOST_ACTIVATION_TEST.md`
+
+Four link-remapped projections retained in original central baseline, with exact source witness now reachable through registry: README, ch.00, ch.04 and ch.31. Do not replace central projection or reinterpret the hashes as equal. Original paths and anchors resolve within restored tree; projection identity and source identity explicitly recorded. Other 39 exact copies match source. Future YY05 migration must preserve aliases, old source IDs, actual raw hashes and source vs projected content distinction. No central mutation in YY02. See [47-member register](../../../release/traceability/MEMORY_ORIGINAL_BINDINGS_47.csv) and original [requirements](../architecture/Native_v1.2.0/docs/memory/31_REQUIREMENTS_AND_ACCEPTANCE.md).
+
+IFA v1.1.0 and YYSCC v1.0.0 exact locked archives retain 132/122 requirements; no new version or native schema change. Generic extensions coordinate only; native selected profile imposes stricter gates. IFA Gate A/B/C, external authoring, one selected unit, exactly three logical docs, frozen unit plan and reapproval, local-first safety, no inference/runtime, actual evidence and consent unchanged. YYSCC native P00/P02 registry, source applicability, JCS baseline lock, native report/exit/repair and isolated runtime authorization unchanged; generic reference checks are not native conformance. See [inherited compatibility](../../../contracts/context-and-work-units/component-compatibility.md). YY03 owns full native mapping and verification aggregation; no duplicate checker introduced. All 289 requirement pins copied exactly from YY00; no gate or release promotions.

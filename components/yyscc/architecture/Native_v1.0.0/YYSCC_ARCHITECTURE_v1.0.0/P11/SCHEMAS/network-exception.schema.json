@@ -1,0 +1,110 @@
+{
+  "$id": "https://example.org/yyscc/p11/1.0.0/network-exception.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Synthetic architecture exchange schema. Not a production security qualification.",
+  "properties": {
+    "adapter_digest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "allowed_data_classes": {
+      "items": {
+        "enum": [
+          "PUBLIC",
+          "PROJECT_INTERNAL",
+          "CONFIDENTIAL"
+        ],
+        "type": "string"
+      },
+      "type": "array",
+      "uniqueItems": true
+    },
+    "allowed_endpoints": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "type": "array",
+      "uniqueItems": true
+    },
+    "baseline_digest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "consent_ref": {
+      "anyOf": [
+        {
+          "minLength": 1,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "expiry_verified": {
+      "type": "boolean"
+    },
+    "host_egress_enforced": {
+      "type": "boolean"
+    },
+    "max_bytes": {
+      "minimum": 0,
+      "type": "integer"
+    },
+    "mode": {
+      "enum": [
+        "DENY_ALL",
+        "ALLOW_TARGETED"
+      ],
+      "type": "string"
+    },
+    "policy_digest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "record_id": {
+      "maxLength": 128,
+      "minLength": 3,
+      "type": "string"
+    },
+    "redirects_rechecked": {
+      "type": "boolean"
+    },
+    "run_id": {
+      "maxLength": 128,
+      "minLength": 3,
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "status": {
+      "enum": [
+        "ACTIVE",
+        "BLOCKED"
+      ],
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "record_id",
+    "run_id",
+    "baseline_digest",
+    "policy_digest",
+    "mode",
+    "status",
+    "consent_ref",
+    "adapter_digest",
+    "allowed_endpoints",
+    "allowed_data_classes",
+    "max_bytes",
+    "expiry_verified",
+    "host_egress_enforced",
+    "redirects_rechecked"
+  ],
+  "title": "YYSCC P11 network-exception architecture exchange",
+  "type": "object"
+}

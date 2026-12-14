@@ -1,0 +1,202 @@
+{
+  "title": "Independent P12 phase package and cross-owner structural audit",
+  "kind": "DOCUMENTATION_STATIC_ONLY",
+  "source_count": 12,
+  "requirements_total": 122,
+  "requirements_prior": 116,
+  "requirements_p12": 6,
+  "planned_acceptance_prior": 904,
+  "schema_total": 111,
+  "independently_schema_checked_positive_examples": 103,
+  "checks_total": 5089,
+  "check_groups": {
+    "requirements": 485,
+    "deps": 47,
+    "archive": 89,
+    "file_hash": 1052,
+    "file_size": 1052,
+    "archive_refs": 132,
+    "tests": 2007,
+    "schema": 111,
+    "examples": 103,
+    "schema_refs": 11
+  },
+  "findings": [],
+  "limits": [
+    {
+      "id": "LIM-EXTERNAL",
+      "severity": "P2",
+      "fact": "No organizationally independent external assessor; audit is independently implemented script, same assistant/runtime"
+    },
+    {
+      "id": "LIM-RUNTIME",
+      "severity": "P2",
+      "fact": "Product implementation absent; planned acceptance scenarios not executed"
+    },
+    {
+      "id": "LIM-CRYPTO",
+      "severity": "P2",
+      "fact": "Synthetic attestations, not live cryptographic trust chain"
+    },
+    {
+      "id": "LIM-SCOPE",
+      "severity": "P2",
+      "fact": "Original broad legacy knowledge base outside relevant extracted framework scope is not exhaustively semantically reviewed"
+    },
+    {
+      "id": "LIM-CLI-0",
+      "severity": "P1",
+      "fact": "P00 global exit0 exclusively PASS vs P10 successful UTILITY exit0; must be normatively resolved in P12, not silently ignored"
+    },
+    {
+      "id": "LIM-LEGACY-MANIFEST",
+      "severity": "P2",
+      "fact": "P02–P07 validation result JSON outside their inner package manifest, bound by outer frozen ZIP digest"
+    }
+  ],
+  "phases": [
+    {
+      "phase": "P00",
+      "source_zip": "YYSCC_P00_ARCHITECTURE_BASELINE_FINAL_FROZEN_v1.0.0_2026-11-13.zip",
+      "sha256": "e4870728abd5979e7eb738ed1808da5b2ab0392a53c2b09a80f79c47542faa78",
+      "zip_entries": 44,
+      "manifest_entries": 43,
+      "legacy_unmanifested_validation_report": [],
+      "schema_count": 8
+    },
+    {
+      "phase": "P01",
+      "source_zip": "YYSCC_P01_PRODUCT_MASTER_ARCHITECTURE_FINAL_v1.0.0.zip",
+      "sha256": "33493c0da42e1e102f93829a1a38409d3f647d14135ed7c18b52f9a9e3e889b0",
+      "zip_entries": 22,
+      "manifest_entries": 21,
+      "legacy_unmanifested_validation_report": [],
+      "requirements": 12,
+      "planned_acceptance_scenarios": 72,
+      "schema_count": 2
+    },
+    {
+      "phase": "P02",
+      "source_zip": "YYSCC_P02_CONTRACT_MODEL_ARCHITECTURE_FINAL_v1.0.0.zip",
+      "sha256": "6c7229d07c374c4d290e5bb7059e563585ec6c3dc693f0c30bdfe0e1d0816db0",
+      "zip_entries": 51,
+      "manifest_entries": 49,
+      "legacy_unmanifested_validation_report": [
+        "AUDIT/P02_VALIDATION_RESULT.json"
+      ],
+      "requirements": 11,
+      "planned_acceptance_scenarios": 88,
+      "schema_count": 8
+    },
+    {
+      "phase": "P03",
+      "source_zip": "YYSCC_P03_TRACEABILITY_ARCHITECTURE_FINAL_v1.0.0.zip",
+      "sha256": "9b448f732eb716fef0e8feb4f629f1958c8112f763fffac8f3702aa9b351fc03",
+      "zip_entries": 61,
+      "manifest_entries": 59,
+      "legacy_unmanifested_validation_report": [
+        "AUDIT/P03_VALIDATION_RESULT.json"
+      ],
+      "requirements": 11,
+      "planned_acceptance_scenarios": 88,
+      "schema_count": 8
+    },
+    {
+      "phase": "P04",
+      "source_zip": "YYSCC_P04_GATE_ENGINE_ARCHITECTURE_FINAL_v1.0.0.zip",
+      "sha256": "8f7b1bf0a997791de92b0c9882b9eda86d0478f28a6609f5905aef90e40b6a3f",
+      "zip_entries": 86,
+      "manifest_entries": 84,
+      "legacy_unmanifested_validation_report": [
+        "AUDIT/P04_VALIDATION_RESULT.json"
+      ],
+      "requirements": 13,
+      "planned_acceptance_scenarios": 104,
+      "schema_count": 9
+    },
+    {
+      "phase": "P05",
+      "source_zip": "YYSCC_P05_STATIC_ARCHITECTURE_FINAL_v1.0.0.zip",
+      "sha256": "8948d02af8d2717a57070b10c129741b3670524d2676a6356c829fa52a14e9ca",
+      "zip_entries": 98,
+      "manifest_entries": 96,
+      "legacy_unmanifested_validation_report": [
+        "AUDIT/P05_VALIDATION_RESULT.json"
+      ],
+      "requirements": 8,
+      "planned_acceptance_scenarios": 64,
+      "schema_count": 10
+    },
+    {
+      "phase": "P06",
+      "source_zip": "YYSCC_P06_RUNTIME_ARCHITECTURE_FINAL_v1.0.0.zip",
+      "sha256": "943c591c75a6322ee72f3b52683bc326f6abff49b0a3ea28e121967cf5954217",
+      "zip_entries": 118,
+      "manifest_entries": 116,
+      "legacy_unmanifested_validation_report": [
+        "AUDIT/P06_VALIDATION_RESULT.json"
+      ],
+      "requirements": 8,
+      "planned_acceptance_scenarios": 64,
+      "schema_count": 10
+    },
+    {
+      "phase": "P07",
+      "source_zip": "YYSCC_P07_SEMANTIC_CROSS_ARCHITECTURE_FINAL_v1.0.0.zip",
+      "sha256": "c42659f784d5e12f53887e9c5d6de47be8cf1044098f82aa098bd0192b2d29ed",
+      "zip_entries": 96,
+      "manifest_entries": 94,
+      "legacy_unmanifested_validation_report": [
+        "AUDIT/P07_VALIDATION_RESULT.json"
+      ],
+      "requirements": 8,
+      "planned_acceptance_scenarios": 64,
+      "schema_count": 9
+    },
+    {
+      "phase": "P08",
+      "source_zip": "YYSCC_P08_EVIDENCE_ARCHITECTURE_FINAL_v1.0.0.zip",
+      "sha256": "efaa18b417dbd3297e3a62c575fbf2466a31f909f8f596a8d5689eabbe6c0dd8",
+      "zip_entries": 129,
+      "manifest_entries": 128,
+      "legacy_unmanifested_validation_report": [],
+      "requirements": 10,
+      "planned_acceptance_scenarios": 80,
+      "schema_count": 11
+    },
+    {
+      "phase": "P09",
+      "source_zip": "YYSCC_P09_REPAIR_ARCHITECTURE_FINAL_v1.0.0.zip",
+      "sha256": "5ae1bacfa663a52c035099b08d22e23fb4b08b556b98d1a4685c015fdc92712c",
+      "zip_entries": 114,
+      "manifest_entries": 113,
+      "legacy_unmanifested_validation_report": [],
+      "requirements": 12,
+      "planned_acceptance_scenarios": 96,
+      "schema_count": 12
+    },
+    {
+      "phase": "P10",
+      "source_zip": "YYSCC_P10_INTEGRATIONS_ARCHITECTURE_FINAL_v1.0.0.zip",
+      "sha256": "7286e6441c57870966e32c524b6c82898bb932a5b243c2c98984a17c01f2473d",
+      "zip_entries": 123,
+      "manifest_entries": 122,
+      "legacy_unmanifested_validation_report": [],
+      "requirements": 11,
+      "planned_acceptance_scenarios": 88,
+      "schema_count": 12
+    },
+    {
+      "phase": "P11",
+      "source_zip": "YYSCC_P11_SECURITY_ARCHITECTURE_FINAL_v1.0.0.zip",
+      "sha256": "b4c5c403e71be43532250e5820b726d56f657b4c36c1c5e24668a97d52912e20",
+      "zip_entries": 128,
+      "manifest_entries": 127,
+      "legacy_unmanifested_validation_report": [],
+      "requirements": 12,
+      "planned_acceptance_scenarios": 96,
+      "schema_count": 12
+    }
+  ],
+  "guarantee": "No product runtime, sandbox penetration, real cryptographic proof or external assessor is claimed"
+}

@@ -1,0 +1,88 @@
+{
+  "$id": "urn:yy:scc:p09:delivery-receipt:v1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Transport receipt does not prove a repaired implementation",
+  "properties": {
+    "attempt_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "delivery_status": {
+      "enum": [
+        "EXPORTED",
+        "ACKNOWLEDGED",
+        "DELIVERY_FAILED",
+        "DELIVERY_UNKNOWN"
+      ],
+      "minLength": 1,
+      "type": "string"
+    },
+    "error_code": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "handoff_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "occurred_at": {
+      "format": "date-time",
+      "minLength": 1,
+      "type": "string"
+    },
+    "payload_digest": {
+      "minLength": 1,
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "receipt_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "recipient_role": {
+      "enum": [
+        "implementation_agent",
+        "contract_owner",
+        "infrastructure_operator",
+        "human_reviewer"
+      ],
+      "minLength": 1,
+      "type": "string"
+    },
+    "response_ref": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "schema_version": {
+      "enum": [
+        "1.0.0"
+      ],
+      "minLength": 1,
+      "type": "string"
+    },
+    "transport_kind": {
+      "enum": [
+        "FILE",
+        "STDOUT",
+        "AUTHORIZED_STREAM",
+        "OPTIONAL_ADAPTER"
+      ],
+      "minLength": 1,
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "receipt_id",
+    "handoff_id",
+    "payload_digest",
+    "recipient_role",
+    "transport_kind",
+    "delivery_status",
+    "attempt_id",
+    "occurred_at"
+  ],
+  "title": "P09 delivery-receipt",
+  "type": "object"
+}

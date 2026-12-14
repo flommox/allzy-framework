@@ -1,0 +1,16 @@
+# Optional adapter architecture and manual fallback
+
+Adapters are boundary translations, not new normative authorities, schedulers, inference engines, automatic permissions or required services. Use exact selected 18 method/execution/verification schema IDs, native component contracts where selected and explicit profile/versions. For every adapter record host/tool version, supported required extensions, input/output identifiers and digests, semantic mapping, action/data permissions, loss/unsupported fields, errors, transport retry/idempotency and observed qualification. Required unsupported fields or stale pins stop the affected native or generic operation; no lossy fallback to claimed native conformance. Manual equivalent remains valid for generic method.
+
+| Optional adapter | Input / output | Boundary and failure handling |
+|---|---|---|
+| File/manual | Pinned brief, context and oracle / actual return | Verify exact readable bytes, no network by default; unavailable source stops affected work. |
+| Repository/VCS | Baseline, write scope, candidate / scoped diff, pre/postimages | Isolated branch or equivalent; no destructive write or merge without guard/authority; detect symlink/path escape, conflicts and stale revision. |
+| IDE/agent/harness | Verified instruction bundle and authorized data / execution return | Host-specific format/precedence/activation must be qualified; no hidden tool grant, arbitrary command or external disclosure. |
+| Tool/CI | Verification plan and authorized candidate / native evidence binding | Verify tool/env/version/result identity, command permission and artifact authenticity; actual failures/NOT_RUN not collapsed to PASS. |
+| Memory | Authorized recall/capture request / provenance-bound candidate | Separate canonical truth, derived task state and durable memory; no inferred consent, hidden persistence or automatic promotion. Native Memory strict profile distinct. |
+| IFA | Native staged workflow and external AI documents / native safe return | WF-MIN Gates A/B/C, ordered payloads, consent and selected unit; never infer, build or execute inside IFA. |
+| YYSCC | Original pinned specification/code/evidence / native report | Preserve JCS locks, applicability, native status and exit semantics; no source mutation or automatic release. |
+| Optional RPC/remote (MCP/A2A or equivalent) | Explicitly authorized scoped operation / typed result | Version/identity negotiation, recipient and purpose consent, least privilege, timeouts, replay/conflict and data egress controls; no protocol required, no claim of actual connector support. |
+
+Adapter acceptance checklist: resolve current authority and exact inputs; validate shape then semantic equivalence; check permission, path/resource isolation, recipient and provenance; reject unknown required extensions, malformed/untrusted payloads, stale versions, incomplete context and excess scope; verify actual host activation and action outcome if executed; preserve native raw record and separate common projection; check idempotence/recovery; document limitations/manual fallback. No native runtime checks performed in YY04. The optional skill requires only reading a verified brief and returning evidence, not a script runner.

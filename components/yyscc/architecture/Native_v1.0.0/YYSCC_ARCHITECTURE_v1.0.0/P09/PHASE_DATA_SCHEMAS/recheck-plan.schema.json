@@ -1,0 +1,205 @@
+{
+  "$id": "urn:yy:scc:p09:recheck-plan:v1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Diagnostic versus full release plans; P04 retains gate authority",
+  "properties": {
+    "affected_contract_ids": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "baseline": {
+      "additionalProperties": false,
+      "properties": {
+        "code_digest": {
+          "minLength": 1,
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "environment_digest": {
+          "minLength": 1,
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "policy_digest": {
+          "minLength": 1,
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "spec_digest": {
+          "minLength": 1,
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "tool_digest": {
+          "minLength": 1,
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "spec_digest",
+        "code_digest",
+        "policy_digest",
+        "tool_digest",
+        "environment_digest"
+      ],
+      "type": "object"
+    },
+    "eligible_for_release": {
+      "type": "boolean"
+    },
+    "exclusions": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "reason": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "target_id": {
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "required": [
+          "target_id",
+          "reason"
+        ],
+        "type": "object"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": false
+    },
+    "expected_outcomes": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "expected": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "target_id": {
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "required": [
+          "target_id",
+          "expected"
+        ],
+        "type": "object"
+      },
+      "minItems": 1,
+      "type": "array",
+      "uniqueItems": false
+    },
+    "impacted_edges": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "limitations": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": false
+    },
+    "mode": {
+      "enum": [
+        "DIAGNOSTIC",
+        "FULL_RELEASE_REQUEST"
+      ],
+      "minLength": 1,
+      "type": "string"
+    },
+    "parent_run_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "plan_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "reasons": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 1,
+      "type": "array",
+      "uniqueItems": false
+    },
+    "required_test_ids": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "requires_full_release_verification": {
+      "type": "boolean"
+    },
+    "schema_version": {
+      "enum": [
+        "1.0.0"
+      ],
+      "minLength": 1,
+      "type": "string"
+    },
+    "scope_state": {
+      "enum": [
+        "COMPLETE",
+        "CONSERVATIVE_EXPANDED",
+        "UNRESOLVED"
+      ],
+      "minLength": 1,
+      "type": "string"
+    },
+    "source_report_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "target_code_digest": {
+      "minLength": 1,
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "plan_id",
+    "source_report_id",
+    "parent_run_id",
+    "baseline",
+    "target_code_digest",
+    "mode",
+    "scope_state",
+    "affected_contract_ids",
+    "required_test_ids",
+    "impacted_edges",
+    "reasons",
+    "expected_outcomes",
+    "exclusions",
+    "requires_full_release_verification",
+    "eligible_for_release",
+    "limitations"
+  ],
+  "title": "P09 recheck-plan",
+  "type": "object"
+}

@@ -1,0 +1,133 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/ifa/p05/P05_HANDOFF_TASK.schema.json",
+  "title": "P05_HANDOFF_TASK",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "handoff_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "project_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "stage": {
+      "type": "string",
+      "enum": [
+        "GENESIS_PROMPT",
+        "SEGMENTATION_TASK",
+        "MODULARIZATION_TASK"
+      ]
+    },
+    "task_kind": {
+      "type": "string",
+      "enum": [
+        "GENESIS_START",
+        "SEGMENTATION",
+        "MODULE_PLAN",
+        "PACKAGE_PLAN"
+      ]
+    },
+    "source_snapshot_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "model_profile_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+      },
+      "minItems": 1
+    },
+    "template_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        }
+      },
+      "required": [
+        "id",
+        "revision",
+        "sha256"
+      ]
+    },
+    "target_platforms": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0
+    },
+    "expected_outputs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
+    },
+    "source_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+      },
+      "minItems": 0
+    },
+    "authority_policy": {
+      "type": "string",
+      "enum": [
+        "SOURCE_BOUND_HUMAN_REVIEW",
+        "USER_CONFIRMED_INPUT"
+      ]
+    },
+    "blocker_policy": {
+      "type": "string",
+      "enum": [
+        "STOP_ON_MISSING_REQUIRED_INPUT"
+      ]
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "READY",
+        "BLOCKED",
+        "NEEDS_REVIEW"
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "handoff_id",
+    "project_id",
+    "stage",
+    "task_kind",
+    "source_snapshot_id",
+    "model_profile_ids",
+    "template_ref",
+    "target_platforms",
+    "expected_outputs",
+    "source_refs",
+    "authority_policy",
+    "blocker_policy",
+    "status"
+  ]
+}

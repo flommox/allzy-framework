@@ -1,0 +1,24 @@
+{
+  "validation_type": "STATIC_ARCHITECTURE_DOCUMENTATION_ONLY",
+  "phase_id": "P01",
+  "version": "1.0.0",
+  "source_p00_sha256": "e4870728abd5979e7eb738ed1808da5b2ab0392a53c2b09a80f79c47542faa78",
+  "requirements": 12,
+  "planned_positive_tests": 36,
+  "planned_negative_tests": 36,
+  "product_runtime_tests_executed": 0,
+  "schemas": 2,
+  "valid_examples": 3,
+  "synthetic_invalid_cases": 7,
+  "independent_external_review": false,
+  "result": "PASS_STATIC_ARCHITECTURE_P01_ONLY",
+  "limits": [
+    "No running checker",
+    "No actual spec-to-code verification",
+    "No runtime language adapters tested",
+    "No external independent auditor"
+  ],
+  "static_check_count": 326,
+  "static_failed_checks": 0,
+  "artifact_count_before_manifest": 21
+}

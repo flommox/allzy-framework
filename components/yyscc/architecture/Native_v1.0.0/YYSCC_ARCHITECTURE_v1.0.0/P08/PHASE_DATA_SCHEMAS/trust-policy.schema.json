@@ -1,0 +1,209 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "policy_id": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 200,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$"
+    },
+    "policy_digest": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "issued_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "issued_by": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 200,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$"
+    },
+    "minimum_method_trust": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "method": {
+            "type": "string",
+            "enum": [
+              "static",
+              "runtime",
+              "formal",
+              "cross_contract",
+              "attested_review"
+            ]
+          },
+          "allowed_issuer_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 3,
+              "maxLength": 200,
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "allowed_roles": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "ANALYZER",
+                "TEST_RUNNER",
+                "FORMAL_VERIFIER",
+                "CROSS_CONTRACT",
+                "ADVISORY_REVIEW"
+              ]
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "accepted_attestations": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "DIGITAL_SIGNATURE",
+                "TRUSTED_LOCAL_COLLECTOR",
+                "EXTERNAL_ATTESTATION"
+              ]
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "minimum_signatures": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 12
+          }
+        },
+        "required": [
+          "method",
+          "allowed_issuer_ids",
+          "allowed_roles",
+          "accepted_attestations",
+          "minimum_signatures"
+        ]
+      },
+      "minItems": 1
+    },
+    "trust_roots": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "issuer_id": {
+            "type": "string",
+            "minLength": 3,
+            "maxLength": 200,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$"
+          },
+          "key_id": {
+            "type": "string",
+            "minLength": 3,
+            "maxLength": 200,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$"
+          },
+          "key_fingerprint": {
+            "type": "string",
+            "pattern": "^sha256:[0-9a-f]{64}$"
+          },
+          "valid_from": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "valid_until": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "revocation_status": {
+            "type": "string",
+            "enum": [
+              "ACTIVE",
+              "REVOKED",
+              "UNKNOWN"
+            ]
+          },
+          "key_usage": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "EVIDENCE_SIGN",
+                "RUN_LOG_SIGN",
+                "TRUST_POLICY_SIGN"
+              ]
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "issuer_id",
+          "key_id",
+          "key_fingerprint",
+          "valid_from",
+          "valid_until",
+          "revocation_status",
+          "key_usage"
+        ]
+      },
+      "minItems": 1
+    },
+    "self_attestation_allowed": {
+      "const": false
+    },
+    "require_lock_match": {
+      "const": true
+    },
+    "freshness_max_age_seconds": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 315360000
+    },
+    "clock_skew_tolerance_seconds": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 86400
+    },
+    "revocation_required": {
+      "type": "boolean"
+    },
+    "allow_attested_review_as_formal_proof": {
+      "const": false
+    },
+    "offline_require_fresh_trust_snapshot": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "schema_version",
+    "policy_id",
+    "policy_digest",
+    "issued_at",
+    "issued_by",
+    "minimum_method_trust",
+    "trust_roots",
+    "self_attestation_allowed",
+    "require_lock_match",
+    "freshness_max_age_seconds",
+    "clock_skew_tolerance_seconds",
+    "revocation_required",
+    "allow_attested_review_as_formal_proof",
+    "offline_require_fresh_trust_snapshot"
+  ],
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:yy:scc:p08:trust-policy:v1",
+  "title": "trust-policy",
+  "description": "YYSCC P08 architecture-only contract; cross-object semantics require independent verification"
+}

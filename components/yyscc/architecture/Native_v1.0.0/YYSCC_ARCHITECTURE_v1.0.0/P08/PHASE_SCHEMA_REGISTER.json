@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "phase_id": "P08",
+  "json_schema_draft": "2020-12",
+  "schemas": [
+    {
+      "name": "evidence-record",
+      "path": "PHASE_DATA_SCHEMAS/evidence-record.schema.json",
+      "architecture_only": true
+    },
+    {
+      "name": "trust-policy",
+      "path": "PHASE_DATA_SCHEMAS/trust-policy.schema.json",
+      "architecture_only": true
+    },
+    {
+      "name": "attestation-verification",
+      "path": "PHASE_DATA_SCHEMAS/attestation-verification.schema.json",
+      "architecture_only": true
+    },
+    {
+      "name": "test-inventory-seal",
+      "path": "PHASE_DATA_SCHEMAS/test-inventory-seal.schema.json",
+      "architecture_only": true
+    },
+    {
+      "name": "freshness-revocation-snapshot",
+      "path": "PHASE_DATA_SCHEMAS/freshness-revocation-snapshot.schema.json",
+      "architecture_only": true
+    },
+    {
+      "name": "evidence-qualification",
+      "path": "PHASE_DATA_SCHEMAS/evidence-qualification.schema.json",
+      "architecture_only": true
+    },
+    {
+      "name": "reproducibility-bundle",
+      "path": "PHASE_DATA_SCHEMAS/reproducibility-bundle.schema.json",
+      "architecture_only": true
+    },
+    {
+      "name": "run-event",
+      "path": "PHASE_DATA_SCHEMAS/run-event.schema.json",
+      "architecture_only": true
+    },
+    {
+      "name": "run-history",
+      "path": "PHASE_DATA_SCHEMAS/run-history.schema.json",
+      "architecture_only": true
+    },
+    {
+      "name": "detached-audit-package",
+      "path": "PHASE_DATA_SCHEMAS/detached-audit-package.schema.json",
+      "architecture_only": true
+    },
+    {
+      "name": "evidence-batch",
+      "path": "PHASE_DATA_SCHEMAS/evidence-batch.schema.json",
+      "architecture_only": true
+    }
+  ]
+}

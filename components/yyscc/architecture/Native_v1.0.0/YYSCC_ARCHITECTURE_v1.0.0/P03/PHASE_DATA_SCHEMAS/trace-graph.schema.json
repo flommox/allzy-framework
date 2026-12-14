@@ -1,0 +1,240 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:yy:scc:p03:schema:trace-graph:v1",
+  "title": "trace-graph",
+  "description": "Graph edges are revision-bound; semantic validator enforces endpoint and type matrix.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "graph_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "baseline": {
+      "type": "object",
+      "properties": {
+        "manifest_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "lock_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "inventory_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "scope_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "policy_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        }
+      },
+      "required": [
+        "manifest_id",
+        "lock_digest",
+        "inventory_digest",
+        "scope_id",
+        "policy_digest"
+      ],
+      "additionalProperties": false
+    },
+    "nodes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "node_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "YIN_INTENT",
+              "YANG_CONTRACT",
+              "CRITERION",
+              "MODULE",
+              "CODE_ARTIFACT",
+              "TEST_DEFINITION",
+              "TEST_RUN",
+              "EVIDENCE",
+              "VERIFIER_CAPABILITY",
+              "PROHIBITION"
+            ]
+          },
+          "ref": {
+            "type": "string",
+            "minLength": 1
+          },
+          "revision": {
+            "type": "string",
+            "minLength": 1
+          },
+          "scope_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "provenance": {
+            "type": "object",
+            "properties": {
+              "origin": {
+                "type": "string",
+                "enum": [
+                  "P02_AUTHORITY",
+                  "P03_DERIVED",
+                  "EXTERNAL_CLAIM"
+                ]
+              },
+              "authority_ref": {
+                "type": "string",
+                "minLength": 1
+              },
+              "verification_state": {
+                "type": "string",
+                "enum": [
+                  "UNVERIFIED",
+                  "VERIFIED",
+                  "REJECTED"
+                ]
+              }
+            },
+            "required": [
+              "origin",
+              "authority_ref",
+              "verification_state"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "node_id",
+          "kind",
+          "ref",
+          "revision",
+          "scope_id",
+          "provenance"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    },
+    "edges": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "edge_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "relation": {
+            "type": "string",
+            "enum": [
+              "yin_to_yang",
+              "requires_criterion",
+              "verified_by",
+              "implemented_by",
+              "tested_by",
+              "executes_definition",
+              "produces",
+              "proves",
+              "forbids",
+              "belongs_to",
+              "depends_on",
+              "conflicts_with",
+              "supersedes"
+            ]
+          },
+          "source_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "target_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_revision": {
+            "type": "string",
+            "minLength": 1
+          },
+          "target_revision": {
+            "type": "string",
+            "minLength": 1
+          },
+          "scope_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "RESOLVED",
+              "DECLARED",
+              "UNRESOLVED"
+            ]
+          },
+          "provenance": {
+            "type": "object",
+            "properties": {
+              "origin": {
+                "type": "string",
+                "enum": [
+                  "P02_AUTHORITY",
+                  "P03_DERIVED",
+                  "EXTERNAL_CLAIM"
+                ]
+              },
+              "authority_ref": {
+                "type": "string",
+                "minLength": 1
+              },
+              "verification_state": {
+                "type": "string",
+                "enum": [
+                  "UNVERIFIED",
+                  "VERIFIED",
+                  "REJECTED"
+                ]
+              }
+            },
+            "required": [
+              "origin",
+              "authority_ref",
+              "verification_state"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "edge_id",
+          "relation",
+          "source_id",
+          "target_id",
+          "source_revision",
+          "target_revision",
+          "scope_id",
+          "status",
+          "provenance"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0
+    }
+  },
+  "required": [
+    "schema_version",
+    "graph_id",
+    "baseline",
+    "nodes",
+    "edges"
+  ]
+}

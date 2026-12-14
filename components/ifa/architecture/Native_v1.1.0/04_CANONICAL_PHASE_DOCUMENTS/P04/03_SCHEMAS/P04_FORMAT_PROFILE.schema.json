@@ -1,0 +1,63 @@
+{
+  "$id": "https://example.invalid/ifa/p04/P04_FORMAT_PROFILE.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "escape_policy": {
+      "enum": [
+        "MARKDOWN_SEPARATE_ATTACHMENTS",
+        "XML_TEXT_ATTRIBUTES",
+        "LITERAL_SAFE_SLOTS"
+      ]
+    },
+    "extension": {
+      "enum": [
+        "md",
+        "xml",
+        "txt"
+      ]
+    },
+    "id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "mime_type": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "provenance": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "renderer_kind": {
+      "enum": [
+        "MARKDOWN",
+        "XML",
+        "USER_DEFINED_TEXT"
+      ]
+    },
+    "requires_verified_optimization": {
+      "type": "boolean"
+    },
+    "revision": {
+      "minimum": 1,
+      "type": "integer"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    }
+  },
+  "required": [
+    "schema_version",
+    "id",
+    "revision",
+    "renderer_kind",
+    "extension",
+    "mime_type",
+    "escape_policy",
+    "requires_verified_optimization",
+    "provenance"
+  ],
+  "title": "P04_FORMAT_PROFILE",
+  "type": "object"
+}

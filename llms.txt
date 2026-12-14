@@ -1,0 +1,31 @@
+# Allzy Framework
+
+> Specification-first engineering for humans and AI agents; local documentary edition 1.0.0-yy09.2. Navigation only; no training grant.
+
+## Start
+- [README](README.md): project overview and entry paths
+- [Overview](overview/README.md): conceptual architecture and adoption paths
+- [Quickstart](QUICKSTART.md): apply the method
+- [AGENTS](AGENTS.md): scoped agent behavior
+- [Core](core/README.md): principles, governance and rights
+
+## Method and contracts
+- [Methodology](methodology/README.md): adaptive lifecycle, context and execution
+- [Contracts](contracts/README.md): Yin/Yang, graph and exact schemas
+- [Verification](verification/README.md): responsibilities and evidence
+- [Adoption](adoption/README.md): prompts, templates, packages and examples
+
+## Optional native profiles
+- [Components](components/README.md): Memory, IFA and YYSCC
+- [Framework Memory](components/framework-memory/README.md): native 1.2.0
+- [IFA](components/ifa/README.md): native 1.1.0
+- [YYSCC](components/yyscc/README.md): native 1.0.0
+
+## Authority and rights
+- [Release and integrity](release/README.md): precedence and traceability
+- [License](LICENSE.md): proposed exact-member grant
+- [AI policy](ai.txt): inference and retrieval intended allowed, training reserved
+- [Publication procedure](release/publication-gate.md): separate exact release authorization
+- [Native distribution boundary](core/licensing/native-distribution-boundary.md): separate native release conditions
+
+Use the smallest sufficient preparation route; human, assisted and agentic execution share authority and evidence rules. Native components retain stronger gates. Read ai.txt and LICENSE.md before reuse. No native runtime is qualified by this edition.

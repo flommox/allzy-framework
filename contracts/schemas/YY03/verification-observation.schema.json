@@ -1,0 +1,242 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:yy:verification:1.0.0:verification-observation",
+  "title": "verification-observation",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(?:[-+][A-Za-z0-9.-]+)?$"
+    },
+    "plan": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+    },
+    "criterion": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+    },
+    "obligations": {
+      "type": "array",
+      "items": {
+        "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "kind": {
+      "enum": [
+        "DOCUMENTARY",
+        "SEMANTIC",
+        "DETERMINISTIC",
+        "FUNCTIONAL",
+        "RUNTIME"
+      ]
+    },
+    "target_scope": {
+      "enum": [
+        "DOCUMENT",
+        "CONTRACT",
+        "CODE",
+        "HOST",
+        "INTEGRATION",
+        "RELEASE"
+      ]
+    },
+    "binding": {
+      "$ref": "urn:yy:method:schema:evidence-binding:v1"
+    },
+    "binding_ref": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+    },
+    "native": {
+      "type": "object",
+      "properties": {
+        "namespace": {
+          "type": "string",
+          "minLength": 1
+        },
+        "schema_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "schema_revision": {
+          "type": "string",
+          "minLength": 1
+        },
+        "record": {
+          "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+        },
+        "visibility": {
+          "enum": [
+            "LOCAL_AUTHORIZED",
+            "RESTRICTED_REFERENCE",
+            "REDACTED_PROJECTION"
+          ]
+        },
+        "representation": {
+          "enum": [
+            "ORIGINAL_BYTES",
+            "AUTHORIZED_PROJECTION"
+          ]
+        },
+        "original_ref": {
+          "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+        },
+        "axes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "namespace": {
+                "type": "string",
+                "minLength": 1
+              },
+              "pointer": {
+                "type": "string",
+                "pattern": "^(|/.*)$"
+              },
+              "value": {}
+            },
+            "required": [
+              "namespace",
+              "pointer",
+              "value"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "namespace",
+        "schema_id",
+        "schema_revision",
+        "record",
+        "visibility",
+        "representation",
+        "original_ref",
+        "axes"
+      ],
+      "additionalProperties": false
+    },
+    "applicability": {
+      "enum": [
+        "IN_SCOPE",
+        "OUT_OF_SCOPE",
+        "UNRESOLVED"
+      ]
+    },
+    "applicability_decision": {
+      "anyOf": [
+        {
+          "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "qualification": {
+      "enum": [
+        "QUALIFIED",
+        "REJECTED",
+        "UNKNOWN",
+        "NOT_ASSESSED"
+      ]
+    },
+    "qualification_ref": {
+      "anyOf": [
+        {
+          "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "freshness": {
+      "enum": [
+        "CURRENT",
+        "STALE",
+        "SUPERSEDED",
+        "UNKNOWN"
+      ]
+    },
+    "freshness_ref": {
+      "anyOf": [
+        {
+          "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "oracle_result": {
+      "enum": [
+        "SATISFIED",
+        "CONTRADICTED",
+        "UNRESOLVED",
+        "NOT_EVALUATED"
+      ]
+    },
+    "review_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "common_status": {
+      "enum": [
+        "PASS",
+        "FAIL",
+        "NOT_RUN",
+        "INCONCLUSIVE",
+        "NOT_APPLICABLE",
+        "STALE"
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "id",
+    "revision",
+    "plan",
+    "criterion",
+    "obligations",
+    "kind",
+    "target_scope",
+    "binding",
+    "binding_ref",
+    "native",
+    "applicability",
+    "applicability_decision",
+    "qualification",
+    "qualification_ref",
+    "freshness",
+    "freshness_ref",
+    "oracle_result",
+    "review_refs",
+    "limitations",
+    "common_status"
+  ],
+  "additionalProperties": false
+}

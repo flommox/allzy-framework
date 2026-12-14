@@ -1,0 +1,137 @@
+{
+  "$id": "https://example.invalid/ifa/p08/P08_FRAGMENT_SET.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "attempt_id": {
+      "maxLength": 512,
+      "minLength": 1,
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+      "type": "string"
+    },
+    "expected_aggregate_sha256": {
+      "maxLength": 71,
+      "minLength": 71,
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "expected_part_count": {
+      "minimum": 1,
+      "type": "integer"
+    },
+    "fragment_set_id": {
+      "maxLength": 512,
+      "minLength": 1,
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+      "type": "string"
+    },
+    "fragments": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "attempt_id": {
+            "maxLength": 512,
+            "minLength": 1,
+            "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+            "type": "string"
+          },
+          "fragment_id": {
+            "maxLength": 512,
+            "minLength": 1,
+            "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+            "type": "string"
+          },
+          "parent_handoff_id": {
+            "maxLength": 512,
+            "minLength": 1,
+            "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+            "type": "string"
+          },
+          "part_count": {
+            "minimum": 1,
+            "type": "integer"
+          },
+          "part_index": {
+            "minimum": 1,
+            "type": "integer"
+          },
+          "sha256": {
+            "maxLength": 71,
+            "minLength": 71,
+            "pattern": "^sha256:[0-9a-f]{64}$",
+            "type": "string"
+          },
+          "size_bytes": {
+            "minimum": 0,
+            "type": "integer"
+          },
+          "source_slice_refs": {
+            "items": {
+              "maxLength": 512,
+              "minLength": 1,
+              "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+              "type": "string"
+            },
+            "minItems": 1,
+            "type": "array",
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "fragment_id",
+          "parent_handoff_id",
+          "attempt_id",
+          "part_index",
+          "part_count",
+          "sha256",
+          "size_bytes",
+          "source_slice_refs"
+        ],
+        "type": "object"
+      },
+      "minItems": 0,
+      "type": "array"
+    },
+    "parent_handoff_id": {
+      "maxLength": 512,
+      "minLength": 1,
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+      "type": "string"
+    },
+    "reassembly_mode": {
+      "enum": [
+        "CONCAT_BYTES",
+        "LOGICAL_ITEMS"
+      ]
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "source_snapshot_id": {
+      "maxLength": 512,
+      "minLength": 1,
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+      "type": "string"
+    },
+    "state": {
+      "enum": [
+        "PARTIAL",
+        "ASSEMBLED",
+        "BLOCKED"
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "fragment_set_id",
+    "parent_handoff_id",
+    "attempt_id",
+    "source_snapshot_id",
+    "expected_part_count",
+    "reassembly_mode",
+    "fragments",
+    "state"
+  ],
+  "title": "P08_FRAGMENT_SET",
+  "type": "object"
+}

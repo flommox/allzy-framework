@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0.0",
+  "id": "fixture.plan",
+  "revision": "1.0.0",
+  "authority_snapshot": {
+    "id": "fixture.authority",
+    "revision": "1.0.0",
+    "sha256": "f48f652266750beede8f5b0684684e349a2c7112aee5863c0bc631c9a9ceac39"
+  },
+  "work_unit": {
+    "id": "fixture.work",
+    "revision": "1.0.0",
+    "sha256": "19697abdfa2010d16bd9e087506c65c4408ff9f9a404fb3f5e5c2acd7cdec855"
+  },
+  "policy": {
+    "id": "fixture.policy",
+    "revision": "1.0.0",
+    "sha256": "002ba0185a5e1b4347cda1ed0e51a6ec535e80641766f34cbc920ddbbcc4dcf1"
+  },
+  "spec_baseline": {
+    "id": "fixture.spec",
+    "revision": "1.0.0",
+    "sha256": "1b4afcb0ab128989bedb41a574c0abb37cc41c64077daf0ea93e7f24f397f3d3"
+  },
+  "code_baseline": {
+    "id": "fixture.code",
+    "revision": "1.0.0",
+    "sha256": "40a03f102073b537934f0426cddcebde7c1515553c9b3fd31bd872db69618c31"
+  },
+  "target_scope": "DOCUMENT",
+  "inventory_closed": true,
+  "inventory_evidence": {
+    "id": "fixture.inventory",
+    "revision": "1.0.0",
+    "sha256": "14c4c356967acb5aeba53111b6e872fac7f468b42aa5520b266ae6aa79217aec"
+  },
+  "criteria": [
+    {
+      "criterion": {
+        "id": "fixture.criterion",
+        "revision": "1.0.0",
+        "sha256": "cbaa10c97b45213f483a72e97ebc78ed05ba9380d3f8673319a17cf245594655"
+      },
+      "obligations": [
+        {
+          "id": "fixture.obligation",
+          "revision": "1.0.0",
+          "sha256": "3adf285573a2f29a415352bd9b01d716265c557db794efb9492d24e4dd0ded4e"
+        }
+      ],
+      "responsibilities": [
+        "V07"
+      ],
+      "required": true,
+      "kind": "DETERMINISTIC",
+      "target_scope": "DOCUMENT",
+      "oracle_ref": {
+        "id": "fixture.oracle",
+        "revision": "1.0.0",
+        "sha256": "2da1b05ffcedb7f3c975f345e055970e70695601f1a56e1a23f4e5dc65a8e118"
+      },
+      "applicability_policy": {
+        "id": "fixture.applicability",
+        "revision": "1.0.0",
+        "sha256": "e762447f77d273879eb20bb596441dbc82a85fd8cd4f7827f6ebcc84a7e5e379"
+      },
+      "required_evidence_types": [
+        "native-shape-and-qualification"
+      ],
+      "review_policy": {
+        "id": "fixture.review",
+        "revision": "1.0.0",
+        "sha256": "352c0688215b13b8d9fb05acfb92d7fe3914c6685479d160058219a79808eafc"
+      },
+      "native_profile": {
+        "id": "fixture.native.ifa",
+        "revision": "1.0.0",
+        "sha256": "26d1ea92b08f9d493b0bafba75657d1a8e3b9ffd4c4b7404c90e3a037a6b9fe4"
+      }
+    }
+  ],
+  "deferred_criteria": [
+    {
+      "criterion": {
+        "id": "fixture.runtime",
+        "revision": "1.0.0",
+        "sha256": "9d7cf1498c5d215274cdab3979e3345766ac9e3a87a55fe2b7bc4742eb56de22"
+      },
+      "reason": "Synthetic source fixtures only; runtime not executed",
+      "future_scope": "HOST"
+    }
+  ],
+  "empty_scope_decision": null,
+  "approval_policy": {
+    "id": "fixture.approval.policy",
+    "revision": "1.0.0",
+    "sha256": "b4da062cab9d03dba2c8e8dcc3253d3da08f16ab5b3b776b39133c6f0a855225"
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "$id": "urn:yy:scc:p10:ci-verdict:v1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "CI consumer sample; no P10 grant authority.",
+  "properties": {
+    "baseline_match": {
+      "type": "boolean"
+    },
+    "ci_code_digest": {
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "ci_run_ref": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "cli_exit_code": {
+      "minimum": 0,
+      "type": "integer"
+    },
+    "command_kind": {
+      "enum": [
+        "VERIFY_RELEASE",
+        "UTILITY",
+        "VERIFY_DIAGNOSTIC"
+      ],
+      "minLength": 1,
+      "type": "string"
+    },
+    "eligible_for_release": {
+      "type": "boolean"
+    },
+    "evidence_qualified": {
+      "type": "boolean"
+    },
+    "exit_semantics_profile": {
+      "const": "YYSCC_P00_RELEASE_V1"
+    },
+    "gate_decision_ref": {
+      "anyOf": [
+        {
+          "minLength": 1,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "gate_status": {
+      "enum": [
+        "PASS",
+        "BLOCKED",
+        "NOT_EVALUATED"
+      ],
+      "minLength": 1,
+      "type": "string"
+    },
+    "integration_warnings": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 0,
+      "type": "array"
+    },
+    "report_code_digest": {
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "report_digest": {
+      "anyOf": [
+        {
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "report_ref": {
+      "anyOf": [
+        {
+          "minLength": 1,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "source_run_id": {
+      "anyOf": [
+        {
+          "minLength": 1,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "ci_run_ref",
+    "command_kind",
+    "cli_exit_code",
+    "gate_status",
+    "gate_decision_ref",
+    "report_ref",
+    "report_digest",
+    "ci_code_digest",
+    "report_code_digest",
+    "source_run_id",
+    "evidence_qualified",
+    "baseline_match",
+    "eligible_for_release",
+    "integration_warnings",
+    "exit_semantics_profile"
+  ],
+  "title": "ci-verdict",
+  "type": "object"
+}

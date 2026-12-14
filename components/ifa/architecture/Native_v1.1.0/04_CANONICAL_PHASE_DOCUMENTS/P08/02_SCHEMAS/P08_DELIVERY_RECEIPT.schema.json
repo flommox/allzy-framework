@@ -1,0 +1,94 @@
+{
+  "$id": "https://example.invalid/ifa/p08/P08_DELIVERY_RECEIPT.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "actor_id": {
+      "maxLength": 512,
+      "minLength": 1,
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+      "type": "string"
+    },
+    "adapter_id": {
+      "maxLength": 512,
+      "minLength": 1,
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+      "type": "string"
+    },
+    "consent_id": {
+      "maxLength": 512,
+      "minLength": 1,
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+      "type": "string"
+    },
+    "delivery_status": {
+      "enum": [
+        "PREPARED",
+        "COPIED",
+        "DOWNLOADED",
+        "DISPATCHED",
+        "ACKNOWLEDGED_UNKNOWN"
+      ]
+    },
+    "handoff_id": {
+      "maxLength": 512,
+      "minLength": 1,
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+      "type": "string"
+    },
+    "is_external_ack_verified": {
+      "type": "boolean"
+    },
+    "payload_root_digest": {
+      "maxLength": 71,
+      "minLength": 71,
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "receipt_id": {
+      "maxLength": 512,
+      "minLength": 1,
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+      "type": "string"
+    },
+    "result_code": {
+      "maxLength": 512,
+      "minLength": 1,
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "target_identity": {
+      "maxLength": 512,
+      "minLength": 1,
+      "type": "string"
+    },
+    "timestamp": {
+      "format": "date-time",
+      "type": "string"
+    },
+    "transport_kind": {
+      "enum": [
+        "COPY_PROMPT",
+        "FILE_EXPORT",
+        "ZIP_EXPORT",
+        "DIRECT_ADAPTER"
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "receipt_id",
+    "handoff_id",
+    "transport_kind",
+    "delivery_status",
+    "actor_id",
+    "payload_root_digest",
+    "timestamp",
+    "result_code",
+    "is_external_ack_verified"
+  ],
+  "title": "P08_DELIVERY_RECEIPT",
+  "type": "object"
+}

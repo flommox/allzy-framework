@@ -1,0 +1,116 @@
+{
+  "$id": "urn:yy:scc:p09:loop-state:v1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Append-only derived repair loop state (no release decision)",
+  "properties": {
+    "attempt_count": {
+      "minimum": 0,
+      "type": "integer"
+    },
+    "eligible_for_release": {
+      "type": "boolean"
+    },
+    "episode_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "event_ref": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "last_case_keys": {
+      "items": {
+        "minLength": 1,
+        "pattern": "^sha256:[0-9a-f]{64}$",
+        "type": "string"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "last_run_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "new_regression_count": {
+      "minimum": 0,
+      "type": "integer"
+    },
+    "no_progress_count": {
+      "minimum": 0,
+      "type": "integer"
+    },
+    "policy_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "same_case_repetition_count": {
+      "minimum": 0,
+      "type": "integer"
+    },
+    "schema_version": {
+      "enum": [
+        "1.0.0"
+      ],
+      "minLength": 1,
+      "type": "string"
+    },
+    "state": {
+      "enum": [
+        "CREATED",
+        "READY",
+        "DISPATCHED",
+        "AWAITING_EXTERNAL_CHANGE",
+        "DIAGNOSTIC_RECHECK",
+        "READY_FOR_FULL_VERIFICATION",
+        "FINISHED",
+        "ESCALATED",
+        "STOPPED"
+      ],
+      "minLength": 1,
+      "type": "string"
+    },
+    "stop_reasons": {
+      "items": {
+        "enum": [
+          "MAX_ATTEMPTS",
+          "SAME_FINGERPRINT_LIMIT",
+          "NO_PROGRESS_LIMIT",
+          "REGRESSION_LIMIT",
+          "TIME_OR_COST_LIMIT",
+          "SPEC_DRIFT",
+          "EVIDENCE_UNTRUSTED",
+          "MANUAL_STOP"
+        ],
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "updated_at": {
+      "format": "date-time",
+      "minLength": 1,
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "episode_id",
+    "policy_id",
+    "state",
+    "attempt_count",
+    "same_case_repetition_count",
+    "no_progress_count",
+    "new_regression_count",
+    "stop_reasons",
+    "last_case_keys",
+    "event_ref",
+    "updated_at",
+    "eligible_for_release"
+  ],
+  "title": "P09 loop-state",
+  "type": "object"
+}

@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/yyscc/p01/authority-change.schema.json",
+  "title": "P01 illustrative Authority Change Record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "change_id",
+    "contract_owner_ref",
+    "previous_revision_ref",
+    "proposed_revision_ref",
+    "reason",
+    "disposition",
+    "active_run_handling"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "change_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "contract_owner_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "previous_revision_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "proposed_revision_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "reason": {
+      "type": "string",
+      "minLength": 3
+    },
+    "disposition": {
+      "enum": [
+        "ACCEPTED",
+        "REJECTED",
+        "PENDING"
+      ]
+    },
+    "active_run_handling": {
+      "enum": [
+        "NEW_RUN_REQUIRED",
+        "NO_CHANGE_APPLIED"
+      ]
+    },
+    "owner_authorization_ref": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "disposition": {
+            "const": "ACCEPTED"
+          }
+        },
+        "required": [
+          "disposition"
+        ]
+      },
+      "then": {
+        "required": [
+          "owner_authorization_ref"
+        ],
+        "properties": {
+          "active_run_handling": {
+            "const": "NEW_RUN_REQUIRED"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "disposition": {
+            "enum": [
+              "REJECTED",
+              "PENDING"
+            ]
+          }
+        },
+        "required": [
+          "disposition"
+        ]
+      },
+      "then": {
+        "properties": {
+          "active_run_handling": {
+            "const": "NO_CHANGE_APPLIED"
+          }
+        }
+      }
+    }
+  ]
+}

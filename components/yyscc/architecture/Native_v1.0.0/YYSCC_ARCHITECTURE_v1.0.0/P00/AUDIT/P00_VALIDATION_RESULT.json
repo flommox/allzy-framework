@@ -1,0 +1,53 @@
+{
+  "audit_type": "P00_ARCHITECTURE_SOURCE_CONSISTENCY_AND_SCHEMA_CROSS_AUDIT",
+  "timestamp_utc": "2026-11-13T13:46:19.696413Z",
+  "result": "PASS_STATIC_P00_BASELINE_ONLY",
+  "auditor": "Automated independent validation script plus source/cross-document review in same preparation session; not a separate external reviewer",
+  "counts": {
+    "requirements": 122,
+    "requirement_groups": {
+      "P01": 12,
+      "P02": 11,
+      "P03": 11,
+      "P04": 13,
+      "P05": 8,
+      "P06": 8,
+      "P07": 8,
+      "P08": 10,
+      "P09": 12,
+      "P10": 11,
+      "P11": 12,
+      "P12": 6
+    },
+    "decisions": 30,
+    "phases": 12,
+    "schemas": 8,
+    "examples": 12,
+    "planned_tests": 122,
+    "source_entries": 12,
+    "normative_docs": 11,
+    "crosswalk_rows": 122,
+    "issues": 0
+  },
+  "additional_cross_document_checks": {
+    "essential_feature_markers": 20,
+    "all_phases_in_plan": 12,
+    "all_decisions_have_reason": 30,
+    "all_requirements_in_text": 122,
+    "all_original_source_hashes_verified": 12,
+    "historical_source_crosschecks": 9,
+    "proprietary_ssot_excluded_from_normative_core": 3
+  },
+  "failed_checks": [],
+  "runtime_tests_executed": false,
+  "separate_external_auditor_performed": false,
+  "p00_baseline_complete_for_documented_decisions": true,
+  "p01_to_p12_completed": false,
+  "release_gate_status": "NOT_APPLICABLE_TO_P00_DOCUMENTATION",
+  "limitations": [
+    "Only relevant framework/task source files in broad archive analyzed semantically; whole 1,926-file KB not treated as checker contract",
+    "Synthetic JSON examples are not genuine test attestation",
+    "No actual Checker runtime/source was tested",
+    "Third-party license and repository publication remain later independent gates"
+  ]
+}

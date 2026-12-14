@@ -1,0 +1,69 @@
+{
+  "fixture_only": true,
+  "brief": {
+    "path": "09_Adoption/Examples/Full/BRIEF.md",
+    "sha256": "7f44da7f23530d63ccd655522b0dccd7e29e33326896bf575644dea9f4ed3835"
+  },
+  "baseline": {
+    "path": "09_Adoption/Examples/Full/BASELINE.txt",
+    "sha256": "04c2e8e464fbeb760a88bff872562ad2cba8dfb91925ad4b07177931edc3fe38"
+  },
+  "route": {
+    "path": "09_Adoption/Examples/Full/ROUTE_DECISION.json",
+    "sha256": "b4a0b1f4c6debe4b651748c4ea84d092d7ad895ff6cff59693194ecfc5f1d928"
+  },
+  "graph": {
+    "path": "09_Adoption/Examples/Full/GRAPH.json",
+    "sha256": "f375cffbb037e663ca887f77a06d51ac66726d5aed1d053e8284cda33c5c570d"
+  },
+  "units": [
+    {
+      "name": "U1",
+      "unit_id": "example.yy04.full.u1",
+      "path": "09_Adoption/Examples/Full/U1_WORK_UNIT.json",
+      "sha256": "5c1b90e41995921e900e0a8e306657fdee5b81627beab6fabf4c71603f8d874c",
+      "criteria": [
+        "C1: Exact permitted request/recipient/version yields a scoped candidate only.",
+        "C2: Denied, revoked, stale, mismatched and unknown grants disclose no protected data."
+      ],
+      "prerequisites": []
+    },
+    {
+      "name": "U2",
+      "unit_id": "example.yy04.full.u2",
+      "path": "09_Adoption/Examples/Full/U2_WORK_UNIT.json",
+      "sha256": "88f161cc872d3a6e0a1b4966aaeea9e5900476c82474b65606263398a880e7d7",
+      "criteria": [
+        "C1: Exact permitted request/recipient/version yields a scoped candidate only.",
+        "C2: Denied, revoked, stale, mismatched and unknown grants disclose no protected data.",
+        "C3: Policy and service version mismatch stops; v1 compatibility or explicit rejection matches accepted migration."
+      ],
+      "prerequisites": [
+        "U1"
+      ]
+    },
+    {
+      "name": "U3",
+      "unit_id": "example.yy04.full.u3",
+      "path": "09_Adoption/Examples/Full/U3_WORK_UNIT.json",
+      "sha256": "2cde5f30771f0d069354c4efb254e66d086175dc407741f14a614fe66a155703",
+      "criteria": [
+        "C1: Exact permitted request/recipient/version yields a scoped candidate only.",
+        "C2: Denied, revoked, stale, mismatched and unknown grants disclose no protected data.",
+        "C3: Policy and service version mismatch stops; v1 compatibility or explicit rejection matches accepted migration.",
+        "C4: Cross-unit staged integration and actual post-commit recheck; replay only exact trusted ledger and current postimages."
+      ],
+      "prerequisites": [
+        "U1",
+        "U2"
+      ]
+    }
+  ],
+  "all_criteria": [
+    "C1: Exact permitted request/recipient/version yields a scoped candidate only.",
+    "C2: Denied, revoked, stale, mismatched and unknown grants disclose no protected data.",
+    "C3: Policy and service version mismatch stops; v1 compatibility or explicit rejection matches accepted migration.",
+    "C4: Cross-unit staged integration and actual post-commit recheck; replay only exact trusted ledger and current postimages."
+  ],
+  "runtime": "NOT_RUN"
+}

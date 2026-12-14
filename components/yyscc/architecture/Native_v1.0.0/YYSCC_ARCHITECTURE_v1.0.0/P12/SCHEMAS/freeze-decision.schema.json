@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:yy:scc:p12:freeze-decision:v1",
+  "title": "P12 freeze-decision",
+  "additionalProperties": false,
+  "type": "object",
+  "required": [
+    "schema_version",
+    "status",
+    "scope",
+    "requirements_total",
+    "unresolved_documentary_p0_p1",
+    "product_runtime_executed",
+    "source_manifest_ref",
+    "decision_ref"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "status": {
+      "enum": [
+        "DOCUMENTARY_ARCHITECTURE_FREEZE_V1_0_0",
+        "BLOCKED"
+      ]
+    },
+    "scope": {
+      "const": "ARCHITECTURE_DOCUMENTATION_ONLY"
+    },
+    "requirements_total": {
+      "const": 122
+    },
+    "unresolved_documentary_p0_p1": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "product_runtime_executed": {
+      "const": false
+    },
+    "source_manifest_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "decision_ref": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}

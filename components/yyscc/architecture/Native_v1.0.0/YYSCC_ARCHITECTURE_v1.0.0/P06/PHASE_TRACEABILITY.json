@@ -1,0 +1,221 @@
+{
+  "schema_version": "1.0.0",
+  "phase_id": "P06",
+  "p00_sha256": "e4870728abd5979e7eb738ed1808da5b2ab0392a53c2b09a80f79c47542faa78",
+  "p01_sha256": "33493c0da42e1e102f93829a1a38409d3f647d14135ed7c18b52f9a9e3e889b0",
+  "p02_sha256": "6c7229d07c374c4d290e5bb7059e563585ec6c3dc693f0c30bdfe0e1d0816db0",
+  "p03_sha256": "9b448f732eb716fef0e8feb4f629f1958c8112f763fffac8f3702aa9b351fc03",
+  "p04_sha256": "8f7b1bf0a997791de92b0c9882b9eda86d0478f28a6609f5905aef90e40b6a3f",
+  "p05_sha256": "8948d02af8d2717a57070b10c129741b3670524d2676a6356c829fa52a14e9ca",
+  "requirement_count": 8,
+  "requirements": [
+    {
+      "requirement_id": "YYSCC-RUN-001",
+      "source": "P00 registries/requirements.json",
+      "phase_owner": "P06",
+      "modality": "MUST",
+      "norm_id": "P06-RUN-001",
+      "normative_locations": [
+        "PHASE_CONTRACTS.md#p06-run-001",
+        "PHASE_TEST_DEFINITIONS_AND_ORACLES.md",
+        "PHASE_DATA_SCHEMAS/runtime-test-definition.schema.json"
+      ],
+      "positive_architecture_tests": [
+        "P06-T-001-S01",
+        "P06-T-001-S02",
+        "P06-T-001-S03",
+        "P06-T-001-S04"
+      ],
+      "negative_architecture_tests": [
+        "P06-T-001-S05",
+        "P06-T-001-S06",
+        "P06-T-001-S07",
+        "P06-T-001-S08"
+      ],
+      "architecture_status": "SPECIFIED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "requirement_id": "YYSCC-RUN-002",
+      "source": "P00 registries/requirements.json",
+      "phase_owner": "P06",
+      "modality": "MUST",
+      "norm_id": "P06-RUN-002",
+      "normative_locations": [
+        "PHASE_CONTRACTS.md#p06-run-002",
+        "PHASE_ISOLATION_AND_TRUST.md",
+        "PHASE_DATA_SCHEMAS/isolation-policy.schema.json"
+      ],
+      "positive_architecture_tests": [
+        "P06-T-002-S01",
+        "P06-T-002-S02",
+        "P06-T-002-S03",
+        "P06-T-002-S04"
+      ],
+      "negative_architecture_tests": [
+        "P06-T-002-S05",
+        "P06-T-002-S06",
+        "P06-T-002-S07",
+        "P06-T-002-S08"
+      ],
+      "architecture_status": "SPECIFIED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "requirement_id": "YYSCC-RUN-003",
+      "source": "P00 registries/requirements.json",
+      "phase_owner": "P06",
+      "modality": "MUST",
+      "norm_id": "P06-RUN-003",
+      "normative_locations": [
+        "PHASE_CONTRACTS.md#p06-run-003",
+        "PHASE_TEST_DEFINITIONS_AND_ORACLES.md",
+        "PHASE_DATA_SCHEMAS/runtime-test-plan.schema.json"
+      ],
+      "positive_architecture_tests": [
+        "P06-T-003-S01",
+        "P06-T-003-S02",
+        "P06-T-003-S03",
+        "P06-T-003-S04"
+      ],
+      "negative_architecture_tests": [
+        "P06-T-003-S05",
+        "P06-T-003-S06",
+        "P06-T-003-S07",
+        "P06-T-003-S08"
+      ],
+      "architecture_status": "SPECIFIED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "requirement_id": "YYSCC-RUN-004",
+      "source": "P00 registries/requirements.json",
+      "phase_owner": "P06",
+      "modality": "MUST",
+      "norm_id": "P06-RUN-004",
+      "normative_locations": [
+        "PHASE_CONTRACTS.md#p06-run-004",
+        "PHASE_RESULTS_AND_EVIDENCE.md",
+        "PHASE_DATA_SCHEMAS/runtime-test-result.schema.json"
+      ],
+      "positive_architecture_tests": [
+        "P06-T-004-S01",
+        "P06-T-004-S02",
+        "P06-T-004-S03",
+        "P06-T-004-S04"
+      ],
+      "negative_architecture_tests": [
+        "P06-T-004-S05",
+        "P06-T-004-S06",
+        "P06-T-004-S07",
+        "P06-T-004-S08"
+      ],
+      "architecture_status": "SPECIFIED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "requirement_id": "YYSCC-RUN-005",
+      "source": "P00 registries/requirements.json",
+      "phase_owner": "P06",
+      "modality": "MUST",
+      "norm_id": "P06-RUN-005",
+      "normative_locations": [
+        "PHASE_CONTRACTS.md#p06-run-005",
+        "PHASE_ENVIRONMENT_REPRODUCIBILITY.md",
+        "PHASE_DATA_SCHEMAS/runtime-environment.schema.json"
+      ],
+      "positive_architecture_tests": [
+        "P06-T-005-S01",
+        "P06-T-005-S02",
+        "P06-T-005-S03",
+        "P06-T-005-S04"
+      ],
+      "negative_architecture_tests": [
+        "P06-T-005-S05",
+        "P06-T-005-S06",
+        "P06-T-005-S07",
+        "P06-T-005-S08"
+      ],
+      "architecture_status": "SPECIFIED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "requirement_id": "YYSCC-RUN-006",
+      "source": "P00 registries/requirements.json",
+      "phase_owner": "P06",
+      "modality": "MUST",
+      "norm_id": "P06-RUN-006",
+      "normative_locations": [
+        "PHASE_CONTRACTS.md#p06-run-006",
+        "PHASE_BUDGET_TIMEOUT_CLEANUP.md",
+        "PHASE_DATA_SCHEMAS/runtime-execution-record.schema.json"
+      ],
+      "positive_architecture_tests": [
+        "P06-T-006-S01",
+        "P06-T-006-S02",
+        "P06-T-006-S03",
+        "P06-T-006-S04"
+      ],
+      "negative_architecture_tests": [
+        "P06-T-006-S05",
+        "P06-T-006-S06",
+        "P06-T-006-S07",
+        "P06-T-006-S08"
+      ],
+      "architecture_status": "SPECIFIED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "requirement_id": "YYSCC-RUN-007",
+      "source": "P00 registries/requirements.json",
+      "phase_owner": "P06",
+      "modality": "MUST",
+      "norm_id": "P06-RUN-007",
+      "normative_locations": [
+        "PHASE_CONTRACTS.md#p06-run-007",
+        "PHASE_CONCURRENCY_AND_SIDE_EFFECTS.md",
+        "PHASE_DATA_SCHEMAS/runtime-side-effect-ledger.schema.json"
+      ],
+      "positive_architecture_tests": [
+        "P06-T-007-S01",
+        "P06-T-007-S02",
+        "P06-T-007-S03",
+        "P06-T-007-S04"
+      ],
+      "negative_architecture_tests": [
+        "P06-T-007-S05",
+        "P06-T-007-S06",
+        "P06-T-007-S07",
+        "P06-T-007-S08"
+      ],
+      "architecture_status": "SPECIFIED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "requirement_id": "YYSCC-RUN-008",
+      "source": "P00 registries/requirements.json",
+      "phase_owner": "P06",
+      "modality": "MUST",
+      "norm_id": "P06-RUN-008",
+      "normative_locations": [
+        "PHASE_CONTRACTS.md#p06-run-008",
+        "PHASE_GENERATED_TESTS_GOVERNANCE.md",
+        "PHASE_DATA_SCHEMAS/runtime-test-definition.schema.json"
+      ],
+      "positive_architecture_tests": [
+        "P06-T-008-S01",
+        "P06-T-008-S02",
+        "P06-T-008-S03",
+        "P06-T-008-S04"
+      ],
+      "negative_architecture_tests": [
+        "P06-T-008-S05",
+        "P06-T-008-S06",
+        "P06-T-008-S07",
+        "P06-T-008-S08"
+      ],
+      "architecture_status": "SPECIFIED",
+      "implementation_status": "NOT_IMPLEMENTED"
+    }
+  ]
+}

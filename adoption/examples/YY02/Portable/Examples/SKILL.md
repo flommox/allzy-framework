@@ -1,0 +1,2 @@
+# Optional example skill — parser fixture review
+Purpose: review approved parser fixtures. Preconditions: current unit/contract pins and explicit read permission. Read approved fixtures; compare valid and invalid cases to contract; report gaps as candidates. Do not run external commands or access other projects; no egress. Return criterion references and actual review evidence, not implementation acceptance. Host recognition is not asserted.

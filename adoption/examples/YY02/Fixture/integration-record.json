@@ -1,0 +1,35 @@
+{
+  "acceptance_ref": null,
+  "actual_head_sha256": "93cc697a93072454755e8f5ee87129a8c6d2a514d60dd2b92a54cb4ea9d12a16",
+  "attempt": {
+    "id": "example.attempt.1",
+    "revision": "1.0.0",
+    "sha256": "4046b27c5ad0d79dea9ad140d0b1a8ea01586dec59c8cd13b727410e259cdad2"
+  },
+  "changes": [
+    {
+      "action": "CREATE",
+      "postimage": "dce9e9f11f0914725948ec74137d348eaa510bb5f52d1591e5cca8d16ff01fa1",
+      "preimage": null,
+      "target": "src/title.example"
+    }
+  ],
+  "evidence_refs": [],
+  "expected_head_sha256": "93cc697a93072454755e8f5ee87129a8c6d2a514d60dd2b92a54cb4ea9d12a16",
+  "external_effect_state": "NOT_STARTED",
+  "operation_id": "example.integration.1",
+  "payload_sha256": "dce9e9f11f0914725948ec74137d348eaa510bb5f52d1591e5cca8d16ff01fa1",
+  "policy": {
+    "id": "example.recipient.policy",
+    "revision": "1.0.0",
+    "sha256": "b888a7cc084ceeb470c723417c997b8c5a2b355b43c383823467d117596f0a10"
+  },
+  "reason": "Synthetic candidate, not applied",
+  "schema_version": "1.0.0",
+  "status": "CANDIDATE",
+  "work_unit": {
+    "id": "example.unit.title",
+    "revision": "1.0.1",
+    "sha256": "3b9856d9a7141e6ebb01fb34bb075df66b77544d055374b53e37f304fdc09f3d"
+  }
+}

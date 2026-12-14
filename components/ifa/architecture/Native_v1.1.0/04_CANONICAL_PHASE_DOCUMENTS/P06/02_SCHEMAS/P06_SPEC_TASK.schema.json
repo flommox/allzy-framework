@@ -1,0 +1,273 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/ifa/p06/P06_SPEC_TASK.schema.json",
+  "title": "P06_SPEC_TASK",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "project_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "handoff_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "attempt_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "source_snapshot_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "genesis_snapshot_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "p05_package_plan_revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "p05_package_plan_approval_ref": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "package_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    },
+    "stage": {
+      "const": "SPECIFICATION_TASK"
+    },
+    "target_platform_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "scope_requests": {
+      "type": "array",
+      "items": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "$id": "https://example.invalid/ifa/p06/scope_request.schema.json",
+        "title": "scope_request",
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "scope_id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+          },
+          "module_id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+          },
+          "submodule_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "mode": {
+            "enum": [
+              "FULL_YIN_YANG",
+              "FULL_YIN_ONLY",
+              "COMPACT_YIN",
+              "YIN_YANG_COMPACT",
+              "DIRECT_SCOPED_PROMPT"
+            ]
+          },
+          "risk_level": {
+            "enum": [
+              "LOW",
+              "MEDIUM",
+              "HIGH",
+              "CRITICAL"
+            ]
+          },
+          "risk_approval_ref": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "source_slice_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "expected_document_types": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "YIN",
+                "YANG",
+                "YIN_YANG_COMBINED",
+                "DIRECT_TASK"
+              ]
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "scope_id",
+          "module_id",
+          "submodule_id",
+          "mode",
+          "risk_level",
+          "risk_approval_ref",
+          "source_slice_ids",
+          "expected_document_types"
+        ]
+      },
+      "minItems": 1
+    },
+    "source_members": {
+      "type": "array",
+      "items": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "$id": "https://example.invalid/ifa/p06/source_member.schema.json",
+        "title": "source_member",
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "source_id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+          },
+          "source_revision": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^sha256:[a-f0-9]{64}$"
+          },
+          "path": {
+            "type": "string",
+            "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$))(?!.*\\\\)[a-zA-Z0-9_.-]+(?:/[a-zA-Z0-9_.-]+)*$",
+            "maxLength": 350
+          },
+          "role": {
+            "enum": [
+              "GENESIS",
+              "SEGMENTATION",
+              "MODULE_PLAN",
+              "PACKAGE_PLAN",
+              "YIN_TEMPLATE",
+              "YANG_TEMPLATE",
+              "CONTEXT",
+              "AUTHORITY"
+            ]
+          },
+          "export_authorized": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "source_id",
+          "source_revision",
+          "sha256",
+          "path",
+          "role",
+          "export_authorized"
+        ]
+      },
+      "minItems": 1
+    },
+    "target_models": {
+      "type": "array",
+      "items": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "$id": "https://example.invalid/ifa/p06/model_ref.schema.json",
+        "title": "model_ref",
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "model_profile_id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+          },
+          "model_revision": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "format_profile_id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+          },
+          "prompt_template_id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+          }
+        },
+        "required": [
+          "model_profile_id",
+          "model_revision",
+          "format_profile_id",
+          "prompt_template_id"
+        ]
+      },
+      "minItems": 1
+    },
+    "expected_outputs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$))(?!.*\\\\)[a-zA-Z0-9_.-]+(?:/[a-zA-Z0-9_.-]+)*$",
+        "maxLength": 350
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "source_manifest_digest": {
+      "type": "string",
+      "pattern": "^sha256:[a-f0-9]{64}$"
+    },
+    "content_rights_review_ref": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$"
+    }
+  },
+  "required": [
+    "schema_version",
+    "project_id",
+    "handoff_id",
+    "attempt_id",
+    "source_snapshot_id",
+    "genesis_snapshot_id",
+    "p05_package_plan_revision",
+    "p05_package_plan_approval_ref",
+    "package_id",
+    "stage",
+    "target_platform_ids",
+    "scope_requests",
+    "source_members",
+    "target_models",
+    "expected_outputs",
+    "source_manifest_digest",
+    "content_rights_review_ref"
+  ]
+}

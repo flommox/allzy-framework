@@ -1,0 +1,227 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:yy:scc:p05:api-surface:v1",
+  "title": "api-surface",
+  "description": "P05 architecture-only supplemental schema; cross-object checks are mandatory",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "baseline": {
+      "type": "object",
+      "properties": {
+        "spec_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "code_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "policy_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "tool_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "environment_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        }
+      },
+      "required": [
+        "spec_digest",
+        "code_digest",
+        "policy_digest",
+        "tool_digest",
+        "environment_digest"
+      ],
+      "additionalProperties": false
+    },
+    "contract_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "contract_revision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "criterion_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "verification_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scope_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "task_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "interface_kind": {
+      "type": "string",
+      "enum": [
+        "HTTP",
+        "RPC",
+        "EVENT",
+        "IPC"
+      ]
+    },
+    "operation_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "operation_revision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "route_identifier": {
+      "type": "string",
+      "minLength": 1
+    },
+    "declared_method": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "implemented_method": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "request_schema_expected": {
+      "type": "string",
+      "minLength": 1
+    },
+    "request_schema_observed": {
+      "type": "string",
+      "minLength": 1
+    },
+    "response_schema_expected": {
+      "type": "string",
+      "minLength": 1
+    },
+    "response_schema_observed": {
+      "type": "string",
+      "minLength": 1
+    },
+    "expected_success_status": {
+      "type": "string",
+      "minLength": 1
+    },
+    "observed_success_status": {
+      "type": "string",
+      "minLength": 1
+    },
+    "idempotency_required": {
+      "type": "boolean"
+    },
+    "idempotency_verified": {
+      "type": "string",
+      "enum": [
+        "YES",
+        "NO",
+        "UNKNOWN"
+      ]
+    },
+    "auth_required": {
+      "type": "boolean"
+    },
+    "auth_verified": {
+      "type": "string",
+      "enum": [
+        "YES",
+        "NO",
+        "UNKNOWN"
+      ]
+    },
+    "error_codes_expected": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "error_codes_observed": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "router_closure": {
+      "type": "string",
+      "enum": [
+        "CLOSED",
+        "OPEN"
+      ]
+    },
+    "outcome": {
+      "type": "string",
+      "enum": [
+        "PROVEN",
+        "CONTRADICTED",
+        "INCONCLUSIVE"
+      ]
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "schema_version",
+    "run_id",
+    "baseline",
+    "contract_id",
+    "contract_revision",
+    "criterion_id",
+    "verification_id",
+    "scope_id",
+    "task_id",
+    "interface_kind",
+    "operation_id",
+    "operation_revision",
+    "route_identifier",
+    "declared_method",
+    "implemented_method",
+    "request_schema_expected",
+    "request_schema_observed",
+    "response_schema_expected",
+    "response_schema_observed",
+    "expected_success_status",
+    "observed_success_status",
+    "idempotency_required",
+    "idempotency_verified",
+    "auth_required",
+    "auth_verified",
+    "error_codes_expected",
+    "error_codes_observed",
+    "router_closure",
+    "outcome",
+    "limitations"
+  ],
+  "additionalProperties": false
+}

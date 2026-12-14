@@ -1,0 +1,9 @@
+{
+  "id": "IFA-SHAPE-038",
+  "component": "IFA",
+  "source": "04_CANONICAL_PHASE_DOCUMENTS/P09/03_FIXTURES/valid_P09_EXTERNAL_TEST_EVIDENCE.json",
+  "source_sha256": "5e7777eb5d3333a55da8e53d807ba6e8d2fdf8680bc1b978494a2885cb8cf8ee",
+  "fixture": "Fixtures/Native/IFA/04_CANONICAL_PHASE_DOCUMENTS__P09__03_FIXTURES__valid_P09_EXTERNAL_TEST_EVIDENCE.json",
+  "schema": "Schemas/Native/IFA/04_CANONICAL_PHASE_DOCUMENTS/P09/02_SCHEMAS/P09_EXTERNAL_TEST_EVIDENCE.schema.json",
+  "expected": true
+}

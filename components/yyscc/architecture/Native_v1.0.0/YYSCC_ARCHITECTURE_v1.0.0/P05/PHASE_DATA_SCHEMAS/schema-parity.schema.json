@@ -1,0 +1,387 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:yy:scc:p05:schema-parity:v1",
+  "title": "schema-parity",
+  "description": "P05 architecture-only supplemental schema; cross-object checks are mandatory",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "baseline": {
+      "type": "object",
+      "properties": {
+        "spec_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "code_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "policy_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "tool_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "environment_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        }
+      },
+      "required": [
+        "spec_digest",
+        "code_digest",
+        "policy_digest",
+        "tool_digest",
+        "environment_digest"
+      ],
+      "additionalProperties": false
+    },
+    "contract_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "contract_revision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "criterion_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "verification_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scope_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "task_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "schema_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "type_projection_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "resolved_transformations": {
+      "type": "boolean"
+    },
+    "fields": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "required": {
+            "type": "boolean"
+          },
+          "nullable": {
+            "type": "boolean"
+          },
+          "implementation_required": {
+            "type": "boolean"
+          },
+          "implementation_nullable": {
+            "type": "boolean"
+          },
+          "expected_kind": {
+            "type": "string",
+            "minLength": 1
+          },
+          "implementation_kind": {
+            "type": "string",
+            "minLength": 1
+          },
+          "expected_enum": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 0,
+            "uniqueItems": true
+          },
+          "implementation_enum": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 0,
+            "uniqueItems": true
+          },
+          "expected_min_length": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "implementation_min_length": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "expected_serialization": {
+            "type": "string",
+            "minLength": 1
+          },
+          "implementation_serialization": {
+            "type": "string",
+            "minLength": 1
+          },
+          "expected_constraints": {
+            "type": "object",
+            "properties": {
+              "min_number": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "max_number": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "min_length": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 0
+              },
+              "max_length": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 0
+              },
+              "regex": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "additional_properties": {
+                "type": [
+                  "boolean",
+                  "null"
+                ]
+              },
+              "nested_schema_digest": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "pattern": "^sha256:[a-f0-9]{64}$"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "default_value_digest": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "pattern": "^sha256:[a-f0-9]{64}$"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "min_number",
+              "max_number",
+              "min_length",
+              "max_length",
+              "regex",
+              "additional_properties",
+              "nested_schema_digest",
+              "default_value_digest"
+            ],
+            "additionalProperties": false
+          },
+          "implementation_constraints": {
+            "type": "object",
+            "properties": {
+              "min_number": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "max_number": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "min_length": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 0
+              },
+              "max_length": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 0
+              },
+              "regex": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "additional_properties": {
+                "type": [
+                  "boolean",
+                  "null"
+                ]
+              },
+              "nested_schema_digest": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "pattern": "^sha256:[a-f0-9]{64}$"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "default_value_digest": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "pattern": "^sha256:[a-f0-9]{64}$"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "min_number",
+              "max_number",
+              "min_length",
+              "max_length",
+              "regex",
+              "additional_properties",
+              "nested_schema_digest",
+              "default_value_digest"
+            ],
+            "additionalProperties": false
+          },
+          "resolution": {
+            "type": "string",
+            "enum": [
+              "RESOLVED",
+              "UNKNOWN"
+            ]
+          },
+          "match": {
+            "type": "string",
+            "enum": [
+              "MATCH",
+              "MISMATCH",
+              "UNDETERMINED"
+            ]
+          }
+        },
+        "required": [
+          "path",
+          "required",
+          "nullable",
+          "implementation_required",
+          "implementation_nullable",
+          "expected_kind",
+          "implementation_kind",
+          "expected_enum",
+          "implementation_enum",
+          "expected_min_length",
+          "implementation_min_length",
+          "expected_serialization",
+          "implementation_serialization",
+          "expected_constraints",
+          "implementation_constraints",
+          "resolution",
+          "match"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    },
+    "parity_outcome": {
+      "type": "string",
+      "enum": [
+        "PROVEN",
+        "CONTRADICTED",
+        "INCONCLUSIVE"
+      ]
+    },
+    "completeness": {
+      "type": "string",
+      "enum": [
+        "CLOSED",
+        "OPEN"
+      ]
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "schema_version",
+    "run_id",
+    "baseline",
+    "contract_id",
+    "contract_revision",
+    "criterion_id",
+    "verification_id",
+    "scope_id",
+    "task_id",
+    "schema_ref",
+    "type_projection_ref",
+    "resolved_transformations",
+    "fields",
+    "parity_outcome",
+    "completeness",
+    "limitations"
+  ],
+  "additionalProperties": false
+}

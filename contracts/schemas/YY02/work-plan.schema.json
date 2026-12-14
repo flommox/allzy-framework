@@ -1,0 +1,154 @@
+{
+  "$id": "urn:yy:execution:1.0.1:work-plan",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "approval": {
+      "anyOf": [
+        {
+          "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "authority_snapshot": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+    },
+    "id": {
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+      "type": "string"
+    },
+    "obligation_coverage": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "criteria": {
+            "items": {
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+              "type": "string"
+            },
+            "minItems": 1,
+            "type": "array",
+            "uniqueItems": true
+          },
+          "obligation": {
+            "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+          },
+          "units": {
+            "items": {
+              "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+            },
+            "minItems": 1,
+            "type": "array",
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "obligation",
+          "units",
+          "criteria"
+        ],
+        "type": "object"
+      },
+      "minItems": 1,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "owner": {
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+      "type": "string"
+    },
+    "policy": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+    },
+    "revision": {
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(?:[-+][A-Za-z0-9.-]+)?$",
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "state": {
+      "enum": [
+        "CANDIDATE",
+        "APPROVED",
+        "RETIRED"
+      ]
+    },
+    "units": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "acceptance_owner": {
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+            "type": "string"
+          },
+          "lineage": {
+            "items": {
+              "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+            },
+            "minItems": 0,
+            "type": "array",
+            "uniqueItems": true
+          },
+          "payload": {
+            "$ref": "urn:yy:method:schema:work-unit:v1"
+          },
+          "payload_locator": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "prerequisite_units": {
+            "items": {
+              "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+            },
+            "minItems": 0,
+            "type": "array",
+            "uniqueItems": true
+          },
+          "semantic_write_domains": {
+            "items": {
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+              "type": "string"
+            },
+            "minItems": 0,
+            "type": "array",
+            "uniqueItems": true
+          },
+          "unit": {
+            "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+          }
+        },
+        "required": [
+          "unit",
+          "payload",
+          "acceptance_owner",
+          "prerequisite_units",
+          "lineage",
+          "semantic_write_domains",
+          "payload_locator"
+        ],
+        "type": "object"
+      },
+      "minItems": 1,
+      "type": "array",
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "schema_version",
+    "id",
+    "revision",
+    "authority_snapshot",
+    "policy",
+    "owner",
+    "units",
+    "obligation_coverage",
+    "state",
+    "approval"
+  ],
+  "title": "work-plan",
+  "type": "object"
+}

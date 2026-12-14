@@ -1,0 +1,193 @@
+{
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "mode": {
+      "type": "string",
+      "enum": [
+        "release",
+        "diagnostic"
+      ]
+    },
+    "gate_profile": {
+      "type": "string",
+      "enum": [
+        "strict",
+        "custom"
+      ]
+    },
+    "baseline": {
+      "type": "object",
+      "properties": {
+        "spec_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "code_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "policy_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "tool_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "environment_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        }
+      },
+      "required": [
+        "spec_digest",
+        "code_digest",
+        "policy_digest",
+        "tool_digest",
+        "environment_digest"
+      ],
+      "additionalProperties": false
+    },
+    "preflight_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "plan_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "policy_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "final_state": {
+      "type": "string",
+      "enum": [
+        "PASSED",
+        "BLOCKED",
+        "CANCELLED"
+      ]
+    },
+    "gate_status": {
+      "type": "string",
+      "enum": [
+        "PASS",
+        "BLOCKED"
+      ]
+    },
+    "block_reasons": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "CONTRACT_FAILURE",
+          "SPEC_CONFLICT",
+          "SPEC_GAP",
+          "COVERAGE_INCOMPLETE",
+          "EVIDENCE_INVALID",
+          "RUNTIME_ERROR",
+          "UNSUPPORTED_CAPABILITY",
+          "POLICY_MISMATCH",
+          "BASELINE_DRIFT",
+          "SECURITY_POLICY",
+          "CANCELLED",
+          "NO_APPLICABLE_CHECKS"
+        ]
+      },
+      "minItems": 0
+    },
+    "counts": {
+      "type": "object",
+      "properties": {
+        "inventory_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "applicable_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "verified_pass_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "not_applicable_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "unresolved_count": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "inventory_count",
+        "applicable_count",
+        "verified_pass_count",
+        "not_applicable_count",
+        "unresolved_count"
+      ],
+      "additionalProperties": false
+    },
+    "criterion_verdict_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "evidence_manifest_ref": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "decided_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "required": [
+    "schema_version",
+    "run_id",
+    "mode",
+    "gate_profile",
+    "baseline",
+    "preflight_ref",
+    "plan_ref",
+    "policy_ref",
+    "final_state",
+    "gate_status",
+    "block_reasons",
+    "counts",
+    "criterion_verdict_refs",
+    "evidence_manifest_ref",
+    "limitations",
+    "decided_at"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:yy:scc:p04:gate-decision:v1",
+  "title": "gate-decision",
+  "description": "P04 architecture contract; cross-object invariants validated semantically"
+}

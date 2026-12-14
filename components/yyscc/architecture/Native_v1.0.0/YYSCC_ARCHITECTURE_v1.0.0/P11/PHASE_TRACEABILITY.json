@@ -1,0 +1,235 @@
+{
+  "count": 12,
+  "phase_id": "P11",
+  "requirements": [
+    {
+      "normative_contract": "P11-SEC-001",
+      "normative_document": "PHASE_SANDBOX_AND_UNTRUSTED_EXECUTION.md",
+      "phase_owner": "P11",
+      "requirement_id": "YYSCC-SEC-001",
+      "schema_family": "sandbox-lease",
+      "source_authority": "P00:registries/requirements.json",
+      "status": "ARCHITECTURE_SPECIFIED_NOT_IMPLEMENTED",
+      "test_ids": [
+        "TEST-P11-001-P01",
+        "TEST-P11-001-P02",
+        "TEST-P11-001-P03",
+        "TEST-P11-001-P04",
+        "TEST-P11-001-N01",
+        "TEST-P11-001-N02",
+        "TEST-P11-001-N03",
+        "TEST-P11-001-N04"
+      ]
+    },
+    {
+      "normative_contract": "P11-SEC-002",
+      "normative_document": "PHASE_TRUST_DOMAINS_AND_PROMPT_INJECTION.md",
+      "phase_owner": "P11",
+      "requirement_id": "YYSCC-SEC-002",
+      "schema_family": "boundary-grant",
+      "source_authority": "P00:registries/requirements.json",
+      "status": "ARCHITECTURE_SPECIFIED_NOT_IMPLEMENTED",
+      "test_ids": [
+        "TEST-P11-002-P01",
+        "TEST-P11-002-P02",
+        "TEST-P11-002-P03",
+        "TEST-P11-002-P04",
+        "TEST-P11-002-N01",
+        "TEST-P11-002-N02",
+        "TEST-P11-002-N03",
+        "TEST-P11-002-N04"
+      ]
+    },
+    {
+      "normative_contract": "P11-SEC-003",
+      "normative_document": "PHASE_DATA_CLASSIFICATION_AND_REDACTION.md",
+      "phase_owner": "P11",
+      "requirement_id": "YYSCC-SEC-003",
+      "schema_family": "disclosure-review",
+      "source_authority": "P00:registries/requirements.json",
+      "status": "ARCHITECTURE_SPECIFIED_NOT_IMPLEMENTED",
+      "test_ids": [
+        "TEST-P11-003-P01",
+        "TEST-P11-003-P02",
+        "TEST-P11-003-P03",
+        "TEST-P11-003-P04",
+        "TEST-P11-003-N01",
+        "TEST-P11-003-N02",
+        "TEST-P11-003-N03",
+        "TEST-P11-003-N04"
+      ]
+    },
+    {
+      "normative_contract": "P11-SEC-004",
+      "normative_document": "PHASE_LEAST_PRIVILEGE_AND_FILESYSTEM.md",
+      "phase_owner": "P11",
+      "requirement_id": "YYSCC-SEC-004",
+      "schema_family": "file-lease",
+      "source_authority": "P00:registries/requirements.json",
+      "status": "ARCHITECTURE_SPECIFIED_NOT_IMPLEMENTED",
+      "test_ids": [
+        "TEST-P11-004-P01",
+        "TEST-P11-004-P02",
+        "TEST-P11-004-P03",
+        "TEST-P11-004-P04",
+        "TEST-P11-004-N01",
+        "TEST-P11-004-N02",
+        "TEST-P11-004-N03",
+        "TEST-P11-004-N04"
+      ]
+    },
+    {
+      "normative_contract": "P11-SEC-005",
+      "normative_document": "PHASE_SAFE_ARCHIVE_AND_INPUT_PARSING.md",
+      "phase_owner": "P11",
+      "requirement_id": "YYSCC-SEC-005",
+      "schema_family": "archive-preflight",
+      "source_authority": "P00:registries/requirements.json",
+      "status": "ARCHITECTURE_SPECIFIED_NOT_IMPLEMENTED",
+      "test_ids": [
+        "TEST-P11-005-P01",
+        "TEST-P11-005-P02",
+        "TEST-P11-005-P03",
+        "TEST-P11-005-P04",
+        "TEST-P11-005-N01",
+        "TEST-P11-005-N02",
+        "TEST-P11-005-N03",
+        "TEST-P11-005-N04"
+      ]
+    },
+    {
+      "normative_contract": "P11-SEC-006",
+      "normative_document": "PHASE_RESOURCE_LIMITS_AND_LIFECYCLE.md",
+      "phase_owner": "P11",
+      "requirement_id": "YYSCC-SEC-006",
+      "schema_family": "resource-observation",
+      "source_authority": "P00:registries/requirements.json",
+      "status": "ARCHITECTURE_SPECIFIED_NOT_IMPLEMENTED",
+      "test_ids": [
+        "TEST-P11-006-P01",
+        "TEST-P11-006-P02",
+        "TEST-P11-006-P03",
+        "TEST-P11-006-P04",
+        "TEST-P11-006-N01",
+        "TEST-P11-006-N02",
+        "TEST-P11-006-N03",
+        "TEST-P11-006-N04"
+      ]
+    },
+    {
+      "normative_contract": "P11-SEC-007",
+      "normative_document": "PHASE_NETWORK_DEFAULT_DENY.md",
+      "phase_owner": "P11",
+      "requirement_id": "YYSCC-SEC-007",
+      "schema_family": "network-exception",
+      "source_authority": "P00:registries/requirements.json",
+      "status": "ARCHITECTURE_SPECIFIED_NOT_IMPLEMENTED",
+      "test_ids": [
+        "TEST-P11-007-P01",
+        "TEST-P11-007-P02",
+        "TEST-P11-007-P03",
+        "TEST-P11-007-P04",
+        "TEST-P11-007-N01",
+        "TEST-P11-007-N02",
+        "TEST-P11-007-N03",
+        "TEST-P11-007-N04"
+      ]
+    },
+    {
+      "normative_contract": "P11-SEC-008",
+      "normative_document": "PHASE_INTEGRITY_SUPPLY_CHAIN.md",
+      "phase_owner": "P11",
+      "requirement_id": "YYSCC-SEC-008",
+      "schema_family": "artifact-qualification-input",
+      "source_authority": "P00:registries/requirements.json",
+      "status": "ARCHITECTURE_SPECIFIED_NOT_IMPLEMENTED",
+      "test_ids": [
+        "TEST-P11-008-P01",
+        "TEST-P11-008-P02",
+        "TEST-P11-008-P03",
+        "TEST-P11-008-P04",
+        "TEST-P11-008-N01",
+        "TEST-P11-008-N02",
+        "TEST-P11-008-N03",
+        "TEST-P11-008-N04"
+      ]
+    },
+    {
+      "normative_contract": "P11-SEC-009",
+      "normative_document": "PHASE_STORAGE_RETENTION_PRIVACY.md",
+      "phase_owner": "P11",
+      "requirement_id": "YYSCC-SEC-009",
+      "schema_family": "retention-action",
+      "source_authority": "P00:registries/requirements.json",
+      "status": "ARCHITECTURE_SPECIFIED_NOT_IMPLEMENTED",
+      "test_ids": [
+        "TEST-P11-009-P01",
+        "TEST-P11-009-P02",
+        "TEST-P11-009-P03",
+        "TEST-P11-009-P04",
+        "TEST-P11-009-N01",
+        "TEST-P11-009-N02",
+        "TEST-P11-009-N03",
+        "TEST-P11-009-N04"
+      ]
+    },
+    {
+      "normative_contract": "P11-SEC-010",
+      "normative_document": "PHASE_HEADLESS_COMPLIANCE_ACCESSIBILITY.md",
+      "phase_owner": "P11",
+      "requirement_id": "YYSCC-SEC-010",
+      "schema_family": "headless-access",
+      "source_authority": "P00:registries/requirements.json",
+      "status": "ARCHITECTURE_SPECIFIED_NOT_IMPLEMENTED",
+      "test_ids": [
+        "TEST-P11-010-P01",
+        "TEST-P11-010-P02",
+        "TEST-P11-010-P03",
+        "TEST-P11-010-P04",
+        "TEST-P11-010-N01",
+        "TEST-P11-010-N02",
+        "TEST-P11-010-N03",
+        "TEST-P11-010-N04"
+      ]
+    },
+    {
+      "normative_contract": "P11-SEC-011",
+      "normative_document": "PHASE_SAFE_UPDATES_AND_MIGRATIONS.md",
+      "phase_owner": "P11",
+      "requirement_id": "YYSCC-SEC-011",
+      "schema_family": "migration-evaluation",
+      "source_authority": "P00:registries/requirements.json",
+      "status": "ARCHITECTURE_SPECIFIED_NOT_IMPLEMENTED",
+      "test_ids": [
+        "TEST-P11-011-P01",
+        "TEST-P11-011-P02",
+        "TEST-P11-011-P03",
+        "TEST-P11-011-P04",
+        "TEST-P11-011-N01",
+        "TEST-P11-011-N02",
+        "TEST-P11-011-N03",
+        "TEST-P11-011-N04"
+      ]
+    },
+    {
+      "normative_contract": "P11-SEC-012",
+      "normative_document": "PHASE_RECOVERY_IDEMPOTENCE.md",
+      "phase_owner": "P11",
+      "requirement_id": "YYSCC-SEC-012",
+      "schema_family": "resume-decision",
+      "source_authority": "P00:registries/requirements.json",
+      "status": "ARCHITECTURE_SPECIFIED_NOT_IMPLEMENTED",
+      "test_ids": [
+        "TEST-P11-012-P01",
+        "TEST-P11-012-P02",
+        "TEST-P11-012-P03",
+        "TEST-P11-012-P04",
+        "TEST-P11-012-N01",
+        "TEST-P11-012-N02",
+        "TEST-P11-012-N03",
+        "TEST-P11-012-N04"
+      ]
+    }
+  ],
+  "test_count": 96
+}

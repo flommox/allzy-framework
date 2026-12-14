@@ -1,0 +1,96 @@
+{
+  "$id": "urn:yy:scc:p09:repair-envelope:v1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "P09 immutable companion of unmodified P00 RepairHandoff",
+  "properties": {
+    "created_at": {
+      "format": "date-time",
+      "minLength": 1,
+      "type": "string"
+    },
+    "envelope_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "finding_details": {
+      "items": {
+        "$ref": "urn:yy:scc:p09:finding-detail:v1"
+      },
+      "minItems": 1,
+      "type": "array",
+      "uniqueItems": false
+    },
+    "handoff": {
+      "$ref": "urn:yy:scc:schema:repair-handoff:v1"
+    },
+    "idempotency_key": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "limitations": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": false
+    },
+    "payload_digest": {
+      "minLength": 1,
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "recheck_plan_ref": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "recipient_role": {
+      "enum": [
+        "implementation_agent",
+        "contract_owner",
+        "infrastructure_operator",
+        "human_reviewer"
+      ],
+      "minLength": 1,
+      "type": "string"
+    },
+    "redaction_record_ref": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "schema_version": {
+      "enum": [
+        "1.0.0"
+      ],
+      "minLength": 1,
+      "type": "string"
+    },
+    "source_report_digest": {
+      "minLength": 1,
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "supersedes": {
+      "minLength": 1,
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "envelope_id",
+    "handoff",
+    "source_report_digest",
+    "finding_details",
+    "recheck_plan_ref",
+    "redaction_record_ref",
+    "payload_digest",
+    "recipient_role",
+    "idempotency_key",
+    "created_at",
+    "limitations"
+  ],
+  "title": "P09 repair-envelope",
+  "type": "object"
+}

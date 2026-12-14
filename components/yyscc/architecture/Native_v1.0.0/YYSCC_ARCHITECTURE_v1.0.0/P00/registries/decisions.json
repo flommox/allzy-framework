@@ -1,0 +1,215 @@
+{
+  "schema_version": "1.0.0",
+  "decisions": [
+    {
+      "id": "DEC-001",
+      "decision": "Framework-Core völlig unabhängig von ALLZY/Ownzy und allen proprietären Tools",
+      "reason": "Öffentliche Nutzbarkeit und Abhängigkeitsrichtung",
+      "applies_to": "ALL",
+      "status": "FROZEN_P00"
+    },
+    {
+      "id": "DEC-002",
+      "decision": "Checker ist post-implementation Verification, nicht Coding-/Spec-Generator",
+      "reason": "Richtige Prozessposition",
+      "applies_to": "ALL",
+      "status": "FROZEN_P00"
+    },
+    {
+      "id": "DEC-003",
+      "decision": "Strict 100% = vollständig belegte anwendbare Pflichtkriterien, nicht absolute Bugfreiheit",
+      "reason": "Wahrheitsgemäße Assurance",
+      "applies_to": "GATE",
+      "status": "FROZEN_P00"
+    },
+    {
+      "id": "DEC-004",
+      "decision": "FAIL, UNKNOWN, NOT_RUN, ERROR, SPEC_CONFLICT blockieren",
+      "reason": "Keine unbelegten Freigaben",
+      "applies_to": "GATE",
+      "status": "FROZEN_P00"
+    },
+    {
+      "id": "DEC-005",
+      "decision": "Genau benannte Contract-IDs und Spec-/Code-/Policy-/Tool-/Environment-Fingerprints",
+      "reason": "Revisionskonformität",
+      "applies_to": "MODEL",
+      "status": "FROZEN_P00"
+    },
+    {
+      "id": "DEC-006",
+      "decision": "AI Review optional und allein nicht PASS-autorisierend",
+      "reason": "Nichtdeterminismus",
+      "applies_to": "SEMANTIC",
+      "status": "FROZEN_P00"
+    },
+    {
+      "id": "DEC-007",
+      "decision": "Kein Pflichtcloud, Mandatory Identity, Tarif-, Quota- oder Anbieter-Gate",
+      "reason": "Open-Source independence",
+      "applies_to": "ALL",
+      "status": "FROZEN_P00"
+    },
+    {
+      "id": "DEC-008",
+      "decision": "Adaptive Pattern-Selection, keine globale FC/IS-Pflicht",
+      "reason": "Smallest safe structure",
+      "applies_to": "STATIC",
+      "status": "FROZEN_P00"
+    },
+    {
+      "id": "DEC-009",
+      "decision": "Testerzeugung nur als Vorschlag bis autorisierte Testnorm",
+      "reason": "Testauthentizität",
+      "applies_to": "RUNTIME",
+      "status": "FROZEN_P00"
+    },
+    {
+      "id": "DEC-010",
+      "decision": "Untrusted Testausführung nur nach expliziter Genehmigung und in Isolation",
+      "reason": "Hostschutz",
+      "applies_to": "SECURITY",
+      "status": "FROZEN_P00"
+    },
+    {
+      "id": "DEC-011",
+      "decision": "Handoff diagnostiziert, Codeänderung erfolgt extern",
+      "reason": "Rollen- und Sicherheitsgrenzen",
+      "applies_to": "REPAIR",
+      "status": "FROZEN_P00"
+    },
+    {
+      "id": "DEC-012",
+      "decision": "Incremental Recheck nur diagnostisch; Release benötigt vollständigen Pflichtnachweis",
+      "reason": "Keine Regressionsblindheit",
+      "applies_to": "REPAIR",
+      "status": "FROZEN_P00"
+    },
+    {
+      "id": "DEC-013",
+      "decision": "Strenge Policy kennt keine stillen Ausnahmen und keinen Waiver-PASS",
+      "reason": "Policyklarheit",
+      "applies_to": "GATE",
+      "status": "FROZEN_P00"
+    },
+    {
+      "id": "DEC-014",
+      "decision": "Spec-Konflikte an Contract-Owner, Codefehler an Implementierer",
+      "reason": "Fehlklassifikation vermeiden",
+      "applies_to": "REPAIR",
+      "status": "FROZEN_P00"
+    },
+    {
+      "id": "DEC-015",
+      "decision": "Reports: JSON normativ; SARIF, JUnit XML, MD und HTML als ableitbare Views",
+      "reason": "Interoperabilität",
+      "applies_to": "REPORT",
+      "status": "FROZEN_P00"
+    },
+    {
+      "id": "DEC-016",
+      "decision": "Code-Stellen ohne Contract nur bei normativer Closed-World-Regel unmittelbare FAIL",
+      "reason": "Fehlpositive minimieren",
+      "applies_to": "TRACE",
+      "status": "FROZEN_P00"
+    },
+    {
+      "id": "DEC-017",
+      "decision": "Verifier/Adapter deklariert Capability, Scope und Vertrauensstatus",
+      "reason": "Universalität",
+      "applies_to": "ADAPTER",
+      "status": "FROZEN_P00"
+    },
+    {
+      "id": "DEC-018",
+      "decision": "Quell- und Auditmanifest statt mitgelieferter proprietärer Referenzdokumente",
+      "reason": "Legal/Sicherheitsgrenze",
+      "applies_to": "P00",
+      "status": "FROZEN_P00"
+    },
+    {
+      "id": "DEC-019",
+      "decision": "P00–P12 Architekturarbeit, Runtime und GitHub-Publikation getrennt",
+      "reason": "Statuswahrheit",
+      "applies_to": "ALL",
+      "status": "FROZEN_P00"
+    },
+    {
+      "id": "DEC-020",
+      "decision": "Kanonischer Machine Payload English IDs/Keys, erläuternde P00-Docs Deutsch",
+      "reason": "Portabilität",
+      "applies_to": "ALL",
+      "status": "FROZEN_P00"
+    },
+    {
+      "id": "DEC-021",
+      "decision": "JSON Schema 2020-12 für eigene P00-Vertragsentwürfe",
+      "reason": "Schema-Validierbarkeit",
+      "applies_to": "MODEL",
+      "status": "FROZEN_P00"
+    },
+    {
+      "id": "DEC-022",
+      "decision": "Repo-/Versionierungsform frei; Hashes als Integritätsanker, nicht als Echtheitsbeweis",
+      "reason": "Transportneutralität",
+      "applies_to": "EVIDENCE",
+      "status": "FROZEN_P00"
+    },
+    {
+      "id": "DEC-023",
+      "decision": "Deterministische, auditierbare Gate-Reducer-Kernlogik",
+      "reason": "Reproduzierbarkeit",
+      "applies_to": "GATE",
+      "status": "FROZEN_P00"
+    },
+    {
+      "id": "DEC-024",
+      "decision": "Keine eigenmächtige externe Veröffentlichung der Code- oder Evidence-Daten",
+      "reason": "Privacy",
+      "applies_to": "SECURITY",
+      "status": "FROZEN_P00"
+    },
+    {
+      "id": "DEC-025",
+      "decision": "Jede Phase verwendet genau eine P00 normativ und konkrete FINAL-Pakete als Abhängigkeiten",
+      "reason": "Phasenkonsistenz",
+      "applies_to": "HANDOFF",
+      "status": "FROZEN_P00"
+    },
+    {
+      "id": "DEC-026",
+      "decision": "Aufgabeneingang wird normativ von Legacy-Ecosystempflichten bereinigt",
+      "reason": "Konfliktauflösung",
+      "applies_to": "P00",
+      "status": "FROZEN_P00"
+    },
+    {
+      "id": "DEC-027",
+      "decision": "NOT_APPLICABLE nur mit dokumentierter Owner-Autorität und Geltungsbeleg",
+      "reason": "Kein Coverage-Hide",
+      "applies_to": "GATE",
+      "status": "FROZEN_P00"
+    },
+    {
+      "id": "DEC-028",
+      "decision": "Checker kann formal unbeweisbare Eigenschaften nur UNKNOWN oder zulässige Evidenz-Methoden zuordnen",
+      "reason": "keine False Assurance",
+      "applies_to": "GATE",
+      "status": "FROZEN_P00"
+    },
+    {
+      "id": "DEC-029",
+      "decision": "Verifikationsteil der fünfteiligen Framework-Prozesskette nicht mit PXX-Dokumentationsphasen vermischen",
+      "reason": "Prozessklarheit",
+      "applies_to": "P00",
+      "status": "FROZEN_P00"
+    },
+    {
+      "id": "DEC-030",
+      "decision": "Generic Reader unterstützt lokale maschinenlesbare Baselines, nicht zwangsläufig ursprüngliches Freitextformat direkt",
+      "reason": "No Magic Parsing",
+      "applies_to": "MODEL",
+      "status": "FROZEN_P00"
+    }
+  ]
+}

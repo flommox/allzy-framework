@@ -1,0 +1,2208 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/ifa/p03/P03_PROJECT_LEDGER.schema.json",
+  "title": "IFA P03 Project Ledger 1.0.0",
+  "description": "Normative portable logical ledger; relational invariants defined in 04_LEDGER_AND_FK.md and validator catalog; no implementation DB required.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "project": {
+      "$ref": "#/$defs/project"
+    },
+    "ledger_revision": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "entities": {
+      "$ref": "#/$defs/entities"
+    },
+    "graph_edges": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/graph_edge"
+      },
+      "minItems": 0
+    },
+    "audit_events": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/audit_event"
+      },
+      "minItems": 0
+    },
+    "commit": {
+      "$ref": "#/$defs/commit"
+    }
+  },
+  "required": [
+    "schema_version",
+    "project",
+    "ledger_revision",
+    "entities",
+    "graph_edges",
+    "audit_events",
+    "commit"
+  ],
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+      "maxLength": 104
+    },
+    "hash": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "date": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "object_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "entity_type": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1024
+        },
+        "entity_id": {
+          "$ref": "#/$defs/id"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "sha256": {
+          "$ref": "#/$defs/hash"
+        }
+      },
+      "required": [
+        "entity_type",
+        "entity_id",
+        "revision",
+        "sha256"
+      ]
+    },
+    "weak_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "entity_type": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1024
+        },
+        "entity_id": {
+          "$ref": "#/$defs/id"
+        }
+      },
+      "required": [
+        "entity_type",
+        "entity_id"
+      ]
+    },
+    "base": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "project_id": {
+          "$ref": "#/$defs/id"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [
+        "id",
+        "project_id",
+        "revision"
+      ]
+    },
+    "status_axes": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "work_status": {
+          "type": "string",
+          "enum": [
+            "UNSTARTED",
+            "IN_PROGRESS",
+            "RETURNED",
+            "COMPLETED"
+          ]
+        },
+        "verification_status": {
+          "type": "string",
+          "enum": [
+            "NOT_CHECKED",
+            "BLOCKED",
+            "FAILED",
+            "NEEDS_REVIEW",
+            "PASSED"
+          ]
+        },
+        "approval_status": {
+          "type": "string",
+          "enum": [
+            "NOT_SUBMITTED",
+            "PENDING",
+            "APPROVED",
+            "REJECTED",
+            "REVOKED"
+          ]
+        },
+        "freshness_status": {
+          "type": "string",
+          "enum": [
+            "CURRENT",
+            "STALE",
+            "SUPERSEDED"
+          ]
+        },
+        "delivery_status": {
+          "type": "string",
+          "enum": [
+            "PREPARED",
+            "COPIED",
+            "DOWNLOADED",
+            "DISPATCHED",
+            "ACKNOWLEDGED_UNKNOWN"
+          ]
+        },
+        "manual_checked": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "work_status",
+        "verification_status",
+        "approval_status",
+        "freshness_status",
+        "delivery_status",
+        "manual_checked"
+      ]
+    },
+    "snapshot_member": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "source_id": {
+          "$ref": "#/$defs/id"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "sha256": {
+          "$ref": "#/$defs/hash"
+        }
+      },
+      "required": [
+        "source_id",
+        "revision",
+        "sha256"
+      ]
+    },
+    "check_result": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "check_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1024
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "PASS",
+            "FAIL",
+            "BLOCKED",
+            "NEEDS_REVIEW",
+            "NOT_RUN",
+            "NOT_APPLICABLE"
+          ]
+        },
+        "severity": {
+          "type": "string",
+          "enum": [
+            "BLOCKER",
+            "ERROR",
+            "WARNING",
+            "INFO"
+          ]
+        },
+        "mandatory": {
+          "type": "boolean"
+        },
+        "algorithm_revision": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1024
+        },
+        "input_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/object_ref"
+          },
+          "minItems": 0
+        },
+        "evidence_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/weak_ref"
+          },
+          "minItems": 0
+        },
+        "expected": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 1024
+        },
+        "actual": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 1024
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 0,
+            "maxLength": 1024
+          },
+          "minItems": 0
+        }
+      },
+      "required": [
+        "check_id",
+        "status",
+        "severity",
+        "mandatory",
+        "algorithm_revision",
+        "input_refs",
+        "evidence_refs",
+        "expected",
+        "actual",
+        "limitations"
+      ]
+    },
+    "actors_record": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "project_id": {
+          "$ref": "#/$defs/id"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "display_label": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1024
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "LOCAL_USER",
+            "LOCAL_POLICY",
+            "EXTERNAL_REVIEWER",
+            "UNKNOWN"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "project_id",
+        "revision",
+        "display_label",
+        "kind"
+      ]
+    },
+    "target_platforms_record": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "project_id": {
+          "$ref": "#/$defs/id"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "DESKTOP",
+            "WEB",
+            "MOBILE",
+            "SERVER",
+            "CLI",
+            "EMBEDDED",
+            "OTHER"
+          ]
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1024
+        },
+        "constraints_ref": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/object_ref"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "project_id",
+        "revision",
+        "kind",
+        "label",
+        "constraints_ref"
+      ]
+    },
+    "provider_profiles_record": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "project_id": {
+          "$ref": "#/$defs/id"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "provider_kind": {
+          "type": "string",
+          "enum": [
+            "HOSTED",
+            "LOCAL",
+            "SELF_HOSTED",
+            "CUSTOM"
+          ]
+        },
+        "display_name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1024
+        },
+        "configured_by_actor_id": {
+          "$ref": "#/$defs/id"
+        }
+      },
+      "required": [
+        "id",
+        "project_id",
+        "revision",
+        "provider_kind",
+        "display_name",
+        "configured_by_actor_id"
+      ]
+    },
+    "model_profiles_record": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "project_id": {
+          "$ref": "#/$defs/id"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "provider_profile_id": {
+          "$ref": "#/$defs/id"
+        },
+        "model_identifier": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1024
+        },
+        "format_profile_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1024
+        },
+        "max_context_tokens": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "limits_are_verified": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "id",
+        "project_id",
+        "revision",
+        "provider_profile_id",
+        "model_identifier",
+        "format_profile_id",
+        "max_context_tokens",
+        "limits_are_verified"
+      ]
+    },
+    "prompt_profiles_record": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "project_id": {
+          "$ref": "#/$defs/id"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "phase": {
+          "type": "string",
+          "enum": [
+            "GENESIS",
+            "SEGMENTATION",
+            "MODULARIZATION",
+            "SPECIFICATION",
+            "IMPLEMENTATION_DOCS",
+            "IMPLEMENTATION",
+            "REPAIR",
+            "CROSS_AUDIT"
+          ]
+        },
+        "template_artifact_id": {
+          "$ref": "#/$defs/id"
+        },
+        "template_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "format_profile_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1024
+        }
+      },
+      "required": [
+        "id",
+        "project_id",
+        "revision",
+        "phase",
+        "template_artifact_id",
+        "template_sha256",
+        "format_profile_id"
+      ]
+    },
+    "adapters_record": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "project_id": {
+          "$ref": "#/$defs/id"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "transport": {
+          "type": "string",
+          "enum": [
+            "COPY",
+            "ZIP",
+            "FILE",
+            "DEEP_LINK",
+            "IPC",
+            "CLI",
+            "OTHER"
+          ]
+        },
+        "capabilities": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 1024
+          },
+          "minItems": 1
+        },
+        "trust_state": {
+          "type": "string",
+          "enum": [
+            "UNCONFIGURED",
+            "DISABLED",
+            "CONFIGURED",
+            "REVOKED"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "project_id",
+        "revision",
+        "transport",
+        "capabilities",
+        "trust_state"
+      ]
+    },
+    "source_artifacts_record": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "project_id": {
+          "$ref": "#/$defs/id"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "kind": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1024
+        },
+        "source_class": {
+          "type": "string",
+          "enum": [
+            "SOURCE",
+            "PROPOSAL",
+            "DERIVED",
+            "EVIDENCE",
+            "APPROVAL",
+            "PROFILE"
+          ]
+        },
+        "sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "source_revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "blob_ref": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1024
+        },
+        "producer": {
+          "type": "string",
+          "enum": [
+            "EXTERNAL_USER",
+            "EXTERNAL_AGENT",
+            "IFA_DETERMINISTIC",
+            "UNKNOWN"
+          ]
+        },
+        "authority_state": {
+          "type": "string",
+          "enum": [
+            "UNTRUSTED",
+            "CANDIDATE",
+            "ACCEPTED",
+            "HISTORICAL",
+            "REVOKED"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "project_id",
+        "revision",
+        "kind",
+        "source_class",
+        "sha256",
+        "source_revision",
+        "blob_ref",
+        "producer",
+        "authority_state"
+      ]
+    },
+    "source_snapshots_record": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "project_id": {
+          "$ref": "#/$defs/id"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "members": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/snapshot_member"
+          },
+          "minItems": 0
+        },
+        "snapshot_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "created_at": {
+          "$ref": "#/$defs/date"
+        }
+      },
+      "required": [
+        "id",
+        "project_id",
+        "revision",
+        "members",
+        "snapshot_sha256",
+        "created_at"
+      ]
+    },
+    "requirement_refs_record": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "project_id": {
+          "$ref": "#/$defs/id"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "authority_source_id": {
+          "$ref": "#/$defs/id"
+        },
+        "owner_scope_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1024
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "OPEN",
+            "MAPPED",
+            "ACCEPTED",
+            "STALE",
+            "BLOCKED"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "project_id",
+        "revision",
+        "authority_source_id",
+        "owner_scope_id",
+        "status"
+      ]
+    },
+    "segmentation_blocks_record": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "project_id": {
+          "$ref": "#/$defs/id"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "source_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/object_ref"
+          },
+          "minItems": 1
+        },
+        "parent_id": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "approval_id": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "project_id",
+        "revision",
+        "source_refs",
+        "parent_id",
+        "approval_id"
+      ]
+    },
+    "modules_record": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "project_id": {
+          "$ref": "#/$defs/id"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "owner_scope_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1024
+        },
+        "block_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "minItems": 1
+        },
+        "approval_id": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "project_id",
+        "revision",
+        "owner_scope_id",
+        "block_ids",
+        "approval_id"
+      ]
+    },
+    "submodules_record": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "project_id": {
+          "$ref": "#/$defs/id"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "owner_scope_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1024
+        },
+        "parent_module_id": {
+          "$ref": "#/$defs/id"
+        },
+        "block_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "minItems": 1
+        },
+        "approval_id": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "project_id",
+        "revision",
+        "owner_scope_id",
+        "parent_module_id",
+        "block_ids",
+        "approval_id"
+      ]
+    },
+    "packages_record": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "project_id": {
+          "$ref": "#/$defs/id"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "module_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "minItems": 1
+        },
+        "work_unit_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "minItems": 0
+        },
+        "prerequisite_package_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "minItems": 0
+        },
+        "current_snapshot_id": {
+          "$ref": "#/$defs/id"
+        },
+        "axes": {
+          "$ref": "#/$defs/status_axes"
+        }
+      },
+      "required": [
+        "id",
+        "project_id",
+        "revision",
+        "module_ids",
+        "work_unit_ids",
+        "prerequisite_package_ids",
+        "current_snapshot_id",
+        "axes"
+      ]
+    },
+    "work_units_record": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "project_id": {
+          "$ref": "#/$defs/id"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "package_id": {
+          "$ref": "#/$defs/id"
+        },
+        "obligation_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/object_ref"
+          },
+          "minItems": 1
+        },
+        "prerequisite_unit_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "minItems": 0
+        },
+        "required_gate_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "A",
+              "B",
+              "C",
+              "PROJECT"
+            ]
+          },
+          "minItems": 0
+        },
+        "axes": {
+          "$ref": "#/$defs/status_axes"
+        }
+      },
+      "required": [
+        "id",
+        "project_id",
+        "revision",
+        "package_id",
+        "obligation_refs",
+        "prerequisite_unit_ids",
+        "required_gate_ids",
+        "axes"
+      ]
+    },
+    "specifications_record": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "project_id": {
+          "$ref": "#/$defs/id"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "type": {
+          "type": "string",
+          "enum": [
+            "YIN",
+            "YANG",
+            "COMPACT"
+          ]
+        },
+        "scope_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1024
+        },
+        "source_artifact_id": {
+          "$ref": "#/$defs/id"
+        },
+        "paired_spec_id": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "current_snapshot_id": {
+          "$ref": "#/$defs/id"
+        }
+      },
+      "required": [
+        "id",
+        "project_id",
+        "revision",
+        "type",
+        "scope_id",
+        "source_artifact_id",
+        "paired_spec_id",
+        "current_snapshot_id"
+      ]
+    },
+    "implementation_documents_record": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "project_id": {
+          "$ref": "#/$defs/id"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "package_id": {
+          "$ref": "#/$defs/id"
+        },
+        "agents_artifact_id": {
+          "$ref": "#/$defs/id"
+        },
+        "context_artifact_id": {
+          "$ref": "#/$defs/id"
+        },
+        "acceptance_artifact_id": {
+          "$ref": "#/$defs/id"
+        },
+        "approved_gate_a_snapshot_id": {
+          "$ref": "#/$defs/id"
+        }
+      },
+      "required": [
+        "id",
+        "project_id",
+        "revision",
+        "package_id",
+        "agents_artifact_id",
+        "context_artifact_id",
+        "acceptance_artifact_id",
+        "approved_gate_a_snapshot_id"
+      ]
+    },
+    "handoffs_record": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "project_id": {
+          "$ref": "#/$defs/id"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "stage": {
+          "type": "string",
+          "enum": [
+            "GENESIS_PROMPT",
+            "SEGMENTATION_TASK",
+            "MODULARIZATION_TASK",
+            "SPECIFICATION_TASK",
+            "SPECIFICATION_REPAIR",
+            "IMPLEMENTATION_DOCS_TASK",
+            "IMPLEMENTATION_DOCS_REPAIR",
+            "WORK_UNIT_IMPLEMENTATION",
+            "CODE_REPAIR",
+            "EVIDENCE_REQUEST",
+            "CROSS_PACKAGE_AUDIT"
+          ]
+        },
+        "source_snapshot_id": {
+          "$ref": "#/$defs/id"
+        },
+        "package_id": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "work_unit_id": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "model_profile_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "minItems": 0
+        },
+        "prompt_profile_id": {
+          "$ref": "#/$defs/id"
+        },
+        "content_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "transport_status": {
+          "type": "string",
+          "enum": [
+            "DRAFT",
+            "READY",
+            "EXPORTED",
+            "AWAITING_RESULT",
+            "RETURN_RECEIVED",
+            "VALIDATING",
+            "PASSED",
+            "FAILED",
+            "NEEDS_REVIEW",
+            "BLOCKED",
+            "APPROVED",
+            "REPAIR_REQUESTED",
+            "RETRY",
+            "CANCELLED"
+          ]
+        },
+        "axes": {
+          "$ref": "#/$defs/status_axes"
+        }
+      },
+      "required": [
+        "id",
+        "project_id",
+        "revision",
+        "stage",
+        "source_snapshot_id",
+        "package_id",
+        "work_unit_id",
+        "model_profile_ids",
+        "prompt_profile_id",
+        "content_sha256",
+        "transport_status",
+        "axes"
+      ]
+    },
+    "returns_record": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "project_id": {
+          "$ref": "#/$defs/id"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "handoff_id": {
+          "$ref": "#/$defs/id"
+        },
+        "attempt_id": {
+          "$ref": "#/$defs/id"
+        },
+        "ingest_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1024
+        },
+        "source_snapshot_id": {
+          "$ref": "#/$defs/id"
+        },
+        "artifact_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "minItems": 0
+        },
+        "attribution_status": {
+          "type": "string",
+          "enum": [
+            "UNKNOWN_ORIGIN",
+            "BOUND",
+            "CONFLICT",
+            "PARTIAL",
+            "REJECTED"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "project_id",
+        "revision",
+        "handoff_id",
+        "attempt_id",
+        "ingest_id",
+        "source_snapshot_id",
+        "artifact_ids",
+        "attribution_status"
+      ]
+    },
+    "validation_reports_record": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "project_id": {
+          "$ref": "#/$defs/id"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "gate": {
+          "type": "string",
+          "enum": [
+            "A",
+            "B",
+            "C",
+            "PROJECT"
+          ]
+        },
+        "input_snapshot_id": {
+          "$ref": "#/$defs/id"
+        },
+        "algorithm_revision": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1024
+        },
+        "checks": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/check_result"
+          },
+          "minItems": 1
+        },
+        "report_status": {
+          "type": "string",
+          "enum": [
+            "PASSED",
+            "FAILED",
+            "BLOCKED",
+            "NEEDS_REVIEW",
+            "STALE"
+          ]
+        },
+        "created_at": {
+          "$ref": "#/$defs/date"
+        }
+      },
+      "required": [
+        "id",
+        "project_id",
+        "revision",
+        "gate",
+        "input_snapshot_id",
+        "algorithm_revision",
+        "checks",
+        "report_status",
+        "created_at"
+      ]
+    },
+    "evidence_record": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "project_id": {
+          "$ref": "#/$defs/id"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "evidence_kind": {
+          "type": "string",
+          "enum": [
+            "STRUCTURAL",
+            "STATIC_CONTRACT",
+            "EXTERNAL_SEMANTIC_REVIEW",
+            "EXTERNAL_RUNTIME",
+            "MANUAL_PROGRESS"
+          ]
+        },
+        "sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "origin": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1024
+        },
+        "scope_ref": {
+          "$ref": "#/$defs/object_ref"
+        },
+        "verification_state": {
+          "type": "string",
+          "enum": [
+            "UNVERIFIED",
+            "VERIFIED",
+            "FAILED",
+            "NOT_RUN",
+            "NOT_APPLICABLE"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "project_id",
+        "revision",
+        "evidence_kind",
+        "sha256",
+        "origin",
+        "scope_ref",
+        "verification_state"
+      ]
+    },
+    "approvals_record": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "project_id": {
+          "$ref": "#/$defs/id"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "gate": {
+          "type": "string",
+          "enum": [
+            "A",
+            "B",
+            "C",
+            "PROJECT"
+          ]
+        },
+        "actor_id": {
+          "$ref": "#/$defs/id"
+        },
+        "report_id": {
+          "$ref": "#/$defs/id"
+        },
+        "snapshot_id": {
+          "$ref": "#/$defs/id"
+        },
+        "scope_ref": {
+          "$ref": "#/$defs/object_ref"
+        },
+        "decision": {
+          "type": "string",
+          "enum": [
+            "APPROVED",
+            "REJECTED",
+            "REVOKED"
+          ]
+        },
+        "authority_basis": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1024
+        },
+        "timestamp": {
+          "$ref": "#/$defs/date"
+        }
+      },
+      "required": [
+        "id",
+        "project_id",
+        "revision",
+        "gate",
+        "actor_id",
+        "report_id",
+        "snapshot_id",
+        "scope_ref",
+        "decision",
+        "authority_basis",
+        "timestamp"
+      ]
+    },
+    "decisions_record": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "project_id": {
+          "$ref": "#/$defs/id"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "authority_source_id": {
+          "$ref": "#/$defs/id"
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "OPEN",
+            "DECIDED",
+            "SUPERSEDED"
+          ]
+        },
+        "resolution_artifact_id": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "project_id",
+        "revision",
+        "authority_source_id",
+        "state",
+        "resolution_artifact_id"
+      ]
+    },
+    "open_issues_record": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "project_id": {
+          "$ref": "#/$defs/id"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "code": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1024
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "OPEN",
+            "NEEDS_REVIEW",
+            "BLOCKED",
+            "RESOLVED"
+          ]
+        },
+        "owner_actor_id": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "source_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/object_ref"
+          },
+          "minItems": 0
+        },
+        "resolution_ref": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/object_ref"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "project_id",
+        "revision",
+        "code",
+        "state",
+        "owner_actor_id",
+        "source_refs",
+        "resolution_ref"
+      ]
+    },
+    "attempts_record": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "project_id": {
+          "$ref": "#/$defs/id"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "handoff_id": {
+          "$ref": "#/$defs/id"
+        },
+        "attempt_number": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "source_snapshot_id": {
+          "$ref": "#/$defs/id"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "OPEN",
+            "PARTIAL",
+            "COMPLETE",
+            "CONFLICT",
+            "CANCELLED"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "project_id",
+        "revision",
+        "handoff_id",
+        "attempt_number",
+        "source_snapshot_id",
+        "status"
+      ]
+    },
+    "fragments_record": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "project_id": {
+          "$ref": "#/$defs/id"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "handoff_id": {
+          "$ref": "#/$defs/id"
+        },
+        "attempt_id": {
+          "$ref": "#/$defs/id"
+        },
+        "part_index": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "part_count": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "RECEIVED",
+            "VALIDATED",
+            "CONFLICT",
+            "REJECTED"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "project_id",
+        "revision",
+        "handoff_id",
+        "attempt_id",
+        "part_index",
+        "part_count",
+        "sha256",
+        "status"
+      ]
+    },
+    "graph_edge": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "project_id": {
+          "$ref": "#/$defs/id"
+        },
+        "from_ref": {
+          "$ref": "#/$defs/object_ref"
+        },
+        "to_ref": {
+          "$ref": "#/$defs/object_ref"
+        },
+        "edge_type": {
+          "type": "string",
+          "enum": [
+            "derived_from",
+            "segmented_from",
+            "modularizes",
+            "pairs_with",
+            "depends_on",
+            "consumes_contract",
+            "owns_scope",
+            "implements",
+            "tested_by",
+            "reviewed_in",
+            "exported_with",
+            "supersedes",
+            "related",
+            "handoff_for",
+            "produced_by",
+            "invalidates"
+          ]
+        },
+        "source_snapshot_id": {
+          "$ref": "#/$defs/id"
+        },
+        "authority_ref": {
+          "$ref": "#/$defs/object_ref"
+        },
+        "confidence_basis": {
+          "type": "string",
+          "enum": [
+            "DIRECT_DECLARATION",
+            "TRUSTED_SOURCE_MAPPING",
+            "HUMAN_REVIEW"
+          ]
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "ACTIVE",
+            "STALE",
+            "REVOKED"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "project_id",
+        "from_ref",
+        "to_ref",
+        "edge_type",
+        "source_snapshot_id",
+        "authority_ref",
+        "confidence_basis",
+        "status"
+      ]
+    },
+    "audit_event": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "project_id": {
+          "$ref": "#/$defs/id"
+        },
+        "sequence": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "actor_id": {
+          "$ref": "#/$defs/id"
+        },
+        "timestamp": {
+          "$ref": "#/$defs/date"
+        },
+        "event_type": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1024
+        },
+        "subject_ref": {
+          "$ref": "#/$defs/weak_ref"
+        },
+        "previous_state": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 0,
+              "maxLength": 1024
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "next_state": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 0,
+              "maxLength": 1024
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "cause": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1024
+        },
+        "source_snapshot_id": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "report_id": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "project_id",
+        "sequence",
+        "actor_id",
+        "timestamp",
+        "event_type",
+        "subject_ref",
+        "previous_state",
+        "next_state",
+        "cause",
+        "source_snapshot_id",
+        "report_id"
+      ]
+    },
+    "project": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1024
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "DRAFT",
+            "ACTIVE",
+            "ON_HOLD",
+            "ARCHIVED"
+          ]
+        },
+        "target_platform_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "minItems": 0
+        },
+        "profile_selections": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "genesis": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/id"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "segmentation": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/id"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "modularization": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/id"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "specification": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/id"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "implementation_docs": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/id"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "implementation_candidates": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/id"
+              },
+              "minItems": 0
+            }
+          },
+          "required": [
+            "genesis",
+            "segmentation",
+            "modularization",
+            "specification",
+            "implementation_docs",
+            "implementation_candidates"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "revision",
+        "status",
+        "target_platform_ids",
+        "profile_selections"
+      ],
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "ACTIVE"
+              }
+            },
+            "required": [
+              "status"
+            ]
+          },
+          "then": {
+            "properties": {
+              "target_platform_ids": {
+                "minItems": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    "commit": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "expected_previous_revision": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "committed_revision": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "actor_id": {
+          "$ref": "#/$defs/id"
+        },
+        "timestamp": {
+          "$ref": "#/$defs/date"
+        },
+        "event_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "minItems": 0
+        },
+        "parent_commit_sha256": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/hash"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "commit_content_sha256": {
+          "$ref": "#/$defs/hash"
+        }
+      },
+      "required": [
+        "expected_previous_revision",
+        "committed_revision",
+        "actor_id",
+        "timestamp",
+        "event_ids",
+        "parent_commit_sha256",
+        "commit_content_sha256"
+      ]
+    },
+    "entities": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "actors": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/actors_record"
+          },
+          "minItems": 0
+        },
+        "target_platforms": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/target_platforms_record"
+          },
+          "minItems": 0
+        },
+        "provider_profiles": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/provider_profiles_record"
+          },
+          "minItems": 0
+        },
+        "model_profiles": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/model_profiles_record"
+          },
+          "minItems": 0
+        },
+        "prompt_profiles": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/prompt_profiles_record"
+          },
+          "minItems": 0
+        },
+        "adapters": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/adapters_record"
+          },
+          "minItems": 0
+        },
+        "source_artifacts": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source_artifacts_record"
+          },
+          "minItems": 0
+        },
+        "source_snapshots": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source_snapshots_record"
+          },
+          "minItems": 0
+        },
+        "requirement_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/requirement_refs_record"
+          },
+          "minItems": 0
+        },
+        "segmentation_blocks": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/segmentation_blocks_record"
+          },
+          "minItems": 0
+        },
+        "modules": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/modules_record"
+          },
+          "minItems": 0
+        },
+        "submodules": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/submodules_record"
+          },
+          "minItems": 0
+        },
+        "packages": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/packages_record"
+          },
+          "minItems": 0
+        },
+        "work_units": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/work_units_record"
+          },
+          "minItems": 0
+        },
+        "specifications": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/specifications_record"
+          },
+          "minItems": 0
+        },
+        "implementation_documents": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/implementation_documents_record"
+          },
+          "minItems": 0
+        },
+        "handoffs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/handoffs_record"
+          },
+          "minItems": 0
+        },
+        "returns": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/returns_record"
+          },
+          "minItems": 0
+        },
+        "validation_reports": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/validation_reports_record"
+          },
+          "minItems": 0
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence_record"
+          },
+          "minItems": 0
+        },
+        "approvals": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/approvals_record"
+          },
+          "minItems": 0
+        },
+        "decisions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/decisions_record"
+          },
+          "minItems": 0
+        },
+        "open_issues": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/open_issues_record"
+          },
+          "minItems": 0
+        },
+        "attempts": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/attempts_record"
+          },
+          "minItems": 0
+        },
+        "fragments": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/fragments_record"
+          },
+          "minItems": 0
+        }
+      },
+      "required": [
+        "actors",
+        "target_platforms",
+        "provider_profiles",
+        "model_profiles",
+        "prompt_profiles",
+        "adapters",
+        "source_artifacts",
+        "source_snapshots",
+        "requirement_refs",
+        "segmentation_blocks",
+        "modules",
+        "submodules",
+        "packages",
+        "work_units",
+        "specifications",
+        "implementation_documents",
+        "handoffs",
+        "returns",
+        "validation_reports",
+        "evidence",
+        "approvals",
+        "decisions",
+        "open_issues",
+        "attempts",
+        "fragments"
+      ]
+    }
+  }
+}

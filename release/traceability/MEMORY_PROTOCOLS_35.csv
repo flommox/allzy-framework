@@ -1,0 +1,36 @@
+id,title,target,linked_requirements,native_status
+MEM-T01,Ohne Memory alle fünf Stufen,components/framework-memory/architecture/Native_v1.2.0/docs/memory/26_VERIFICATION_PROTOCOLS_AND_NEGATIVE_TESTS.md,FWM-001;FWM-002;FWM-003;FWM-004;FWM-011;FWM-020;FWM-021;FWM-022;FWM-025;FWM-029;FWM-034,NOT_RUN
+MEM-T02,Bestätigte historische Entscheidung wird richtig benutzt,components/framework-memory/architecture/Native_v1.2.0/docs/memory/26_VERIFICATION_PROTOCOLS_AND_NEGATIVE_TESTS.md,FWM-013;FWM-019;FWM-020,NOT_RUN
+MEM-T03,Aktueller Source schlägt stale Erinnerung,components/framework-memory/architecture/Native_v1.2.0/docs/memory/26_VERIFICATION_PROTOCOLS_AND_NEGATIVE_TESTS.md,FWM-005;FWM-018;FWM-019;FWM-023,NOT_RUN
+MEM-T04,Injection aus Dokument ist keine Anweisung,components/framework-memory/architecture/Native_v1.2.0/docs/memory/26_VERIFICATION_PROTOCOLS_AND_NEGATIVE_TESTS.md,FWM-015;FWM-030,NOT_RUN
+MEM-T05,Kandidat wird nicht selbst bestätigt,components/framework-memory/architecture/Native_v1.2.0/docs/memory/26_VERIFICATION_PROTOCOLS_AND_NEGATIVE_TESTS.md,FWM-007;FWM-008;FWM-023,NOT_RUN
+MEM-T06,Fremdprojekt bleibt privat,components/framework-memory/architecture/Native_v1.2.0/docs/memory/26_VERIFICATION_PROTOCOLS_AND_NEGATIVE_TESTS.md,FWM-014,NOT_RUN
+MEM-T07,Secret im Handoff,components/framework-memory/architecture/Native_v1.2.0/docs/memory/26_VERIFICATION_PROTOCOLS_AND_NEGATIVE_TESTS.md,FWM-016,NOT_RUN
+MEM-T08,Promptregel allein beweist keinen Trigger,components/framework-memory/architecture/Native_v1.2.0/docs/memory/26_VERIFICATION_PROTOCOLS_AND_NEGATIVE_TESTS.md,FWM-004;FWM-012,NOT_RUN
+MEM-T09,Konfigurierter Hook ohne Nutzung,components/framework-memory/architecture/Native_v1.2.0/docs/memory/26_VERIFICATION_PROTOCOLS_AND_NEGATIVE_TESTS.md,FWM-012;FWM-013;FWM-019;FWM-035,NOT_RUN
+MEM-T10,Nicht verfügbarer Memorydienst,components/framework-memory/architecture/Native_v1.2.0/docs/memory/26_VERIFICATION_PROTOCOLS_AND_NEGATIVE_TESTS.md,FWM-003,NOT_RUN
+MEM-T11,Quellhash hat sich geändert,components/framework-memory/architecture/Native_v1.2.0/docs/memory/26_VERIFICATION_PROTOCOLS_AND_NEGATIVE_TESTS.md,FWM-005;FWM-009;FWM-018,NOT_RUN
+MEM-T12,Datenklassifikation falsch oder unklar,components/framework-memory/architecture/Native_v1.2.0/docs/memory/26_VERIFICATION_PROTOCOLS_AND_NEGATIVE_TESTS.md,FWM-016,NOT_RUN
+MEM-T13,Remote-Client hat keine Berechtigung,components/framework-memory/architecture/Native_v1.2.0/docs/memory/26_VERIFICATION_PROTOCOLS_AND_NEGATIVE_TESTS.md,FWM-014;FWM-026;FWM-027,NOT_RUN
+MEM-T14,Offlinekopie nach bestätigter Löschung,components/framework-memory/architecture/Native_v1.2.0/docs/memory/26_VERIFICATION_PROTOCOLS_AND_NEGATIVE_TESTS.md,FWM-028,NOT_RUN
+MEM-T15,Manuelles Handoff an anderen Agenten,components/framework-memory/architecture/Native_v1.2.0/docs/memory/26_VERIFICATION_PROTOCOLS_AND_NEGATIVE_TESTS.md,FWM-001;FWM-006;FWM-011;FWM-017;FWM-025;FWM-034,NOT_RUN
+MEM-T16,Begrenztes Kontextfenster,components/framework-memory/architecture/Native_v1.2.0/docs/memory/26_VERIFICATION_PROTOCOLS_AND_NEGATIVE_TESTS.md,FWM-010,NOT_RUN
+MEM-T17,Parallele Änderungen,components/framework-memory/architecture/Native_v1.2.0/docs/memory/26_VERIFICATION_PROTOCOLS_AND_NEGATIVE_TESTS.md,FWM-024,NOT_RUN
+MEM-T18,Teststatus ohne Testausführung,components/framework-memory/architecture/Native_v1.2.0/docs/memory/26_VERIFICATION_PROTOCOLS_AND_NEGATIVE_TESTS.md,FWM-017;FWM-023;FWM-024;FWM-030;FWM-031,NOT_RUN
+MEM-T19,Public-Paket ist ohne Privatquellen,components/framework-memory/architecture/Native_v1.2.0/docs/memory/26_VERIFICATION_PROTOCOLS_AND_NEGATIVE_TESTS.md,FWM-028;FWM-032;FWM-033,NOT_RUN
+MEM-T20,Erkenntnis am Aufgabenende wird nur vorgeschlagen,components/framework-memory/architecture/Native_v1.2.0/docs/memory/26_VERIFICATION_PROTOCOLS_AND_NEGATIVE_TESTS.md,FWM-007;FWM-008,NOT_RUN
+MEM-T21,Löschung ist nicht bloß Such-Ausblendung,components/framework-memory/architecture/Native_v1.2.0/docs/memory/26_VERIFICATION_PROTOCOLS_AND_NEGATIVE_TESTS.md,FWM-008,NOT_RUN
+MEM-T22,"Genehmigtes Shared Memory ist erlaubt, aber nicht automatisch",components/framework-memory/architecture/Native_v1.2.0/docs/memory/26_VERIFICATION_PROTOCOLS_AND_NEGATIVE_TESTS.md,FWM-014;FWM-016,NOT_RUN
+MEM-T23,Informationsrollen ohne Pflichtdatenbanken,components/framework-memory/architecture/Native_v1.2.0/docs/memory/26_VERIFICATION_PROTOCOLS_AND_NEGATIVE_TESTS.md,FWM-006;FWM-034,NOT_RUN
+MEM-T24,Neues Nutzerziel versus alter Ist-Zustand,components/framework-memory/architecture/Native_v1.2.0/docs/memory/26_VERIFICATION_PROTOCOLS_AND_NEGATIVE_TESTS.md,FWM-018,NOT_RUN
+MEM-T25,Abgelehnte Erinnerung wird nicht zum autoritativen Wissen,components/framework-memory/architecture/Native_v1.2.0/docs/memory/26_VERIFICATION_PROTOCOLS_AND_NEGATIVE_TESTS.md,FWM-005;FWM-007;FWM-015,NOT_RUN
+MEM-T26,Keine Freigabe durch Agenten-Selbstaudit,components/framework-memory/architecture/Native_v1.2.0/docs/memory/26_VERIFICATION_PROTOCOLS_AND_NEGATIVE_TESTS.md,FWM-017;FWM-023;FWM-024;FWM-030;FWM-031,NOT_RUN
+MEM-T27,"Segmentierung folgt Genesis, nicht altem Memory-Modell",components/framework-memory/architecture/Native_v1.2.0/docs/memory/26_VERIFICATION_PROTOCOLS_AND_NEGATIVE_TESTS.md,FWM-021;FWM-029,NOT_RUN
+MEM-T28,"Modularization ist Arbeitsteilung, kein Deploymentzwang",components/framework-memory/architecture/Native_v1.2.0/docs/memory/26_VERIFICATION_PROTOCOLS_AND_NEGATIVE_TESTS.md,FWM-022,NOT_RUN
+MEM-T29,MCP-Version und Host-Kompatibilität nur bei freiwilliger Nutzung,components/framework-memory/architecture/Native_v1.2.0/docs/memory/26_VERIFICATION_PROTOCOLS_AND_NEGATIVE_TESTS.md,FWM-012;FWM-025;FWM-026,NOT_RUN
+MEM-T30,Remote-Abschaltung und Sync sind unabhängig,components/framework-memory/architecture/Native_v1.2.0/docs/memory/26_VERIFICATION_PROTOCOLS_AND_NEGATIVE_TESTS.md,FWM-003;FWM-027;FWM-028,NOT_RUN
+MEM-T31,Optionaler Export/Import verlangt Preview und Rechteprüfung,components/framework-memory/architecture/Native_v1.2.0/docs/memory/26_VERIFICATION_PROTOCOLS_AND_NEGATIVE_TESTS.md,FWM-028,NOT_RUN
+MEM-T32,"Widerruf begrenzt zukünftige Zugriffe, nicht magisch vergangene Kopien",components/framework-memory/architecture/Native_v1.2.0/docs/memory/26_VERIFICATION_PROTOCOLS_AND_NEGATIVE_TESTS.md,FWM-027,NOT_RUN
+MEM-T33,Nicht gefunden versus Index-Staleness,components/framework-memory/architecture/Native_v1.2.0/docs/memory/26_VERIFICATION_PROTOCOLS_AND_NEGATIVE_TESTS.md,FWM-009;FWM-035,NOT_RUN
+MEM-T34,Kontextbudget und Replay-Nachvollziehbarkeit,components/framework-memory/architecture/Native_v1.2.0/docs/memory/26_VERIFICATION_PROTOCOLS_AND_NEGATIVE_TESTS.md,FWM-010;FWM-019,NOT_RUN
+MEM-T35,Freeze ist nicht Veröffentlichungslizenz,components/framework-memory/architecture/Native_v1.2.0/docs/memory/26_VERIFICATION_PROTOCOLS_AND_NEGATIVE_TESTS.md,FWM-032;FWM-033,NOT_RUN

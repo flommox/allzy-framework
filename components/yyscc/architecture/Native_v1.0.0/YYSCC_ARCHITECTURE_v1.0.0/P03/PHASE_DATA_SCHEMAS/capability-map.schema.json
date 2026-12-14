@@ -1,0 +1,151 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:yy:scc:p03:schema:capability-map:v1",
+  "title": "capability-map",
+  "description": "",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "map_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "plan_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "baseline": {
+      "type": "object",
+      "properties": {
+        "manifest_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "lock_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "inventory_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "scope_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "policy_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        }
+      },
+      "required": [
+        "manifest_id",
+        "lock_digest",
+        "inventory_digest",
+        "scope_id",
+        "policy_digest"
+      ],
+      "additionalProperties": false
+    },
+    "bindings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "criterion_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "verification_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "method": {
+            "type": "string",
+            "enum": [
+              "static",
+              "runtime",
+              "formal",
+              "cross_contract",
+              "attested_review"
+            ]
+          },
+          "verifier_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "verifier_revision": {
+            "type": "string",
+            "minLength": 1
+          },
+          "capability_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "capability_status": {
+            "type": "string",
+            "enum": [
+              "AVAILABLE_VERIFIED",
+              "UNAVAILABLE",
+              "UNTRUSTED",
+              "UNRESOLVED"
+            ]
+          },
+          "trust_profile_ref": {
+            "type": "string",
+            "minLength": 1
+          },
+          "capability_attestation_ref": {
+            "type": "string",
+            "minLength": 1
+          },
+          "run_status": {
+            "type": "string",
+            "enum": [
+              "NOT_RUN",
+              "EXECUTED",
+              "ERROR"
+            ]
+          },
+          "evidence_status": {
+            "type": "string",
+            "enum": [
+              "UNVERIFIED",
+              "QUALIFIED",
+              "REJECTED"
+            ]
+          }
+        },
+        "required": [
+          "criterion_id",
+          "verification_id",
+          "method",
+          "verifier_id",
+          "verifier_revision",
+          "capability_id",
+          "capability_status",
+          "trust_profile_ref",
+          "run_status",
+          "evidence_status"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    },
+    "coverage_complete": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "schema_version",
+    "map_id",
+    "plan_id",
+    "baseline",
+    "bindings",
+    "coverage_complete"
+  ]
+}

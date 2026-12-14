@@ -1,0 +1,260 @@
+{
+  "schema_version": "1.0.0",
+  "phase_id": "P01",
+  "baseline_sha256": "e4870728abd5979e7eb738ed1808da5b2ab0392a53c2b09a80f79c47542faa78",
+  "requirement_count": 12,
+  "requirements": [
+    {
+      "requirement_id": "YYSCC-FND-001",
+      "level": "MUST",
+      "phase_owner": "P01",
+      "p00_registry_path": "P00_REFERENCE/YYSCC_P00_ARCHITECTURE_BASELINE_FINAL_FROZEN_v1.0.0_2026-11-13.zip::registries/requirements.json",
+      "p01_contract": "PHASE_CONTRACTS.md#vertrag-p01-bc-001",
+      "p01_details": "PHASE_PRODUCT_REQUIREMENTS.md::YYSCC-FND-001",
+      "product_master": "PHASE_MASTER.md",
+      "tests_positive": [
+        "P01-AT-001-A",
+        "P01-AT-001-B",
+        "P01-AT-001-C"
+      ],
+      "tests_negative": [
+        "P01-NT-001-A",
+        "P01-NT-001-B",
+        "P01-NT-001-C"
+      ],
+      "validation": "STATIC_ARCHITECTURE_SPECIFIED",
+      "successor_owner_handoff": "P02/P10 konkretisieren portable Datentransporte; P11 führt Dependency-, Telemetrie- und Security-Review."
+    },
+    {
+      "requirement_id": "YYSCC-FND-002",
+      "level": "MUST",
+      "phase_owner": "P01",
+      "p00_registry_path": "P00_REFERENCE/YYSCC_P00_ARCHITECTURE_BASELINE_FINAL_FROZEN_v1.0.0_2026-11-13.zip::registries/requirements.json",
+      "p01_contract": "PHASE_CONTRACTS.md#vertrag-p01-bc-002",
+      "p01_details": "PHASE_PRODUCT_REQUIREMENTS.md::YYSCC-FND-002",
+      "product_master": "PHASE_MASTER.md",
+      "tests_positive": [
+        "P01-AT-002-A",
+        "P01-AT-002-B",
+        "P01-AT-002-C"
+      ],
+      "tests_negative": [
+        "P01-NT-002-A",
+        "P01-NT-002-B",
+        "P01-NT-002-C"
+      ],
+      "validation": "STATIC_ARCHITECTURE_SPECIFIED",
+      "successor_owner_handoff": "P02 Baseline-Schema, P04 Preflight-/Gate-States, P08 Snapshot-Bindung."
+    },
+    {
+      "requirement_id": "YYSCC-FND-003",
+      "level": "MUST",
+      "phase_owner": "P01",
+      "p00_registry_path": "P00_REFERENCE/YYSCC_P00_ARCHITECTURE_BASELINE_FINAL_FROZEN_v1.0.0_2026-11-13.zip::registries/requirements.json",
+      "p01_contract": "PHASE_CONTRACTS.md#vertrag-p01-bc-003",
+      "p01_details": "PHASE_PRODUCT_REQUIREMENTS.md::YYSCC-FND-003",
+      "product_master": "PHASE_MASTER.md",
+      "tests_positive": [
+        "P01-AT-003-A",
+        "P01-AT-003-B",
+        "P01-AT-003-C"
+      ],
+      "tests_negative": [
+        "P01-NT-003-A",
+        "P01-NT-003-B",
+        "P01-NT-003-C"
+      ],
+      "validation": "STATIC_ARCHITECTURE_SPECIFIED",
+      "successor_owner_handoff": "P06 Sandbox-Kopien, P08 Source-Fingerprints, P09 Repair-Rollen, P11 Side-Effect-Security."
+    },
+    {
+      "requirement_id": "YYSCC-FND-004",
+      "level": "MUST",
+      "phase_owner": "P01",
+      "p00_registry_path": "P00_REFERENCE/YYSCC_P00_ARCHITECTURE_BASELINE_FINAL_FROZEN_v1.0.0_2026-11-13.zip::registries/requirements.json",
+      "p01_contract": "PHASE_CONTRACTS.md#vertrag-p01-bc-004",
+      "p01_details": "PHASE_PRODUCT_REQUIREMENTS.md::YYSCC-FND-004",
+      "product_master": "PHASE_MASTER.md",
+      "tests_positive": [
+        "P01-AT-004-A",
+        "P01-AT-004-B",
+        "P01-AT-004-C"
+      ],
+      "tests_negative": [
+        "P01-NT-004-A",
+        "P01-NT-004-B",
+        "P01-NT-004-C"
+      ],
+      "validation": "STATIC_ARCHITECTURE_SPECIFIED",
+      "successor_owner_handoff": "P09 Handoff-Schema, P10 CLI/JSON/CI-Adapter."
+    },
+    {
+      "requirement_id": "YYSCC-FND-005",
+      "level": "MUST",
+      "phase_owner": "P01",
+      "p00_registry_path": "P00_REFERENCE/YYSCC_P00_ARCHITECTURE_BASELINE_FINAL_FROZEN_v1.0.0_2026-11-13.zip::registries/requirements.json",
+      "p01_contract": "PHASE_CONTRACTS.md#vertrag-p01-bc-005",
+      "p01_details": "PHASE_PRODUCT_REQUIREMENTS.md::YYSCC-FND-005",
+      "product_master": "PHASE_MASTER.md",
+      "tests_positive": [
+        "P01-AT-005-A",
+        "P01-AT-005-B",
+        "P01-AT-005-C"
+      ],
+      "tests_negative": [
+        "P01-NT-005-A",
+        "P01-NT-005-B",
+        "P01-NT-005-C"
+      ],
+      "validation": "STATIC_ARCHITECTURE_SPECIFIED",
+      "successor_owner_handoff": "P05/P06 genaue Analyzer/Runner-Profile, P10 Adapter-ABI, P08 Trust-Bindung."
+    },
+    {
+      "requirement_id": "YYSCC-FND-006",
+      "level": "MUST",
+      "phase_owner": "P01",
+      "p00_registry_path": "P00_REFERENCE/YYSCC_P00_ARCHITECTURE_BASELINE_FINAL_FROZEN_v1.0.0_2026-11-13.zip::registries/requirements.json",
+      "p01_contract": "PHASE_CONTRACTS.md#vertrag-p01-bc-006",
+      "p01_details": "PHASE_PRODUCT_REQUIREMENTS.md::YYSCC-FND-006",
+      "product_master": "PHASE_MASTER.md",
+      "tests_positive": [
+        "P01-AT-006-A",
+        "P01-AT-006-B",
+        "P01-AT-006-C"
+      ],
+      "tests_negative": [
+        "P01-NT-006-A",
+        "P01-NT-006-B",
+        "P01-NT-006-C"
+      ],
+      "validation": "STATIC_ARCHITECTURE_SPECIFIED",
+      "successor_owner_handoff": "P10 Dateitransporte, P11 Offline/Netzwerk-Privacy, P08 lokale Evidenz."
+    },
+    {
+      "requirement_id": "YYSCC-FND-007",
+      "level": "MUST",
+      "phase_owner": "P01",
+      "p00_registry_path": "P00_REFERENCE/YYSCC_P00_ARCHITECTURE_BASELINE_FINAL_FROZEN_v1.0.0_2026-11-13.zip::registries/requirements.json",
+      "p01_contract": "PHASE_CONTRACTS.md#vertrag-p01-bc-007",
+      "p01_details": "PHASE_PRODUCT_REQUIREMENTS.md::YYSCC-FND-007",
+      "product_master": "PHASE_MASTER.md",
+      "tests_positive": [
+        "P01-AT-007-A",
+        "P01-AT-007-B",
+        "P01-AT-007-C"
+      ],
+      "tests_negative": [
+        "P01-NT-007-A",
+        "P01-NT-007-B",
+        "P01-NT-007-C"
+      ],
+      "validation": "STATIC_ARCHITECTURE_SPECIFIED",
+      "successor_owner_handoff": "P02 Normativitätsdeklaration, P05 Pattern-Anwendungsprüfer, P07 Advisory-Semantik."
+    },
+    {
+      "requirement_id": "YYSCC-FND-008",
+      "level": "MUST",
+      "phase_owner": "P01",
+      "p00_registry_path": "P00_REFERENCE/YYSCC_P00_ARCHITECTURE_BASELINE_FINAL_FROZEN_v1.0.0_2026-11-13.zip::registries/requirements.json",
+      "p01_contract": "PHASE_CONTRACTS.md#vertrag-p01-bc-008",
+      "p01_details": "PHASE_PRODUCT_REQUIREMENTS.md::YYSCC-FND-008",
+      "product_master": "PHASE_MASTER.md",
+      "tests_positive": [
+        "P01-AT-008-A",
+        "P01-AT-008-B",
+        "P01-AT-008-C"
+      ],
+      "tests_negative": [
+        "P01-NT-008-A",
+        "P01-NT-008-B",
+        "P01-NT-008-C"
+      ],
+      "validation": "STATIC_ARCHITECTURE_SPECIFIED",
+      "successor_owner_handoff": "P05 Pattern- und Structure-Checks, P08 echte Revision-/Hash-Nachweise."
+    },
+    {
+      "requirement_id": "YYSCC-FND-009",
+      "level": "MUST",
+      "phase_owner": "P01",
+      "p00_registry_path": "P00_REFERENCE/YYSCC_P00_ARCHITECTURE_BASELINE_FINAL_FROZEN_v1.0.0_2026-11-13.zip::registries/requirements.json",
+      "p01_contract": "PHASE_CONTRACTS.md#vertrag-p01-bc-009",
+      "p01_details": "PHASE_PRODUCT_REQUIREMENTS.md::YYSCC-FND-009",
+      "product_master": "PHASE_MASTER.md",
+      "tests_positive": [
+        "P01-AT-009-A",
+        "P01-AT-009-B",
+        "P01-AT-009-C"
+      ],
+      "tests_negative": [
+        "P01-NT-009-A",
+        "P01-NT-009-B",
+        "P01-NT-009-C"
+      ],
+      "validation": "STATIC_ARCHITECTURE_SPECIFIED",
+      "successor_owner_handoff": "P10 Distribution/Adapters, P11 Security; Repository-Owner bearbeitet Lizenzfreigabe vor Veröffentlichung."
+    },
+    {
+      "requirement_id": "YYSCC-FND-010",
+      "level": "MUST",
+      "phase_owner": "P01",
+      "p00_registry_path": "P00_REFERENCE/YYSCC_P00_ARCHITECTURE_BASELINE_FINAL_FROZEN_v1.0.0_2026-11-13.zip::registries/requirements.json",
+      "p01_contract": "PHASE_CONTRACTS.md#vertrag-p01-bc-010",
+      "p01_details": "PHASE_PRODUCT_REQUIREMENTS.md::YYSCC-FND-010",
+      "product_master": "PHASE_MASTER.md",
+      "tests_positive": [
+        "P01-AT-010-A",
+        "P01-AT-010-B",
+        "P01-AT-010-C"
+      ],
+      "tests_negative": [
+        "P01-NT-010-A",
+        "P01-NT-010-B",
+        "P01-NT-010-C"
+      ],
+      "validation": "STATIC_ARCHITECTURE_SPECIFIED",
+      "successor_owner_handoff": "P02 URI/Source-Identität, P08 Fingerprint/TOCTOU, P11 Root-Sandbox."
+    },
+    {
+      "requirement_id": "YYSCC-FND-011",
+      "level": "MUST",
+      "phase_owner": "P01",
+      "p00_registry_path": "P00_REFERENCE/YYSCC_P00_ARCHITECTURE_BASELINE_FINAL_FROZEN_v1.0.0_2026-11-13.zip::registries/requirements.json",
+      "p01_contract": "PHASE_CONTRACTS.md#vertrag-p01-bc-011",
+      "p01_details": "PHASE_PRODUCT_REQUIREMENTS.md::YYSCC-FND-011",
+      "product_master": "PHASE_MASTER.md",
+      "tests_positive": [
+        "P01-AT-011-A",
+        "P01-AT-011-B",
+        "P01-AT-011-C"
+      ],
+      "tests_negative": [
+        "P01-NT-011-A",
+        "P01-NT-011-B",
+        "P01-NT-011-C"
+      ],
+      "validation": "STATIC_ARCHITECTURE_SPECIFIED",
+      "successor_owner_handoff": "P02 Schema/Normativität, P03 Requirement-Denominator, P07 Spec-Konflikte."
+    },
+    {
+      "requirement_id": "YYSCC-FND-012",
+      "level": "MUST",
+      "phase_owner": "P01",
+      "p00_registry_path": "P00_REFERENCE/YYSCC_P00_ARCHITECTURE_BASELINE_FINAL_FROZEN_v1.0.0_2026-11-13.zip::registries/requirements.json",
+      "p01_contract": "PHASE_CONTRACTS.md#vertrag-p01-bc-012",
+      "p01_details": "PHASE_PRODUCT_REQUIREMENTS.md::YYSCC-FND-012",
+      "product_master": "PHASE_MASTER.md",
+      "tests_positive": [
+        "P01-AT-012-A",
+        "P01-AT-012-B",
+        "P01-AT-012-C"
+      ],
+      "tests_negative": [
+        "P01-NT-012-A",
+        "P01-NT-012-B",
+        "P01-NT-012-C"
+      ],
+      "validation": "STATIC_ARCHITECTURE_SPECIFIED",
+      "successor_owner_handoff": "P02 Spec-/Baseline-Verträge, P04 Run-State, P08 Evidence-Revision, P09 Recheck."
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "$id": "urn:yy:scc:p09:dispute-record:v1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Review of possible false positives/negatives without gate bypass",
+  "properties": {
+    "baseline": {
+      "additionalProperties": false,
+      "properties": {
+        "code_digest": {
+          "minLength": 1,
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "environment_digest": {
+          "minLength": 1,
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "policy_digest": {
+          "minLength": 1,
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "spec_digest": {
+          "minLength": 1,
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "tool_digest": {
+          "minLength": 1,
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "spec_digest",
+        "code_digest",
+        "policy_digest",
+        "tool_digest",
+        "environment_digest"
+      ],
+      "type": "object"
+    },
+    "claim_level": {
+      "enum": [
+        "CLASSIFICATION",
+        "EVIDENCE",
+        "APPLICABILITY",
+        "ROOT_CAUSE",
+        "TEST_ORACLE",
+        "FALSE_NEGATIVE"
+      ],
+      "minLength": 1,
+      "type": "string"
+    },
+    "counter_evidence_refs": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "dispute_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "finding_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "limitations": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": false
+    },
+    "new_run_required": {
+      "type": "boolean"
+    },
+    "opened_at": {
+      "format": "date-time",
+      "minLength": 1,
+      "type": "string"
+    },
+    "resolution_reason": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "reviewer_role": {
+      "enum": [
+        "human_reviewer",
+        "contract_owner",
+        "infrastructure_operator"
+      ],
+      "minLength": 1,
+      "type": "string"
+    },
+    "schema_version": {
+      "enum": [
+        "1.0.0"
+      ],
+      "minLength": 1,
+      "type": "string"
+    },
+    "source_report_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "state": {
+      "enum": [
+        "OPEN",
+        "UNDER_REVIEW",
+        "NEW_EVIDENCE_REQUIRED",
+        "CONFIRMED",
+        "REJECTED",
+        "INCONCLUSIVE"
+      ],
+      "minLength": 1,
+      "type": "string"
+    },
+    "updated_at": {
+      "format": "date-time",
+      "minLength": 1,
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "dispute_id",
+    "finding_id",
+    "source_report_id",
+    "baseline",
+    "claim_level",
+    "state",
+    "reviewer_role",
+    "counter_evidence_refs",
+    "new_run_required",
+    "opened_at",
+    "updated_at",
+    "limitations"
+  ],
+  "title": "P09 dispute-record",
+  "type": "object"
+}

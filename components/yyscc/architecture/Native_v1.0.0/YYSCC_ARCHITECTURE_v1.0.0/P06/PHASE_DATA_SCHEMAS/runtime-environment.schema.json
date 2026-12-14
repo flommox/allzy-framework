@@ -1,0 +1,201 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:yy:scc:p06:runtime-environment:v1",
+  "title": "runtime-environment",
+  "description": "P06 architecture-only contract; cross-object semantic validation is additionally required",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "environment_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "baseline": {
+      "type": "object",
+      "properties": {
+        "spec_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "code_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "policy_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "tool_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "environment_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        }
+      },
+      "required": [
+        "spec_digest",
+        "code_digest",
+        "policy_digest",
+        "tool_digest",
+        "environment_digest"
+      ],
+      "additionalProperties": false
+    },
+    "runner_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "runner_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "os_name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "os_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "architecture": {
+      "type": "string",
+      "minLength": 1
+    },
+    "runtime_versions": {
+      "type": "object",
+      "properties": {
+        "language_runtime": {
+          "type": "string",
+          "minLength": 1
+        },
+        "test_framework": {
+          "type": "string",
+          "minLength": 1
+        },
+        "build_tool": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "language_runtime",
+        "test_framework",
+        "build_tool"
+      ],
+      "additionalProperties": false
+    },
+    "dependency_lock_digest": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "dependency_artifact_digests": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^sha256:[0-9a-f]{64}$"
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "input_fixture_digests": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^sha256:[0-9a-f]{64}$"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "timezone": {
+      "type": "string",
+      "minLength": 1
+    },
+    "locale": {
+      "type": "string",
+      "minLength": 1
+    },
+    "clock_mode": {
+      "type": "string",
+      "enum": [
+        "REAL",
+        "FROZEN",
+        "CONTROLLED"
+      ]
+    },
+    "randomness_mode": {
+      "type": "string",
+      "enum": [
+        "NOT_APPLICABLE",
+        "SEEDED",
+        "STOCHASTIC_BOUNDED"
+      ]
+    },
+    "random_seed": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "network_mode": {
+      "type": "string",
+      "enum": [
+        "DISABLED",
+        "ALLOWLIST",
+        "RECORDED"
+      ]
+    },
+    "reproducibility_class": {
+      "type": "string",
+      "enum": [
+        "DETERMINISTIC",
+        "BOUNDED_VARIATION"
+      ]
+    },
+    "variation_assumptions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "synthetic_example": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "schema_version",
+    "environment_id",
+    "run_id",
+    "baseline",
+    "runner_id",
+    "runner_version",
+    "os_name",
+    "os_version",
+    "architecture",
+    "runtime_versions",
+    "dependency_lock_digest",
+    "dependency_artifact_digests",
+    "input_fixture_digests",
+    "timezone",
+    "locale",
+    "clock_mode",
+    "randomness_mode",
+    "random_seed",
+    "network_mode",
+    "reproducibility_class",
+    "variation_assumptions",
+    "synthetic_example"
+  ],
+  "additionalProperties": false
+}

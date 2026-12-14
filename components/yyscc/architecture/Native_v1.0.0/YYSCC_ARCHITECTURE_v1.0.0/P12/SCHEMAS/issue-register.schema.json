@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:yy:scc:p12:issue-register:v1",
+  "title": "P12 issue-register",
+  "additionalProperties": false,
+  "type": "object",
+  "required": [
+    "schema_version",
+    "unresolved_documentary_p0_p1",
+    "issue_ids"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "unresolved_documentary_p0_p1": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "issue_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    }
+  }
+}

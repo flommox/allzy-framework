@@ -1,0 +1,79 @@
+{
+  "phase_id": "P11",
+  "schema_count": 12,
+  "schema_version": "1.0.0",
+  "schemas": [
+    {
+      "contract_id": "P11-SEC-001",
+      "kind": "sandbox-lease",
+      "positive_path": "EXAMPLES/sandbox-lease.example.json",
+      "schema_path": "SCHEMAS/sandbox-lease.schema.json"
+    },
+    {
+      "contract_id": "P11-SEC-002",
+      "kind": "boundary-grant",
+      "positive_path": "EXAMPLES/boundary-grant.example.json",
+      "schema_path": "SCHEMAS/boundary-grant.schema.json"
+    },
+    {
+      "contract_id": "P11-SEC-003",
+      "kind": "disclosure-review",
+      "positive_path": "EXAMPLES/disclosure-review.example.json",
+      "schema_path": "SCHEMAS/disclosure-review.schema.json"
+    },
+    {
+      "contract_id": "P11-SEC-004",
+      "kind": "file-lease",
+      "positive_path": "EXAMPLES/file-lease.example.json",
+      "schema_path": "SCHEMAS/file-lease.schema.json"
+    },
+    {
+      "contract_id": "P11-SEC-005",
+      "kind": "archive-preflight",
+      "positive_path": "EXAMPLES/archive-preflight.example.json",
+      "schema_path": "SCHEMAS/archive-preflight.schema.json"
+    },
+    {
+      "contract_id": "P11-SEC-006",
+      "kind": "resource-observation",
+      "positive_path": "EXAMPLES/resource-observation.example.json",
+      "schema_path": "SCHEMAS/resource-observation.schema.json"
+    },
+    {
+      "contract_id": "P11-SEC-007",
+      "kind": "network-exception",
+      "positive_path": "EXAMPLES/network-exception.example.json",
+      "schema_path": "SCHEMAS/network-exception.schema.json"
+    },
+    {
+      "contract_id": "P11-SEC-008",
+      "kind": "artifact-qualification-input",
+      "positive_path": "EXAMPLES/artifact-qualification-input.example.json",
+      "schema_path": "SCHEMAS/artifact-qualification-input.schema.json"
+    },
+    {
+      "contract_id": "P11-SEC-009",
+      "kind": "retention-action",
+      "positive_path": "EXAMPLES/retention-action.example.json",
+      "schema_path": "SCHEMAS/retention-action.schema.json"
+    },
+    {
+      "contract_id": "P11-SEC-010",
+      "kind": "headless-access",
+      "positive_path": "EXAMPLES/headless-access.example.json",
+      "schema_path": "SCHEMAS/headless-access.schema.json"
+    },
+    {
+      "contract_id": "P11-SEC-011",
+      "kind": "migration-evaluation",
+      "positive_path": "EXAMPLES/migration-evaluation.example.json",
+      "schema_path": "SCHEMAS/migration-evaluation.schema.json"
+    },
+    {
+      "contract_id": "P11-SEC-012",
+      "kind": "resume-decision",
+      "positive_path": "EXAMPLES/resume-decision.example.json",
+      "schema_path": "SCHEMAS/resume-decision.schema.json"
+    }
+  ]
+}

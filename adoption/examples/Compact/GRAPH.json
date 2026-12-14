@@ -1,0 +1,203 @@
+{
+  "schema_version": "1.0.0",
+  "graph_id": "example.yy04.compact.graph",
+  "revision": "1.0.0",
+  "namespace": "example.yy04.compact",
+  "identifier_policy": "CASE_SENSITIVE_EXACT",
+  "scope_id": "example.yy04.compact",
+  "authority_ref": "example.owner",
+  "inventory_mode": "CLOSED",
+  "inventory_ref": {
+    "id": "example.yy04.compact.inventory",
+    "revision": "1.0.0",
+    "sha256": "d43870f888f646360d99901a5afa21e7277984f8cc34e88747f367d1f891f694"
+  },
+  "nodes": [
+    {
+      "pin": {
+        "id": "example.yy04.compact.genesis",
+        "revision": "1.0.0",
+        "sha256": "c81de4f5366cca28333adcd87cfb0c744bb3fbe2de651ec2093fb81b0835e988"
+      },
+      "kind": "INTENT",
+      "class": "NORMATIVE",
+      "active": true,
+      "authority_ref": "example.owner",
+      "scope_id": "example.yy04.compact",
+      "locator": "09_Adoption/Examples/Compact/BRIEF.md",
+      "anchor": "Genesis / Yin",
+      "title": "example.yy04.compact.genesis"
+    },
+    {
+      "pin": {
+        "id": "example.yy04.compact.segmentation",
+        "revision": "1.0.0",
+        "sha256": "c81de4f5366cca28333adcd87cfb0c744bb3fbe2de651ec2093fb81b0835e988"
+      },
+      "kind": "RESPONSIBILITY",
+      "class": "NORMATIVE",
+      "active": true,
+      "authority_ref": "example.owner",
+      "scope_id": "example.yy04.compact",
+      "locator": "09_Adoption/Examples/Compact/BRIEF.md",
+      "anchor": "Segmentation and modularization",
+      "title": "example.yy04.compact.segmentation"
+    },
+    {
+      "pin": {
+        "id": "example.yy04.compact.modularization",
+        "revision": "1.0.0",
+        "sha256": "c81de4f5366cca28333adcd87cfb0c744bb3fbe2de651ec2093fb81b0835e988"
+      },
+      "kind": "RESPONSIBILITY",
+      "class": "NORMATIVE",
+      "active": true,
+      "authority_ref": "example.owner",
+      "scope_id": "example.yy04.compact",
+      "locator": "09_Adoption/Examples/Compact/BRIEF.md",
+      "anchor": "Segmentation and modularization",
+      "title": "example.yy04.compact.modularization"
+    },
+    {
+      "pin": {
+        "id": "example.yy04.compact.specification",
+        "revision": "1.0.0",
+        "sha256": "c81de4f5366cca28333adcd87cfb0c744bb3fbe2de651ec2093fb81b0835e988"
+      },
+      "kind": "OBLIGATION",
+      "class": "NORMATIVE",
+      "active": true,
+      "authority_ref": "example.owner",
+      "scope_id": "example.yy04.compact",
+      "locator": "09_Adoption/Examples/Compact/BRIEF.md",
+      "anchor": "Specification / Yang",
+      "title": "example.yy04.compact.specification"
+    },
+    {
+      "pin": {
+        "id": "example.yy04.compact.policy",
+        "revision": "1.0.0",
+        "sha256": "c81de4f5366cca28333adcd87cfb0c744bb3fbe2de651ec2093fb81b0835e988"
+      },
+      "kind": "POLICY",
+      "class": "NORMATIVE",
+      "active": true,
+      "authority_ref": "example.owner",
+      "scope_id": "example.yy04.compact",
+      "locator": "09_Adoption/Examples/Compact/BRIEF.md",
+      "anchor": "Specification / Yang",
+      "title": "example.yy04.compact.policy"
+    },
+    {
+      "pin": {
+        "id": "example.yy04.compact.verification",
+        "revision": "1.0.0",
+        "sha256": "c81de4f5366cca28333adcd87cfb0c744bb3fbe2de651ec2093fb81b0835e988"
+      },
+      "kind": "VERIFICATION",
+      "class": "NORMATIVE",
+      "active": true,
+      "authority_ref": "example.owner",
+      "scope_id": "example.yy04.compact",
+      "locator": "09_Adoption/Examples/Compact/BRIEF.md",
+      "anchor": "Acceptance criteria",
+      "title": "example.yy04.compact.verification"
+    }
+  ],
+  "edges": [
+    {
+      "from": {
+        "id": "example.yy04.compact.genesis",
+        "revision": "1.0.0",
+        "sha256": "c81de4f5366cca28333adcd87cfb0c744bb3fbe2de651ec2093fb81b0835e988"
+      },
+      "to": {
+        "id": "example.yy04.compact.segmentation",
+        "revision": "1.0.0",
+        "sha256": "c81de4f5366cca28333adcd87cfb0c744bb3fbe2de651ec2093fb81b0835e988"
+      },
+      "relation": "depends_on",
+      "authority_ref": "example.owner",
+      "reason": "Intent scoped to responsibility",
+      "dependency_kind": "OTHER"
+    },
+    {
+      "from": {
+        "id": "example.yy04.compact.segmentation",
+        "revision": "1.0.0",
+        "sha256": "c81de4f5366cca28333adcd87cfb0c744bb3fbe2de651ec2093fb81b0835e988"
+      },
+      "to": {
+        "id": "example.yy04.compact.modularization",
+        "revision": "1.0.0",
+        "sha256": "c81de4f5366cca28333adcd87cfb0c744bb3fbe2de651ec2093fb81b0835e988"
+      },
+      "relation": "depends_on",
+      "authority_ref": "example.owner",
+      "reason": "Stable sub-responsibility within scope",
+      "dependency_kind": "OTHER"
+    },
+    {
+      "from": {
+        "id": "example.yy04.compact.genesis",
+        "revision": "1.0.0",
+        "sha256": "c81de4f5366cca28333adcd87cfb0c744bb3fbe2de651ec2093fb81b0835e988"
+      },
+      "to": {
+        "id": "example.yy04.compact.specification",
+        "revision": "1.0.0",
+        "sha256": "c81de4f5366cca28333adcd87cfb0c744bb3fbe2de651ec2093fb81b0835e988"
+      },
+      "relation": "yin_to_yang",
+      "authority_ref": "example.owner",
+      "reason": "Technical obligation realizes intent"
+    },
+    {
+      "from": {
+        "id": "example.yy04.compact.specification",
+        "revision": "1.0.0",
+        "sha256": "c81de4f5366cca28333adcd87cfb0c744bb3fbe2de651ec2093fb81b0835e988"
+      },
+      "to": {
+        "id": "example.yy04.compact.verification",
+        "revision": "1.0.0",
+        "sha256": "c81de4f5366cca28333adcd87cfb0c744bb3fbe2de651ec2093fb81b0835e988"
+      },
+      "relation": "verified_by",
+      "authority_ref": "example.owner",
+      "reason": "Explicit criteria"
+    },
+    {
+      "from": {
+        "id": "example.yy04.compact.specification",
+        "revision": "1.0.0",
+        "sha256": "c81de4f5366cca28333adcd87cfb0c744bb3fbe2de651ec2093fb81b0835e988"
+      },
+      "to": {
+        "id": "example.yy04.compact.policy",
+        "revision": "1.0.0",
+        "sha256": "c81de4f5366cca28333adcd87cfb0c744bb3fbe2de651ec2093fb81b0835e988"
+      },
+      "relation": "governed_by",
+      "authority_ref": "example.owner",
+      "reason": "No external effects"
+    },
+    {
+      "from": {
+        "id": "example.yy04.compact.modularization",
+        "revision": "1.0.0",
+        "sha256": "c81de4f5366cca28333adcd87cfb0c744bb3fbe2de651ec2093fb81b0835e988"
+      },
+      "to": {
+        "id": "example.yy04.compact.policy",
+        "revision": "1.0.0",
+        "sha256": "c81de4f5366cca28333adcd87cfb0c744bb3fbe2de651ec2093fb81b0835e988"
+      },
+      "relation": "governed_by",
+      "authority_ref": "example.owner",
+      "reason": "Bounded candidate scope"
+    }
+  ],
+  "dependency_groups": [],
+  "aliases": []
+}

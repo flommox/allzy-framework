@@ -1,0 +1,186 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:yy:scc:p06:runtime-test-definition:v1",
+  "title": "runtime-test-definition",
+  "description": "P06 architecture-only contract; cross-object semantic validation is additionally required",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "test_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "test_revision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "test_digest": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "contract_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "contract_revision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "criterion_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "verification_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scope_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "method": {
+      "const": "runtime"
+    },
+    "oracle_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "oracle_kind": {
+      "type": "string",
+      "enum": [
+        "assertion",
+        "schema",
+        "state_transition",
+        "error_condition",
+        "temporal",
+        "metamorphic"
+      ]
+    },
+    "case_type": {
+      "type": "string",
+      "enum": [
+        "POSITIVE",
+        "NEGATIVE",
+        "INTEGRATION",
+        "RACE",
+        "FAULT_INJECTION"
+      ]
+    },
+    "expected_predicates": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "forbidden_outcomes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "origin": {
+      "type": "string",
+      "enum": [
+        "human_authored",
+        "tool_generated",
+        "model_generated",
+        "imported",
+        "derived"
+      ]
+    },
+    "review_state": {
+      "type": "string",
+      "enum": [
+        "PROPOSED",
+        "APPROVED",
+        "REJECTED"
+      ]
+    },
+    "authority_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "approval_ref": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "approval_digest": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "baseline_spec_digest": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "test_inputs_digest": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "requires_isolation_tier": {
+      "type": "string",
+      "enum": [
+        "trusted_local",
+        "isolated_untrusted",
+        "restricted_remote"
+      ]
+    },
+    "required_capabilities": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "synthetic_example": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "schema_version",
+    "test_id",
+    "test_revision",
+    "test_digest",
+    "contract_id",
+    "contract_revision",
+    "criterion_id",
+    "verification_id",
+    "scope_id",
+    "method",
+    "oracle_ref",
+    "oracle_kind",
+    "case_type",
+    "expected_predicates",
+    "forbidden_outcomes",
+    "origin",
+    "review_state",
+    "authority_ref",
+    "approval_ref",
+    "approval_digest",
+    "baseline_spec_digest",
+    "test_inputs_digest",
+    "requires_isolation_tier",
+    "required_capabilities",
+    "synthetic_example"
+  ],
+  "additionalProperties": false
+}

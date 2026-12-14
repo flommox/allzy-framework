@@ -1,0 +1,156 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:yy:method:schema:change-record:v1",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "change_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(?:[-+][A-Za-z0-9.-]+)?$"
+    },
+    "scope_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "authority_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "kind": {
+      "enum": [
+        "IMPLEMENTATION_CORRECTION",
+        "NORM_CHANGE",
+        "DOCUMENT_CORRECTION",
+        "STATE_REPAIR"
+      ]
+    },
+    "state": {
+      "enum": [
+        "DRAFT",
+        "SUBMITTED",
+        "APPROVED",
+        "REJECTED",
+        "NEEDS_CLARIFICATION",
+        "PUBLISHED"
+      ]
+    },
+    "old_baseline": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+    },
+    "new_baseline": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+    },
+    "decision_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "rationale": {
+      "type": "string",
+      "minLength": 1
+    },
+    "affected_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "retained_obligations": {
+      "type": "array",
+      "items": {
+        "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "new_obligations": {
+      "type": "array",
+      "items": {
+        "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "revalidation_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "urn:yy:method:schema:common:v1#/$defs/pin"
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "recovery": {
+      "type": "string",
+      "minLength": 1
+    },
+    "extensions": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/extensions"
+    },
+    "required_extensions": {
+      "$ref": "urn:yy:method:schema:common:v1#/$defs/required_extensions"
+    }
+  },
+  "required": [
+    "schema_version",
+    "change_id",
+    "revision",
+    "scope_id",
+    "authority_ref",
+    "kind",
+    "state",
+    "old_baseline",
+    "rationale",
+    "affected_refs",
+    "retained_obligations",
+    "new_obligations",
+    "revalidation_refs",
+    "recovery"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "state": {
+            "enum": [
+              "APPROVED",
+              "PUBLISHED",
+              "REJECTED"
+            ]
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "decision_ref"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "state": {
+            "const": "PUBLISHED"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "new_baseline"
+        ],
+        "properties": {
+          "revalidation_refs": {
+            "minItems": 1
+          }
+        }
+      }
+    }
+  ]
+}

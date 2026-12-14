@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.0.0",
+  "decision_id": "example.route.full",
+  "revision": "1.0.0",
+  "scope_id": "example.local.utility",
+  "authority_ref": "example.owner",
+  "facts": {
+    "authority_resolved": "YES",
+    "material_conflict": "NO",
+    "scope_known": "YES",
+    "existing_accepted_intent": "YES",
+    "normative_behavior_change": "YES",
+    "readily_reversible": "YES",
+    "targeted_evidence_known": "YES",
+    "bounded_recoverable": "YES",
+    "material_security_privacy_safety": "YES",
+    "shared_contract_or_cross_owner": "NO",
+    "material_data_state_or_external_effect": "NO",
+    "material_reliability_performance_concurrency": "NO",
+    "hard_recovery_or_broad_scope": "NO",
+    "material_uncertainty_or_major_architecture": "NO",
+    "dependencies_known": "YES"
+  },
+  "profile_floor": "DIRECT",
+  "profile_refs": [],
+  "route": "FULL",
+  "execution_disposition": "READY_FOR_PREFLIGHT",
+  "reasons": [
+    "Illustrative classification only; execution not performed."
+  ],
+  "obligations": [
+    {
+      "stage": "GENESIS",
+      "state": "SATISFIED_NEW",
+      "witnesses": [
+        {
+          "id": "example.intent.title",
+          "revision": "1.0.0",
+          "sha256": "5d78ad61005f2029f9161d2b82dc20de241207609fe19fe74d2c200b5e2b9fd4"
+        }
+      ],
+      "reason": "Actual execution/evidence pending or illustrative source supplied."
+    },
+    {
+      "stage": "SEGMENTATION",
+      "state": "SATISFIED_NEW",
+      "witnesses": [
+        {
+          "id": "example.responsibility.utility",
+          "revision": "1.0.0",
+          "sha256": "0893856cf4d9d7ad65fba3101c002f48cf535f92db2f23255f749c7319eb9fab"
+        }
+      ],
+      "reason": "Actual execution/evidence pending or illustrative source supplied."
+    },
+    {
+      "stage": "MODULARIZATION",
+      "state": "SATISFIED_NEW",
+      "witnesses": [
+        {
+          "id": "example.responsibility.utility",
+          "revision": "1.0.0",
+          "sha256": "0893856cf4d9d7ad65fba3101c002f48cf535f92db2f23255f749c7319eb9fab"
+        }
+      ],
+      "reason": "Actual execution/evidence pending or illustrative source supplied."
+    },
+    {
+      "stage": "SPECIFICATION",
+      "state": "SATISFIED_NEW",
+      "witnesses": [
+        {
+          "id": "example.yang.title",
+          "revision": "1.0.0",
+          "sha256": "5d78ad61005f2029f9161d2b82dc20de241207609fe19fe74d2c200b5e2b9fd4"
+        }
+      ],
+      "reason": "Actual execution/evidence pending or illustrative source supplied."
+    },
+    {
+      "stage": "EXECUTION",
+      "state": "UNRESOLVED",
+      "witnesses": [],
+      "reason": "Actual execution/evidence pending or illustrative source supplied."
+    }
+  ]
+}

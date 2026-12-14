@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/ifa/p10/P10_FINDING.schema.json",
+  "title": "P10_FINDING",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "finding_id",
+    "severity",
+    "classification",
+    "status",
+    "title",
+    "required_resolution"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "finding_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "severity": {
+      "enum": [
+        "LOW",
+        "MEDIUM",
+        "HIGH",
+        "CRITICAL"
+      ]
+    },
+    "classification": {
+      "enum": [
+        "ARCH_BLOCKER",
+        "RELEASE_BLOCKER",
+        "RUNTIME_BLOCKER",
+        "IMPLEMENTATION_CHOICE",
+        "HUMAN_REVIEW_REQUIRED"
+      ]
+    },
+    "status": {
+      "enum": [
+        "OPEN",
+        "CLOSED_WITH_EVIDENCE",
+        "ACCEPTED_NON_BLOCKING"
+      ]
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "required_resolution": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "closure_evidence_ref": {
+      "type": [
+        "null",
+        "string"
+      ]
+    }
+  }
+}

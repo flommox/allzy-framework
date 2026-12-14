@@ -1,0 +1,155 @@
+[
+  {
+    "id": "P10-OPEN-01",
+    "original_classification": "RELEASE_BLOCKER",
+    "original_issue": "Historical embedded templates: redistribution license not proven",
+    "architecture_remediation_status": "DOCUMENTED_ISOLATED_FROM_FREEZE",
+    "remediation": "Historische Templatebytes aus neuem Freeze-ZIP ausgeschlossen; SHA-Provenienz bleibt; echte Veröffentlichung bleibt am Distribution-Gate.",
+    "evidence_path": "03_CORRECTIONS/03_RIGHTS_AND_LEGACY_SOURCE_ISOLATION.md",
+    "runtime_or_publication_caveat": "Remains its own gate; not falsely marked as executed or legally approved."
+  },
+  {
+    "id": "P10-OPEN-02",
+    "original_classification": "HUMAN_REVIEW_REQUIRED",
+    "original_issue": "Final architecture freeze needs explicit authorized signoff tied to SHA",
+    "architecture_remediation_status": "TECHNICAL_FREEZE_CRITERION_EXPLICIT",
+    "remediation": "Technischer Dokumentations-Freeze als eigener Status definiert; formales P10-Owner-Signoff nicht gefälscht.",
+    "evidence_path": "03_CORRECTIONS/01_FREEZE_POLICY_SCOPED_v1.1.0.md",
+    "runtime_or_publication_caveat": "Remains its own gate; not falsely marked as executed or legally approved."
+  },
+  {
+    "id": "P10-OPEN-03",
+    "original_classification": "RUNTIME_BLOCKER",
+    "original_issue": "No implemented IFA UI/API/validators are provided",
+    "architecture_remediation_status": "POST_FREEZE_RUNTIME_ACCEPTANCE",
+    "remediation": "Vollständiger Dokumentations-Scope, Runtime-Implementierung explizit eigenständiger Auftrag; keine Runtime-PASS-Behauptung.",
+    "evidence_path": "01_ARCHITECTURE/01_CONSOLIDATED_ARCHITECTURE.md",
+    "runtime_or_publication_caveat": "Remains its own gate; not falsely marked as executed or legally approved."
+  },
+  {
+    "id": "P10-OPEN-04",
+    "original_classification": "IMPLEMENTATION_CHOICE",
+    "original_issue": "Desktop/PWA/Web client runtime not technically selected",
+    "architecture_remediation_status": "DEFERRED_IMPLEMENTATION_PROFILE",
+    "remediation": "Standalone-Desktop/Web/Hybrid als zulässige Implementierungen; jede Implementierung muss den neutralen Port-/Offline-Vertrag erfüllen.",
+    "evidence_path": "01_ARCHITECTURE/01_CONSOLIDATED_ARCHITECTURE.md",
+    "runtime_or_publication_caveat": "Remains its own gate; not falsely marked as executed or legally approved."
+  },
+  {
+    "id": "P10-OPEN-05",
+    "original_classification": "RUNTIME_BLOCKER",
+    "original_issue": "ZIP/Import numerical quotas need OS-scale calibration on actual runtime",
+    "architecture_remediation_status": "NORMATIVE_FAIL_CLOSED_RESOURCE_POLICY",
+    "remediation": "Alle Import-Limits müssen endliche, vor Einsatz geprüfte Werte haben; bei fehlendem/zu großem Budget blockieren; spätere Lastkalibrierung.",
+    "evidence_path": "01_ARCHITECTURE/03_SECURITY_AND_EVIDENCE.md",
+    "runtime_or_publication_caveat": "Remains its own gate; not falsely marked as executed or legally approved."
+  },
+  {
+    "id": "P10-OPEN-06",
+    "original_classification": "RUNTIME_BLOCKER",
+    "original_issue": "Real XML/Markdown sanitizer/parser and ZIP decoder must be threat-tested",
+    "architecture_remediation_status": "RUNTIME_TEST_REQUIRED",
+    "remediation": "Safe parse / escaping / quarantine spezifiziert; Echttest des Parsers bei Implementation verpflichtend.",
+    "evidence_path": "01_ARCHITECTURE/03_SECURITY_AND_EVIDENCE.md",
+    "runtime_or_publication_caveat": "Remains its own gate; not falsely marked as executed or legally approved."
+  },
+  {
+    "id": "P10-OPEN-07",
+    "original_classification": "RUNTIME_BLOCKER",
+    "original_issue": "End-to-end CI/test attestation and supported code-language parsers unresolved",
+    "architecture_remediation_status": "CONFORMANCE_SCOPE_DEFINED",
+    "remediation": "Sprach-/CI-Adapter nur mit geprüfter Evidenz; nicht unterstützte Implementierungen bleiben UNVERIFIED.",
+    "evidence_path": "01_ARCHITECTURE/03_SECURITY_AND_EVIDENCE.md",
+    "runtime_or_publication_caveat": "Remains its own gate; not falsely marked as executed or legally approved."
+  },
+  {
+    "id": "P10-OPEN-08",
+    "original_classification": "IMPLEMENTATION_CHOICE",
+    "original_issue": "OS-native adapter registration, signing and Deep-Link privilege policy",
+    "architecture_remediation_status": "OPTIONAL_ADAPTER_FAIL_DISABLED",
+    "remediation": "Manuelle Übergabe vollständig; optionale Adapter bis Capability- und Consent-Test deaktiviert.",
+    "evidence_path": "01_ARCHITECTURE/02_WORKFLOW_AND_HANDOFFS.md",
+    "runtime_or_publication_caveat": "Remains its own gate; not falsely marked as executed or legally approved."
+  },
+  {
+    "id": "P10-OPEN-09",
+    "original_classification": "RUNTIME_BLOCKER",
+    "original_issue": "Real offline sync/backup/migration/replay and storage/CAS tests not executed",
+    "architecture_remediation_status": "RUNTIME_RECOVERY_ACCEPTANCE",
+    "remediation": "Atomare Ledger-/Restore-/CAS-Invarianten festgeschrieben, nur Referenztests erledigt.",
+    "evidence_path": "01_ARCHITECTURE/03_SECURITY_AND_EVIDENCE.md",
+    "runtime_or_publication_caveat": "Remains its own gate; not falsely marked as executed or legally approved."
+  },
+  {
+    "id": "P10-OPEN-10",
+    "original_classification": "RUNTIME_BLOCKER",
+    "original_issue": "Accessibility, localization and platform compatibility not run on app",
+    "architecture_remediation_status": "RUNTIME_ACCESSIBILITY_ACCEPTANCE",
+    "remediation": "Tastatur-/Screenreader-/WCAG-Abnahme an echter App erforderlich; kein Architektur-Freeze-Hindernis.",
+    "evidence_path": "01_ARCHITECTURE/03_SECURITY_AND_EVIDENCE.md",
+    "runtime_or_publication_caveat": "Remains its own gate; not falsely marked as executed or legally approved."
+  },
+  {
+    "id": "P10-OPEN-11",
+    "original_classification": "HUMAN_REVIEW_REQUIRED",
+    "original_issue": "Full Genesis/Yin/Yang/Docs semantic correctness cannot be proven by parser",
+    "architecture_remediation_status": "GATE_REVIEW_REQUIRED",
+    "remediation": "Semantische Lücken führen stets zu NEEDS_REVIEW; Parser-Green ist kein fachlicher PASS.",
+    "evidence_path": "01_ARCHITECTURE/02_WORKFLOW_AND_HANDOFFS.md",
+    "runtime_or_publication_caveat": "Remains its own gate; not falsely marked as executed or legally approved."
+  },
+  {
+    "id": "P10-OPEN-12",
+    "original_classification": "IMPLEMENTATION_CHOICE",
+    "original_issue": "User-defined maximum batch/fragment size and tokenizers",
+    "architecture_remediation_status": "FINITE_MODEL_BUDGET_POLICY",
+    "remediation": "Kontextlimitprofile vollständig konfigurierbar; unbekanntes Limit führt zu SIZE_UNVERIFIED, niemals stillem Truncation.",
+    "evidence_path": "01_ARCHITECTURE/02_WORKFLOW_AND_HANDOFFS.md",
+    "runtime_or_publication_caveat": "Remains its own gate; not falsely marked as executed or legally approved."
+  },
+  {
+    "id": "P10-OPEN-13",
+    "original_classification": "IMPLEMENTATION_CHOICE",
+    "original_issue": "Local storage adapter and encryption at rest implementation",
+    "architecture_remediation_status": "ABSTRACT_STORAGE_PORT_FROZEN",
+    "remediation": "Lokale atomare Persistenz mit OS-Schutz und optionaler Verschlüsselung; konkreter Treiber später.",
+    "evidence_path": "01_ARCHITECTURE/01_CONSOLIDATED_ARCHITECTURE.md",
+    "runtime_or_publication_caveat": "Remains its own gate; not falsely marked as executed or legally approved."
+  },
+  {
+    "id": "P10-OPEN-14",
+    "original_classification": "HUMAN_REVIEW_REQUIRED",
+    "original_issue": "Project-specific acceptable risk, platform target and release actor",
+    "architecture_remediation_status": "EXTERNAL_PROJECT_OWNER_GATE",
+    "remediation": "IFA-Kontrollsystem gibt keinen projektspezifischen Produktionsrelease ohne externen Owner.",
+    "evidence_path": "01_ARCHITECTURE/02_WORKFLOW_AND_HANDOFFS.md",
+    "runtime_or_publication_caveat": "Remains its own gate; not falsely marked as executed or legally approved."
+  },
+  {
+    "id": "P10-OPEN-15",
+    "original_classification": "RUNTIME_BLOCKER",
+    "original_issue": "Privacy/secret detection heuristic recall not measured",
+    "architecture_remediation_status": "SAFE_EXPORT_BOUNDARY",
+    "remediation": "Secret-/PII-Prüfung plus Vorschau/Consent; unbekannte Trefferquote kein falscher Sicherheitspass.",
+    "evidence_path": "01_ARCHITECTURE/03_SECURITY_AND_EVIDENCE.md",
+    "runtime_or_publication_caveat": "Remains its own gate; not falsely marked as executed or legally approved."
+  },
+  {
+    "id": "P10-OPEN-16",
+    "original_classification": "IMPLEMENTATION_CHOICE",
+    "original_issue": "Installer, updater, package signing and CI distribution pipeline",
+    "architecture_remediation_status": "POST_FREEZE_DISTRIBUTION",
+    "remediation": "Installer, Signierung und Update-Kanal bleiben Implementierungs-/Release-Gates, kein unbeschriebener Architekturvertrag.",
+    "evidence_path": "03_CORRECTIONS/03_RIGHTS_AND_LEGACY_SOURCE_ISOLATION.md",
+    "runtime_or_publication_caveat": "Remains its own gate; not falsely marked as executed or legally approved."
+  },
+  {
+    "id": "P10-OPEN-17",
+    "original_classification": "RUNTIME_BLOCKER",
+    "original_issue": "Exact source-to-result mapping of hostile/unknown third-party agents not validated on actual installations",
+    "architecture_remediation_status": "CLAIMED_IDS_UNTRUSTED",
+    "remediation": "P08 claim-IDs nicht zu Ledger-IDs promoten, bevor Hash-Bindung und Attribution nachvollzogen sind.",
+    "evidence_path": "03_CORRECTIONS/02_INTERFACE_MAPPINGS_NORMATIVE.md",
+    "runtime_or_publication_caveat": "Remains its own gate; not falsely marked as executed or legally approved."
+  }
+]

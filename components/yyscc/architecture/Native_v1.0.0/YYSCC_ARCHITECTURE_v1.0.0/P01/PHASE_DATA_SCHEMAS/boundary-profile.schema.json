@@ -1,0 +1,147 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/yyscc/p01/boundary-profile.schema.json",
+  "title": "YYSCC P01 Boundary Profile",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "component",
+    "governance",
+    "operating_model",
+    "core_invariants",
+    "roles",
+    "ports",
+    "dependencies",
+    "capability_policy"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "component": {
+      "type": "string",
+      "const": "yyscc.conformance.checker"
+    },
+    "governance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "p00_sha256",
+        "owner_phase",
+        "status"
+      ],
+      "properties": {
+        "p00_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "owner_phase": {
+          "const": "P01"
+        },
+        "status": {
+          "enum": [
+            "ARCHITECTURE_SPECIFICATION"
+          ]
+        }
+      }
+    },
+    "operating_model": {
+      "type": "string",
+      "enum": [
+        "post_implementation_verifier"
+      ]
+    },
+    "core_invariants": {
+      "type": "array",
+      "minItems": 12,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^YYSCC-FND-0(0[1-9]|1[0-2])$"
+      }
+    },
+    "roles": {
+      "type": "array",
+      "minItems": 6,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "contract_owner",
+          "implementation_agent",
+          "verifier",
+          "gate_controller",
+          "reviewer",
+          "external_consumer"
+        ]
+      }
+    },
+    "ports": {
+      "type": "array",
+      "minItems": 5,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "normative_spec_input",
+          "code_snapshot_input",
+          "policy_input",
+          "capability_input",
+          "evidence_input",
+          "report_output",
+          "finding_output",
+          "repair_handoff_output",
+          "gate_signal_output"
+        ]
+      }
+    },
+    "dependencies": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "mandatory_external_services",
+        "mandatory_vendor_accounts",
+        "mandatory_cloud",
+        "mandatory_database",
+        "mandatory_paid_entitlement"
+      ],
+      "properties": {
+        "mandatory_external_services": {
+          "const": false
+        },
+        "mandatory_vendor_accounts": {
+          "const": false
+        },
+        "mandatory_cloud": {
+          "const": false
+        },
+        "mandatory_database": {
+          "const": false
+        },
+        "mandatory_paid_entitlement": {
+          "const": false
+        }
+      }
+    },
+    "capability_policy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "unavailable_mandatory_check",
+        "automatic_pass_from_ai_review",
+        "global_architecture_pattern"
+      ],
+      "properties": {
+        "unavailable_mandatory_check": {
+          "const": "BLOCK"
+        },
+        "automatic_pass_from_ai_review": {
+          "const": false
+        },
+        "global_architecture_pattern": {
+          "type": "null"
+        }
+      }
+    }
+  }
+}

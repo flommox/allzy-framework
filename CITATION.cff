@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: Cite this local documentary edition using its project attribution and version;
+  confirm individual author attribution before public activation.
+title: Allzy Framework
+type: software
+authors:
+- name: Allzy Framework
+version: 1.0.0-yy09.2
+abstract: Adaptive, verified engineering methodology and documentary architecture;
+  completed local edition, not a native runtime release or activated public grant.
+repository-code: https://github.com/flommox/allzy-framework

@@ -1,0 +1,211 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:yy:scc:p06:isolation-policy:v1",
+  "title": "isolation-policy",
+  "description": "P06 architecture-only contract; cross-object semantic validation is additionally required",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "policy_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "policy_digest": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "authority_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "effective_tier": {
+      "type": "string",
+      "enum": [
+        "trusted_local",
+        "isolated_untrusted",
+        "restricted_remote"
+      ]
+    },
+    "sandbox_backend": {
+      "type": "string",
+      "enum": [
+        "process",
+        "container",
+        "vm",
+        "microvm",
+        "remote",
+        "other"
+      ]
+    },
+    "untrusted_code": {
+      "type": "boolean"
+    },
+    "isolation_enforced": {
+      "type": "boolean"
+    },
+    "guest_privileges": {
+      "type": "string",
+      "enum": [
+        "UNPRIVILEGED",
+        "HOST_ADMIN"
+      ]
+    },
+    "source_read_only": {
+      "type": "boolean"
+    },
+    "temporary_writes_only": {
+      "type": "boolean"
+    },
+    "egress_mode": {
+      "type": "string",
+      "enum": [
+        "DENY",
+        "ALLOWLIST"
+      ]
+    },
+    "egress_rules": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "destination": {
+            "type": "string",
+            "minLength": 1
+          },
+          "protocol": {
+            "type": "string",
+            "minLength": 1
+          },
+          "port": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "required": [
+          "destination",
+          "protocol",
+          "port"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0
+    },
+    "secrets_mode": {
+      "type": "string",
+      "enum": [
+        "NONE",
+        "EXPLICIT_SCOPED"
+      ]
+    },
+    "host_socket_access": {
+      "type": "boolean"
+    },
+    "device_passthrough": {
+      "type": "boolean"
+    },
+    "production_resources_allowed": {
+      "type": "boolean"
+    },
+    "limits": {
+      "type": "object",
+      "properties": {
+        "wall_clock_ms": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "cpu_time_ms": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "memory_bytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "storage_bytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "io_bytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "processes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "output_bytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "network_bytes": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "wall_clock_ms",
+        "cpu_time_ms",
+        "memory_bytes",
+        "storage_bytes",
+        "io_bytes",
+        "processes",
+        "output_bytes",
+        "network_bytes"
+      ],
+      "additionalProperties": false
+    },
+    "process_tree_termination": {
+      "type": "boolean"
+    },
+    "artifact_export_filter": {
+      "type": "boolean"
+    },
+    "cleanup_required": {
+      "type": "boolean"
+    },
+    "verification_state": {
+      "type": "string",
+      "enum": [
+        "VERIFIED",
+        "UNVERIFIED",
+        "REJECTED"
+      ]
+    },
+    "synthetic_example": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "schema_version",
+    "run_id",
+    "policy_id",
+    "policy_digest",
+    "authority_ref",
+    "effective_tier",
+    "sandbox_backend",
+    "untrusted_code",
+    "isolation_enforced",
+    "guest_privileges",
+    "source_read_only",
+    "temporary_writes_only",
+    "egress_mode",
+    "egress_rules",
+    "secrets_mode",
+    "host_socket_access",
+    "device_passthrough",
+    "production_resources_allowed",
+    "limits",
+    "process_tree_termination",
+    "artifact_export_filter",
+    "cleanup_required",
+    "verification_state",
+    "synthetic_example"
+  ],
+  "additionalProperties": false
+}

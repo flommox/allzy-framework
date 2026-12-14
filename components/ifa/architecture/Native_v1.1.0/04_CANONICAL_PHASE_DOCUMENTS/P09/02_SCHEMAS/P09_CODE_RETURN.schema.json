@@ -1,0 +1,149 @@
+{
+  "$id": "https://example.invalid/ifa/p09/P09_CODE_RETURN.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Draft architecture contract; fixtures synthetic, not product runtime evidence",
+  "properties": {
+    "attempt_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "changed_file_manifest_digest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "changed_file_manifest_ref": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "evidence_ids": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "fulfilled_acceptance_ids": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "handoff_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "implementation_revision": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "implementation_summary": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "ingest_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "known_deviations": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "p08_attribution_status": {
+      "enum": [
+        "BOUND",
+        "AMBIGUOUS",
+        "CONFLICT",
+        "UNKNOWN_ORIGIN",
+        "STALE"
+      ],
+      "type": "string"
+    },
+    "p08_completeness": {
+      "enum": [
+        "COMPLETE",
+        "PARTIAL"
+      ],
+      "type": "string"
+    },
+    "p08_quarantine_status": {
+      "enum": [
+        "PENDING_SCAN",
+        "SAFE_TO_PARSE",
+        "REJECTED"
+      ],
+      "type": "string"
+    },
+    "package_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "project_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "raw_return_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "returned_at": {
+      "format": "date-time",
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "source_snapshot_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "unresolved_questions": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "work_unit_id": {
+      "minLength": 1,
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "project_id",
+    "package_id",
+    "work_unit_id",
+    "source_snapshot_id",
+    "handoff_id",
+    "attempt_id",
+    "implementation_revision",
+    "ingest_id",
+    "p08_attribution_status",
+    "p08_completeness",
+    "p08_quarantine_status",
+    "changed_file_manifest_ref",
+    "changed_file_manifest_digest",
+    "implementation_summary",
+    "fulfilled_acceptance_ids",
+    "known_deviations",
+    "unresolved_questions",
+    "evidence_ids",
+    "raw_return_sha256",
+    "returned_at"
+  ],
+  "title": "P09_CODE_RETURN",
+  "type": "object"
+}

@@ -1,0 +1,199 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:yy:scc:p03:schema:coverage-plan:v1",
+  "title": "coverage-plan",
+  "description": "",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "plan_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "baseline": {
+      "type": "object",
+      "properties": {
+        "manifest_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "lock_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "inventory_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "scope_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "policy_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        }
+      },
+      "required": [
+        "manifest_id",
+        "lock_digest",
+        "inventory_digest",
+        "scope_id",
+        "policy_digest"
+      ],
+      "additionalProperties": false
+    },
+    "inventory_mode": {
+      "type": "string",
+      "enum": [
+        "CLOSED",
+        "OPEN"
+      ]
+    },
+    "inventory_closure_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "criteria": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "criterion_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "contract_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "contract_revision": {
+            "type": "string",
+            "minLength": 1
+          },
+          "yin_intent_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1
+          },
+          "scope_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "modality": {
+            "type": "string",
+            "enum": [
+              "MUST",
+              "MUST_NOT",
+              "SHOULD",
+              "MAY"
+            ]
+          },
+          "applicability_expression_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "required_methods": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "verification_id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "method": {
+                  "type": "string",
+                  "enum": [
+                    "static",
+                    "runtime",
+                    "formal",
+                    "cross_contract",
+                    "attested_review"
+                  ]
+                },
+                "oracle_ref": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "required_capabilities": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "minItems": 1
+                },
+                "required_evidence_type": {
+                  "type": "string",
+                  "enum": [
+                    "static_assertion",
+                    "test_attestation",
+                    "formal_proof",
+                    "cross_contract_attestation",
+                    "authorized_review"
+                  ]
+                }
+              },
+              "required": [
+                "verification_id",
+                "method",
+                "oracle_ref",
+                "required_capabilities",
+                "required_evidence_type"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 1
+          },
+          "origin": {
+            "type": "string",
+            "enum": [
+              "P02_NORMATIVE"
+            ]
+          }
+        },
+        "required": [
+          "criterion_id",
+          "contract_id",
+          "contract_revision",
+          "yin_intent_ids",
+          "scope_id",
+          "modality",
+          "applicability_expression_id",
+          "required_methods",
+          "origin"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    },
+    "planning_status": {
+      "type": "string",
+      "enum": [
+        "PLANNED",
+        "BLOCKED_PREFLIGHT"
+      ]
+    },
+    "release_eligible": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "schema_version",
+    "plan_id",
+    "baseline",
+    "inventory_mode",
+    "inventory_closure_ref",
+    "criteria",
+    "planning_status",
+    "release_eligible"
+  ]
+}

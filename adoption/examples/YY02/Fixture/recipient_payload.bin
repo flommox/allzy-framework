@@ -1,0 +1,9 @@
+# Illustrative compact contract — local title normalization
+
+Synthetic example only. Owner: example.owner. Scope: example.local.utility.
+Intent `example.intent.title`: user receives a title with surrounding whitespace removed.
+Yang `example.yang.title`: accept an input string; trim leading/trailing whitespace. If the trimmed string is empty return an explicit invalid-title result without effects. Otherwise return the trimmed string. No persistence or external effects. Do not change other formatting.
+Verification `example.verify.title`: observe positive input `  hello  ` -> `hello`; whitespace-only input -> invalid-title; no external effects. Test oracle specified; no software test executed.
+# Synthetic scope and policy
+
+Approved illustrative scope `example.local.utility`: one in-memory title utility. Owner example.owner. No actual project authority or permission. No external actions, persistence, network, security changes or dependency on a runtime service. A new local function can be independently checked. The illustrative approved inventory contains responsibility, intent, technical obligation, verification and this policy; no hidden scope.

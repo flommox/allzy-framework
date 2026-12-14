@@ -1,0 +1,222 @@
+{
+  "schema_version": "1.0.0",
+  "axes": {
+    "work_status": [
+      "UNSTARTED",
+      "IN_PROGRESS",
+      "RETURNED",
+      "COMPLETED"
+    ],
+    "verification_status": [
+      "NOT_CHECKED",
+      "BLOCKED",
+      "FAILED",
+      "NEEDS_REVIEW",
+      "PASSED"
+    ],
+    "approval_status": [
+      "NOT_SUBMITTED",
+      "PENDING",
+      "APPROVED",
+      "REJECTED",
+      "REVOKED"
+    ],
+    "freshness_status": [
+      "CURRENT",
+      "STALE",
+      "SUPERSEDED"
+    ],
+    "delivery_status": [
+      "PREPARED",
+      "COPIED",
+      "DOWNLOADED",
+      "DISPATCHED",
+      "ACKNOWLEDGED_UNKNOWN"
+    ]
+  },
+  "handoff_status": [
+    "DRAFT",
+    "READY",
+    "EXPORTED",
+    "AWAITING_RESULT",
+    "RETURN_RECEIVED",
+    "VALIDATING",
+    "PASSED",
+    "FAILED",
+    "NEEDS_REVIEW",
+    "BLOCKED",
+    "APPROVED",
+    "REPAIR_REQUESTED",
+    "RETRY",
+    "CANCELLED"
+  ],
+  "handoff_transitions": {
+    "DRAFT": [
+      "READY",
+      "CANCELLED"
+    ],
+    "READY": [
+      "EXPORTED",
+      "CANCELLED",
+      "BLOCKED"
+    ],
+    "EXPORTED": [
+      "AWAITING_RESULT",
+      "CANCELLED"
+    ],
+    "AWAITING_RESULT": [
+      "RETURN_RECEIVED",
+      "CANCELLED",
+      "BLOCKED"
+    ],
+    "RETURN_RECEIVED": [
+      "VALIDATING",
+      "BLOCKED"
+    ],
+    "VALIDATING": [
+      "PASSED",
+      "FAILED",
+      "NEEDS_REVIEW",
+      "BLOCKED"
+    ],
+    "PASSED": [
+      "APPROVED",
+      "NEEDS_REVIEW",
+      "BLOCKED"
+    ],
+    "FAILED": [
+      "REPAIR_REQUESTED",
+      "CANCELLED"
+    ],
+    "NEEDS_REVIEW": [
+      "VALIDATING",
+      "REPAIR_REQUESTED",
+      "BLOCKED",
+      "CANCELLED"
+    ],
+    "BLOCKED": [
+      "READY",
+      "REPAIR_REQUESTED",
+      "CANCELLED"
+    ],
+    "APPROVED": [],
+    "REPAIR_REQUESTED": [
+      "RETRY",
+      "CANCELLED"
+    ],
+    "RETRY": [
+      "READY",
+      "CANCELLED"
+    ],
+    "CANCELLED": []
+  },
+  "axis_transitions": {
+    "work_status": {
+      "UNSTARTED": [
+        "IN_PROGRESS"
+      ],
+      "IN_PROGRESS": [
+        "RETURNED",
+        "COMPLETED",
+        "UNSTARTED"
+      ],
+      "RETURNED": [
+        "IN_PROGRESS",
+        "COMPLETED"
+      ],
+      "COMPLETED": [
+        "IN_PROGRESS"
+      ]
+    },
+    "verification_status": {
+      "NOT_CHECKED": [
+        "BLOCKED",
+        "FAILED",
+        "NEEDS_REVIEW",
+        "PASSED"
+      ],
+      "BLOCKED": [
+        "NOT_CHECKED",
+        "FAILED",
+        "NEEDS_REVIEW",
+        "PASSED"
+      ],
+      "FAILED": [
+        "NOT_CHECKED",
+        "NEEDS_REVIEW"
+      ],
+      "NEEDS_REVIEW": [
+        "NOT_CHECKED",
+        "BLOCKED",
+        "FAILED",
+        "PASSED"
+      ],
+      "PASSED": [
+        "NOT_CHECKED",
+        "NEEDS_REVIEW",
+        "BLOCKED"
+      ]
+    },
+    "approval_status": {
+      "NOT_SUBMITTED": [
+        "PENDING"
+      ],
+      "PENDING": [
+        "APPROVED",
+        "REJECTED"
+      ],
+      "APPROVED": [
+        "REVOKED"
+      ],
+      "REJECTED": [
+        "PENDING"
+      ],
+      "REVOKED": [
+        "PENDING"
+      ]
+    },
+    "freshness_status": {
+      "CURRENT": [
+        "STALE",
+        "SUPERSEDED"
+      ],
+      "STALE": [
+        "CURRENT",
+        "SUPERSEDED"
+      ],
+      "SUPERSEDED": []
+    },
+    "delivery_status": {
+      "PREPARED": [
+        "COPIED",
+        "DOWNLOADED",
+        "DISPATCHED",
+        "ACKNOWLEDGED_UNKNOWN"
+      ],
+      "COPIED": [
+        "DOWNLOADED",
+        "DISPATCHED",
+        "ACKNOWLEDGED_UNKNOWN"
+      ],
+      "DOWNLOADED": [
+        "COPIED",
+        "DISPATCHED",
+        "ACKNOWLEDGED_UNKNOWN"
+      ],
+      "DISPATCHED": [
+        "ACKNOWLEDGED_UNKNOWN"
+      ],
+      "ACKNOWLEDGED_UNKNOWN": []
+    }
+  },
+  "guards": {
+    "handoff_READY": "source snapshot and template present, constraints and prerequisites checked",
+    "handoff_APPROVED": "current input snapshot + mandatory reports PASS + actor approval event",
+    "verification_PASSED": "all mandatory checks verified and semantically required review accepted",
+    "approval_APPROVED": "actor/report/snapshot/time/source/authority present; local trusted action",
+    "freshness_CURRENT_from_STALE": "new report revalidated against current revision and approval renewed",
+    "manual_checked": "may change work progress only; no verification or approval updates",
+    "project_accepted": "all packages current approved, cross-package tests and external release evidence verified",
+    "repair_retry": "new attempt id with original+replacement reference"
+  }
+}

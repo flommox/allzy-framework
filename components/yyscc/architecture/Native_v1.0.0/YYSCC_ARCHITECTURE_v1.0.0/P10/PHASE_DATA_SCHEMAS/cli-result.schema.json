@@ -1,0 +1,147 @@
+{
+  "$id": "urn:yy:scc:p10:cli-result:v1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Command result and explicit gate/utility distinction.",
+  "properties": {
+    "artifact_refs": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 0,
+      "type": "array"
+    },
+    "baseline_ref": {
+      "anyOf": [
+        {
+          "minLength": 1,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "command": {
+      "enum": [
+        "validate",
+        "verify",
+        "report",
+        "handoff",
+        "inspect"
+      ],
+      "minLength": 1,
+      "type": "string"
+    },
+    "command_kind": {
+      "enum": [
+        "VERIFY_RELEASE",
+        "VERIFY_DIAGNOSTIC",
+        "UTILITY"
+      ],
+      "minLength": 1,
+      "type": "string"
+    },
+    "command_status": {
+      "enum": [
+        "SUCCESS",
+        "INVALID_INPUT",
+        "INDETERMINATE",
+        "FAILED",
+        "CANCELLED"
+      ],
+      "minLength": 1,
+      "type": "string"
+    },
+    "exit_class": {
+      "enum": [
+        "RELEASE_PASS",
+        "CONTRACT_BLOCK",
+        "PREFLIGHT_BLOCK",
+        "EXECUTION_BLOCK",
+        "USAGE_ERROR",
+        "UTILITY_SUCCESS"
+      ],
+      "minLength": 1,
+      "type": "string"
+    },
+    "exit_code": {
+      "minimum": 0,
+      "type": "integer"
+    },
+    "gate_decision_ref": {
+      "anyOf": [
+        {
+          "minLength": 1,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "gate_status": {
+      "enum": [
+        "PASS",
+        "BLOCKED",
+        "NOT_EVALUATED"
+      ],
+      "minLength": 1,
+      "type": "string"
+    },
+    "invocation_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "message_code": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "observed_at": {
+      "format": "date-time",
+      "type": "string"
+    },
+    "report_ref": {
+      "anyOf": [
+        {
+          "minLength": 1,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "warnings": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 0,
+      "type": "array"
+    }
+  },
+  "required": [
+    "schema_version",
+    "invocation_id",
+    "command",
+    "command_kind",
+    "command_status",
+    "gate_status",
+    "exit_code",
+    "exit_class",
+    "report_ref",
+    "gate_decision_ref",
+    "baseline_ref",
+    "message_code",
+    "artifact_refs",
+    "warnings",
+    "observed_at"
+  ],
+  "title": "cli-result",
+  "type": "object"
+}

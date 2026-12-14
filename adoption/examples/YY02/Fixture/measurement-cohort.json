@@ -1,0 +1,98 @@
+{
+  "accepted_units": [
+    "parent-A",
+    "parent-B"
+  ],
+  "attempts": [
+    {
+      "acceptance_unit_id": "parent-A",
+      "active_seconds": 10,
+      "attempt_id": "a1",
+      "delivered_units": 100,
+      "evidence_refs": [
+        {
+          "id": "example.qualification",
+          "revision": "1.0.0",
+          "sha256": "1865f9e45ffe6c9204f0a753a590eaca856f3494f0a6600ac46922f17ca210e8"
+        }
+      ],
+      "measured_cost": 4,
+      "ordinal": 1,
+      "overhead_units": 10,
+      "status": "FAILED"
+    },
+    {
+      "acceptance_unit_id": "parent-A",
+      "active_seconds": 20,
+      "attempt_id": "a2",
+      "delivered_units": 100,
+      "evidence_refs": [
+        {
+          "id": "example.qualification",
+          "revision": "1.0.0",
+          "sha256": "1865f9e45ffe6c9204f0a753a590eaca856f3494f0a6600ac46922f17ca210e8"
+        }
+      ],
+      "measured_cost": 6,
+      "ordinal": 2,
+      "overhead_units": 0,
+      "status": "ACCEPTED"
+    },
+    {
+      "acceptance_unit_id": "parent-B",
+      "active_seconds": 10,
+      "attempt_id": "b1",
+      "delivered_units": 100,
+      "evidence_refs": [
+        {
+          "id": "example.qualification",
+          "revision": "1.0.0",
+          "sha256": "1865f9e45ffe6c9204f0a753a590eaca856f3494f0a6600ac46922f17ca210e8"
+        }
+      ],
+      "measured_cost": 5,
+      "ordinal": 1,
+      "overhead_units": 10,
+      "status": "ACCEPTED"
+    },
+    {
+      "acceptance_unit_id": "parent-C",
+      "active_seconds": 5,
+      "attempt_id": "c1",
+      "delivered_units": 100,
+      "evidence_refs": [
+        {
+          "id": "example.qualification",
+          "revision": "1.0.0",
+          "sha256": "1865f9e45ffe6c9204f0a753a590eaca856f3494f0a6600ac46922f17ca210e8"
+        }
+      ],
+      "measured_cost": 5,
+      "ordinal": 1,
+      "overhead_units": 0,
+      "status": "CANCELLED"
+    }
+  ],
+  "cohort_id": "example.synthetic.cohort",
+  "collection": "LOCAL",
+  "comparability": "Synthetic arithmetic fixture only, no real measurements",
+  "context_unit": "BYTES",
+  "currency_or_unit": "synthetic-units",
+  "excluded_units": [],
+  "measurement_policy": {
+    "id": "example.recipient.policy",
+    "revision": "1.0.0",
+    "sha256": "b888a7cc084ceeb470c723417c997b8c5a2b355b43c383823467d117596f0a10"
+  },
+  "population": [
+    "parent-A",
+    "parent-B",
+    "parent-C"
+  ],
+  "raw_prompts_collected": false,
+  "schema_version": "1.0.0",
+  "unknown_or_censored_units": [
+    "parent-C"
+  ],
+  "window": "synthetic observation window"
+}

@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:yy:scc:p12:requirement-closure:v1",
+  "title": "P12 requirement-closure",
+  "additionalProperties": false,
+  "type": "object",
+  "required": [
+    "schema_version",
+    "must_count",
+    "owner_count",
+    "unmapped_ids",
+    "duplicate_ids",
+    "test_cases_planned"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "must_count": {
+      "const": 122
+    },
+    "owner_count": {
+      "const": 12
+    },
+    "unmapped_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 0
+    },
+    "duplicate_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 0
+    },
+    "test_cases_planned": {
+      "const": 952
+    }
+  }
+}

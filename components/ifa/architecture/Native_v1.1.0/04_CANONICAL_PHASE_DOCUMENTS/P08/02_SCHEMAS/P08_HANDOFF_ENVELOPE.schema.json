@@ -1,0 +1,231 @@
+{
+  "$id": "https://example.invalid/ifa/p08/P08_HANDOFF_ENVELOPE.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "content_digest": {
+      "maxLength": 71,
+      "minLength": 71,
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "expected_return_items": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "logical_name": {
+            "maxLength": 512,
+            "minLength": 1,
+            "pattern": "^(?!/|[A-Za-z]:|.*(?:^|/)\\.\\.(?:/|$))[^\\\\\\x00]+$",
+            "type": "string"
+          },
+          "media_type": {
+            "maxLength": 512,
+            "minLength": 1,
+            "type": "string"
+          },
+          "required": {
+            "type": "boolean"
+          },
+          "work_unit_id": {
+            "maxLength": 512,
+            "minLength": 1,
+            "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+            "type": "string"
+          }
+        },
+        "required": [
+          "logical_name",
+          "media_type",
+          "required"
+        ],
+        "type": "object"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
+    "freshness": {
+      "const": "CURRENT"
+    },
+    "gate_approval_ref": {
+      "maxLength": 512,
+      "minLength": 1,
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+      "type": "string"
+    },
+    "handoff_id": {
+      "maxLength": 512,
+      "minLength": 1,
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+      "type": "string"
+    },
+    "output_contract_ref": {
+      "maxLength": 512,
+      "minLength": 1,
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+      "type": "string"
+    },
+    "package_id": {
+      "maxLength": 512,
+      "minLength": 1,
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+      "type": "string"
+    },
+    "profile_snapshot_ref": {
+      "maxLength": 512,
+      "minLength": 1,
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+      "type": "string"
+    },
+    "project_id": {
+      "maxLength": 512,
+      "minLength": 1,
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+      "type": "string"
+    },
+    "revision": {
+      "minimum": 1,
+      "type": "integer"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "source_manifest_digest": {
+      "maxLength": 71,
+      "minLength": 71,
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "source_members": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "export_rights": {
+            "enum": [
+              "PUBLIC_REDISTRIBUTABLE",
+              "PRIVATE_USER_AUTHORIZED",
+              "LOCAL_ONLY",
+              "UNRESOLVED"
+            ]
+          },
+          "path": {
+            "maxLength": 512,
+            "minLength": 1,
+            "pattern": "^(?!/|[A-Za-z]:|.*(?:^|/)\\.\\.(?:/|$))[^\\\\\\x00]+$",
+            "type": "string"
+          },
+          "revision": {
+            "minimum": 1,
+            "type": "integer"
+          },
+          "sha256": {
+            "maxLength": 71,
+            "minLength": 71,
+            "pattern": "^sha256:[0-9a-f]{64}$",
+            "type": "string"
+          },
+          "size_bytes": {
+            "minimum": 0,
+            "type": "integer"
+          },
+          "source_id": {
+            "maxLength": 512,
+            "minLength": 1,
+            "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+            "type": "string"
+          },
+          "verified": {
+            "const": true
+          }
+        },
+        "required": [
+          "source_id",
+          "revision",
+          "path",
+          "sha256",
+          "size_bytes",
+          "export_rights",
+          "verified"
+        ],
+        "type": "object"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
+    "source_snapshot_id": {
+      "maxLength": 512,
+      "minLength": 1,
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+      "type": "string"
+    },
+    "stage_contract_ref": {
+      "maxLength": 512,
+      "minLength": 1,
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+      "type": "string"
+    },
+    "target_profile_ids": {
+      "items": {
+        "maxLength": 512,
+        "minLength": 1,
+        "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+        "type": "string"
+      },
+      "minItems": 1,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "task_kind": {
+      "enum": [
+        "GENESIS",
+        "SEGMENTATION",
+        "MODULARIZATION",
+        "PACKAGE_PLANNING",
+        "YIN_YANG",
+        "IMPLEMENTATION_DOCS",
+        "CODE_WORK_UNIT",
+        "REPAIR"
+      ]
+    },
+    "transport_options": {
+      "items": {
+        "enum": [
+          "COPY_PROMPT",
+          "FILE_EXPORT",
+          "ZIP_EXPORT",
+          "DIRECT_ADAPTER"
+        ]
+      },
+      "minItems": 1,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "work_unit_id": {
+      "maxLength": 512,
+      "minLength": 1,
+      "pattern": "^[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]{0,95}$",
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "project_id",
+    "handoff_id",
+    "task_kind",
+    "source_snapshot_id",
+    "stage_contract_ref",
+    "output_contract_ref",
+    "source_manifest_digest",
+    "profile_snapshot_ref",
+    "content_digest",
+    "target_profile_ids",
+    "expected_return_items",
+    "transport_options",
+    "source_members",
+    "revision",
+    "freshness",
+    "gate_approval_ref"
+  ],
+  "title": "P08_HANDOFF_ENVELOPE",
+  "type": "object"
+}
